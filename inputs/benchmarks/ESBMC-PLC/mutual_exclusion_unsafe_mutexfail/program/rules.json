@@ -1,0 +1,66 @@
+{
+ "program": "mutual_exclusion_unsafe_mutexfail",
+ "version": "v1",
+ "module_order": [
+  "Mutexfail"
+ ],
+ "rule_count": 4,
+ "rules": [
+  {
+   "id": "Mutexfail0001P0",
+   "module": "Mutexfail",
+   "title": "OUT A @rung1",
+   "guard": "(I_Mutexfail_Enable)",
+   "reads": [
+    "I_Mutexfail_Enable"
+   ],
+   "writes": [
+    "O_Mutexfail_A:=1"
+   ],
+   "action": "O_Mutexfail_A := 1",
+   "note": "source=OUT A; arm=energise"
+  },
+  {
+   "id": "Mutexfail0001N0",
+   "module": "Mutexfail",
+   "title": "OUT A @rung1",
+   "guard": "(!I_Mutexfail_Enable)",
+   "reads": [
+    "I_Mutexfail_Enable=0"
+   ],
+   "writes": [
+    "O_Mutexfail_A:=0"
+   ],
+   "action": "O_Mutexfail_A := 0",
+   "note": "source=OUT A; arm=de-energise"
+  },
+  {
+   "id": "Mutexfail0002P0",
+   "module": "Mutexfail",
+   "title": "OUT B @rung2",
+   "guard": "(I_Mutexfail_Enable)",
+   "reads": [
+    "I_Mutexfail_Enable"
+   ],
+   "writes": [
+    "O_Mutexfail_B:=1"
+   ],
+   "action": "O_Mutexfail_B := 1",
+   "note": "source=OUT B; arm=energise"
+  },
+  {
+   "id": "Mutexfail0002N0",
+   "module": "Mutexfail",
+   "title": "OUT B @rung2",
+   "guard": "(!I_Mutexfail_Enable)",
+   "reads": [
+    "I_Mutexfail_Enable=0"
+   ],
+   "writes": [
+    "O_Mutexfail_B:=0"
+   ],
+   "action": "O_Mutexfail_B := 0",
+   "note": "source=OUT B; arm=de-energise"
+  }
+ ]
+}

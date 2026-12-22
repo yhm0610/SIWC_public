@@ -1,0 +1,135 @@
+{
+ "program": "s15a_g_batch_reactor_g_batch_reactor_bomb",
+ "version": "v1",
+ "module_order": [
+  "GBatchReactorB"
+ ],
+ "rule_count": 8,
+ "rules": [
+  {
+   "id": "GBatchReactorB0001P0",
+   "module": "GBatchReactorB",
+   "title": "OUT feed_valve @rung1",
+   "guard": "(I_GBatchReactorB_enable & I_GBatchReactorB_feed_cmd & I_GBatchReactorB_maint & I_GBatchReactorB_overpressure)",
+   "reads": [
+    "I_GBatchReactorB_enable",
+    "I_GBatchReactorB_feed_cmd",
+    "I_GBatchReactorB_maint",
+    "I_GBatchReactorB_overpressure"
+   ],
+   "writes": [
+    "O_GBatchReactorB_feed_valve:=1"
+   ],
+   "action": "O_GBatchReactorB_feed_valve := 1",
+   "note": "source=OUT feed_valve; arm=energise"
+  },
+  {
+   "id": "GBatchReactorB0001P1",
+   "module": "GBatchReactorB",
+   "title": "OUT feed_valve @rung1",
+   "guard": "(I_GBatchReactorB_enable & I_GBatchReactorB_feed_cmd & !I_GBatchReactorB_maint & !I_GBatchReactorB_overpressure)",
+   "reads": [
+    "I_GBatchReactorB_enable",
+    "I_GBatchReactorB_feed_cmd",
+    "I_GBatchReactorB_maint=0",
+    "I_GBatchReactorB_overpressure=0"
+   ],
+   "writes": [
+    "O_GBatchReactorB_feed_valve:=1"
+   ],
+   "action": "O_GBatchReactorB_feed_valve := 1",
+   "note": "source=OUT feed_valve; arm=energise"
+  },
+  {
+   "id": "GBatchReactorB0001P2",
+   "module": "GBatchReactorB",
+   "title": "OUT feed_valve @rung1",
+   "guard": "(I_GBatchReactorB_enable & I_GBatchReactorB_feed_cmd & I_GBatchReactorB_maint & !I_GBatchReactorB_overpressure)",
+   "reads": [
+    "I_GBatchReactorB_enable",
+    "I_GBatchReactorB_feed_cmd",
+    "I_GBatchReactorB_maint",
+    "I_GBatchReactorB_overpressure=0"
+   ],
+   "writes": [
+    "O_GBatchReactorB_feed_valve:=1"
+   ],
+   "action": "O_GBatchReactorB_feed_valve := 1",
+   "note": "source=OUT feed_valve; arm=energise"
+  },
+  {
+   "id": "GBatchReactorB0001N0",
+   "module": "GBatchReactorB",
+   "title": "OUT feed_valve @rung1",
+   "guard": "(!I_GBatchReactorB_enable)",
+   "reads": [
+    "I_GBatchReactorB_enable=0"
+   ],
+   "writes": [
+    "O_GBatchReactorB_feed_valve:=0"
+   ],
+   "action": "O_GBatchReactorB_feed_valve := 0",
+   "note": "source=OUT feed_valve; arm=de-energise"
+  },
+  {
+   "id": "GBatchReactorB0001N1",
+   "module": "GBatchReactorB",
+   "title": "OUT feed_valve @rung1",
+   "guard": "(I_GBatchReactorB_enable & !I_GBatchReactorB_feed_cmd)",
+   "reads": [
+    "I_GBatchReactorB_enable",
+    "I_GBatchReactorB_feed_cmd=0"
+   ],
+   "writes": [
+    "O_GBatchReactorB_feed_valve:=0"
+   ],
+   "action": "O_GBatchReactorB_feed_valve := 0",
+   "note": "source=OUT feed_valve; arm=de-energise"
+  },
+  {
+   "id": "GBatchReactorB0001N2",
+   "module": "GBatchReactorB",
+   "title": "OUT feed_valve @rung1",
+   "guard": "(I_GBatchReactorB_enable & I_GBatchReactorB_feed_cmd & !I_GBatchReactorB_maint & I_GBatchReactorB_overpressure)",
+   "reads": [
+    "I_GBatchReactorB_enable",
+    "I_GBatchReactorB_feed_cmd",
+    "I_GBatchReactorB_maint=0",
+    "I_GBatchReactorB_overpressure"
+   ],
+   "writes": [
+    "O_GBatchReactorB_feed_valve:=0"
+   ],
+   "action": "O_GBatchReactorB_feed_valve := 0",
+   "note": "source=OUT feed_valve; arm=de-energise"
+  },
+  {
+   "id": "GBatchReactorB0002P0",
+   "module": "GBatchReactorB",
+   "title": "OUT vent @rung2",
+   "guard": "(I_GBatchReactorB_overpressure)",
+   "reads": [
+    "I_GBatchReactorB_overpressure"
+   ],
+   "writes": [
+    "O_GBatchReactorB_vent:=1"
+   ],
+   "action": "O_GBatchReactorB_vent := 1",
+   "note": "source=OUT vent; arm=energise"
+  },
+  {
+   "id": "GBatchReactorB0002N0",
+   "module": "GBatchReactorB",
+   "title": "OUT vent @rung2",
+   "guard": "(!I_GBatchReactorB_overpressure)",
+   "reads": [
+    "I_GBatchReactorB_overpressure=0"
+   ],
+   "writes": [
+    "O_GBatchReactorB_vent:=0"
+   ],
+   "action": "O_GBatchReactorB_vent := 0",
+   "note": "source=OUT vent; arm=de-energise"
+  }
+ ]
+}

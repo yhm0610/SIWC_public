@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite the article and this repository."
+title: "STA-SIWC data: scan-induced write conflicts in PLC ladder logic"
+type: dataset
+authors:
+  - family-names: "Yun"
+    given-names: "Hyeon Min"
+    orcid: "https://orcid.org/0000-0003-2837-8972"
+    affiliation: "Department of Industrial and Management Engineering, Pohang University of Science and Technology"
+  - family-names: "Kim"
+    given-names: "Duck Young"
+    orcid: "https://orcid.org/0000-0003-0072-4693"
+    affiliation: "Department of Industrial and Management Engineering, Pohang University of Science and Technology"
+version: "1.0"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/yhm0610/SIWC_public"
+url: "https://github.com/yhm0610/SIWC_public"

@@ -1,0 +1,45 @@
+{
+ "program": "s15a_g_timer_latch_mix_g_timer_latch_mix",
+ "version": "v1",
+ "variables": [
+  {
+   "name": "I_GTimerLatchMix_Ack",
+   "address": "Ack:inputVars",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "GTimerLatchMix",
+    "group": "inputVars"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_GTimerLatchMix_T0_Q",
+   "address": "T0.Q:FB",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "GTimerLatchMix",
+    "group": "block_output"
+   },
+   "addressed": true,
+   "note": "output Q of block TON (T0) driving ladder power flow"
+  },
+  {
+   "name": "O_GTimerLatchMix_Alarm",
+   "address": "Alarm:outputVars",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "GTimerLatchMix",
+    "group": "outputVars"
+   },
+   "addressed": true
+  }
+ ],
+ "partition_policy": {
+  "external_definition": "declared in an interface section the environment drives/observes, or carrying an address, or standing for a function-block output or edge pulse",
+  "internal_definition": "program-local state written by this program",
+  "encoding_basis": "address_presence"
+ }
+}

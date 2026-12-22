@@ -1,0 +1,99 @@
+{
+ "program": "s15a_g_guard_lock_g_guard_lock_no_rundown",
+ "version": "v1",
+ "module_order": [
+  "GGuardLockNoRu"
+ ],
+ "rule_count": 6,
+ "rules": [
+  {
+   "id": "GGuardLockNoRu0001P0",
+   "module": "GGuardLockNoRu",
+   "title": "OUT Unlocked @rung1",
+   "guard": "(I_GGuardLockNoRu_OpenReq)",
+   "reads": [
+    "I_GGuardLockNoRu_OpenReq"
+   ],
+   "writes": [
+    "O_GGuardLockNoRu_Unlocked:=1"
+   ],
+   "action": "O_GGuardLockNoRu_Unlocked := 1",
+   "note": "source=OUT Unlocked; arm=energise"
+  },
+  {
+   "id": "GGuardLockNoRu0001N0",
+   "module": "GGuardLockNoRu",
+   "title": "OUT Unlocked @rung1",
+   "guard": "(!I_GGuardLockNoRu_OpenReq)",
+   "reads": [
+    "I_GGuardLockNoRu_OpenReq=0"
+   ],
+   "writes": [
+    "O_GGuardLockNoRu_Unlocked:=0"
+   ],
+   "action": "O_GGuardLockNoRu_Unlocked := 0",
+   "note": "source=OUT Unlocked; arm=de-energise"
+  },
+  {
+   "id": "GGuardLockNoRu0002P0",
+   "module": "GGuardLockNoRu",
+   "title": "OUT Motor @rung2",
+   "guard": "(I_GGuardLockNoRu_DoorClosed & !I_GGuardLockNoRu_OpenReq & I_GGuardLockNoRu_RunCmd)",
+   "reads": [
+    "I_GGuardLockNoRu_DoorClosed",
+    "I_GGuardLockNoRu_OpenReq=0",
+    "I_GGuardLockNoRu_RunCmd"
+   ],
+   "writes": [
+    "O_GGuardLockNoRu_Motor:=1"
+   ],
+   "action": "O_GGuardLockNoRu_Motor := 1",
+   "note": "source=OUT Motor; arm=energise"
+  },
+  {
+   "id": "GGuardLockNoRu0002N0",
+   "module": "GGuardLockNoRu",
+   "title": "OUT Motor @rung2",
+   "guard": "(!I_GGuardLockNoRu_DoorClosed)",
+   "reads": [
+    "I_GGuardLockNoRu_DoorClosed=0"
+   ],
+   "writes": [
+    "O_GGuardLockNoRu_Motor:=0"
+   ],
+   "action": "O_GGuardLockNoRu_Motor := 0",
+   "note": "source=OUT Motor; arm=de-energise"
+  },
+  {
+   "id": "GGuardLockNoRu0002N1",
+   "module": "GGuardLockNoRu",
+   "title": "OUT Motor @rung2",
+   "guard": "(I_GGuardLockNoRu_DoorClosed & I_GGuardLockNoRu_OpenReq)",
+   "reads": [
+    "I_GGuardLockNoRu_DoorClosed",
+    "I_GGuardLockNoRu_OpenReq"
+   ],
+   "writes": [
+    "O_GGuardLockNoRu_Motor:=0"
+   ],
+   "action": "O_GGuardLockNoRu_Motor := 0",
+   "note": "source=OUT Motor; arm=de-energise"
+  },
+  {
+   "id": "GGuardLockNoRu0002N2",
+   "module": "GGuardLockNoRu",
+   "title": "OUT Motor @rung2",
+   "guard": "(I_GGuardLockNoRu_DoorClosed & !I_GGuardLockNoRu_OpenReq & !I_GGuardLockNoRu_RunCmd)",
+   "reads": [
+    "I_GGuardLockNoRu_DoorClosed",
+    "I_GGuardLockNoRu_OpenReq=0",
+    "I_GGuardLockNoRu_RunCmd=0"
+   ],
+   "writes": [
+    "O_GGuardLockNoRu_Motor:=0"
+   ],
+   "action": "O_GGuardLockNoRu_Motor := 0",
+   "note": "source=OUT Motor; arm=de-energise"
+  }
+ ]
+}

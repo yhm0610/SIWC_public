@@ -1,0 +1,150 @@
+{
+ "program": "s15a_g_conveyor_interlock_g_conveyor_interlock_bomb",
+ "version": "v1",
+ "module_order": [
+  "GConveyorInter"
+ ],
+ "rule_count": 9,
+ "rules": [
+  {
+   "id": "GConveyorInter0001P0",
+   "module": "GConveyorInter",
+   "title": "OUT conveyor @rung1",
+   "guard": "(!I_GConveyorInter_estop & !I_GConveyorInter_guard_open & I_GConveyorInter_run_cmd)",
+   "reads": [
+    "I_GConveyorInter_estop=0",
+    "I_GConveyorInter_guard_open=0",
+    "I_GConveyorInter_run_cmd"
+   ],
+   "writes": [
+    "O_GConveyorInter_conveyor:=1"
+   ],
+   "action": "O_GConveyorInter_conveyor := 1",
+   "note": "source=OUT conveyor; arm=energise"
+  },
+  {
+   "id": "GConveyorInter0001P1",
+   "module": "GConveyorInter",
+   "title": "OUT conveyor @rung1",
+   "guard": "(I_GConveyorInter_estop & !I_GConveyorInter_guard_open & I_GConveyorInter_maint & I_GConveyorInter_run_cmd)",
+   "reads": [
+    "I_GConveyorInter_estop",
+    "I_GConveyorInter_guard_open=0",
+    "I_GConveyorInter_maint",
+    "I_GConveyorInter_run_cmd"
+   ],
+   "writes": [
+    "O_GConveyorInter_conveyor:=1"
+   ],
+   "action": "O_GConveyorInter_conveyor := 1",
+   "note": "source=OUT conveyor; arm=energise"
+  },
+  {
+   "id": "GConveyorInter0001N0",
+   "module": "GConveyorInter",
+   "title": "OUT conveyor @rung1",
+   "guard": "(I_GConveyorInter_estop & !I_GConveyorInter_maint)",
+   "reads": [
+    "I_GConveyorInter_estop",
+    "I_GConveyorInter_maint=0"
+   ],
+   "writes": [
+    "O_GConveyorInter_conveyor:=0"
+   ],
+   "action": "O_GConveyorInter_conveyor := 0",
+   "note": "source=OUT conveyor; arm=de-energise"
+  },
+  {
+   "id": "GConveyorInter0001N1",
+   "module": "GConveyorInter",
+   "title": "OUT conveyor @rung1",
+   "guard": "(!I_GConveyorInter_estop & I_GConveyorInter_guard_open)",
+   "reads": [
+    "I_GConveyorInter_estop=0",
+    "I_GConveyorInter_guard_open"
+   ],
+   "writes": [
+    "O_GConveyorInter_conveyor:=0"
+   ],
+   "action": "O_GConveyorInter_conveyor := 0",
+   "note": "source=OUT conveyor; arm=de-energise"
+  },
+  {
+   "id": "GConveyorInter0001N2",
+   "module": "GConveyorInter",
+   "title": "OUT conveyor @rung1",
+   "guard": "(I_GConveyorInter_estop & I_GConveyorInter_guard_open & I_GConveyorInter_maint)",
+   "reads": [
+    "I_GConveyorInter_estop",
+    "I_GConveyorInter_guard_open",
+    "I_GConveyorInter_maint"
+   ],
+   "writes": [
+    "O_GConveyorInter_conveyor:=0"
+   ],
+   "action": "O_GConveyorInter_conveyor := 0",
+   "note": "source=OUT conveyor; arm=de-energise"
+  },
+  {
+   "id": "GConveyorInter0001N3",
+   "module": "GConveyorInter",
+   "title": "OUT conveyor @rung1",
+   "guard": "(!I_GConveyorInter_estop & !I_GConveyorInter_guard_open & !I_GConveyorInter_run_cmd)",
+   "reads": [
+    "I_GConveyorInter_estop=0",
+    "I_GConveyorInter_guard_open=0",
+    "I_GConveyorInter_run_cmd=0"
+   ],
+   "writes": [
+    "O_GConveyorInter_conveyor:=0"
+   ],
+   "action": "O_GConveyorInter_conveyor := 0",
+   "note": "source=OUT conveyor; arm=de-energise"
+  },
+  {
+   "id": "GConveyorInter0001N4",
+   "module": "GConveyorInter",
+   "title": "OUT conveyor @rung1",
+   "guard": "(I_GConveyorInter_estop & !I_GConveyorInter_guard_open & I_GConveyorInter_maint & !I_GConveyorInter_run_cmd)",
+   "reads": [
+    "I_GConveyorInter_estop",
+    "I_GConveyorInter_guard_open=0",
+    "I_GConveyorInter_maint",
+    "I_GConveyorInter_run_cmd=0"
+   ],
+   "writes": [
+    "O_GConveyorInter_conveyor:=0"
+   ],
+   "action": "O_GConveyorInter_conveyor := 0",
+   "note": "source=OUT conveyor; arm=de-energise"
+  },
+  {
+   "id": "GConveyorInter0002P0",
+   "module": "GConveyorInter",
+   "title": "OUT warn @rung2",
+   "guard": "(I_GConveyorInter_estop)",
+   "reads": [
+    "I_GConveyorInter_estop"
+   ],
+   "writes": [
+    "O_GConveyorInter_warn:=1"
+   ],
+   "action": "O_GConveyorInter_warn := 1",
+   "note": "source=OUT warn; arm=energise"
+  },
+  {
+   "id": "GConveyorInter0002N0",
+   "module": "GConveyorInter",
+   "title": "OUT warn @rung2",
+   "guard": "(!I_GConveyorInter_estop)",
+   "reads": [
+    "I_GConveyorInter_estop=0"
+   ],
+   "writes": [
+    "O_GConveyorInter_warn:=0"
+   ],
+   "action": "O_GConveyorInter_warn := 0",
+   "note": "source=OUT warn; arm=de-energise"
+  }
+ ]
+}

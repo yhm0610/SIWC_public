@@ -1,0 +1,435 @@
+{
+ "program": "S13_l5sharp_Test_MainProgram_Main",
+ "annotations": false,
+ "configuration": {
+  "coupling": "sequential",
+  "scope": "full",
+  "method": "priority",
+  "placement": "virtual"
+ },
+ "compacted": true,
+ "semantics": "D1-D6: one pass in list order, rules hold their value when the guard is false",
+ "variables": [
+  {
+   "name": "I_MainprogramMai_CMP_CMP_ATAN__Test_1_0",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_MainprogramMai_CMP_GT_SimpleInt_100",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_MainprogramMai_CMP_GT_SimpleInt_400",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_MainprogramMai_FlexIO_3_I_Pt01_Data",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_MainprogramMai_MultiDimensionalArray_1_3_3",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "M_MainprogramMai_AsciiTag",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_MainprogramMai_BufferTag",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_MainprogramMai_SimpleArray_4_0",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_MainprogramMai_SimpleBool",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_MainprogramMai_SimpleBool_PRE",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_MainprogramMai_SimpleDint_TestSimpleTag_IntMember",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_MainprogramMai_SimpleSint",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_MainprogramMai_TestComplexTag_SimpleMember_BoolMember",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_PRIO_F1_MainprogramMai0001P0_1",
+   "class": "internal",
+   "auxiliary": "fired1"
+  },
+  {
+   "name": "M_PRIO_F0_MainprogramMai0001P0_1",
+   "class": "internal",
+   "auxiliary": "fired0"
+  },
+  {
+   "name": "M_PRIO_P_MainprogramMai0001N0_MainprogramMai0001P0",
+   "class": "internal",
+   "auxiliary": "select"
+  },
+  {
+   "name": "M_PRIO_F0_MainprogramMai0001N0_1",
+   "class": "internal",
+   "auxiliary": "fired0"
+  },
+  {
+   "name": "M_PRIO_F0_MainprogramMai0007P0_1",
+   "class": "internal",
+   "auxiliary": "fired0"
+  }
+ ],
+ "rules": [
+  {
+   "rule_id": "MainprogramMai0000P0",
+   "original_rule_id": "MainprogramMai0000P0",
+   "role": "T",
+   "scan_kind": null,
+   "order_key": [
+    0,
+    0,
+    0
+   ],
+   "reads": {},
+   "writes": {
+    "M_MainprogramMai_SimpleSint": 1
+   }
+  },
+  {
+   "rule_id": "MainprogramMai0001S0",
+   "original_rule_id": "MainprogramMai0001S0",
+   "role": "T",
+   "scan_kind": null,
+   "order_key": [
+    1,
+    0,
+    1
+   ],
+   "reads": {
+    "M_MainprogramMai_SimpleBool": 1
+   },
+   "writes": {
+    "M_MainprogramMai_SimpleBool_PRE": 1
+   }
+  },
+  {
+   "rule_id": "MainprogramMai0001S1",
+   "original_rule_id": "MainprogramMai0001S1",
+   "role": "T",
+   "scan_kind": null,
+   "order_key": [
+    2,
+    0,
+    2
+   ],
+   "reads": {
+    "M_MainprogramMai_SimpleBool": 0
+   },
+   "writes": {
+    "M_MainprogramMai_SimpleBool_PRE": 0
+   }
+  },
+  {
+   "rule_id": "PRIO_F1__MainprogramMai0001P0__1",
+   "original_rule_id": "MainprogramMai0001P0",
+   "role": "T",
+   "scan_kind": "T",
+   "order_key": [
+    3,
+    0,
+    3
+   ],
+   "reads": {
+    "M_MainprogramMai_SimpleBool": 1
+   },
+   "writes": {
+    "M_PRIO_F1_MainprogramMai0001P0_1": 1
+   }
+  },
+  {
+   "rule_id": "PRIO_F0__MainprogramMai0001P0__1",
+   "original_rule_id": "MainprogramMai0001P0",
+   "role": "T",
+   "scan_kind": "T",
+   "order_key": [
+    4,
+    0,
+    4
+   ],
+   "reads": {
+    "M_MainprogramMai_SimpleBool": 1
+   },
+   "writes": {
+    "M_PRIO_F0_MainprogramMai0001P0_1": 1
+   }
+  },
+  {
+   "rule_id": "PRIO_P__MainprogramMai0001N0__MainprogramMai0001P0__MainprogramMai0002P0__8",
+   "original_rule_id": "MainprogramMai0001N0",
+   "role": "T",
+   "scan_kind": "T",
+   "order_key": [
+    5,
+    0,
+    5
+   ],
+   "reads": {
+    "M_PRIO_F1_MainprogramMai0001P0_1": 1,
+    "M_PRIO_F0_MainprogramMai0001P0_1": 1
+   },
+   "writes": {
+    "M_PRIO_P_MainprogramMai0001N0_MainprogramMai0001P0": 1
+   }
+  },
+  {
+   "rule_id": "PRIO_F0__MainprogramMai0001N0__1",
+   "original_rule_id": "MainprogramMai0001N0",
+   "role": "T",
+   "scan_kind": "T",
+   "order_key": [
+    6,
+    0,
+    6
+   ],
+   "reads": {
+    "M_MainprogramMai_SimpleBool": 0,
+    "M_PRIO_P_MainprogramMai0001N0_MainprogramMai0001P0": 0
+   },
+   "writes": {
+    "M_PRIO_F0_MainprogramMai0001N0_1": 1
+   }
+  },
+  {
+   "rule_id": "MainprogramMai0001N0",
+   "original_rule_id": "MainprogramMai0001N0",
+   "role": "T",
+   "scan_kind": "T",
+   "order_key": [
+    7,
+    0,
+    7
+   ],
+   "reads": {
+    "M_MainprogramMai_SimpleBool": 0,
+    "M_PRIO_P_MainprogramMai0001N0_MainprogramMai0001P0": 0,
+    "M_PRIO_F0_MainprogramMai0001N0_1": 1
+   },
+   "writes": {
+    "M_MainprogramMai_SimpleBool": 0
+   }
+  },
+  {
+   "rule_id": "MainprogramMai0002P0",
+   "original_rule_id": "MainprogramMai0002P0",
+   "role": "T",
+   "scan_kind": "T",
+   "order_key": [
+    8,
+    0,
+    8
+   ],
+   "reads": {
+    "M_MainprogramMai_SimpleBool_PRE": 1
+   },
+   "writes": {
+    "M_MainprogramMai_SimpleBool": 0
+   }
+  },
+  {
+   "rule_id": "MainprogramMai0001P0__PRV1_1",
+   "original_rule_id": "MainprogramMai0001P0",
+   "role": "T",
+   "scan_kind": "T",
+   "order_key": [
+    9,
+    0,
+    9
+   ],
+   "reads": {
+    "M_MainprogramMai_SimpleBool_PRE": 0,
+    "M_PRIO_F1_MainprogramMai0001P0_1": 1,
+    "M_PRIO_F0_MainprogramMai0001P0_1": 1,
+    "M_PRIO_F0_MainprogramMai0001N0_1": 0
+   },
+   "writes": {
+    "M_MainprogramMai_SimpleBool": 1
+   }
+  },
+  {
+   "rule_id": "MainprogramMai0004P0",
+   "original_rule_id": "MainprogramMai0004P0",
+   "role": "T",
+   "scan_kind": null,
+   "order_key": [
+    10,
+    0,
+    10
+   ],
+   "reads": {},
+   "writes": {
+    "M_MainprogramMai_AsciiTag": 1
+   }
+  },
+  {
+   "rule_id": "MainprogramMai0005P0",
+   "original_rule_id": "MainprogramMai0005P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    11,
+    0,
+    11
+   ],
+   "reads": {
+    "I_MainprogramMai_FlexIO_3_I_Pt01_Data": 1
+   },
+   "writes": {
+    "M_MainprogramMai_BufferTag": 1
+   }
+  },
+  {
+   "rule_id": "MainprogramMai0005N0",
+   "original_rule_id": "MainprogramMai0005N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    12,
+    0,
+    12
+   ],
+   "reads": {
+    "I_MainprogramMai_FlexIO_3_I_Pt01_Data": 0
+   },
+   "writes": {
+    "M_MainprogramMai_BufferTag": 0
+   }
+  },
+  {
+   "rule_id": "MainprogramMai0006P0",
+   "original_rule_id": "MainprogramMai0006P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    13,
+    0,
+    13
+   ],
+   "reads": {
+    "I_MainprogramMai_CMP_GT_SimpleInt_100": 1
+   },
+   "writes": {
+    "M_MainprogramMai_SimpleArray_4_0": 1
+   }
+  },
+  {
+   "rule_id": "MainprogramMai0006N0",
+   "original_rule_id": "MainprogramMai0006N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    14,
+    0,
+    14
+   ],
+   "reads": {
+    "I_MainprogramMai_CMP_GT_SimpleInt_100": 0
+   },
+   "writes": {
+    "M_MainprogramMai_SimpleArray_4_0": 0
+   }
+  },
+  {
+   "rule_id": "PRIO_F0__MainprogramMai0007P0__1",
+   "original_rule_id": "MainprogramMai0007P0",
+   "role": "S",
+   "scan_kind": "S",
+   "order_key": [
+    15,
+    0,
+    15
+   ],
+   "reads": {
+    "I_MainprogramMai_CMP_CMP_ATAN__Test_1_0": 1,
+    "I_MainprogramMai_CMP_GT_SimpleInt_400": 1,
+    "I_MainprogramMai_MultiDimensionalArray_1_3_3": 0
+   },
+   "writes": {
+    "M_PRIO_F0_MainprogramMai0007P0_1": 1
+   }
+  },
+  {
+   "rule_id": "MainprogramMai0007P0",
+   "original_rule_id": "MainprogramMai0007P0",
+   "role": "S",
+   "scan_kind": "S",
+   "order_key": [
+    16,
+    0,
+    16
+   ],
+   "reads": {
+    "I_MainprogramMai_CMP_CMP_ATAN__Test_1_0": 1,
+    "I_MainprogramMai_CMP_GT_SimpleInt_400": 1,
+    "I_MainprogramMai_MultiDimensionalArray_1_3_3": 0,
+    "M_PRIO_F0_MainprogramMai0007P0_1": 1
+   },
+   "writes": {
+    "M_MainprogramMai_TestComplexTag_SimpleMember_BoolMember": 0
+   }
+  },
+  {
+   "rule_id": "MainprogramMai0003P0__PRV1_1",
+   "original_rule_id": "MainprogramMai0003P0",
+   "role": "T",
+   "scan_kind": "S",
+   "order_key": [
+    17,
+    0,
+    17
+   ],
+   "reads": {
+    "M_PRIO_F0_MainprogramMai0007P0_1": 0
+   },
+   "writes": {
+    "M_MainprogramMai_TestComplexTag_SimpleMember_BoolMember": 1
+   }
+  },
+  {
+   "rule_id": "MainprogramMai0008P0",
+   "original_rule_id": "MainprogramMai0008P0",
+   "role": "T",
+   "scan_kind": null,
+   "order_key": [
+    18,
+    0,
+    18
+   ],
+   "reads": {},
+   "writes": {
+    "M_MainprogramMai_SimpleDint_TestSimpleTag_IntMember": 1
+   }
+  }
+ ]
+}

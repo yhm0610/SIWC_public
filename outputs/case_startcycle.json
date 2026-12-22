@@ -1,0 +1,1594 @@
+{
+ "target": "O_RB_StartCycle",
+ "configuration": {
+  "coupling": "sequential",
+  "scope": "full",
+  "method": "priority",
+  "placement": "virtual"
+ },
+ "writers_Q": [
+  {
+   "rule": "AS0005",
+   "position": 39,
+   "module": "ASSEMBLY",
+   "title": "Grant to place action",
+   "guard_text": "Grant and place interface ready.",
+   "reads": [
+    "M_AS_Seq_RequestRobotPlace",
+    "M_RB_Grant_AS_PLACE",
+    "I_AS_PlaceReady"
+   ],
+   "value": 1
+  },
+  {
+   "rule": "TW10005",
+   "position": 53,
+   "module": "CAP_TOWER_1",
+   "title": "TW1 grant transition",
+   "guard_text": "TW1 grant active.",
+   "reads": [
+    "M_TW1_Seq_WaitRobot",
+    "M_RB_Grant_TW1_HANDLE"
+   ],
+   "value": 1
+  },
+  {
+   "rule": "TW20005",
+   "position": 63,
+   "module": "CAP_TOWER_2",
+   "title": "TW2 grant transition",
+   "guard_text": "TW2 grant active.",
+   "reads": [
+    "M_TW2_Seq_WaitRobot",
+    "M_RB_Grant_TW2_HANDLE"
+   ],
+   "value": 1
+  },
+  {
+   "rule": "RB0010_OR1",
+   "position": 97,
+   "module": "ROBOT_ARBITER",
+   "title": "Grant->job start",
+   "guard_text": "Any grant active and robot home.",
+   "reads": [
+    "M_RB_Grant_AS_PLACE",
+    "I_RB_AtHome"
+   ],
+   "value": 1
+  },
+  {
+   "rule": "RB0010_OR2",
+   "position": 98,
+   "module": "ROBOT_ARBITER",
+   "title": "Grant->job start",
+   "guard_text": "Any grant active and robot home.",
+   "reads": [
+    "M_RB_Grant_TW1_HANDLE",
+    "I_RB_AtHome"
+   ],
+   "value": 1
+  },
+  {
+   "rule": "RB0010_OR3",
+   "position": 99,
+   "module": "ROBOT_ARBITER",
+   "title": "Grant->job start",
+   "guard_text": "Any grant active and robot home.",
+   "reads": [
+    "M_RB_Grant_TW2_HANDLE",
+    "I_RB_AtHome"
+   ],
+   "value": 1
+  },
+  {
+   "rule": "RB0010_OR4",
+   "position": 100,
+   "module": "ROBOT_ARBITER",
+   "title": "Grant->job start",
+   "guard_text": "Any grant active and robot home.",
+   "reads": [
+    "M_RB_Grant_AST_STORE",
+    "I_RB_AtHome"
+   ],
+   "value": 1
+  },
+  {
+   "rule": "RB0010_OR5",
+   "position": 101,
+   "module": "ROBOT_ARBITER",
+   "title": "Grant->job start",
+   "guard_text": "Any grant active and robot home.",
+   "reads": [
+    "M_RB_Grant_AST_RETRIEVE",
+    "I_RB_AtHome"
+   ],
+   "value": 1
+  },
+  {
+   "rule": "RB0011",
+   "position": 102,
+   "module": "ROBOT_ARBITER",
+   "title": "Busy feedback reinforce",
+   "guard_text": "Busy feedback high.",
+   "reads": [
+    "I_RB_BusyFb",
+    "M_RB_Busy"
+   ],
+   "value": 1
+  },
+  {
+   "rule": "RB0017_OR1",
+   "position": 108,
+   "module": "ROBOT_ARBITER",
+   "title": "Clear grants on busy/fault",
+   "guard_text": "Busy or fault active.",
+   "reads": [
+    "M_RB_Busy"
+   ],
+   "value": 0
+  },
+  {
+   "rule": "RB0017_OR2",
+   "position": 109,
+   "module": "ROBOT_ARBITER",
+   "title": "Clear grants on busy/fault",
+   "guard_text": "Busy or fault active.",
+   "reads": [
+    "M_G_FaultLatched"
+   ],
+   "value": 0
+  },
+  {
+   "rule": "RB0021",
+   "position": 113,
+   "module": "ROBOT_ARBITER",
+   "title": "Fence intrusion safety stop",
+   "guard_text": "Fence door open with worker in robot area (any operating state).",
+   "reads": [
+    "I_SYS_GuardDoorClosed=0",
+    "I_RB_WorkerInCell"
+   ],
+   "value": 0
+  }
+ ],
+ "pairs": {
+  "program order": [
+   {
+    "original_pair": [
+     "AS0005",
+     "RB0017_OR1"
+    ],
+    "rules": [
+     "AS0005__MR2__MWE",
+     "RB0017_OR1__MWE"
+    ],
+    "winner": "RB0017_OR1__MWE",
+    "loser": "AS0005__MR2__MWE",
+    "winner_class": "other",
+    "loser_class": "other",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "AS0005",
+     "RB0017_OR2"
+    ],
+    "rules": [
+     "AS0005__MR2__MWE",
+     "RB0017_OR2__MWE"
+    ],
+    "winner": "RB0017_OR2__MWE",
+    "loser": "AS0005__MR2__MWE",
+    "winner_class": "other",
+    "loser_class": "other",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "AS0005",
+     "RB0021"
+    ],
+    "rules": [
+     "AS0005__MR2__MWE",
+     "RB0021__MWE__EE2"
+    ],
+    "winner": "RB0021__MWE__EE2",
+    "loser": "AS0005__MR2__MWE",
+    "winner_class": "other",
+    "loser_class": "other",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "RB0017_OR1",
+     "TW10005"
+    ],
+    "rules": [
+     "TW10005__MWE",
+     "RB0017_OR1__MWE"
+    ],
+    "winner": "RB0017_OR1__MWE",
+    "loser": "TW10005__MWE",
+    "winner_class": "other",
+    "loser_class": "other",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "RB0017_OR2",
+     "TW10005"
+    ],
+    "rules": [
+     "TW10005__MWE",
+     "RB0017_OR2__MWE"
+    ],
+    "winner": "RB0017_OR2__MWE",
+    "loser": "TW10005__MWE",
+    "winner_class": "other",
+    "loser_class": "other",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "RB0021",
+     "TW10005"
+    ],
+    "rules": [
+     "TW10005__MWE",
+     "RB0021__MWE__EE2"
+    ],
+    "winner": "RB0021__MWE__EE2",
+    "loser": "TW10005__MWE",
+    "winner_class": "other",
+    "loser_class": "other",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "RB0017_OR1",
+     "TW20005"
+    ],
+    "rules": [
+     "TW20005__MWE",
+     "RB0017_OR1__MWE"
+    ],
+    "winner": "RB0017_OR1__MWE",
+    "loser": "TW20005__MWE",
+    "winner_class": "other",
+    "loser_class": "other",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "RB0017_OR2",
+     "TW20005"
+    ],
+    "rules": [
+     "TW20005__MWE",
+     "RB0017_OR2__MWE"
+    ],
+    "winner": "RB0017_OR2__MWE",
+    "loser": "TW20005__MWE",
+    "winner_class": "other",
+    "loser_class": "other",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "RB0021",
+     "TW20005"
+    ],
+    "rules": [
+     "TW20005__MWE",
+     "RB0021__MWE__EE2"
+    ],
+    "winner": "RB0021__MWE__EE2",
+    "loser": "TW20005__MWE",
+    "winner_class": "other",
+    "loser_class": "other",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "RB0010_OR1",
+     "RB0017_OR1"
+    ],
+    "rules": [
+     "RB0010_OR1__MR2__MWE",
+     "RB0017_OR1__MWE"
+    ],
+    "winner": "RB0017_OR1__MWE",
+    "loser": "RB0010_OR1__MR2__MWE",
+    "winner_class": "other",
+    "loser_class": "other",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "RB0010_OR1",
+     "RB0017_OR2"
+    ],
+    "rules": [
+     "RB0010_OR1__MR2__MWE",
+     "RB0017_OR2__MWE"
+    ],
+    "winner": "RB0017_OR2__MWE",
+    "loser": "RB0010_OR1__MR2__MWE",
+    "winner_class": "other",
+    "loser_class": "other",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "RB0010_OR1",
+     "RB0021"
+    ],
+    "rules": [
+     "RB0010_OR1__MR2__MWE",
+     "RB0021__MWE__EE2"
+    ],
+    "winner": "RB0021__MWE__EE2",
+    "loser": "RB0010_OR1__MR2__MWE",
+    "winner_class": "other",
+    "loser_class": "other",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "RB0010_OR2",
+     "RB0017_OR1"
+    ],
+    "rules": [
+     "RB0010_OR2__MR2__MWE",
+     "RB0017_OR1__MWE"
+    ],
+    "winner": "RB0017_OR1__MWE",
+    "loser": "RB0010_OR2__MR2__MWE",
+    "winner_class": "other",
+    "loser_class": "other",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "RB0010_OR2",
+     "RB0017_OR2"
+    ],
+    "rules": [
+     "RB0010_OR2__MR2__MWE",
+     "RB0017_OR2__MWE"
+    ],
+    "winner": "RB0017_OR2__MWE",
+    "loser": "RB0010_OR2__MR2__MWE",
+    "winner_class": "other",
+    "loser_class": "other",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "RB0010_OR2",
+     "RB0021"
+    ],
+    "rules": [
+     "RB0010_OR2__MR2__MWE",
+     "RB0021__MWE__EE2"
+    ],
+    "winner": "RB0021__MWE__EE2",
+    "loser": "RB0010_OR2__MR2__MWE",
+    "winner_class": "other",
+    "loser_class": "other",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "RB0010_OR3",
+     "RB0017_OR1"
+    ],
+    "rules": [
+     "RB0010_OR3__MR2__MWE",
+     "RB0017_OR1__MWE"
+    ],
+    "winner": "RB0017_OR1__MWE",
+    "loser": "RB0010_OR3__MR2__MWE",
+    "winner_class": "other",
+    "loser_class": "other",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "RB0010_OR3",
+     "RB0017_OR2"
+    ],
+    "rules": [
+     "RB0010_OR3__MR2__MWE",
+     "RB0017_OR2__MWE"
+    ],
+    "winner": "RB0017_OR2__MWE",
+    "loser": "RB0010_OR3__MR2__MWE",
+    "winner_class": "other",
+    "loser_class": "other",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "RB0010_OR3",
+     "RB0021"
+    ],
+    "rules": [
+     "RB0010_OR3__MR2__MWE",
+     "RB0021__MWE__EE2"
+    ],
+    "winner": "RB0021__MWE__EE2",
+    "loser": "RB0010_OR3__MR2__MWE",
+    "winner_class": "other",
+    "loser_class": "other",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "RB0010_OR4",
+     "RB0017_OR1"
+    ],
+    "rules": [
+     "RB0010_OR4__MR2__MWE",
+     "RB0017_OR1__MWE"
+    ],
+    "winner": "RB0017_OR1__MWE",
+    "loser": "RB0010_OR4__MR2__MWE",
+    "winner_class": "other",
+    "loser_class": "other",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "RB0010_OR4",
+     "RB0017_OR2"
+    ],
+    "rules": [
+     "RB0010_OR4__MR2__MWE",
+     "RB0017_OR2__MWE"
+    ],
+    "winner": "RB0017_OR2__MWE",
+    "loser": "RB0010_OR4__MR2__MWE",
+    "winner_class": "other",
+    "loser_class": "other",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "RB0010_OR4",
+     "RB0021"
+    ],
+    "rules": [
+     "RB0010_OR4__MR2__MWE",
+     "RB0021__MWE__EE2"
+    ],
+    "winner": "RB0021__MWE__EE2",
+    "loser": "RB0010_OR4__MR2__MWE",
+    "winner_class": "other",
+    "loser_class": "other",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "RB0010_OR5",
+     "RB0017_OR1"
+    ],
+    "rules": [
+     "RB0010_OR5__MR2__MWE",
+     "RB0017_OR1__MWE"
+    ],
+    "winner": "RB0017_OR1__MWE",
+    "loser": "RB0010_OR5__MR2__MWE",
+    "winner_class": "other",
+    "loser_class": "other",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "RB0010_OR5",
+     "RB0017_OR2"
+    ],
+    "rules": [
+     "RB0010_OR5__MR2__MWE",
+     "RB0017_OR2__MWE"
+    ],
+    "winner": "RB0017_OR2__MWE",
+    "loser": "RB0010_OR5__MR2__MWE",
+    "winner_class": "other",
+    "loser_class": "other",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "RB0010_OR5",
+     "RB0021"
+    ],
+    "rules": [
+     "RB0010_OR5__MR2__MWE",
+     "RB0021__MWE__EE2"
+    ],
+    "winner": "RB0021__MWE__EE2",
+    "loser": "RB0010_OR5__MR2__MWE",
+    "winner_class": "other",
+    "loser_class": "other",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "RB0011",
+     "RB0017_OR1"
+    ],
+    "rules": [
+     "RB0011__MR2__MWE",
+     "RB0017_OR1__MWE"
+    ],
+    "winner": "RB0017_OR1__MWE",
+    "loser": "RB0011__MR2__MWE",
+    "winner_class": "other",
+    "loser_class": "other",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "RB0011",
+     "RB0017_OR2"
+    ],
+    "rules": [
+     "RB0011__MR2__MWE",
+     "RB0017_OR2__MWE"
+    ],
+    "winner": "RB0017_OR2__MWE",
+    "loser": "RB0011__MR2__MWE",
+    "winner_class": "other",
+    "loser_class": "other",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "RB0011",
+     "RB0021"
+    ],
+    "rules": [
+     "RB0011__MR2__MWE",
+     "RB0021__MWE__EE2"
+    ],
+    "winner": "RB0021__MWE__EE2",
+    "loser": "RB0011__MR2__MWE",
+    "winner_class": "other",
+    "loser_class": "other",
+    "priority_correction": false
+   }
+  ],
+  "safety-class annotation": [
+   {
+    "original_pair": [
+     "AS0005",
+     "RB0017_OR1"
+    ],
+    "rules": [
+     "AS0005__MR2__MWE",
+     "RB0017_OR1__MWE"
+    ],
+    "winner": "RB0017_OR1__MWE",
+    "loser": "AS0005__MR2__MWE",
+    "winner_class": "fault",
+    "loser_class": "production",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "AS0005",
+     "RB0017_OR2"
+    ],
+    "rules": [
+     "AS0005__MR2__MWE",
+     "RB0017_OR2__MWE"
+    ],
+    "winner": "RB0017_OR2__MWE",
+    "loser": "AS0005__MR2__MWE",
+    "winner_class": "fault",
+    "loser_class": "production",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "AS0005",
+     "RB0021"
+    ],
+    "rules": [
+     "AS0005__MR2__MWE",
+     "RB0021__MWE__EE2"
+    ],
+    "winner": "RB0021__MWE__EE2",
+    "loser": "AS0005__MR2__MWE",
+    "winner_class": "safety",
+    "loser_class": "production",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "RB0017_OR1",
+     "TW10005"
+    ],
+    "rules": [
+     "TW10005__MWE",
+     "RB0017_OR1__MWE"
+    ],
+    "winner": "RB0017_OR1__MWE",
+    "loser": "TW10005__MWE",
+    "winner_class": "fault",
+    "loser_class": "production",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "RB0017_OR2",
+     "TW10005"
+    ],
+    "rules": [
+     "TW10005__MWE",
+     "RB0017_OR2__MWE"
+    ],
+    "winner": "RB0017_OR2__MWE",
+    "loser": "TW10005__MWE",
+    "winner_class": "fault",
+    "loser_class": "production",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "RB0021",
+     "TW10005"
+    ],
+    "rules": [
+     "TW10005__MWE",
+     "RB0021__MWE__EE2"
+    ],
+    "winner": "RB0021__MWE__EE2",
+    "loser": "TW10005__MWE",
+    "winner_class": "safety",
+    "loser_class": "production",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "RB0017_OR1",
+     "TW20005"
+    ],
+    "rules": [
+     "TW20005__MWE",
+     "RB0017_OR1__MWE"
+    ],
+    "winner": "RB0017_OR1__MWE",
+    "loser": "TW20005__MWE",
+    "winner_class": "fault",
+    "loser_class": "production",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "RB0017_OR2",
+     "TW20005"
+    ],
+    "rules": [
+     "TW20005__MWE",
+     "RB0017_OR2__MWE"
+    ],
+    "winner": "RB0017_OR2__MWE",
+    "loser": "TW20005__MWE",
+    "winner_class": "fault",
+    "loser_class": "production",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "RB0021",
+     "TW20005"
+    ],
+    "rules": [
+     "TW20005__MWE",
+     "RB0021__MWE__EE2"
+    ],
+    "winner": "RB0021__MWE__EE2",
+    "loser": "TW20005__MWE",
+    "winner_class": "safety",
+    "loser_class": "production",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "RB0010_OR1",
+     "RB0017_OR1"
+    ],
+    "rules": [
+     "RB0010_OR1__MR2__MWE",
+     "RB0017_OR1__MWE"
+    ],
+    "winner": "RB0017_OR1__MWE",
+    "loser": "RB0010_OR1__MR2__MWE",
+    "winner_class": "fault",
+    "loser_class": "production",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "RB0010_OR1",
+     "RB0017_OR2"
+    ],
+    "rules": [
+     "RB0010_OR1__MR2__MWE",
+     "RB0017_OR2__MWE"
+    ],
+    "winner": "RB0017_OR2__MWE",
+    "loser": "RB0010_OR1__MR2__MWE",
+    "winner_class": "fault",
+    "loser_class": "production",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "RB0010_OR1",
+     "RB0021"
+    ],
+    "rules": [
+     "RB0010_OR1__MR2__MWE",
+     "RB0021__MWE__EE2"
+    ],
+    "winner": "RB0021__MWE__EE2",
+    "loser": "RB0010_OR1__MR2__MWE",
+    "winner_class": "safety",
+    "loser_class": "production",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "RB0010_OR2",
+     "RB0017_OR1"
+    ],
+    "rules": [
+     "RB0010_OR2__MR2__MWE",
+     "RB0017_OR1__MWE"
+    ],
+    "winner": "RB0017_OR1__MWE",
+    "loser": "RB0010_OR2__MR2__MWE",
+    "winner_class": "fault",
+    "loser_class": "production",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "RB0010_OR2",
+     "RB0017_OR2"
+    ],
+    "rules": [
+     "RB0010_OR2__MR2__MWE",
+     "RB0017_OR2__MWE"
+    ],
+    "winner": "RB0017_OR2__MWE",
+    "loser": "RB0010_OR2__MR2__MWE",
+    "winner_class": "fault",
+    "loser_class": "production",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "RB0010_OR2",
+     "RB0021"
+    ],
+    "rules": [
+     "RB0010_OR2__MR2__MWE",
+     "RB0021__MWE__EE2"
+    ],
+    "winner": "RB0021__MWE__EE2",
+    "loser": "RB0010_OR2__MR2__MWE",
+    "winner_class": "safety",
+    "loser_class": "production",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "RB0010_OR3",
+     "RB0017_OR1"
+    ],
+    "rules": [
+     "RB0010_OR3__MR2__MWE",
+     "RB0017_OR1__MWE"
+    ],
+    "winner": "RB0017_OR1__MWE",
+    "loser": "RB0010_OR3__MR2__MWE",
+    "winner_class": "fault",
+    "loser_class": "production",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "RB0010_OR3",
+     "RB0017_OR2"
+    ],
+    "rules": [
+     "RB0010_OR3__MR2__MWE",
+     "RB0017_OR2__MWE"
+    ],
+    "winner": "RB0017_OR2__MWE",
+    "loser": "RB0010_OR3__MR2__MWE",
+    "winner_class": "fault",
+    "loser_class": "production",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "RB0010_OR3",
+     "RB0021"
+    ],
+    "rules": [
+     "RB0010_OR3__MR2__MWE",
+     "RB0021__MWE__EE2"
+    ],
+    "winner": "RB0021__MWE__EE2",
+    "loser": "RB0010_OR3__MR2__MWE",
+    "winner_class": "safety",
+    "loser_class": "production",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "RB0010_OR4",
+     "RB0017_OR1"
+    ],
+    "rules": [
+     "RB0010_OR4__MR2__MWE",
+     "RB0017_OR1__MWE"
+    ],
+    "winner": "RB0017_OR1__MWE",
+    "loser": "RB0010_OR4__MR2__MWE",
+    "winner_class": "fault",
+    "loser_class": "production",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "RB0010_OR4",
+     "RB0017_OR2"
+    ],
+    "rules": [
+     "RB0010_OR4__MR2__MWE",
+     "RB0017_OR2__MWE"
+    ],
+    "winner": "RB0017_OR2__MWE",
+    "loser": "RB0010_OR4__MR2__MWE",
+    "winner_class": "fault",
+    "loser_class": "production",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "RB0010_OR4",
+     "RB0021"
+    ],
+    "rules": [
+     "RB0010_OR4__MR2__MWE",
+     "RB0021__MWE__EE2"
+    ],
+    "winner": "RB0021__MWE__EE2",
+    "loser": "RB0010_OR4__MR2__MWE",
+    "winner_class": "safety",
+    "loser_class": "production",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "RB0010_OR5",
+     "RB0017_OR1"
+    ],
+    "rules": [
+     "RB0010_OR5__MR2__MWE",
+     "RB0017_OR1__MWE"
+    ],
+    "winner": "RB0017_OR1__MWE",
+    "loser": "RB0010_OR5__MR2__MWE",
+    "winner_class": "fault",
+    "loser_class": "production",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "RB0010_OR5",
+     "RB0017_OR2"
+    ],
+    "rules": [
+     "RB0010_OR5__MR2__MWE",
+     "RB0017_OR2__MWE"
+    ],
+    "winner": "RB0017_OR2__MWE",
+    "loser": "RB0010_OR5__MR2__MWE",
+    "winner_class": "fault",
+    "loser_class": "production",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "RB0010_OR5",
+     "RB0021"
+    ],
+    "rules": [
+     "RB0010_OR5__MR2__MWE",
+     "RB0021__MWE__EE2"
+    ],
+    "winner": "RB0021__MWE__EE2",
+    "loser": "RB0010_OR5__MR2__MWE",
+    "winner_class": "safety",
+    "loser_class": "production",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "RB0011",
+     "RB0017_OR1"
+    ],
+    "rules": [
+     "RB0011__MR2__MWE",
+     "RB0017_OR1__MWE"
+    ],
+    "winner": "RB0017_OR1__MWE",
+    "loser": "RB0011__MR2__MWE",
+    "winner_class": "fault",
+    "loser_class": "production",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "RB0011",
+     "RB0017_OR2"
+    ],
+    "rules": [
+     "RB0011__MR2__MWE",
+     "RB0017_OR2__MWE"
+    ],
+    "winner": "RB0017_OR2__MWE",
+    "loser": "RB0011__MR2__MWE",
+    "winner_class": "fault",
+    "loser_class": "production",
+    "priority_correction": false
+   },
+   {
+    "original_pair": [
+     "RB0011",
+     "RB0021"
+    ],
+    "rules": [
+     "RB0011__MR2__MWE",
+     "RB0021__MWE__EE2"
+    ],
+    "winner": "RB0021__MWE__EE2",
+    "loser": "RB0011__MR2__MWE",
+    "winner_class": "safety",
+    "loser_class": "production",
+    "priority_correction": false
+   }
+  ]
+ },
+ "qstar": {
+  "program order": [
+   {
+    "position": 478,
+    "rule": "RB0017_OR1__MWE",
+    "original": "RB0017_OR1",
+    "value": 0,
+    "reads": {
+     "M_PRIO_N_RB0017_OR1__MWE_125": "0"
+    },
+    "readable": "M_RB_Busy = 1 in the original program at this position (virtual read)"
+   },
+   {
+    "position": 482,
+    "rule": "RB0017_OR2__MWE",
+    "original": "RB0017_OR2",
+    "value": 0,
+    "reads": {
+     "M_G_FaultLatched": "1",
+     "M_PRIO_P_RB0001__MR2_G0007__MR2": "0",
+     "M_PRIO_F0_RB0017_OR2__MWE_1": "1"
+    },
+    "readable": "M_G_FaultLatched = 1 AND the deferred write of `G0007__MR2` does not apply here AND `RB0017_OR2__MWE` fired"
+   },
+   {
+    "position": 560,
+    "rule": "RB0021__MWE__EE2",
+    "original": "RB0021",
+    "value": 0,
+    "reads": {
+     "I_RB_WorkerInCell": "1",
+     "I_SYS_GuardDoorClosed": "0",
+     "M_PRIO_F0_RB0021__MWE__EE2_1": "1"
+    },
+    "readable": "I_RB_WorkerInCell = 1 AND I_SYS_GuardDoorClosed = 0 AND `RB0021__MWE__EE2` fired"
+   },
+   {
+    "position": 561,
+    "rule": "AS0005__MR2__MWE__PRV1_1",
+    "original": "AS0005",
+    "value": 1,
+    "reads": {
+     "M_PRIO_F1_AS0005__MR2__MWE_1": "1",
+     "M_PRIO_F0_AS0005__MR2__MWE_1": "1",
+     "M_PRIO_N_RB0017_OR1__MWE_125": "1",
+     "M_PRIO_F0_RB0017_OR2__MWE_1": "0",
+     "M_PRIO_F0_RB0021__MWE__EE2_1": "0"
+    },
+    "readable": "`AS0005__MR2__MWE` fired AND M_RB_Busy != 1 in the original program at this position (virtual read) AND `RB0017_OR2__MWE` did not fire AND `RB0021__MWE__EE2` did not fire"
+   },
+   {
+    "position": 562,
+    "rule": "TW10005__MWE__PRV1_1",
+    "original": "TW10005",
+    "value": 1,
+    "reads": {
+     "M_PRIO_F1_TW10005__MWE_1": "1",
+     "M_PRIO_F0_TW10005__MWE_1": "1",
+     "M_PRIO_N_RB0017_OR1__MWE_125": "1",
+     "M_PRIO_F0_RB0017_OR2__MWE_1": "0",
+     "M_PRIO_F0_RB0021__MWE__EE2_1": "0"
+    },
+    "readable": "`TW10005__MWE` fired AND M_RB_Busy != 1 in the original program at this position (virtual read) AND `RB0017_OR2__MWE` did not fire AND `RB0021__MWE__EE2` did not fire"
+   },
+   {
+    "position": 563,
+    "rule": "TW20005__MWE__PRV1_1",
+    "original": "TW20005",
+    "value": 1,
+    "reads": {
+     "M_PRIO_F1_TW20005__MWE_1": "1",
+     "M_PRIO_F0_TW20005__MWE_1": "1",
+     "M_PRIO_N_RB0017_OR1__MWE_125": "1",
+     "M_PRIO_F0_RB0017_OR2__MWE_1": "0",
+     "M_PRIO_F0_RB0021__MWE__EE2_1": "0"
+    },
+    "readable": "`TW20005__MWE` fired AND M_RB_Busy != 1 in the original program at this position (virtual read) AND `RB0017_OR2__MWE` did not fire AND `RB0021__MWE__EE2` did not fire"
+   },
+   {
+    "position": 564,
+    "rule": "RB0010_OR1__MR2__MWE__PRV1_1",
+    "original": "RB0010_OR1",
+    "value": 1,
+    "reads": {
+     "I_RB_AtHome": "1",
+     "M_PRIO_N_RB0010_OR1__MR2__MWE_135": "0",
+     "M_PRIO_N_RB0017_OR1__MWE_125": "1",
+     "M_PRIO_F0_RB0017_OR2__MWE_1": "0",
+     "M_PRIO_F0_RB0021__MWE__EE2_1": "0"
+    },
+    "readable": "I_RB_AtHome = 1 AND M_RB_Grant_AS_PLACE = 1 in the original program at this position (virtual read) AND M_RB_Busy != 1 in the original program at this position (virtual read) AND `RB0017_OR2__MWE` did not fire AND `RB0021__MWE__EE2` did not fire"
+   },
+   {
+    "position": 565,
+    "rule": "RB0010_OR2__MR2__MWE__PRV1_1",
+    "original": "RB0010_OR2",
+    "value": 1,
+    "reads": {
+     "I_RB_AtHome": "1",
+     "M_PRIO_N_RB0010_OR2__MR2__MWE_136": "0",
+     "M_PRIO_N_RB0017_OR1__MWE_125": "1",
+     "M_PRIO_F0_RB0017_OR2__MWE_1": "0",
+     "M_PRIO_F0_RB0021__MWE__EE2_1": "0"
+    },
+    "readable": "I_RB_AtHome = 1 AND M_RB_Grant_TW1_HANDLE = 1 in the original program at this position (virtual read) AND M_RB_Busy != 1 in the original program at this position (virtual read) AND `RB0017_OR2__MWE` did not fire AND `RB0021__MWE__EE2` did not fire"
+   },
+   {
+    "position": 566,
+    "rule": "RB0010_OR3__MR2__MWE__PRV1_1",
+    "original": "RB0010_OR3",
+    "value": 1,
+    "reads": {
+     "I_RB_AtHome": "1",
+     "M_PRIO_N_RB0010_OR3__MR2__MWE_137": "0",
+     "M_PRIO_N_RB0017_OR1__MWE_125": "1",
+     "M_PRIO_F0_RB0017_OR2__MWE_1": "0",
+     "M_PRIO_F0_RB0021__MWE__EE2_1": "0"
+    },
+    "readable": "I_RB_AtHome = 1 AND M_RB_Grant_TW2_HANDLE = 1 in the original program at this position (virtual read) AND M_RB_Busy != 1 in the original program at this position (virtual read) AND `RB0017_OR2__MWE` did not fire AND `RB0021__MWE__EE2` did not fire"
+   },
+   {
+    "position": 567,
+    "rule": "RB0010_OR4__MR2__MWE__PRV1_1",
+    "original": "RB0010_OR4",
+    "value": 1,
+    "reads": {
+     "I_RB_AtHome": "1",
+     "M_PRIO_N_RB0010_OR4__MR2__MWE_134": "0",
+     "M_PRIO_N_RB0017_OR1__MWE_125": "1",
+     "M_PRIO_F0_RB0017_OR2__MWE_1": "0",
+     "M_PRIO_F0_RB0021__MWE__EE2_1": "0"
+    },
+    "readable": "I_RB_AtHome = 1 AND M_RB_Grant_AST_STORE = 1 in the original program at this position (virtual read) AND M_RB_Busy != 1 in the original program at this position (virtual read) AND `RB0017_OR2__MWE` did not fire AND `RB0021__MWE__EE2` did not fire"
+   },
+   {
+    "position": 568,
+    "rule": "RB0010_OR5__MR2__MWE__PRV1_1",
+    "original": "RB0010_OR5",
+    "value": 1,
+    "reads": {
+     "I_RB_AtHome": "1",
+     "M_PRIO_N_RB0010_OR5__MR2__MWE_133": "0",
+     "M_PRIO_N_RB0017_OR1__MWE_125": "1",
+     "M_PRIO_F0_RB0017_OR2__MWE_1": "0",
+     "M_PRIO_F0_RB0021__MWE__EE2_1": "0"
+    },
+    "readable": "I_RB_AtHome = 1 AND M_RB_Grant_AST_RETRIEVE = 1 in the original program at this position (virtual read) AND M_RB_Busy != 1 in the original program at this position (virtual read) AND `RB0017_OR2__MWE` did not fire AND `RB0021__MWE__EE2` did not fire"
+   },
+   {
+    "position": 569,
+    "rule": "RB0011__MR2__MWE__PRV1_1",
+    "original": "RB0011",
+    "value": 1,
+    "reads": {
+     "I_RB_BusyFb": "1",
+     "M_PRIO_N_RB0011__MR2__MWE_125": "0",
+     "M_PRIO_N_RB0017_OR1__MWE_125": "1",
+     "M_PRIO_F0_RB0017_OR2__MWE_1": "0",
+     "M_PRIO_F0_RB0021__MWE__EE2_1": "0"
+    },
+    "readable": "I_RB_BusyFb = 1 AND M_RB_Busy = 1 in the original program at this position (virtual read) AND M_RB_Busy != 1 in the original program at this position (virtual read) AND `RB0017_OR2__MWE` did not fire AND `RB0021__MWE__EE2` did not fire"
+   }
+  ],
+  "safety-class annotation": [
+   {
+    "position": 477,
+    "rule": "RB0017_OR1__MWE",
+    "original": "RB0017_OR1",
+    "value": 0,
+    "reads": {
+     "M_PRIO_N_RB0017_OR1__MWE_125": "0"
+    },
+    "readable": "M_RB_Busy = 1 in the original program at this position (virtual read)"
+   },
+   {
+    "position": 481,
+    "rule": "RB0017_OR2__MWE",
+    "original": "RB0017_OR2",
+    "value": 0,
+    "reads": {
+     "M_G_FaultLatched": "1",
+     "M_PRIO_P_RB0001__MR2_G0007__MR2": "0",
+     "M_PRIO_F0_RB0017_OR2__MWE_1": "1"
+    },
+    "readable": "M_G_FaultLatched = 1 AND the deferred write of `G0007__MR2` does not apply here AND `RB0017_OR2__MWE` fired"
+   },
+   {
+    "position": 559,
+    "rule": "RB0021__MWE__EE2",
+    "original": "RB0021",
+    "value": 0,
+    "reads": {
+     "I_RB_WorkerInCell": "1",
+     "I_SYS_GuardDoorClosed": "0",
+     "M_PRIO_F0_RB0021__MWE__EE2_1": "1"
+    },
+    "readable": "I_RB_WorkerInCell = 1 AND I_SYS_GuardDoorClosed = 0 AND `RB0021__MWE__EE2` fired"
+   },
+   {
+    "position": 560,
+    "rule": "AS0005__MR2__MWE__PRV1_1",
+    "original": "AS0005",
+    "value": 1,
+    "reads": {
+     "M_PRIO_F1_AS0005__MR2__MWE_1": "1",
+     "M_PRIO_F0_AS0005__MR2__MWE_1": "1",
+     "M_PRIO_N_RB0017_OR1__MWE_125": "1",
+     "M_PRIO_F0_RB0017_OR2__MWE_1": "0",
+     "M_PRIO_F0_RB0021__MWE__EE2_1": "0"
+    },
+    "readable": "`AS0005__MR2__MWE` fired AND M_RB_Busy != 1 in the original program at this position (virtual read) AND `RB0017_OR2__MWE` did not fire AND `RB0021__MWE__EE2` did not fire"
+   },
+   {
+    "position": 561,
+    "rule": "TW10005__MWE__PRV1_1",
+    "original": "TW10005",
+    "value": 1,
+    "reads": {
+     "M_PRIO_F1_TW10005__MWE_1": "1",
+     "M_PRIO_F0_TW10005__MWE_1": "1",
+     "M_PRIO_N_RB0017_OR1__MWE_125": "1",
+     "M_PRIO_F0_RB0017_OR2__MWE_1": "0",
+     "M_PRIO_F0_RB0021__MWE__EE2_1": "0"
+    },
+    "readable": "`TW10005__MWE` fired AND M_RB_Busy != 1 in the original program at this position (virtual read) AND `RB0017_OR2__MWE` did not fire AND `RB0021__MWE__EE2` did not fire"
+   },
+   {
+    "position": 562,
+    "rule": "TW20005__MWE__PRV1_1",
+    "original": "TW20005",
+    "value": 1,
+    "reads": {
+     "M_PRIO_F1_TW20005__MWE_1": "1",
+     "M_PRIO_F0_TW20005__MWE_1": "1",
+     "M_PRIO_N_RB0017_OR1__MWE_125": "1",
+     "M_PRIO_F0_RB0017_OR2__MWE_1": "0",
+     "M_PRIO_F0_RB0021__MWE__EE2_1": "0"
+    },
+    "readable": "`TW20005__MWE` fired AND M_RB_Busy != 1 in the original program at this position (virtual read) AND `RB0017_OR2__MWE` did not fire AND `RB0021__MWE__EE2` did not fire"
+   },
+   {
+    "position": 563,
+    "rule": "RB0010_OR1__MR2__MWE__PRV1_1",
+    "original": "RB0010_OR1",
+    "value": 1,
+    "reads": {
+     "I_RB_AtHome": "1",
+     "M_PRIO_N_RB0010_OR1__MR2__MWE_135": "0",
+     "M_PRIO_N_RB0017_OR1__MWE_125": "1",
+     "M_PRIO_F0_RB0017_OR2__MWE_1": "0",
+     "M_PRIO_F0_RB0021__MWE__EE2_1": "0"
+    },
+    "readable": "I_RB_AtHome = 1 AND M_RB_Grant_AS_PLACE = 1 in the original program at this position (virtual read) AND M_RB_Busy != 1 in the original program at this position (virtual read) AND `RB0017_OR2__MWE` did not fire AND `RB0021__MWE__EE2` did not fire"
+   },
+   {
+    "position": 564,
+    "rule": "RB0010_OR2__MR2__MWE__PRV1_1",
+    "original": "RB0010_OR2",
+    "value": 1,
+    "reads": {
+     "I_RB_AtHome": "1",
+     "M_PRIO_N_RB0010_OR2__MR2__MWE_136": "0",
+     "M_PRIO_N_RB0017_OR1__MWE_125": "1",
+     "M_PRIO_F0_RB0017_OR2__MWE_1": "0",
+     "M_PRIO_F0_RB0021__MWE__EE2_1": "0"
+    },
+    "readable": "I_RB_AtHome = 1 AND M_RB_Grant_TW1_HANDLE = 1 in the original program at this position (virtual read) AND M_RB_Busy != 1 in the original program at this position (virtual read) AND `RB0017_OR2__MWE` did not fire AND `RB0021__MWE__EE2` did not fire"
+   },
+   {
+    "position": 565,
+    "rule": "RB0010_OR3__MR2__MWE__PRV1_1",
+    "original": "RB0010_OR3",
+    "value": 1,
+    "reads": {
+     "I_RB_AtHome": "1",
+     "M_PRIO_N_RB0010_OR3__MR2__MWE_137": "0",
+     "M_PRIO_N_RB0017_OR1__MWE_125": "1",
+     "M_PRIO_F0_RB0017_OR2__MWE_1": "0",
+     "M_PRIO_F0_RB0021__MWE__EE2_1": "0"
+    },
+    "readable": "I_RB_AtHome = 1 AND M_RB_Grant_TW2_HANDLE = 1 in the original program at this position (virtual read) AND M_RB_Busy != 1 in the original program at this position (virtual read) AND `RB0017_OR2__MWE` did not fire AND `RB0021__MWE__EE2` did not fire"
+   },
+   {
+    "position": 566,
+    "rule": "RB0010_OR4__MR2__MWE__PRV1_1",
+    "original": "RB0010_OR4",
+    "value": 1,
+    "reads": {
+     "I_RB_AtHome": "1",
+     "M_PRIO_N_RB0010_OR4__MR2__MWE_134": "0",
+     "M_PRIO_N_RB0017_OR1__MWE_125": "1",
+     "M_PRIO_F0_RB0017_OR2__MWE_1": "0",
+     "M_PRIO_F0_RB0021__MWE__EE2_1": "0"
+    },
+    "readable": "I_RB_AtHome = 1 AND M_RB_Grant_AST_STORE = 1 in the original program at this position (virtual read) AND M_RB_Busy != 1 in the original program at this position (virtual read) AND `RB0017_OR2__MWE` did not fire AND `RB0021__MWE__EE2` did not fire"
+   },
+   {
+    "position": 567,
+    "rule": "RB0010_OR5__MR2__MWE__PRV1_1",
+    "original": "RB0010_OR5",
+    "value": 1,
+    "reads": {
+     "I_RB_AtHome": "1",
+     "M_PRIO_N_RB0010_OR5__MR2__MWE_133": "0",
+     "M_PRIO_N_RB0017_OR1__MWE_125": "1",
+     "M_PRIO_F0_RB0017_OR2__MWE_1": "0",
+     "M_PRIO_F0_RB0021__MWE__EE2_1": "0"
+    },
+    "readable": "I_RB_AtHome = 1 AND M_RB_Grant_AST_RETRIEVE = 1 in the original program at this position (virtual read) AND M_RB_Busy != 1 in the original program at this position (virtual read) AND `RB0017_OR2__MWE` did not fire AND `RB0021__MWE__EE2` did not fire"
+   },
+   {
+    "position": 568,
+    "rule": "RB0011__MR2__MWE__PRV1_1",
+    "original": "RB0011",
+    "value": 1,
+    "reads": {
+     "I_RB_BusyFb": "1",
+     "M_PRIO_N_RB0011__MR2__MWE_125": "0",
+     "M_PRIO_N_RB0017_OR1__MWE_125": "1",
+     "M_PRIO_F0_RB0017_OR2__MWE_1": "0",
+     "M_PRIO_F0_RB0021__MWE__EE2_1": "0"
+    },
+    "readable": "I_RB_BusyFb = 1 AND M_RB_Busy = 1 in the original program at this position (virtual read) AND M_RB_Busy != 1 in the original program at this position (virtual read) AND `RB0017_OR2__MWE` did not fire AND `RB0021__MWE__EE2` did not fire"
+   }
+  ]
+ },
+ "scenario": {
+  "Q": [
+   {
+    "scan": 1,
+    "worker_in_cell": 0,
+    "door_closed": 1,
+    "inputs_1": [
+     "I_AS_PlaceReady"
+    ],
+    "writers_fired": [
+     "AS0005:=1"
+    ],
+    "start_cycle_end": 1
+   },
+   {
+    "scan": 2,
+    "worker_in_cell": 0,
+    "door_closed": 1,
+    "inputs_1": [
+     "I_AS_PlaceReady"
+    ],
+    "writers_fired": [
+     "AS0005:=1"
+    ],
+    "start_cycle_end": 1
+   },
+   {
+    "scan": 3,
+    "worker_in_cell": 1,
+    "door_closed": 0,
+    "inputs_1": [
+     "I_AS_PlaceReady",
+     "I_RB_WorkerInCell"
+    ],
+    "writers_fired": [
+     "AS0005:=1",
+     "RB0021:=0"
+    ],
+    "start_cycle_end": 0
+   },
+   {
+    "scan": 4,
+    "worker_in_cell": 1,
+    "door_closed": 0,
+    "inputs_1": [
+     "I_AS_PlaceReady",
+     "I_RB_WorkerInCell"
+    ],
+    "writers_fired": [
+     "AS0005:=1",
+     "RB0017_OR2:=0",
+     "RB0021:=0"
+    ],
+    "start_cycle_end": 0
+   },
+   {
+    "scan": 5,
+    "worker_in_cell": 1,
+    "door_closed": 0,
+    "inputs_1": [
+     "I_AS_PlaceReady",
+     "I_RB_WorkerInCell"
+    ],
+    "writers_fired": [
+     "RB0017_OR2:=0",
+     "RB0021:=0"
+    ],
+    "start_cycle_end": 0
+   },
+   {
+    "scan": 6,
+    "worker_in_cell": 0,
+    "door_closed": 1,
+    "inputs_1": [
+     "I_AS_PlaceReady"
+    ],
+    "writers_fired": [
+     "RB0017_OR2:=0"
+    ],
+    "start_cycle_end": 0
+   },
+   {
+    "scan": 7,
+    "worker_in_cell": 0,
+    "door_closed": 1,
+    "inputs_1": [
+     "I_AS_PlaceReady"
+    ],
+    "writers_fired": [
+     "RB0017_OR2:=0"
+    ],
+    "start_cycle_end": 0
+   }
+  ],
+  "Q'": [
+   {
+    "scan": 1,
+    "worker_in_cell": 0,
+    "door_closed": 1,
+    "inputs_1": [
+     "I_AS_PlaceReady"
+    ],
+    "writers_fired": [
+     "AS0005__MR2__MWE fired (write deferred)",
+     "AS0005__MR2__MWE__PRV1_1:=1"
+    ],
+    "start_cycle_end": 1
+   },
+   {
+    "scan": 2,
+    "worker_in_cell": 0,
+    "door_closed": 1,
+    "inputs_1": [
+     "I_AS_PlaceReady"
+    ],
+    "writers_fired": [
+     "AS0005__MR2__MWE fired (write deferred)",
+     "AS0005__MR2__MWE__PRV1_1:=1"
+    ],
+    "start_cycle_end": 1
+   },
+   {
+    "scan": 3,
+    "worker_in_cell": 1,
+    "door_closed": 0,
+    "inputs_1": [
+     "I_AS_PlaceReady",
+     "I_RB_WorkerInCell"
+    ],
+    "writers_fired": [
+     "AS0005__MR2__MWE fired (write deferred)",
+     "RB0021__MWE__EE2:=0"
+    ],
+    "start_cycle_end": 0
+   },
+   {
+    "scan": 4,
+    "worker_in_cell": 1,
+    "door_closed": 0,
+    "inputs_1": [
+     "I_AS_PlaceReady",
+     "I_RB_WorkerInCell"
+    ],
+    "writers_fired": [
+     "AS0005__MR2__MWE fired (write deferred)",
+     "RB0017_OR2__MWE:=0",
+     "RB0021__MWE__EE2:=0"
+    ],
+    "start_cycle_end": 0
+   },
+   {
+    "scan": 5,
+    "worker_in_cell": 1,
+    "door_closed": 0,
+    "inputs_1": [
+     "I_AS_PlaceReady",
+     "I_RB_WorkerInCell"
+    ],
+    "writers_fired": [
+     "RB0017_OR2__MWE:=0",
+     "RB0021__MWE__EE2:=0"
+    ],
+    "start_cycle_end": 0
+   },
+   {
+    "scan": 6,
+    "worker_in_cell": 0,
+    "door_closed": 1,
+    "inputs_1": [
+     "I_AS_PlaceReady"
+    ],
+    "writers_fired": [
+     "RB0017_OR2__MWE:=0"
+    ],
+    "start_cycle_end": 0
+   },
+   {
+    "scan": 7,
+    "worker_in_cell": 0,
+    "door_closed": 1,
+    "inputs_1": [
+     "I_AS_PlaceReady"
+    ],
+    "writers_fired": [
+     "RB0017_OR2__MWE:=0"
+    ],
+    "start_cycle_end": 0
+   }
+  ],
+  "Q'+annotations": [
+   {
+    "scan": 1,
+    "worker_in_cell": 0,
+    "door_closed": 1,
+    "inputs_1": [
+     "I_AS_PlaceReady"
+    ],
+    "writers_fired": [
+     "AS0005__MR2__MWE fired (write deferred)",
+     "AS0005__MR2__MWE__PRV1_1:=1"
+    ],
+    "start_cycle_end": 1
+   },
+   {
+    "scan": 2,
+    "worker_in_cell": 0,
+    "door_closed": 1,
+    "inputs_1": [
+     "I_AS_PlaceReady"
+    ],
+    "writers_fired": [
+     "AS0005__MR2__MWE fired (write deferred)",
+     "AS0005__MR2__MWE__PRV1_1:=1"
+    ],
+    "start_cycle_end": 1
+   },
+   {
+    "scan": 3,
+    "worker_in_cell": 1,
+    "door_closed": 0,
+    "inputs_1": [
+     "I_AS_PlaceReady",
+     "I_RB_WorkerInCell"
+    ],
+    "writers_fired": [
+     "AS0005__MR2__MWE fired (write deferred)",
+     "RB0021__MWE__EE2:=0"
+    ],
+    "start_cycle_end": 0
+   },
+   {
+    "scan": 4,
+    "worker_in_cell": 1,
+    "door_closed": 0,
+    "inputs_1": [
+     "I_AS_PlaceReady",
+     "I_RB_WorkerInCell"
+    ],
+    "writers_fired": [
+     "AS0005__MR2__MWE fired (write deferred)",
+     "RB0017_OR2__MWE:=0",
+     "RB0021__MWE__EE2:=0"
+    ],
+    "start_cycle_end": 0
+   },
+   {
+    "scan": 5,
+    "worker_in_cell": 1,
+    "door_closed": 0,
+    "inputs_1": [
+     "I_AS_PlaceReady",
+     "I_RB_WorkerInCell"
+    ],
+    "writers_fired": [
+     "RB0017_OR2__MWE:=0",
+     "RB0021__MWE__EE2:=0"
+    ],
+    "start_cycle_end": 0
+   },
+   {
+    "scan": 6,
+    "worker_in_cell": 0,
+    "door_closed": 1,
+    "inputs_1": [
+     "I_AS_PlaceReady"
+    ],
+    "writers_fired": [
+     "RB0017_OR2__MWE:=0"
+    ],
+    "start_cycle_end": 0
+   },
+   {
+    "scan": 7,
+    "worker_in_cell": 0,
+    "door_closed": 1,
+    "inputs_1": [
+     "I_AS_PlaceReady"
+    ],
+    "writers_fired": [
+     "RB0017_OR2__MWE:=0"
+    ],
+    "start_cycle_end": 0
+   }
+  ]
+ },
+ "scenario_name": "SC2 same as SC1, robot not busy",
+ "scenario_init": [
+  "M_G_PLC_Run",
+  "M_G_CycleActive",
+  "M_G_SafeToRun",
+  "M_G_InterlockOK",
+  "M_P_Phase_ASSEMBLY",
+  "M_P_AnyPhaseValid",
+  "M_AS_Seq_RequestRobotPlace",
+  "M_AS_RequestService",
+  "M_RB_Req_AS_PLACE",
+  "M_RB_Grant_AS_PLACE"
+ ]
+}

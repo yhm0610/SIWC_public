@@ -1,0 +1,62 @@
+{
+ "program": "S13_l5sharp_ComplexType_ComplexType_Logic",
+ "version": "v1",
+ "module_order": [
+  "ComplextypeLog"
+ ],
+ "rule_count": 4,
+ "rules": [
+  {
+   "id": "ComplextypeLog0000P0",
+   "module": "ComplextypeLog",
+   "title": "OUT InputTest @rung0",
+   "guard": "TRUE",
+   "reads": [],
+   "writes": [
+    "M_ComplextypeLog_InputTest:=1"
+   ],
+   "action": "M_ComplextypeLog_InputTest := 1",
+   "note": "routine=Logic; rung=0; source=OUT InputTest; arm=energise"
+  },
+  {
+   "id": "ComplextypeLog0001P0",
+   "module": "ComplextypeLog",
+   "title": "SET LocalBool @rung1",
+   "guard": "(I_ComplextypeLog_InOutTest_BoolMember)",
+   "reads": [
+    "I_ComplextypeLog_InOutTest_BoolMember"
+   ],
+   "writes": [
+    "M_ComplextypeLog_LocalBool:=1"
+   ],
+   "action": "M_ComplextypeLog_LocalBool := 1",
+   "note": "routine=Logic; rung=1; source=SET LocalBool; arm=energise"
+  },
+  {
+   "id": "ComplextypeLog0002P0",
+   "module": "ComplextypeLog",
+   "title": "WORD_WRITE InOutArray[0] @rung2",
+   "guard": "(I_ComplextypeLog_CMP_EQU_Config_LocalArray_0)",
+   "reads": [
+    "I_ComplextypeLog_CMP_EQU_Config_LocalArray_0"
+   ],
+   "writes": [
+    "M_ComplextypeLog_InOutArray_0:=1"
+   ],
+   "action": "M_ComplextypeLog_InOutArray_0 := 1",
+   "note": "routine=Logic; rung=2; source=WORD_WRITE InOutArray[0]; arm=energise; mov_src=Config"
+  },
+  {
+   "id": "ComplextypeLog0003P0",
+   "module": "ComplextypeLog",
+   "title": "WORD_WRITE LocalArray[2] @rung3",
+   "guard": "TRUE",
+   "reads": [],
+   "writes": [
+    "M_ComplextypeLog_LocalArray_2:=1"
+   ],
+   "action": "M_ComplextypeLog_LocalArray_2 := 1",
+   "note": "routine=Logic; rung=3; source=WORD_WRITE LocalArray[2]; arm=energise; mov_src=100"
+  }
+ ]
+}

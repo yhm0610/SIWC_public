@@ -1,0 +1,188 @@
+{
+ "program": "S13_l5sharp_LotOfTags_MainProgram_Main",
+ "version": "v1",
+ "module_order": [
+  "MainprogramMai"
+ ],
+ "rule_count": 13,
+ "rules": [
+  {
+   "id": "MainprogramMai0000P0",
+   "module": "MainprogramMai",
+   "title": "WORD_WRITE SimpleSint @rung1",
+   "guard": "TRUE",
+   "reads": [],
+   "writes": [
+    "M_MainprogramMai_SimpleSint:=1"
+   ],
+   "action": "M_MainprogramMai_SimpleSint := 1",
+   "note": "routine=Main; rung=1; source=WORD_WRITE SimpleSint; arm=energise; mov_src=16#20"
+  },
+  {
+   "id": "MainprogramMai0001S0",
+   "module": "MainprogramMai",
+   "title": "snapshot SimpleBool @rung3",
+   "guard": "(M_MainprogramMai_SimpleBool)",
+   "reads": [
+    "M_MainprogramMai_SimpleBool"
+   ],
+   "writes": [
+    "M_MainprogramMai_SimpleBool_PRE:=1"
+   ],
+   "action": "M_MainprogramMai_SimpleBool_PRE := 1",
+   "note": "routine=Main; rung=3; source=snapshot of SimpleBool on entry to the rung (S14C, several coils)"
+  },
+  {
+   "id": "MainprogramMai0001S1",
+   "module": "MainprogramMai",
+   "title": "snapshot SimpleBool @rung3",
+   "guard": "(!M_MainprogramMai_SimpleBool)",
+   "reads": [
+    "M_MainprogramMai_SimpleBool=0"
+   ],
+   "writes": [
+    "M_MainprogramMai_SimpleBool_PRE:=0"
+   ],
+   "action": "M_MainprogramMai_SimpleBool_PRE := 0",
+   "note": "routine=Main; rung=3; source=snapshot of SimpleBool on entry to the rung (S14C, several coils)"
+  },
+  {
+   "id": "MainprogramMai0001P0",
+   "module": "MainprogramMai",
+   "title": "OUT SimpleBool @rung3",
+   "guard": "(M_MainprogramMai_SimpleBool)",
+   "reads": [
+    "M_MainprogramMai_SimpleBool"
+   ],
+   "writes": [
+    "M_MainprogramMai_SimpleBool:=1"
+   ],
+   "action": "M_MainprogramMai_SimpleBool := 1",
+   "note": "routine=Main; rung=3; source=OUT SimpleBool; arm=energise"
+  },
+  {
+   "id": "MainprogramMai0001N0",
+   "module": "MainprogramMai",
+   "title": "OUT SimpleBool @rung3",
+   "guard": "(!M_MainprogramMai_SimpleBool)",
+   "reads": [
+    "M_MainprogramMai_SimpleBool=0"
+   ],
+   "writes": [
+    "M_MainprogramMai_SimpleBool:=0"
+   ],
+   "action": "M_MainprogramMai_SimpleBool := 0",
+   "note": "routine=Main; rung=3; source=OUT SimpleBool; arm=de-energise"
+  },
+  {
+   "id": "MainprogramMai0002P0",
+   "module": "MainprogramMai",
+   "title": "RST SimpleBool @rung3",
+   "guard": "(M_MainprogramMai_SimpleBool_PRE)",
+   "reads": [
+    "M_MainprogramMai_SimpleBool_PRE"
+   ],
+   "writes": [
+    "M_MainprogramMai_SimpleBool:=0"
+   ],
+   "action": "M_MainprogramMai_SimpleBool := 0",
+   "note": "routine=Main; rung=3; source=RST SimpleBool; arm=de-energise"
+  },
+  {
+   "id": "MainprogramMai0003P0",
+   "module": "MainprogramMai",
+   "title": "OUT TestComplexTag.SimpleMember.BoolMember @rung4",
+   "guard": "TRUE",
+   "reads": [],
+   "writes": [
+    "M_MainprogramMai_TestComplexTag_SimpleMember_BoolMember:=1"
+   ],
+   "action": "M_MainprogramMai_TestComplexTag_SimpleMember_BoolMember := 1",
+   "note": "routine=Main; rung=4; source=OUT TestComplexTag.SimpleMember.BoolMember; arm=energise"
+  },
+  {
+   "id": "MainprogramMai0004P0",
+   "module": "MainprogramMai",
+   "title": "WORD_WRITE AsciiTag @rung5",
+   "guard": "TRUE",
+   "reads": [],
+   "writes": [
+    "M_MainprogramMai_AsciiTag:=1"
+   ],
+   "action": "M_MainprogramMai_AsciiTag := 1",
+   "note": "routine=Main; rung=5; source=WORD_WRITE AsciiTag; arm=energise; mov_src=SimpleSint"
+  },
+  {
+   "id": "MainprogramMai0005P0",
+   "module": "MainprogramMai",
+   "title": "OUT BufferTag @rung6",
+   "guard": "(I_MainprogramMai_FlexIO_3_I_Pt01_Data)",
+   "reads": [
+    "I_MainprogramMai_FlexIO_3_I_Pt01_Data"
+   ],
+   "writes": [
+    "M_MainprogramMai_BufferTag:=1"
+   ],
+   "action": "M_MainprogramMai_BufferTag := 1",
+   "note": "routine=Main; rung=6; source=OUT BufferTag; arm=energise"
+  },
+  {
+   "id": "MainprogramMai0005N0",
+   "module": "MainprogramMai",
+   "title": "OUT BufferTag @rung6",
+   "guard": "(!I_MainprogramMai_FlexIO_3_I_Pt01_Data)",
+   "reads": [
+    "I_MainprogramMai_FlexIO_3_I_Pt01_Data=0"
+   ],
+   "writes": [
+    "M_MainprogramMai_BufferTag:=0"
+   ],
+   "action": "M_MainprogramMai_BufferTag := 0",
+   "note": "routine=Main; rung=6; source=OUT BufferTag; arm=de-energise"
+  },
+  {
+   "id": "MainprogramMai0006P0",
+   "module": "MainprogramMai",
+   "title": "OUT SimpleArray[4].0 @rung8",
+   "guard": "(I_MainprogramMai_CMP_GRT_SimpleInt_100)",
+   "reads": [
+    "I_MainprogramMai_CMP_GRT_SimpleInt_100"
+   ],
+   "writes": [
+    "M_MainprogramMai_SimpleArray_4_0:=1"
+   ],
+   "action": "M_MainprogramMai_SimpleArray_4_0 := 1",
+   "note": "routine=Main; rung=8; source=OUT SimpleArray[4].0; arm=energise"
+  },
+  {
+   "id": "MainprogramMai0006N0",
+   "module": "MainprogramMai",
+   "title": "OUT SimpleArray[4].0 @rung8",
+   "guard": "(!I_MainprogramMai_CMP_GRT_SimpleInt_100)",
+   "reads": [
+    "I_MainprogramMai_CMP_GRT_SimpleInt_100=0"
+   ],
+   "writes": [
+    "M_MainprogramMai_SimpleArray_4_0:=0"
+   ],
+   "action": "M_MainprogramMai_SimpleArray_4_0 := 0",
+   "note": "routine=Main; rung=8; source=OUT SimpleArray[4].0; arm=de-energise"
+  },
+  {
+   "id": "MainprogramMai0007P0",
+   "module": "MainprogramMai",
+   "title": "RST TestComplexTag.SimpleMember.BoolMember @rung9",
+   "guard": "(I_MainprogramMai_CMP_CMP_ATN__Test_1_0 & I_MainprogramMai_CMP_GRT_SimpleInt_400 & !I_MainprogramMai_MultiDimensionalArray_1_3_3)",
+   "reads": [
+    "I_MainprogramMai_CMP_CMP_ATN__Test_1_0",
+    "I_MainprogramMai_CMP_GRT_SimpleInt_400",
+    "I_MainprogramMai_MultiDimensionalArray_1_3_3=0"
+   ],
+   "writes": [
+    "M_MainprogramMai_TestComplexTag_SimpleMember_BoolMember:=0"
+   ],
+   "action": "M_MainprogramMai_TestComplexTag_SimpleMember_BoolMember := 0",
+   "note": "routine=Main; rung=9; source=RST TestComplexTag.SimpleMember.BoolMember; arm=de-energise"
+  }
+ ]
+}

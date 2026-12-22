@@ -1,0 +1,72 @@
+[
+ {
+  "group": "A",
+  "rule_i": "GTwoHand0002P0__EE2",
+  "rule_j": "GTwoHand0002P1__EE2",
+  "original_rule_i": "GTwoHand0002P0",
+  "original_rule_j": "GTwoHand0002P1",
+  "value_kind": "same",
+  "variables": {
+   "O_GTwoHand_Armed": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "GTwoHand0002N0__EE2",
+  "rule_j": "GTwoHand0002N1__EE2",
+  "original_rule_i": "GTwoHand0002N0",
+  "original_rule_j": "GTwoHand0002N1",
+  "value_kind": "same",
+  "variables": {
+   "O_GTwoHand_Armed": [
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "GTwoHand0002N1__EE2",
+  "rule_j": "GTwoHand0002N2__EE2",
+  "original_rule_i": "GTwoHand0002N1",
+  "original_rule_j": "GTwoHand0002N2",
+  "value_kind": "same",
+  "variables": {
+   "O_GTwoHand_Armed": [
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "GTwoHand0003N0__EE2",
+  "rule_j": "GTwoHand0003N2__EE2",
+  "original_rule_i": "GTwoHand0003N0",
+  "original_rule_j": "GTwoHand0003N2",
+  "value_kind": "same",
+  "variables": {
+   "O_GTwoHand_Stroke": [
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "GTwoHand0003N0__EE2",
+  "rule_j": "GTwoHand0003N4__EE2",
+  "original_rule_i": "GTwoHand0003N0",
+  "original_rule_j": "GTwoHand0003N4",
+  "value_kind": "same",
+  "variables": {
+   "O_GTwoHand_Stroke": [
+    0,
+    0
+   ]
+  }
+ }
+]

@@ -1,0 +1,95 @@
+MODULE main
+VAR
+  in_0 : boolean; -- I_GPumpAlternati_LevelHigh
+  in_1 : boolean; -- I_GPumpAlternati_LevelLow
+  q_v2 : boolean; -- M_GPumpAlternati_Duty_PRE
+  q_v3 : boolean; -- O_GPumpAlternati_Call
+  q_v4 : boolean; -- O_GPumpAlternati_Duty
+  q_v5 : boolean; -- O_GPumpAlternati_PumpA
+  q_v6 : boolean; -- O_GPumpAlternati_PumpB
+  p_v2 : boolean; -- M_GPumpAlternati_Duty_PRE
+  p_v3 : boolean; -- O_GPumpAlternati_Call
+  p_v4 : boolean; -- O_GPumpAlternati_Duty
+  p_v5 : boolean; -- O_GPumpAlternati_PumpA
+  p_v6 : boolean; -- O_GPumpAlternati_PumpB
+DEFINE
+  q_g0 := q_v3 & !in_1; -- GPumpAlternati0001P0
+  q_x0_3 := q_g0 | q_v3;
+  q_g1 := in_0 & !in_1 & !q_x0_3; -- GPumpAlternati0001P1
+  q_x1_3 := q_g1 | q_x0_3;
+  q_g2 := !in_0 & !q_x1_3; -- GPumpAlternati0001N0
+  q_x2_3 := !q_g2 & q_x1_3;
+  q_g3 := in_1 & q_x2_3; -- GPumpAlternati0001N1
+  q_x3_3 := !q_g3 & q_x2_3;
+  q_g4 := in_0 & in_1 & !q_x3_3; -- GPumpAlternati0001N2
+  q_x4_3 := !q_g4 & q_x3_3;
+  q_g5 := q_v4; -- GPumpAlternati0002S0
+  q_x5_2 := q_g5 | q_v2;
+  q_g6 := !q_v4; -- GPumpAlternati0002S1
+  q_x6_2 := !q_g6 & q_x5_2;
+  q_g7 := in_1 & !q_x6_2; -- GPumpAlternati0002P0
+  q_x7_4 := q_g7 | q_v4;
+  q_g8 := q_x6_2 & !in_1; -- GPumpAlternati0002P1
+  q_x8_4 := q_g8 | q_x7_4;
+  q_g9 := !in_1 & !q_x6_2; -- GPumpAlternati0002N0
+  q_x9_4 := !q_g9 & q_x8_4;
+  q_g10 := in_1 & q_x6_2; -- GPumpAlternati0002N1
+  q_x10_4 := !q_g10 & q_x9_4;
+  q_g11 := q_x4_3 & !q_x10_4; -- GPumpAlternati0003P0
+  q_x11_5 := q_g11 | q_v5;
+  q_g12 := !q_x4_3; -- GPumpAlternati0003N0
+  q_x12_5 := !q_g12 & q_x11_5;
+  q_g13 := q_x4_3 & q_x10_4; -- GPumpAlternati0003N1
+  q_x13_5 := !q_g13 & q_x12_5;
+  q_g14 := q_x4_3 & q_x10_4; -- GPumpAlternati0004P0
+  q_x14_6 := q_g14 | q_v6;
+  q_g15 := !q_x4_3; -- GPumpAlternati0004N0
+  q_x15_6 := !q_g15 & q_x14_6;
+  q_g16 := q_x4_3 & !q_x10_4; -- GPumpAlternati0004N1
+  q_x16_6 := !q_g16 & q_x15_6;
+  p_g0 := p_v3 & !in_1; -- GPumpAlternati0001P0__EE2
+  p_x0_3 := p_g0 | p_v3;
+  p_g1 := in_0 & !in_1 & !p_x0_3; -- GPumpAlternati0001P1__EE2
+  p_x1_3 := p_g1 | p_x0_3;
+  p_g2 := !in_0 & !p_x1_3; -- GPumpAlternati0001N0__EE2
+  p_x2_3 := !p_g2 & p_x1_3;
+  p_g3 := in_1 & p_x2_3; -- GPumpAlternati0001N1__EE2
+  p_x3_3 := !p_g3 & p_x2_3;
+  p_g4 := in_0 & in_1 & !p_x3_3; -- GPumpAlternati0001N2__EE2
+  p_x4_3 := !p_g4 & p_x3_3;
+  p_g5 := p_v4; -- GPumpAlternati0002S0
+  p_x5_2 := p_g5 | p_v2;
+  p_g6 := !p_v4; -- GPumpAlternati0002S1
+  p_x6_2 := !p_g6 & p_x5_2;
+  p_g7 := in_1 & !p_x6_2; -- GPumpAlternati0002P0__MR2
+  p_x7_4 := p_g7 | p_v4;
+  p_g8 := p_x6_2 & !in_1; -- GPumpAlternati0002P1__MR2
+  p_x8_4 := p_g8 | p_x7_4;
+  p_g9 := !in_1 & !p_x6_2; -- GPumpAlternati0002N0__MR2
+  p_x9_4 := !p_g9 & p_x8_4;
+  p_g10 := in_1 & p_x6_2; -- GPumpAlternati0002N1__MR2
+  p_x10_4 := !p_g10 & p_x9_4;
+  p_g11 := p_x4_3 & !p_x10_4; -- GPumpAlternati0003P0__EE2
+  p_x11_5 := p_g11 | p_v5;
+  p_g12 := !p_x4_3; -- GPumpAlternati0003N0__EE2
+  p_x12_5 := !p_g12 & p_x11_5;
+  p_g13 := p_x4_3 & p_x10_4; -- GPumpAlternati0003N1__EE2
+  p_x13_5 := !p_g13 & p_x12_5;
+  p_g14 := p_x4_3 & p_x10_4; -- GPumpAlternati0004P0__EE2
+  p_x14_6 := p_g14 | p_v6;
+  p_g15 := !p_x4_3; -- GPumpAlternati0004N0__EE2
+  p_x15_6 := !p_g15 & p_x14_6;
+  p_g16 := p_x4_3 & !p_x10_4; -- GPumpAlternati0004N1__EE2
+  p_x16_6 := !p_g16 & p_x15_6;
+ASSIGN
+  next(q_v2) := q_x6_2;
+  next(q_v3) := q_x4_3;
+  next(q_v4) := q_x10_4;
+  next(q_v5) := q_x13_5;
+  next(q_v6) := q_x16_6;
+  next(p_v2) := p_x6_2;
+  next(p_v3) := p_x4_3;
+  next(p_v4) := p_x10_4;
+  next(p_v5) := p_x13_5;
+  next(p_v6) := p_x16_6;
+INVARSPEC NAME IND := ((q_v2 <-> p_v2) & (q_v3 <-> p_v3) & (q_v4 <-> p_v4) & (q_v5 <-> p_v5) & (q_v6 <-> p_v6)) -> ((q_x6_2 <-> p_x6_2) & (q_x4_3 <-> p_x4_3) & (q_x10_4 <-> p_x10_4) & (q_x13_5 <-> p_x13_5) & (q_x16_6 <-> p_x16_6))

@@ -1,0 +1,692 @@
+{
+ "program": "s15b_ind_roaster_s7_program0",
+ "version": "v1",
+ "module_order": [
+  "Program0"
+ ],
+ "rule_count": 43,
+ "rules": [
+  {
+   "id": "Program00001P0",
+   "module": "Program0",
+   "title": "OUT stop_status @rung1",
+   "guard": "(I_Program0_STOP_BUTTON)",
+   "reads": [
+    "I_Program0_STOP_BUTTON"
+   ],
+   "writes": [
+    "M_Program0_stop_status:=1"
+   ],
+   "action": "M_Program0_stop_status := 1",
+   "note": "source=OUT stop_status; arm=energise"
+  },
+  {
+   "id": "Program00001N0",
+   "module": "Program0",
+   "title": "OUT stop_status @rung1",
+   "guard": "(!I_Program0_STOP_BUTTON)",
+   "reads": [
+    "I_Program0_STOP_BUTTON=0"
+   ],
+   "writes": [
+    "M_Program0_stop_status:=0"
+   ],
+   "action": "M_Program0_stop_status := 0",
+   "note": "source=OUT stop_status; arm=de-energise"
+  },
+  {
+   "id": "Program00002P0",
+   "module": "Program0",
+   "title": "OUT system_out @rung2",
+   "guard": "(I_Program0_TON0_Q)",
+   "reads": [
+    "I_Program0_TON0_Q"
+   ],
+   "writes": [
+    "O_Program0_system_out:=1"
+   ],
+   "action": "O_Program0_system_out := 1",
+   "note": "source=OUT system_out; arm=energise"
+  },
+  {
+   "id": "Program00002N0",
+   "module": "Program0",
+   "title": "OUT system_out @rung2",
+   "guard": "(!I_Program0_TON0_Q)",
+   "reads": [
+    "I_Program0_TON0_Q=0"
+   ],
+   "writes": [
+    "O_Program0_system_out:=0"
+   ],
+   "action": "O_Program0_system_out := 0",
+   "note": "source=OUT system_out; arm=de-energise"
+  },
+  {
+   "id": "Program00003P0",
+   "module": "Program0",
+   "title": "OUT sys_run @rung3",
+   "guard": "(I_Program0_RUN_BUTTON_RISE & M_Program0_RUN_STATUS & !M_Program0_stop_status)",
+   "reads": [
+    "I_Program0_RUN_BUTTON_RISE",
+    "M_Program0_RUN_STATUS",
+    "M_Program0_stop_status=0"
+   ],
+   "writes": [
+    "M_Program0_sys_run:=1"
+   ],
+   "action": "M_Program0_sys_run := 1",
+   "note": "source=OUT sys_run; arm=energise"
+  },
+  {
+   "id": "Program00003N0",
+   "module": "Program0",
+   "title": "OUT sys_run @rung3",
+   "guard": "(!I_Program0_RUN_BUTTON_RISE)",
+   "reads": [
+    "I_Program0_RUN_BUTTON_RISE=0"
+   ],
+   "writes": [
+    "M_Program0_sys_run:=0"
+   ],
+   "action": "M_Program0_sys_run := 0",
+   "note": "source=OUT sys_run; arm=de-energise"
+  },
+  {
+   "id": "Program00003N1",
+   "module": "Program0",
+   "title": "OUT sys_run @rung3",
+   "guard": "(I_Program0_RUN_BUTTON_RISE & !M_Program0_RUN_STATUS)",
+   "reads": [
+    "I_Program0_RUN_BUTTON_RISE",
+    "M_Program0_RUN_STATUS=0"
+   ],
+   "writes": [
+    "M_Program0_sys_run:=0"
+   ],
+   "action": "M_Program0_sys_run := 0",
+   "note": "source=OUT sys_run; arm=de-energise"
+  },
+  {
+   "id": "Program00003N2",
+   "module": "Program0",
+   "title": "OUT sys_run @rung3",
+   "guard": "(I_Program0_RUN_BUTTON_RISE & M_Program0_RUN_STATUS & M_Program0_stop_status)",
+   "reads": [
+    "I_Program0_RUN_BUTTON_RISE",
+    "M_Program0_RUN_STATUS",
+    "M_Program0_stop_status"
+   ],
+   "writes": [
+    "M_Program0_sys_run:=0"
+   ],
+   "action": "M_Program0_sys_run := 0",
+   "note": "source=OUT sys_run; arm=de-energise"
+  },
+  {
+   "id": "Program00004P0",
+   "module": "Program0",
+   "title": "OUT RUN_STATUS @rung4",
+   "guard": "(I_Program0_RUN_BUTTON_RISE & !M_Program0_stop_status & !M_Program0_sys_run)",
+   "reads": [
+    "I_Program0_RUN_BUTTON_RISE",
+    "M_Program0_stop_status=0",
+    "M_Program0_sys_run=0"
+   ],
+   "writes": [
+    "M_Program0_RUN_STATUS:=1"
+   ],
+   "action": "M_Program0_RUN_STATUS := 1",
+   "note": "source=OUT RUN_STATUS; arm=energise"
+  },
+  {
+   "id": "Program00004P1",
+   "module": "Program0",
+   "title": "OUT RUN_STATUS @rung4",
+   "guard": "(!I_Program0_RUN_BUTTON_RISE & M_Program0_RUN_STATUS & !M_Program0_stop_status & !M_Program0_sys_run)",
+   "reads": [
+    "I_Program0_RUN_BUTTON_RISE=0",
+    "M_Program0_RUN_STATUS",
+    "M_Program0_stop_status=0",
+    "M_Program0_sys_run=0"
+   ],
+   "writes": [
+    "M_Program0_RUN_STATUS:=1"
+   ],
+   "action": "M_Program0_RUN_STATUS := 1",
+   "note": "source=OUT RUN_STATUS; arm=energise"
+  },
+  {
+   "id": "Program00004N0",
+   "module": "Program0",
+   "title": "OUT RUN_STATUS @rung4",
+   "guard": "(!I_Program0_RUN_BUTTON_RISE & !M_Program0_RUN_STATUS)",
+   "reads": [
+    "I_Program0_RUN_BUTTON_RISE=0",
+    "M_Program0_RUN_STATUS=0"
+   ],
+   "writes": [
+    "M_Program0_RUN_STATUS:=0"
+   ],
+   "action": "M_Program0_RUN_STATUS := 0",
+   "note": "source=OUT RUN_STATUS; arm=de-energise"
+  },
+  {
+   "id": "Program00004N1",
+   "module": "Program0",
+   "title": "OUT RUN_STATUS @rung4",
+   "guard": "(I_Program0_RUN_BUTTON_RISE & M_Program0_stop_status)",
+   "reads": [
+    "I_Program0_RUN_BUTTON_RISE",
+    "M_Program0_stop_status"
+   ],
+   "writes": [
+    "M_Program0_RUN_STATUS:=0"
+   ],
+   "action": "M_Program0_RUN_STATUS := 0",
+   "note": "source=OUT RUN_STATUS; arm=de-energise"
+  },
+  {
+   "id": "Program00004N2",
+   "module": "Program0",
+   "title": "OUT RUN_STATUS @rung4",
+   "guard": "(!I_Program0_RUN_BUTTON_RISE & M_Program0_RUN_STATUS & M_Program0_stop_status)",
+   "reads": [
+    "I_Program0_RUN_BUTTON_RISE=0",
+    "M_Program0_RUN_STATUS",
+    "M_Program0_stop_status"
+   ],
+   "writes": [
+    "M_Program0_RUN_STATUS:=0"
+   ],
+   "action": "M_Program0_RUN_STATUS := 0",
+   "note": "source=OUT RUN_STATUS; arm=de-energise"
+  },
+  {
+   "id": "Program00004N3",
+   "module": "Program0",
+   "title": "OUT RUN_STATUS @rung4",
+   "guard": "(I_Program0_RUN_BUTTON_RISE & !M_Program0_stop_status & M_Program0_sys_run)",
+   "reads": [
+    "I_Program0_RUN_BUTTON_RISE",
+    "M_Program0_stop_status=0",
+    "M_Program0_sys_run"
+   ],
+   "writes": [
+    "M_Program0_RUN_STATUS:=0"
+   ],
+   "action": "M_Program0_RUN_STATUS := 0",
+   "note": "source=OUT RUN_STATUS; arm=de-energise"
+  },
+  {
+   "id": "Program00004N4",
+   "module": "Program0",
+   "title": "OUT RUN_STATUS @rung4",
+   "guard": "(!I_Program0_RUN_BUTTON_RISE & M_Program0_RUN_STATUS & !M_Program0_stop_status & M_Program0_sys_run)",
+   "reads": [
+    "I_Program0_RUN_BUTTON_RISE=0",
+    "M_Program0_RUN_STATUS",
+    "M_Program0_stop_status=0",
+    "M_Program0_sys_run"
+   ],
+   "writes": [
+    "M_Program0_RUN_STATUS:=0"
+   ],
+   "action": "M_Program0_RUN_STATUS := 0",
+   "note": "source=OUT RUN_STATUS; arm=de-energise"
+  },
+  {
+   "id": "Program00005P0",
+   "module": "Program0",
+   "title": "RST sys_run @rung5",
+   "guard": "(I_Program0_RUN_BUTTON_FALL)",
+   "reads": [
+    "I_Program0_RUN_BUTTON_FALL"
+   ],
+   "writes": [
+    "M_Program0_sys_run:=0"
+   ],
+   "action": "M_Program0_sys_run := 0",
+   "note": "source=RST sys_run; arm=de-energise"
+  },
+  {
+   "id": "Program00006P0",
+   "module": "Program0",
+   "title": "OUT cool_run @rung6",
+   "guard": "(M_Program0_RUN_STATUS & I_Program0_cooling_BUTTON_RISE & O_Program0_cooling_out & !M_Program0_stop_status)",
+   "reads": [
+    "M_Program0_RUN_STATUS",
+    "I_Program0_cooling_BUTTON_RISE",
+    "O_Program0_cooling_out",
+    "M_Program0_stop_status=0"
+   ],
+   "writes": [
+    "M_Program0_cool_run:=1"
+   ],
+   "action": "M_Program0_cool_run := 1",
+   "note": "source=OUT cool_run; arm=energise"
+  },
+  {
+   "id": "Program00006N0",
+   "module": "Program0",
+   "title": "OUT cool_run @rung6",
+   "guard": "(!M_Program0_RUN_STATUS)",
+   "reads": [
+    "M_Program0_RUN_STATUS=0"
+   ],
+   "writes": [
+    "M_Program0_cool_run:=0"
+   ],
+   "action": "M_Program0_cool_run := 0",
+   "note": "source=OUT cool_run; arm=de-energise"
+  },
+  {
+   "id": "Program00006N1",
+   "module": "Program0",
+   "title": "OUT cool_run @rung6",
+   "guard": "(M_Program0_RUN_STATUS & !I_Program0_cooling_BUTTON_RISE)",
+   "reads": [
+    "M_Program0_RUN_STATUS",
+    "I_Program0_cooling_BUTTON_RISE=0"
+   ],
+   "writes": [
+    "M_Program0_cool_run:=0"
+   ],
+   "action": "M_Program0_cool_run := 0",
+   "note": "source=OUT cool_run; arm=de-energise"
+  },
+  {
+   "id": "Program00006N2",
+   "module": "Program0",
+   "title": "OUT cool_run @rung6",
+   "guard": "(M_Program0_RUN_STATUS & I_Program0_cooling_BUTTON_RISE & !O_Program0_cooling_out)",
+   "reads": [
+    "M_Program0_RUN_STATUS",
+    "I_Program0_cooling_BUTTON_RISE",
+    "O_Program0_cooling_out=0"
+   ],
+   "writes": [
+    "M_Program0_cool_run:=0"
+   ],
+   "action": "M_Program0_cool_run := 0",
+   "note": "source=OUT cool_run; arm=de-energise"
+  },
+  {
+   "id": "Program00006N3",
+   "module": "Program0",
+   "title": "OUT cool_run @rung6",
+   "guard": "(M_Program0_RUN_STATUS & I_Program0_cooling_BUTTON_RISE & O_Program0_cooling_out & M_Program0_stop_status)",
+   "reads": [
+    "M_Program0_RUN_STATUS",
+    "I_Program0_cooling_BUTTON_RISE",
+    "O_Program0_cooling_out",
+    "M_Program0_stop_status"
+   ],
+   "writes": [
+    "M_Program0_cool_run:=0"
+   ],
+   "action": "M_Program0_cool_run := 0",
+   "note": "source=OUT cool_run; arm=de-energise"
+  },
+  {
+   "id": "Program00007P0",
+   "module": "Program0",
+   "title": "OUT cooling_out @rung7",
+   "guard": "(M_Program0_RUN_STATUS & !M_Program0_cool_run & I_Program0_cooling_BUTTON_RISE & !M_Program0_stop_status)",
+   "reads": [
+    "M_Program0_RUN_STATUS",
+    "M_Program0_cool_run=0",
+    "I_Program0_cooling_BUTTON_RISE",
+    "M_Program0_stop_status=0"
+   ],
+   "writes": [
+    "O_Program0_cooling_out:=1"
+   ],
+   "action": "O_Program0_cooling_out := 1",
+   "note": "source=OUT cooling_out; arm=energise"
+  },
+  {
+   "id": "Program00007P1",
+   "module": "Program0",
+   "title": "OUT cooling_out @rung7",
+   "guard": "(M_Program0_RUN_STATUS & !M_Program0_cool_run & !I_Program0_cooling_BUTTON_RISE & O_Program0_cooling_out & !M_Program0_stop_status)",
+   "reads": [
+    "M_Program0_RUN_STATUS",
+    "M_Program0_cool_run=0",
+    "I_Program0_cooling_BUTTON_RISE=0",
+    "O_Program0_cooling_out",
+    "M_Program0_stop_status=0"
+   ],
+   "writes": [
+    "O_Program0_cooling_out:=1"
+   ],
+   "action": "O_Program0_cooling_out := 1",
+   "note": "source=OUT cooling_out; arm=energise"
+  },
+  {
+   "id": "Program00007N0",
+   "module": "Program0",
+   "title": "OUT cooling_out @rung7",
+   "guard": "(!M_Program0_RUN_STATUS)",
+   "reads": [
+    "M_Program0_RUN_STATUS=0"
+   ],
+   "writes": [
+    "O_Program0_cooling_out:=0"
+   ],
+   "action": "O_Program0_cooling_out := 0",
+   "note": "source=OUT cooling_out; arm=de-energise"
+  },
+  {
+   "id": "Program00007N1",
+   "module": "Program0",
+   "title": "OUT cooling_out @rung7",
+   "guard": "(M_Program0_RUN_STATUS & M_Program0_cool_run)",
+   "reads": [
+    "M_Program0_RUN_STATUS",
+    "M_Program0_cool_run"
+   ],
+   "writes": [
+    "O_Program0_cooling_out:=0"
+   ],
+   "action": "O_Program0_cooling_out := 0",
+   "note": "source=OUT cooling_out; arm=de-energise"
+  },
+  {
+   "id": "Program00007N2",
+   "module": "Program0",
+   "title": "OUT cooling_out @rung7",
+   "guard": "(M_Program0_RUN_STATUS & !M_Program0_cool_run & !I_Program0_cooling_BUTTON_RISE & !O_Program0_cooling_out)",
+   "reads": [
+    "M_Program0_RUN_STATUS",
+    "M_Program0_cool_run=0",
+    "I_Program0_cooling_BUTTON_RISE=0",
+    "O_Program0_cooling_out=0"
+   ],
+   "writes": [
+    "O_Program0_cooling_out:=0"
+   ],
+   "action": "O_Program0_cooling_out := 0",
+   "note": "source=OUT cooling_out; arm=de-energise"
+  },
+  {
+   "id": "Program00007N3",
+   "module": "Program0",
+   "title": "OUT cooling_out @rung7",
+   "guard": "(M_Program0_RUN_STATUS & !M_Program0_cool_run & I_Program0_cooling_BUTTON_RISE & M_Program0_stop_status)",
+   "reads": [
+    "M_Program0_RUN_STATUS",
+    "M_Program0_cool_run=0",
+    "I_Program0_cooling_BUTTON_RISE",
+    "M_Program0_stop_status"
+   ],
+   "writes": [
+    "O_Program0_cooling_out:=0"
+   ],
+   "action": "O_Program0_cooling_out := 0",
+   "note": "source=OUT cooling_out; arm=de-energise"
+  },
+  {
+   "id": "Program00007N4",
+   "module": "Program0",
+   "title": "OUT cooling_out @rung7",
+   "guard": "(M_Program0_RUN_STATUS & !M_Program0_cool_run & !I_Program0_cooling_BUTTON_RISE & O_Program0_cooling_out & M_Program0_stop_status)",
+   "reads": [
+    "M_Program0_RUN_STATUS",
+    "M_Program0_cool_run=0",
+    "I_Program0_cooling_BUTTON_RISE=0",
+    "O_Program0_cooling_out",
+    "M_Program0_stop_status"
+   ],
+   "writes": [
+    "O_Program0_cooling_out:=0"
+   ],
+   "action": "O_Program0_cooling_out := 0",
+   "note": "source=OUT cooling_out; arm=de-energise"
+  },
+  {
+   "id": "Program00008P0",
+   "module": "Program0",
+   "title": "RST cool_run @rung8",
+   "guard": "(M_Program0_RUN_STATUS & I_Program0_cooling_BUTTON_FALL & !M_Program0_stop_status)",
+   "reads": [
+    "M_Program0_RUN_STATUS",
+    "I_Program0_cooling_BUTTON_FALL",
+    "M_Program0_stop_status=0"
+   ],
+   "writes": [
+    "M_Program0_cool_run:=0"
+   ],
+   "action": "M_Program0_cool_run := 0",
+   "note": "source=RST cool_run; arm=de-energise"
+  },
+  {
+   "id": "Program00009P0",
+   "module": "Program0",
+   "title": "OUT heat_run @rung9",
+   "guard": "(M_Program0_RUN_STATUS & I_Program0_heat_BUTTON_RISE & O_Program0_heat_out & !M_Program0_stop_status)",
+   "reads": [
+    "M_Program0_RUN_STATUS",
+    "I_Program0_heat_BUTTON_RISE",
+    "O_Program0_heat_out",
+    "M_Program0_stop_status=0"
+   ],
+   "writes": [
+    "M_Program0_heat_run:=1"
+   ],
+   "action": "M_Program0_heat_run := 1",
+   "note": "source=OUT heat_run; arm=energise"
+  },
+  {
+   "id": "Program00009N0",
+   "module": "Program0",
+   "title": "OUT heat_run @rung9",
+   "guard": "(!M_Program0_RUN_STATUS)",
+   "reads": [
+    "M_Program0_RUN_STATUS=0"
+   ],
+   "writes": [
+    "M_Program0_heat_run:=0"
+   ],
+   "action": "M_Program0_heat_run := 0",
+   "note": "source=OUT heat_run; arm=de-energise"
+  },
+  {
+   "id": "Program00009N1",
+   "module": "Program0",
+   "title": "OUT heat_run @rung9",
+   "guard": "(M_Program0_RUN_STATUS & !I_Program0_heat_BUTTON_RISE)",
+   "reads": [
+    "M_Program0_RUN_STATUS",
+    "I_Program0_heat_BUTTON_RISE=0"
+   ],
+   "writes": [
+    "M_Program0_heat_run:=0"
+   ],
+   "action": "M_Program0_heat_run := 0",
+   "note": "source=OUT heat_run; arm=de-energise"
+  },
+  {
+   "id": "Program00009N2",
+   "module": "Program0",
+   "title": "OUT heat_run @rung9",
+   "guard": "(M_Program0_RUN_STATUS & I_Program0_heat_BUTTON_RISE & !O_Program0_heat_out)",
+   "reads": [
+    "M_Program0_RUN_STATUS",
+    "I_Program0_heat_BUTTON_RISE",
+    "O_Program0_heat_out=0"
+   ],
+   "writes": [
+    "M_Program0_heat_run:=0"
+   ],
+   "action": "M_Program0_heat_run := 0",
+   "note": "source=OUT heat_run; arm=de-energise"
+  },
+  {
+   "id": "Program00009N3",
+   "module": "Program0",
+   "title": "OUT heat_run @rung9",
+   "guard": "(M_Program0_RUN_STATUS & I_Program0_heat_BUTTON_RISE & O_Program0_heat_out & M_Program0_stop_status)",
+   "reads": [
+    "M_Program0_RUN_STATUS",
+    "I_Program0_heat_BUTTON_RISE",
+    "O_Program0_heat_out",
+    "M_Program0_stop_status"
+   ],
+   "writes": [
+    "M_Program0_heat_run:=0"
+   ],
+   "action": "M_Program0_heat_run := 0",
+   "note": "source=OUT heat_run; arm=de-energise"
+  },
+  {
+   "id": "Program00010P0",
+   "module": "Program0",
+   "title": "OUT heat_out @rung10",
+   "guard": "(M_Program0_RUN_STATUS & I_Program0_heat_BUTTON_RISE & !M_Program0_heat_run & !M_Program0_stop_status)",
+   "reads": [
+    "M_Program0_RUN_STATUS",
+    "I_Program0_heat_BUTTON_RISE",
+    "M_Program0_heat_run=0",
+    "M_Program0_stop_status=0"
+   ],
+   "writes": [
+    "O_Program0_heat_out:=1"
+   ],
+   "action": "O_Program0_heat_out := 1",
+   "note": "source=OUT heat_out; arm=energise"
+  },
+  {
+   "id": "Program00010P1",
+   "module": "Program0",
+   "title": "OUT heat_out @rung10",
+   "guard": "(M_Program0_RUN_STATUS & !I_Program0_heat_BUTTON_RISE & O_Program0_heat_out & !M_Program0_heat_run & !M_Program0_stop_status)",
+   "reads": [
+    "M_Program0_RUN_STATUS",
+    "I_Program0_heat_BUTTON_RISE=0",
+    "O_Program0_heat_out",
+    "M_Program0_heat_run=0",
+    "M_Program0_stop_status=0"
+   ],
+   "writes": [
+    "O_Program0_heat_out:=1"
+   ],
+   "action": "O_Program0_heat_out := 1",
+   "note": "source=OUT heat_out; arm=energise"
+  },
+  {
+   "id": "Program00010N0",
+   "module": "Program0",
+   "title": "OUT heat_out @rung10",
+   "guard": "(!M_Program0_RUN_STATUS)",
+   "reads": [
+    "M_Program0_RUN_STATUS=0"
+   ],
+   "writes": [
+    "O_Program0_heat_out:=0"
+   ],
+   "action": "O_Program0_heat_out := 0",
+   "note": "source=OUT heat_out; arm=de-energise"
+  },
+  {
+   "id": "Program00010N1",
+   "module": "Program0",
+   "title": "OUT heat_out @rung10",
+   "guard": "(M_Program0_RUN_STATUS & !I_Program0_heat_BUTTON_RISE & !O_Program0_heat_out)",
+   "reads": [
+    "M_Program0_RUN_STATUS",
+    "I_Program0_heat_BUTTON_RISE=0",
+    "O_Program0_heat_out=0"
+   ],
+   "writes": [
+    "O_Program0_heat_out:=0"
+   ],
+   "action": "O_Program0_heat_out := 0",
+   "note": "source=OUT heat_out; arm=de-energise"
+  },
+  {
+   "id": "Program00010N2",
+   "module": "Program0",
+   "title": "OUT heat_out @rung10",
+   "guard": "(M_Program0_RUN_STATUS & I_Program0_heat_BUTTON_RISE & M_Program0_heat_run)",
+   "reads": [
+    "M_Program0_RUN_STATUS",
+    "I_Program0_heat_BUTTON_RISE",
+    "M_Program0_heat_run"
+   ],
+   "writes": [
+    "O_Program0_heat_out:=0"
+   ],
+   "action": "O_Program0_heat_out := 0",
+   "note": "source=OUT heat_out; arm=de-energise"
+  },
+  {
+   "id": "Program00010N3",
+   "module": "Program0",
+   "title": "OUT heat_out @rung10",
+   "guard": "(M_Program0_RUN_STATUS & !I_Program0_heat_BUTTON_RISE & O_Program0_heat_out & M_Program0_heat_run)",
+   "reads": [
+    "M_Program0_RUN_STATUS",
+    "I_Program0_heat_BUTTON_RISE=0",
+    "O_Program0_heat_out",
+    "M_Program0_heat_run"
+   ],
+   "writes": [
+    "O_Program0_heat_out:=0"
+   ],
+   "action": "O_Program0_heat_out := 0",
+   "note": "source=OUT heat_out; arm=de-energise"
+  },
+  {
+   "id": "Program00010N4",
+   "module": "Program0",
+   "title": "OUT heat_out @rung10",
+   "guard": "(M_Program0_RUN_STATUS & I_Program0_heat_BUTTON_RISE & !M_Program0_heat_run & M_Program0_stop_status)",
+   "reads": [
+    "M_Program0_RUN_STATUS",
+    "I_Program0_heat_BUTTON_RISE",
+    "M_Program0_heat_run=0",
+    "M_Program0_stop_status"
+   ],
+   "writes": [
+    "O_Program0_heat_out:=0"
+   ],
+   "action": "O_Program0_heat_out := 0",
+   "note": "source=OUT heat_out; arm=de-energise"
+  },
+  {
+   "id": "Program00010N5",
+   "module": "Program0",
+   "title": "OUT heat_out @rung10",
+   "guard": "(M_Program0_RUN_STATUS & !I_Program0_heat_BUTTON_RISE & O_Program0_heat_out & !M_Program0_heat_run & M_Program0_stop_status)",
+   "reads": [
+    "M_Program0_RUN_STATUS",
+    "I_Program0_heat_BUTTON_RISE=0",
+    "O_Program0_heat_out",
+    "M_Program0_heat_run=0",
+    "M_Program0_stop_status"
+   ],
+   "writes": [
+    "O_Program0_heat_out:=0"
+   ],
+   "action": "O_Program0_heat_out := 0",
+   "note": "source=OUT heat_out; arm=de-energise"
+  },
+  {
+   "id": "Program00011P0",
+   "module": "Program0",
+   "title": "RST heat_run @rung11",
+   "guard": "(M_Program0_RUN_STATUS & I_Program0_heat_BUTTON_FALL & !M_Program0_stop_status)",
+   "reads": [
+    "M_Program0_RUN_STATUS",
+    "I_Program0_heat_BUTTON_FALL",
+    "M_Program0_stop_status=0"
+   ],
+   "writes": [
+    "M_Program0_heat_run:=0"
+   ],
+   "action": "M_Program0_heat_run := 0",
+   "note": "source=RST heat_run; arm=de-energise"
+  }
+ ]
+}

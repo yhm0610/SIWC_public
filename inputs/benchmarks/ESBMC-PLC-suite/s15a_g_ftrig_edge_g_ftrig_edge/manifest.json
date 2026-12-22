@@ -1,0 +1,5 @@
+{
+ "program_label": "s15a_g_ftrig_edge_g_ftrig_edge",
+ "variable_registry": "program/variables.json",
+ "rules_file": "program/rules.json"
+}

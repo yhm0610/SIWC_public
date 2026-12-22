@@ -1,0 +1,11 @@
+winner,loser,winner_class,loser_class,opp_variables
+G0004__MR2__MWI,G0007__MR2,safety,fault,M_G_FaultLatched
+P0012_OR2,P0013,fault,production,M_P_PhaseHold
+G0004__MR2__MWE,G0008,safety,production,O_SYS_FaultLamp;O_SYS_StackRed
+G0005__MWE__EE2,G0008,fault,production,O_SYS_FaultLamp
+CV0011_OR1__MWE,CV0013__MR2,fault,production,O_CV_Seg1_Run
+CV0011_OR1__MWE,CV0014__MR2,fault,production,O_CV_Seg3_Run
+CV0011_OR2__MWE,CV0013__MR2,fault,production,O_CV_Seg1_Run
+CV0011_OR2__MWE,CV0014__MR2,fault,production,O_CV_Seg3_Run
+CV0011_OR3__MWE,CV0013__MR2,fault,production,O_CV_Seg1_Run
+CV0011_OR3__MWE,CV0014__MR2,fault,production,O_CV_Seg3_Run

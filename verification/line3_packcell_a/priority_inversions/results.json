@@ -1,0 +1,1506 @@
+[
+ {
+  "property": "priority inversion",
+  "model": "Q final+annotations",
+  "init": "all-zero",
+  "how": "each property alone: NuSMV -dynamic -coi -n <i> <file> (BDD, 600 s), on timeout BMC script go_bmc; check_invar_bmc -a een-sorensson -k 30 -n <i>",
+  "program": "line3_packcell_a",
+  "file": "line3_packcell_a/priority_inversions/reach_Qfinal_annotations_zero.smv",
+  "properties": [
+   {
+    "index": 0,
+    "name": "B0",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 35.35
+   },
+   {
+    "index": 1,
+    "name": "B1",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 35.41
+   },
+   {
+    "index": 2,
+    "name": "B2",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 27.05
+   },
+   {
+    "index": 3,
+    "name": "B2_v0",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 30.86,
+    "variable": "O_SYS_FaultLamp"
+   },
+   {
+    "index": 4,
+    "name": "B2_v1",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 26.29,
+    "variable": "O_SYS_StackRed"
+   },
+   {
+    "index": 5,
+    "name": "B3",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 29.99
+   },
+   {
+    "index": 6,
+    "name": "B4",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 44.21
+   },
+   {
+    "index": 7,
+    "name": "B5",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 48.25
+   },
+   {
+    "index": 8,
+    "name": "B6",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 43.18
+   },
+   {
+    "index": 9,
+    "name": "B7",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 41.16
+   },
+   {
+    "index": 10,
+    "name": "B8",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 44.55
+   },
+   {
+    "index": 11,
+    "name": "B9",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 50.38
+   }
+  ]
+ },
+ {
+  "property": "priority inversion",
+  "model": "Q final+annotations",
+  "init": "production preset",
+  "how": "each property alone: NuSMV -dynamic -coi -n <i> <file> (BDD, 600 s), on timeout BMC script go_bmc; check_invar_bmc -a een-sorensson -k 30 -n <i>",
+  "program": "line3_packcell_a",
+  "file": "line3_packcell_a/priority_inversions/reach_Qfinal_annotations_prod.smv",
+  "properties": [
+   {
+    "index": 0,
+    "name": "B0",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 35.18
+   },
+   {
+    "index": 1,
+    "name": "B1",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 34.46
+   },
+   {
+    "index": 2,
+    "name": "B2",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 28.47
+   },
+   {
+    "index": 3,
+    "name": "B2_v0",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 30.57,
+    "variable": "O_SYS_FaultLamp"
+   },
+   {
+    "index": 4,
+    "name": "B2_v1",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 26.25,
+    "variable": "O_SYS_StackRed"
+   },
+   {
+    "index": 5,
+    "name": "B3",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 29.85
+   },
+   {
+    "index": 6,
+    "name": "B4",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 43.94
+   },
+   {
+    "index": 7,
+    "name": "B5",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 47.67
+   },
+   {
+    "index": 8,
+    "name": "B6",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 42.59
+   },
+   {
+    "index": 9,
+    "name": "B7",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 41.86
+   },
+   {
+    "index": 10,
+    "name": "B8",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 45.08
+   },
+   {
+    "index": 11,
+    "name": "B9",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 49.61
+   }
+  ]
+ },
+ {
+  "property": "priority inversion",
+  "model": "Q final",
+  "init": "all-zero",
+  "how": "each property alone: NuSMV -dynamic -coi -n <i> <file> (BDD, 600 s), on timeout BMC script go_bmc; check_invar_bmc -a een-sorensson -k 30 -n <i>",
+  "program": "line3_packcell_a",
+  "file": "line3_packcell_a/priority_inversions/reach_Qfinal_zero.smv",
+  "properties": [
+   {
+    "index": 0,
+    "name": "B0",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 156.14,
+    "scans": 2
+   },
+   {
+    "index": 1,
+    "name": "B1",
+    "verdict": "true",
+    "engine": "BMC een-sorensson",
+    "seconds": 0.17,
+    "bmc_k": 30,
+    "bdd": "timeout (600 s)"
+   },
+   {
+    "index": 2,
+    "name": "B2",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 44.27,
+    "scans": 2
+   },
+   {
+    "index": 3,
+    "name": "B2_v0",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 111.35,
+    "scans": 2,
+    "variable": "O_SYS_FaultLamp"
+   },
+   {
+    "index": 4,
+    "name": "B2_v1",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 17.99,
+    "scans": 2,
+    "variable": "O_SYS_StackRed"
+   },
+   {
+    "index": 5,
+    "name": "B3",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 24.68,
+    "scans": 1
+   },
+   {
+    "index": 6,
+    "name": "B4",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 57.98,
+    "scans": 3
+   },
+   {
+    "index": 7,
+    "name": "B5",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 147.78,
+    "scans": 6
+   },
+   {
+    "index": 8,
+    "name": "B6",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 14.8
+   },
+   {
+    "index": 9,
+    "name": "B7",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 121.44,
+    "scans": 6
+   },
+   {
+    "index": 10,
+    "name": "B8",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 22.26,
+    "scans": 3
+   },
+   {
+    "index": 11,
+    "name": "B9",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 72.5,
+    "scans": 6
+   }
+  ]
+ },
+ {
+  "property": "priority inversion",
+  "model": "Q final",
+  "init": "production preset",
+  "how": "each property alone: NuSMV -dynamic -coi -n <i> <file> (BDD, 600 s), on timeout BMC script go_bmc; check_invar_bmc -a een-sorensson -k 30 -n <i>",
+  "program": "line3_packcell_a",
+  "file": "line3_packcell_a/priority_inversions/reach_Qfinal_prod.smv",
+  "properties": [
+   {
+    "index": 0,
+    "name": "B0",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 93.91,
+    "scans": 1
+   },
+   {
+    "index": 1,
+    "name": "B1",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 106.2
+   },
+   {
+    "index": 2,
+    "name": "B2",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 38.87,
+    "scans": 1
+   },
+   {
+    "index": 3,
+    "name": "B2_v0",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 48.51,
+    "scans": 1,
+    "variable": "O_SYS_FaultLamp"
+   },
+   {
+    "index": 4,
+    "name": "B2_v1",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 40.5,
+    "scans": 1,
+    "variable": "O_SYS_StackRed"
+   },
+   {
+    "index": 5,
+    "name": "B3",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 50.36,
+    "scans": 1
+   },
+   {
+    "index": 6,
+    "name": "B4",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 101.3,
+    "scans": 2
+   },
+   {
+    "index": 7,
+    "name": "B5",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 116.65
+   },
+   {
+    "index": 8,
+    "name": "B6",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 19.94
+   },
+   {
+    "index": 9,
+    "name": "B7",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 153.76
+   },
+   {
+    "index": 10,
+    "name": "B8",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 39.27,
+    "scans": 2
+   },
+   {
+    "index": 11,
+    "name": "B9",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 87.39
+   }
+  ]
+ },
+ {
+  "property": "priority inversion",
+  "model": "Q",
+  "init": "all-zero",
+  "how": "each property alone: NuSMV -dynamic -coi -n <i> <file> (BDD, 600 s), on timeout BMC script go_bmc; check_invar_bmc -a een-sorensson -k 30 -n <i>",
+  "program": "line3_packcell_a",
+  "file": "line3_packcell_a/priority_inversions/reach_Q_zero.smv",
+  "properties": [
+   {
+    "index": 0,
+    "name": "B0",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 23.8,
+    "scans": 2
+   },
+   {
+    "index": 1,
+    "name": "B1",
+    "verdict": "true",
+    "engine": "BMC een-sorensson",
+    "seconds": 0.13,
+    "bmc_k": 30,
+    "bdd": "timeout (600 s)"
+   },
+   {
+    "index": 2,
+    "name": "B2",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 9.1,
+    "scans": 2
+   },
+   {
+    "index": 3,
+    "name": "B2_v0",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 13.29,
+    "scans": 2,
+    "variable": "O_SYS_FaultLamp"
+   },
+   {
+    "index": 4,
+    "name": "B2_v1",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 12.57,
+    "scans": 2,
+    "variable": "O_SYS_StackRed"
+   },
+   {
+    "index": 5,
+    "name": "B3",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 4.07,
+    "scans": 1
+   },
+   {
+    "index": 6,
+    "name": "B4",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 10.06,
+    "scans": 3
+   },
+   {
+    "index": 7,
+    "name": "B5",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 42.76,
+    "scans": 6
+   },
+   {
+    "index": 8,
+    "name": "B6",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 4.49
+   },
+   {
+    "index": 9,
+    "name": "B7",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 35.91,
+    "scans": 6
+   },
+   {
+    "index": 10,
+    "name": "B8",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 15.02,
+    "scans": 3
+   },
+   {
+    "index": 11,
+    "name": "B9",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 66.37,
+    "scans": 6
+   }
+  ]
+ },
+ {
+  "property": "priority inversion",
+  "model": "Q",
+  "init": "production preset",
+  "how": "each property alone: NuSMV -dynamic -coi -n <i> <file> (BDD, 600 s), on timeout BMC script go_bmc; check_invar_bmc -a een-sorensson -k 30 -n <i>",
+  "program": "line3_packcell_a",
+  "file": "line3_packcell_a/priority_inversions/reach_Q_prod.smv",
+  "properties": [
+   {
+    "index": 0,
+    "name": "B0",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 8.6,
+    "scans": 1
+   },
+   {
+    "index": 1,
+    "name": "B1",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 13.9
+   },
+   {
+    "index": 2,
+    "name": "B2",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 3.52,
+    "scans": 1
+   },
+   {
+    "index": 3,
+    "name": "B2_v0",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 8.72,
+    "scans": 1,
+    "variable": "O_SYS_FaultLamp"
+   },
+   {
+    "index": 4,
+    "name": "B2_v1",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 9.07,
+    "scans": 1,
+    "variable": "O_SYS_StackRed"
+   },
+   {
+    "index": 5,
+    "name": "B3",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 8.62,
+    "scans": 1
+   },
+   {
+    "index": 6,
+    "name": "B4",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 9.75,
+    "scans": 2
+   },
+   {
+    "index": 7,
+    "name": "B5",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 40.15
+   },
+   {
+    "index": 8,
+    "name": "B6",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 6.99
+   },
+   {
+    "index": 9,
+    "name": "B7",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 30.03
+   },
+   {
+    "index": 10,
+    "name": "B8",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 12.27,
+    "scans": 2
+   },
+   {
+    "index": 11,
+    "name": "B9",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 40.58
+   }
+  ]
+ },
+ {
+  "property": "priority inversion",
+  "model": "Q swap 0",
+  "init": "all-zero",
+  "how": "each property alone: NuSMV -dynamic -coi -n <i> <file> (BDD, 600 s), on timeout BMC script go_bmc; check_invar_bmc -a een-sorensson -k 30 -n <i>",
+  "program": "line3_packcell_a",
+  "file": "line3_packcell_a/priority_inversions/reach_Qswap0_zero.smv",
+  "properties": [
+   {
+    "index": 0,
+    "name": "B0",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 13.37
+   }
+  ]
+ },
+ {
+  "property": "priority inversion",
+  "model": "Q swap 0",
+  "init": "production preset",
+  "how": "each property alone: NuSMV -dynamic -coi -n <i> <file> (BDD, 600 s), on timeout BMC script go_bmc; check_invar_bmc -a een-sorensson -k 30 -n <i>",
+  "program": "line3_packcell_a",
+  "file": "line3_packcell_a/priority_inversions/reach_Qswap0_prod.smv",
+  "properties": [
+   {
+    "index": 0,
+    "name": "B0",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 12.05
+   }
+  ]
+ },
+ {
+  "property": "priority inversion",
+  "model": "Q swap 1",
+  "init": "all-zero",
+  "how": "each property alone: NuSMV -dynamic -coi -n <i> <file> (BDD, 600 s), on timeout BMC script go_bmc; check_invar_bmc -a een-sorensson -k 30 -n <i>",
+  "program": "line3_packcell_a",
+  "file": "line3_packcell_a/priority_inversions/reach_Qswap1_zero.smv",
+  "properties": [
+   {
+    "index": 0,
+    "name": "B1",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 8.53
+   }
+  ]
+ },
+ {
+  "property": "priority inversion",
+  "model": "Q swap 1",
+  "init": "production preset",
+  "how": "each property alone: NuSMV -dynamic -coi -n <i> <file> (BDD, 600 s), on timeout BMC script go_bmc; check_invar_bmc -a een-sorensson -k 30 -n <i>",
+  "program": "line3_packcell_a",
+  "file": "line3_packcell_a/priority_inversions/reach_Qswap1_prod.smv",
+  "properties": [
+   {
+    "index": 0,
+    "name": "B1",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 8.52
+   }
+  ]
+ },
+ {
+  "property": "priority inversion",
+  "model": "Q swap 2",
+  "init": "all-zero",
+  "how": "each property alone: NuSMV -dynamic -coi -n <i> <file> (BDD, 600 s), on timeout BMC script go_bmc; check_invar_bmc -a een-sorensson -k 30 -n <i>",
+  "program": "line3_packcell_a",
+  "file": "line3_packcell_a/priority_inversions/reach_Qswap2_zero.smv",
+  "properties": [
+   {
+    "index": 0,
+    "name": "B2",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 7.96
+   },
+   {
+    "index": 1,
+    "name": "B2_v0",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 5.66,
+    "variable": "O_SYS_FaultLamp"
+   },
+   {
+    "index": 2,
+    "name": "B2_v1",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 11.56,
+    "variable": "O_SYS_StackRed"
+   }
+  ]
+ },
+ {
+  "property": "priority inversion",
+  "model": "Q swap 2",
+  "init": "production preset",
+  "how": "each property alone: NuSMV -dynamic -coi -n <i> <file> (BDD, 600 s), on timeout BMC script go_bmc; check_invar_bmc -a een-sorensson -k 30 -n <i>",
+  "program": "line3_packcell_a",
+  "file": "line3_packcell_a/priority_inversions/reach_Qswap2_prod.smv",
+  "properties": [
+   {
+    "index": 0,
+    "name": "B2",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 7.96
+   },
+   {
+    "index": 1,
+    "name": "B2_v0",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 5.79,
+    "variable": "O_SYS_FaultLamp"
+   },
+   {
+    "index": 2,
+    "name": "B2_v1",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 11.03,
+    "variable": "O_SYS_StackRed"
+   }
+  ]
+ },
+ {
+  "property": "priority inversion",
+  "model": "Q swap 3",
+  "init": "all-zero",
+  "how": "each property alone: NuSMV -dynamic -coi -n <i> <file> (BDD, 600 s), on timeout BMC script go_bmc; check_invar_bmc -a een-sorensson -k 30 -n <i>",
+  "program": "line3_packcell_a",
+  "file": "line3_packcell_a/priority_inversions/reach_Qswap3_zero.smv",
+  "properties": [
+   {
+    "index": 0,
+    "name": "B3",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 5.93
+   }
+  ]
+ },
+ {
+  "property": "priority inversion",
+  "model": "Q swap 3",
+  "init": "production preset",
+  "how": "each property alone: NuSMV -dynamic -coi -n <i> <file> (BDD, 600 s), on timeout BMC script go_bmc; check_invar_bmc -a een-sorensson -k 30 -n <i>",
+  "program": "line3_packcell_a",
+  "file": "line3_packcell_a/priority_inversions/reach_Qswap3_prod.smv",
+  "properties": [
+   {
+    "index": 0,
+    "name": "B3",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 5.99
+   }
+  ]
+ },
+ {
+  "property": "priority inversion",
+  "model": "Q swap 4",
+  "init": "all-zero",
+  "how": "each property alone: NuSMV -dynamic -coi -n <i> <file> (BDD, 600 s), on timeout BMC script go_bmc; check_invar_bmc -a een-sorensson -k 30 -n <i>",
+  "program": "line3_packcell_a",
+  "file": "line3_packcell_a/priority_inversions/reach_Qswap4_zero.smv",
+  "properties": [
+   {
+    "index": 0,
+    "name": "B4",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 8.8
+   }
+  ]
+ },
+ {
+  "property": "priority inversion",
+  "model": "Q swap 4",
+  "init": "production preset",
+  "how": "each property alone: NuSMV -dynamic -coi -n <i> <file> (BDD, 600 s), on timeout BMC script go_bmc; check_invar_bmc -a een-sorensson -k 30 -n <i>",
+  "program": "line3_packcell_a",
+  "file": "line3_packcell_a/priority_inversions/reach_Qswap4_prod.smv",
+  "properties": [
+   {
+    "index": 0,
+    "name": "B4",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 8.87
+   }
+  ]
+ },
+ {
+  "property": "priority inversion",
+  "model": "Q swap 5",
+  "init": "all-zero",
+  "how": "each property alone: NuSMV -dynamic -coi -n <i> <file> (BDD, 600 s), on timeout BMC script go_bmc; check_invar_bmc -a een-sorensson -k 30 -n <i>",
+  "program": "line3_packcell_a",
+  "file": "line3_packcell_a/priority_inversions/reach_Qswap5_zero.smv",
+  "properties": [
+   {
+    "index": 0,
+    "name": "B5",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 6.1
+   }
+  ]
+ },
+ {
+  "property": "priority inversion",
+  "model": "Q swap 5",
+  "init": "production preset",
+  "how": "each property alone: NuSMV -dynamic -coi -n <i> <file> (BDD, 600 s), on timeout BMC script go_bmc; check_invar_bmc -a een-sorensson -k 30 -n <i>",
+  "program": "line3_packcell_a",
+  "file": "line3_packcell_a/priority_inversions/reach_Qswap5_prod.smv",
+  "properties": [
+   {
+    "index": 0,
+    "name": "B5",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 5.91
+   }
+  ]
+ },
+ {
+  "property": "priority inversion",
+  "model": "Q swap 6",
+  "init": "all-zero",
+  "how": "each property alone: NuSMV -dynamic -coi -n <i> <file> (BDD, 600 s), on timeout BMC script go_bmc; check_invar_bmc -a een-sorensson -k 30 -n <i>",
+  "program": "line3_packcell_a",
+  "file": "line3_packcell_a/priority_inversions/reach_Qswap6_zero.smv",
+  "properties": [
+   {
+    "index": 0,
+    "name": "B6",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 9.55
+   }
+  ]
+ },
+ {
+  "property": "priority inversion",
+  "model": "Q swap 6",
+  "init": "production preset",
+  "how": "each property alone: NuSMV -dynamic -coi -n <i> <file> (BDD, 600 s), on timeout BMC script go_bmc; check_invar_bmc -a een-sorensson -k 30 -n <i>",
+  "program": "line3_packcell_a",
+  "file": "line3_packcell_a/priority_inversions/reach_Qswap6_prod.smv",
+  "properties": [
+   {
+    "index": 0,
+    "name": "B6",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 9.48
+   }
+  ]
+ },
+ {
+  "property": "priority inversion",
+  "model": "Q swap 7",
+  "init": "all-zero",
+  "how": "each property alone: NuSMV -dynamic -coi -n <i> <file> (BDD, 600 s), on timeout BMC script go_bmc; check_invar_bmc -a een-sorensson -k 30 -n <i>",
+  "program": "line3_packcell_a",
+  "file": "line3_packcell_a/priority_inversions/reach_Qswap7_zero.smv",
+  "properties": [
+   {
+    "index": 0,
+    "name": "B7",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 8.38
+   }
+  ]
+ },
+ {
+  "property": "priority inversion",
+  "model": "Q swap 7",
+  "init": "production preset",
+  "how": "each property alone: NuSMV -dynamic -coi -n <i> <file> (BDD, 600 s), on timeout BMC script go_bmc; check_invar_bmc -a een-sorensson -k 30 -n <i>",
+  "program": "line3_packcell_a",
+  "file": "line3_packcell_a/priority_inversions/reach_Qswap7_prod.smv",
+  "properties": [
+   {
+    "index": 0,
+    "name": "B7",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 8.14
+   }
+  ]
+ },
+ {
+  "property": "priority inversion",
+  "model": "Q swap 8",
+  "init": "all-zero",
+  "how": "each property alone: NuSMV -dynamic -coi -n <i> <file> (BDD, 600 s), on timeout BMC script go_bmc; check_invar_bmc -a een-sorensson -k 30 -n <i>",
+  "program": "line3_packcell_a",
+  "file": "line3_packcell_a/priority_inversions/reach_Qswap8_zero.smv",
+  "properties": [
+   {
+    "index": 0,
+    "name": "B8",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 18.21
+   }
+  ]
+ },
+ {
+  "property": "priority inversion",
+  "model": "Q swap 8",
+  "init": "production preset",
+  "how": "each property alone: NuSMV -dynamic -coi -n <i> <file> (BDD, 600 s), on timeout BMC script go_bmc; check_invar_bmc -a een-sorensson -k 30 -n <i>",
+  "program": "line3_packcell_a",
+  "file": "line3_packcell_a/priority_inversions/reach_Qswap8_prod.smv",
+  "properties": [
+   {
+    "index": 0,
+    "name": "B8",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 18.33
+   }
+  ]
+ },
+ {
+  "property": "priority inversion",
+  "model": "Q swap 9",
+  "init": "all-zero",
+  "how": "each property alone: NuSMV -dynamic -coi -n <i> <file> (BDD, 600 s), on timeout BMC script go_bmc; check_invar_bmc -a een-sorensson -k 30 -n <i>",
+  "program": "line3_packcell_a",
+  "file": "line3_packcell_a/priority_inversions/reach_Qswap9_zero.smv",
+  "properties": [
+   {
+    "index": 0,
+    "name": "B9",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 7.34
+   }
+  ]
+ },
+ {
+  "property": "priority inversion",
+  "model": "Q swap 9",
+  "init": "production preset",
+  "how": "each property alone: NuSMV -dynamic -coi -n <i> <file> (BDD, 600 s), on timeout BMC script go_bmc; check_invar_bmc -a een-sorensson -k 30 -n <i>",
+  "program": "line3_packcell_a",
+  "file": "line3_packcell_a/priority_inversions/reach_Qswap9_prod.smv",
+  "properties": [
+   {
+    "index": 0,
+    "name": "B9",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 7.39
+   }
+  ]
+ },
+ {
+  "property": "group requirement",
+  "model": "Q final+annotations",
+  "init": "all-zero",
+  "how": "each property alone: NuSMV -dynamic -coi -n <i> <file> (BDD, 600 s), on timeout BMC script go_bmc; check_invar_bmc -a een-sorensson -k 30 -n <i>",
+  "program": "line3_packcell_a",
+  "file": "line3_packcell_a/priority_inversions/requirements_Qfinal_annotations_zero.smv",
+  "properties": [
+   {
+    "index": 0,
+    "name": "RG1",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 99.86
+   },
+   {
+    "index": 1,
+    "name": "NG1_0",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 79.79,
+    "scans": 1
+   },
+   {
+    "index": 2,
+    "name": "RG2",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 37.78
+   },
+   {
+    "index": 3,
+    "name": "NG2_0",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 55.34,
+    "scans": 2
+   },
+   {
+    "index": 4,
+    "name": "RG3",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 49.56
+   },
+   {
+    "index": 5,
+    "name": "NG3_0",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 37.46,
+    "scans": 1
+   },
+   {
+    "index": 6,
+    "name": "NG3_1",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 52.64,
+    "scans": 2
+   },
+   {
+    "index": 7,
+    "name": "RG4",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 22.32
+   },
+   {
+    "index": 8,
+    "name": "NG4_0",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 20.94,
+    "scans": 1
+   }
+  ]
+ },
+ {
+  "property": "group requirement",
+  "model": "Q final+annotations",
+  "init": "production preset",
+  "how": "each property alone: NuSMV -dynamic -coi -n <i> <file> (BDD, 600 s), on timeout BMC script go_bmc; check_invar_bmc -a een-sorensson -k 30 -n <i>",
+  "program": "line3_packcell_a",
+  "file": "line3_packcell_a/priority_inversions/requirements_Qfinal_annotations_prod.smv",
+  "properties": [
+   {
+    "index": 0,
+    "name": "RG1",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 100.47
+   },
+   {
+    "index": 1,
+    "name": "NG1_0",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 79.92,
+    "scans": 1
+   },
+   {
+    "index": 2,
+    "name": "RG2",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 38.24
+   },
+   {
+    "index": 3,
+    "name": "NG2_0",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 35.15,
+    "scans": 1
+   },
+   {
+    "index": 4,
+    "name": "RG3",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 47.97
+   },
+   {
+    "index": 5,
+    "name": "NG3_0",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 38.75,
+    "scans": 1
+   },
+   {
+    "index": 6,
+    "name": "NG3_1",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 37.36,
+    "scans": 1
+   },
+   {
+    "index": 7,
+    "name": "RG4",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 22.75
+   },
+   {
+    "index": 8,
+    "name": "NG4_0",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 22.66,
+    "scans": 1
+   }
+  ]
+ },
+ {
+  "property": "group requirement",
+  "model": "Q final",
+  "init": "all-zero",
+  "how": "each property alone: NuSMV -dynamic -coi -n <i> <file> (BDD, 600 s), on timeout BMC script go_bmc; check_invar_bmc -a een-sorensson -k 30 -n <i>",
+  "program": "line3_packcell_a",
+  "file": "line3_packcell_a/priority_inversions/requirements_Qfinal_zero.smv",
+  "properties": [
+   {
+    "index": 0,
+    "name": "RG1",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 234.37,
+    "scans": 3
+   },
+   {
+    "index": 1,
+    "name": "NG1_0",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 95.8,
+    "scans": 1
+   },
+   {
+    "index": 2,
+    "name": "RG2",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 115.75,
+    "scans": 2
+   },
+   {
+    "index": 3,
+    "name": "NG2_0",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 86.28,
+    "scans": 2
+   },
+   {
+    "index": 4,
+    "name": "RG3",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 26.85,
+    "scans": 1
+   },
+   {
+    "index": 5,
+    "name": "NG3_0",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 12.2,
+    "scans": 1
+   },
+   {
+    "index": 6,
+    "name": "NG3_1",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 32.55,
+    "scans": 2
+   },
+   {
+    "index": 7,
+    "name": "RG4",
+    "verdict": "true",
+    "engine": "BMC een-sorensson",
+    "seconds": 0.15,
+    "bmc_k": 30,
+    "bdd": "timeout (600 s)"
+   },
+   {
+    "index": 8,
+    "name": "NG4_0",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 28.1,
+    "scans": 1
+   }
+  ]
+ },
+ {
+  "property": "group requirement",
+  "model": "Q final",
+  "init": "production preset",
+  "how": "each property alone: NuSMV -dynamic -coi -n <i> <file> (BDD, 600 s), on timeout BMC script go_bmc; check_invar_bmc -a een-sorensson -k 30 -n <i>",
+  "program": "line3_packcell_a",
+  "file": "line3_packcell_a/priority_inversions/requirements_Qfinal_prod.smv",
+  "properties": [
+   {
+    "index": 0,
+    "name": "RG1",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 127.14,
+    "scans": 2
+   },
+   {
+    "index": 1,
+    "name": "NG1_0",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 100.97,
+    "scans": 1
+   },
+   {
+    "index": 2,
+    "name": "RG2",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 65.52,
+    "scans": 1
+   },
+   {
+    "index": 3,
+    "name": "NG2_0",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 68.2,
+    "scans": 1
+   },
+   {
+    "index": 4,
+    "name": "RG3",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 38.77,
+    "scans": 1
+   },
+   {
+    "index": 5,
+    "name": "NG3_0",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 18.5,
+    "scans": 1
+   },
+   {
+    "index": 6,
+    "name": "NG3_1",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 26.87,
+    "scans": 1
+   },
+   {
+    "index": 7,
+    "name": "RG4",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 73.72
+   },
+   {
+    "index": 8,
+    "name": "NG4_0",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 43.51,
+    "scans": 1
+   }
+  ]
+ },
+ {
+  "property": "group requirement",
+  "model": "Q",
+  "init": "all-zero",
+  "how": "each property alone: NuSMV -dynamic -coi -n <i> <file> (BDD, 600 s), on timeout BMC script go_bmc; check_invar_bmc -a een-sorensson -k 30 -n <i>",
+  "program": "line3_packcell_a",
+  "file": "line3_packcell_a/priority_inversions/requirements_Q_zero.smv",
+  "properties": [
+   {
+    "index": 0,
+    "name": "RG1",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 24.29,
+    "scans": 3
+   },
+   {
+    "index": 1,
+    "name": "NG1_0",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 13.67,
+    "scans": 1
+   },
+   {
+    "index": 2,
+    "name": "RG2",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 113.86,
+    "scans": 2
+   },
+   {
+    "index": 3,
+    "name": "NG2_0",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 65.26,
+    "scans": 2
+   },
+   {
+    "index": 4,
+    "name": "RG3",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 2.72,
+    "scans": 1
+   },
+   {
+    "index": 5,
+    "name": "NG3_0",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 7.22,
+    "scans": 1
+   },
+   {
+    "index": 6,
+    "name": "NG3_1",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 17.93,
+    "scans": 2
+   },
+   {
+    "index": 7,
+    "name": "RG4",
+    "verdict": "true",
+    "engine": "BMC een-sorensson",
+    "seconds": 0.11,
+    "bmc_k": 30,
+    "bdd": "timeout (600 s)"
+   },
+   {
+    "index": 8,
+    "name": "NG4_0",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 3.27,
+    "scans": 1
+   }
+  ]
+ },
+ {
+  "property": "group requirement",
+  "model": "Q",
+  "init": "production preset",
+  "how": "each property alone: NuSMV -dynamic -coi -n <i> <file> (BDD, 600 s), on timeout BMC script go_bmc; check_invar_bmc -a een-sorensson -k 30 -n <i>",
+  "program": "line3_packcell_a",
+  "file": "line3_packcell_a/priority_inversions/requirements_Q_prod.smv",
+  "properties": [
+   {
+    "index": 0,
+    "name": "RG1",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 15.28,
+    "scans": 2
+   },
+   {
+    "index": 1,
+    "name": "NG1_0",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 13.38,
+    "scans": 1
+   },
+   {
+    "index": 2,
+    "name": "RG2",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 11.88,
+    "scans": 1
+   },
+   {
+    "index": 3,
+    "name": "NG2_0",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 12.58,
+    "scans": 1
+   },
+   {
+    "index": 4,
+    "name": "RG3",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 3.49,
+    "scans": 1
+   },
+   {
+    "index": 5,
+    "name": "NG3_0",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 9.02,
+    "scans": 1
+   },
+   {
+    "index": 6,
+    "name": "NG3_1",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 9.44,
+    "scans": 1
+   },
+   {
+    "index": 7,
+    "name": "RG4",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 15.01
+   },
+   {
+    "index": 8,
+    "name": "NG4_0",
+    "verdict": "false",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 6.87,
+    "scans": 1
+   }
+  ]
+ },
+ {
+  "property": "copy check",
+  "model": "Q with its combinational copy",
+  "init": "all-zero",
+  "how": "each property alone: NuSMV -dynamic -coi -n <i> <file> (BDD, 600 s), on timeout BMC script go_bmc; check_invar_bmc -a een-sorensson -k 30 -n <i>",
+  "program": "line3_packcell_a",
+  "file": "line3_packcell_a/priority_inversions/copy_check_Q_zero.smv",
+  "properties": [
+   {
+    "index": 0,
+    "name": "COPY",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": null
+   }
+  ]
+ },
+ {
+  "property": "copy check",
+  "model": "Q with its combinational copy",
+  "init": "production preset",
+  "how": "each property alone: NuSMV -dynamic -coi -n <i> <file> (BDD, 600 s), on timeout BMC script go_bmc; check_invar_bmc -a een-sorensson -k 30 -n <i>",
+  "program": "line3_packcell_a",
+  "file": "line3_packcell_a/priority_inversions/copy_check_Q_prod.smv",
+  "properties": [
+   {
+    "index": 0,
+    "name": "COPY",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": null
+   }
+  ]
+ }
+]

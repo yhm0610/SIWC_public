@@ -1,0 +1,28 @@
+MODULE main
+VAR
+  in_0 : boolean; -- I_Guard_Inhibit
+  q_v1 : boolean; -- O_Guard_Hazard
+  p_v1 : boolean; -- O_Guard_Hazard
+  p_v2 : boolean; -- M_NORM_AUX_0001
+  p_v3 : boolean; -- M_NORM_AUX_0002
+DEFINE
+  q_g0 := !in_0; -- Guard0001P0
+  q_x0_1 := q_g0 | q_v1;
+  q_g1 := in_0; -- Guard0001N0
+  q_x1_1 := !q_g1 & q_x0_1;
+  p_g0 := !in_0; -- Guard0001P0__EE1
+  p_g1 := p_g0; -- Guard0001P0__EE2
+  p_x1_1 := p_g1 | p_v1;
+  p_g2 := in_0; -- Guard0001N0__EE1
+  p_g3 := p_g2; -- Guard0001N0__EE2
+  p_x3_1 := !p_g3 & p_x1_1;
+ASSIGN
+  init(q_v1) := FALSE;
+  next(q_v1) := q_x1_1;
+  init(p_v1) := FALSE;
+  next(p_v1) := p_x3_1;
+  init(p_v2) := FALSE;
+  next(p_v2) := p_g0;
+  init(p_v3) := FALSE;
+  next(p_v3) := p_g2;
+INVARSPEC NAME V4 := (q_x1_1 <-> p_x3_1)

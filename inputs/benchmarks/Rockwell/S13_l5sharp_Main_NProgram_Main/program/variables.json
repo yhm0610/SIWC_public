@@ -1,0 +1,34 @@
+{
+ "program": "S13_l5sharp_Main_NProgram_Main",
+ "version": "v1",
+ "variables": [
+  {
+   "name": "I_NprogramMain_LocalBool",
+   "address": "LocalBool:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "NprogramMain",
+    "group": "read_only"
+   },
+   "addressed": true
+  },
+  {
+   "name": "M_NprogramMain_LocalDint",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "NprogramMain",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared DINT, modelled as a boolean flag"
+  }
+ ],
+ "partition_policy": {
+  "external_definition": "read but never written by this routine, or standing for a one-shot pulse, comparison result or timer/counter output",
+  "internal_definition": "written by this routine",
+  "encoding_basis": "address_presence"
+ }
+}

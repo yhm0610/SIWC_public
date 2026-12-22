@@ -1,0 +1,16 @@
+[
+ {
+  "group": "A",
+  "rule_i": "GBurnerPurge0002N0__EE2",
+  "rule_j": "GBurnerPurge0002N2__EE2",
+  "original_rule_i": "GBurnerPurge0002N0",
+  "original_rule_j": "GBurnerPurge0002N2",
+  "value_kind": "same",
+  "variables": {
+   "O_GBurnerPurge_Lockout": [
+    0,
+    0
+   ]
+  }
+ }
+]

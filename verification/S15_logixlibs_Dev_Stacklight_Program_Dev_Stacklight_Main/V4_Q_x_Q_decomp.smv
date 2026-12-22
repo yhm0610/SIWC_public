@@ -1,0 +1,279 @@
+MODULE main
+VAR
+  in_0 : boolean; -- I_DevStacklightM_AlwaysFalse
+  in_1 : boolean; -- I_DevStacklightM_CMP_EQU_SysDevices_StatusCount_SafetyActive_0
+  in_2 : boolean; -- I_DevStacklightM_CMP_EQU_SysWallClock_LocalDateTime_Hour_6
+  in_3 : boolean; -- I_DevStacklightM_CMP_EQU_SysWallClock_LocalDateTime_Minute_0
+  in_4 : boolean; -- I_DevStacklightM_CMP_GEQ_SysDevices_StatusCount_Active_0
+  in_5 : boolean; -- I_DevStacklightM_CMP_GEQ_SysDevices_StatusCount_Fault_0
+  in_6 : boolean; -- I_DevStacklightM_CMP_GEQ_SysDevices_StatusCount_Starting_0
+  in_7 : boolean; -- I_DevStacklightM_CMP_LIM_0_SysWallClock_LocalDateTime_Second_15
+  in_8 : boolean; -- I_DevStacklightM_Dvc_Out_Amber
+  in_9 : boolean; -- I_DevStacklightM_Dvc_Out_Blue
+  in_10 : boolean; -- I_DevStacklightM_Dvc_Out_Buzzer
+  in_11 : boolean; -- I_DevStacklightM_Dvc_Out_Green
+  in_12 : boolean; -- I_DevStacklightM_Dvc_Out_Red
+  in_13 : boolean; -- I_DevStacklightM_Dvc_Out_White
+  q_v14 : boolean; -- M_DevStacklightM_AmberLED
+  q_v15 : boolean; -- M_DevStacklightM_BlueLED
+  q_v16 : boolean; -- M_DevStacklightM_Buzzer
+  q_v17 : boolean; -- M_DevStacklightM_Dvc_PCmd_Amber
+  q_v18 : boolean; -- M_DevStacklightM_Dvc_PCmd_AmberPulse
+  q_v19 : boolean; -- M_DevStacklightM_Dvc_PCmd_Blue
+  q_v20 : boolean; -- M_DevStacklightM_Dvc_PCmd_BluePulse
+  q_v21 : boolean; -- M_DevStacklightM_Dvc_PCmd_Buzzer
+  q_v22 : boolean; -- M_DevStacklightM_Dvc_PCmd_BuzzerPulse
+  q_v23 : boolean; -- M_DevStacklightM_Dvc_PCmd_Green
+  q_v24 : boolean; -- M_DevStacklightM_Dvc_PCmd_GreenPulse
+  q_v25 : boolean; -- M_DevStacklightM_Dvc_PCmd_Red
+  q_v26 : boolean; -- M_DevStacklightM_Dvc_PCmd_RedPulse
+  q_v27 : boolean; -- M_DevStacklightM_Dvc_PCmd_White
+  q_v28 : boolean; -- M_DevStacklightM_Dvc_PCmd_WhitePulse
+  q_v29 : boolean; -- M_DevStacklightM_GreenLED
+  q_v30 : boolean; -- M_DevStacklightM_RedLED
+  q_v31 : boolean; -- M_DevStacklightM_WhiteLED
+  p_v14 : boolean; -- M_DevStacklightM_AmberLED
+  p_v15 : boolean; -- M_DevStacklightM_BlueLED
+  p_v16 : boolean; -- M_DevStacklightM_Buzzer
+  p_v17 : boolean; -- M_DevStacklightM_Dvc_PCmd_Amber
+  p_v18 : boolean; -- M_DevStacklightM_Dvc_PCmd_AmberPulse
+  p_v19 : boolean; -- M_DevStacklightM_Dvc_PCmd_Blue
+  p_v20 : boolean; -- M_DevStacklightM_Dvc_PCmd_BluePulse
+  p_v21 : boolean; -- M_DevStacklightM_Dvc_PCmd_Buzzer
+  p_v22 : boolean; -- M_DevStacklightM_Dvc_PCmd_BuzzerPulse
+  p_v23 : boolean; -- M_DevStacklightM_Dvc_PCmd_Green
+  p_v24 : boolean; -- M_DevStacklightM_Dvc_PCmd_GreenPulse
+  p_v25 : boolean; -- M_DevStacklightM_Dvc_PCmd_Red
+  p_v26 : boolean; -- M_DevStacklightM_Dvc_PCmd_RedPulse
+  p_v27 : boolean; -- M_DevStacklightM_Dvc_PCmd_White
+  p_v28 : boolean; -- M_DevStacklightM_Dvc_PCmd_WhitePulse
+  p_v29 : boolean; -- M_DevStacklightM_GreenLED
+  p_v30 : boolean; -- M_DevStacklightM_RedLED
+  p_v31 : boolean; -- M_DevStacklightM_WhiteLED
+DEFINE
+  q_g0 := in_5; -- DevStacklightM0000P0
+  q_x0_25 := q_g0 | q_v25;
+  q_g1 := !in_5; -- DevStacklightM0000N0
+  q_x1_25 := !q_g1 & q_x0_25;
+  q_g2 := in_0; -- DevStacklightM0001P0
+  q_x2_26 := q_g2 | q_v26;
+  q_g3 := !in_0; -- DevStacklightM0001N0
+  q_x3_26 := !q_g3 & q_x2_26;
+  q_g4 := in_6; -- DevStacklightM0002P0
+  q_x4_17 := q_g4 | q_v17;
+  q_g5 := !in_6; -- DevStacklightM0002N0
+  q_x5_17 := !q_g5 & q_x4_17;
+  q_g6 := in_0; -- DevStacklightM0003P0
+  q_x6_18 := q_g6 | q_v18;
+  q_g7 := !in_0; -- DevStacklightM0003N0
+  q_x7_18 := !q_g7 & q_x6_18;
+  q_g8 := in_4; -- DevStacklightM0004P0
+  q_x8_23 := q_g8 | q_v23;
+  q_g9 := !in_4; -- DevStacklightM0004N0
+  q_x9_23 := !q_g9 & q_x8_23;
+  q_g10 := in_0; -- DevStacklightM0005P0
+  q_x10_24 := q_g10 | q_v24;
+  q_g11 := !in_0; -- DevStacklightM0005N0
+  q_x11_24 := !q_g11 & q_x10_24;
+  q_g12 := in_1; -- DevStacklightM0006P0
+  q_x12_19 := q_g12 | q_v19;
+  q_g13 := !in_1; -- DevStacklightM0006N0
+  q_x13_19 := !q_g13 & q_x12_19;
+  q_g14 := in_0; -- DevStacklightM0007P0
+  q_x14_20 := q_g14 | q_v20;
+  q_g15 := !in_0; -- DevStacklightM0007N0
+  q_x15_20 := !q_g15 & q_x14_20;
+  q_g16 := in_0; -- DevStacklightM0008P0
+  q_x16_27 := q_g16 | q_v27;
+  q_g17 := !in_0; -- DevStacklightM0008N0
+  q_x17_27 := !q_g17 & q_x16_27;
+  q_g18 := in_0; -- DevStacklightM0009P0
+  q_x18_28 := q_g18 | q_v28;
+  q_g19 := !in_0; -- DevStacklightM0009N0
+  q_x19_28 := !q_g19 & q_x18_28;
+  q_g20 := in_2 & in_3 & in_7; -- DevStacklightM0010P0
+  q_x20_21 := q_g20 | q_v21;
+  q_g21 := !in_2; -- DevStacklightM0010N0
+  q_x21_21 := !q_g21 & q_x20_21;
+  q_g22 := in_2 & !in_3; -- DevStacklightM0010N1
+  q_x22_21 := !q_g22 & q_x21_21;
+  q_g23 := in_2 & in_3 & !in_7; -- DevStacklightM0010N2
+  q_x23_21 := !q_g23 & q_x22_21;
+  q_g24 := in_0; -- DevStacklightM0011P0
+  q_x24_22 := q_g24 | q_v22;
+  q_g25 := !in_0; -- DevStacklightM0011N0
+  q_x25_22 := !q_g25 & q_x24_22;
+  q_g26 := in_12; -- DevStacklightM0012P0
+  q_x26_30 := q_g26 | q_v30;
+  q_g27 := !in_12; -- DevStacklightM0012N0
+  q_x27_30 := !q_g27 & q_x26_30;
+  q_g28 := in_8; -- DevStacklightM0013P0
+  q_x28_14 := q_g28 | q_v14;
+  q_g29 := !in_8; -- DevStacklightM0013N0
+  q_x29_14 := !q_g29 & q_x28_14;
+  q_g30 := in_11; -- DevStacklightM0014P0
+  q_x30_29 := q_g30 | q_v29;
+  q_g31 := !in_11; -- DevStacklightM0014N0
+  q_x31_29 := !q_g31 & q_x30_29;
+  q_g32 := in_9; -- DevStacklightM0015P0
+  q_x32_15 := q_g32 | q_v15;
+  q_g33 := !in_9; -- DevStacklightM0015N0
+  q_x33_15 := !q_g33 & q_x32_15;
+  q_g34 := in_13; -- DevStacklightM0016P0
+  q_x34_31 := q_g34 | q_v31;
+  q_g35 := !in_13; -- DevStacklightM0016N0
+  q_x35_31 := !q_g35 & q_x34_31;
+  q_g36 := in_10; -- DevStacklightM0017P0
+  q_x36_16 := q_g36 | q_v16;
+  q_g37 := !in_10; -- DevStacklightM0017N0
+  q_x37_16 := !q_g37 & q_x36_16;
+  p_g0 := in_5; -- DevStacklightM0000P0
+  p_x0_25 := p_g0 | p_v25;
+  p_g1 := !in_5; -- DevStacklightM0000N0
+  p_x1_25 := !p_g1 & p_x0_25;
+  p_g2 := in_0; -- DevStacklightM0001P0
+  p_x2_26 := p_g2 | p_v26;
+  p_g3 := !in_0; -- DevStacklightM0001N0
+  p_x3_26 := !p_g3 & p_x2_26;
+  p_g4 := in_6; -- DevStacklightM0002P0
+  p_x4_17 := p_g4 | p_v17;
+  p_g5 := !in_6; -- DevStacklightM0002N0
+  p_x5_17 := !p_g5 & p_x4_17;
+  p_g6 := in_0; -- DevStacklightM0003P0
+  p_x6_18 := p_g6 | p_v18;
+  p_g7 := !in_0; -- DevStacklightM0003N0
+  p_x7_18 := !p_g7 & p_x6_18;
+  p_g8 := in_4; -- DevStacklightM0004P0
+  p_x8_23 := p_g8 | p_v23;
+  p_g9 := !in_4; -- DevStacklightM0004N0
+  p_x9_23 := !p_g9 & p_x8_23;
+  p_g10 := in_0; -- DevStacklightM0005P0
+  p_x10_24 := p_g10 | p_v24;
+  p_g11 := !in_0; -- DevStacklightM0005N0
+  p_x11_24 := !p_g11 & p_x10_24;
+  p_g12 := in_1; -- DevStacklightM0006P0
+  p_x12_19 := p_g12 | p_v19;
+  p_g13 := !in_1; -- DevStacklightM0006N0
+  p_x13_19 := !p_g13 & p_x12_19;
+  p_g14 := in_0; -- DevStacklightM0007P0
+  p_x14_20 := p_g14 | p_v20;
+  p_g15 := !in_0; -- DevStacklightM0007N0
+  p_x15_20 := !p_g15 & p_x14_20;
+  p_g16 := in_0; -- DevStacklightM0008P0
+  p_x16_27 := p_g16 | p_v27;
+  p_g17 := !in_0; -- DevStacklightM0008N0
+  p_x17_27 := !p_g17 & p_x16_27;
+  p_g18 := in_0; -- DevStacklightM0009P0
+  p_x18_28 := p_g18 | p_v28;
+  p_g19 := !in_0; -- DevStacklightM0009N0
+  p_x19_28 := !p_g19 & p_x18_28;
+  p_g20 := in_2 & in_3 & in_7; -- DevStacklightM0010P0
+  p_x20_21 := p_g20 | p_v21;
+  p_g21 := !in_2; -- DevStacklightM0010N0
+  p_x21_21 := !p_g21 & p_x20_21;
+  p_g22 := in_2 & !in_3; -- DevStacklightM0010N1
+  p_x22_21 := !p_g22 & p_x21_21;
+  p_g23 := in_2 & in_3 & !in_7; -- DevStacklightM0010N2
+  p_x23_21 := !p_g23 & p_x22_21;
+  p_g24 := in_0; -- DevStacklightM0011P0
+  p_x24_22 := p_g24 | p_v22;
+  p_g25 := !in_0; -- DevStacklightM0011N0
+  p_x25_22 := !p_g25 & p_x24_22;
+  p_g26 := in_12; -- DevStacklightM0012P0
+  p_x26_30 := p_g26 | p_v30;
+  p_g27 := !in_12; -- DevStacklightM0012N0
+  p_x27_30 := !p_g27 & p_x26_30;
+  p_g28 := in_8; -- DevStacklightM0013P0
+  p_x28_14 := p_g28 | p_v14;
+  p_g29 := !in_8; -- DevStacklightM0013N0
+  p_x29_14 := !p_g29 & p_x28_14;
+  p_g30 := in_11; -- DevStacklightM0014P0
+  p_x30_29 := p_g30 | p_v29;
+  p_g31 := !in_11; -- DevStacklightM0014N0
+  p_x31_29 := !p_g31 & p_x30_29;
+  p_g32 := in_9; -- DevStacklightM0015P0
+  p_x32_15 := p_g32 | p_v15;
+  p_g33 := !in_9; -- DevStacklightM0015N0
+  p_x33_15 := !p_g33 & p_x32_15;
+  p_g34 := in_13; -- DevStacklightM0016P0
+  p_x34_31 := p_g34 | p_v31;
+  p_g35 := !in_13; -- DevStacklightM0016N0
+  p_x35_31 := !p_g35 & p_x34_31;
+  p_g36 := in_10; -- DevStacklightM0017P0
+  p_x36_16 := p_g36 | p_v16;
+  p_g37 := !in_10; -- DevStacklightM0017N0
+  p_x37_16 := !p_g37 & p_x36_16;
+ASSIGN
+  init(q_v14) := FALSE;
+  next(q_v14) := q_x29_14;
+  init(q_v15) := FALSE;
+  next(q_v15) := q_x33_15;
+  init(q_v16) := FALSE;
+  next(q_v16) := q_x37_16;
+  init(q_v17) := FALSE;
+  next(q_v17) := q_x5_17;
+  init(q_v18) := FALSE;
+  next(q_v18) := q_x7_18;
+  init(q_v19) := FALSE;
+  next(q_v19) := q_x13_19;
+  init(q_v20) := FALSE;
+  next(q_v20) := q_x15_20;
+  init(q_v21) := FALSE;
+  next(q_v21) := q_x23_21;
+  init(q_v22) := FALSE;
+  next(q_v22) := q_x25_22;
+  init(q_v23) := FALSE;
+  next(q_v23) := q_x9_23;
+  init(q_v24) := FALSE;
+  next(q_v24) := q_x11_24;
+  init(q_v25) := FALSE;
+  next(q_v25) := q_x1_25;
+  init(q_v26) := FALSE;
+  next(q_v26) := q_x3_26;
+  init(q_v27) := FALSE;
+  next(q_v27) := q_x17_27;
+  init(q_v28) := FALSE;
+  next(q_v28) := q_x19_28;
+  init(q_v29) := FALSE;
+  next(q_v29) := q_x31_29;
+  init(q_v30) := FALSE;
+  next(q_v30) := q_x27_30;
+  init(q_v31) := FALSE;
+  next(q_v31) := q_x35_31;
+  init(p_v14) := FALSE;
+  next(p_v14) := p_x29_14;
+  init(p_v15) := FALSE;
+  next(p_v15) := p_x33_15;
+  init(p_v16) := FALSE;
+  next(p_v16) := p_x37_16;
+  init(p_v17) := FALSE;
+  next(p_v17) := p_x5_17;
+  init(p_v18) := FALSE;
+  next(p_v18) := p_x7_18;
+  init(p_v19) := FALSE;
+  next(p_v19) := p_x13_19;
+  init(p_v20) := FALSE;
+  next(p_v20) := p_x15_20;
+  init(p_v21) := FALSE;
+  next(p_v21) := p_x23_21;
+  init(p_v22) := FALSE;
+  next(p_v22) := p_x25_22;
+  init(p_v23) := FALSE;
+  next(p_v23) := p_x9_23;
+  init(p_v24) := FALSE;
+  next(p_v24) := p_x11_24;
+  init(p_v25) := FALSE;
+  next(p_v25) := p_x1_25;
+  init(p_v26) := FALSE;
+  next(p_v26) := p_x3_26;
+  init(p_v27) := FALSE;
+  next(p_v27) := p_x17_27;
+  init(p_v28) := FALSE;
+  next(p_v28) := p_x19_28;
+  init(p_v29) := FALSE;
+  next(p_v29) := p_x31_29;
+  init(p_v30) := FALSE;
+  next(p_v30) := p_x27_30;
+  init(p_v31) := FALSE;
+  next(p_v31) := p_x35_31;
+INVARSPEC NAME V4 := TRUE

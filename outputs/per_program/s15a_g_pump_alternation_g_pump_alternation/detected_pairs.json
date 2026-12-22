@@ -1,0 +1,44 @@
+[
+ {
+  "group": "A",
+  "rule_i": "GPumpAlternati0001P0__EE2",
+  "rule_j": "GPumpAlternati0001P1__EE2",
+  "original_rule_i": "GPumpAlternati0001P0",
+  "original_rule_j": "GPumpAlternati0001P1",
+  "value_kind": "same",
+  "variables": {
+   "O_GPumpAlternati_Call": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "GPumpAlternati0001N0__EE2",
+  "rule_j": "GPumpAlternati0001N1__EE2",
+  "original_rule_i": "GPumpAlternati0001N0",
+  "original_rule_j": "GPumpAlternati0001N1",
+  "value_kind": "same",
+  "variables": {
+   "O_GPumpAlternati_Call": [
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "GPumpAlternati0001N1__EE2",
+  "rule_j": "GPumpAlternati0001N2__EE2",
+  "original_rule_i": "GPumpAlternati0001N1",
+  "original_rule_j": "GPumpAlternati0001N2",
+  "value_kind": "same",
+  "variables": {
+   "O_GPumpAlternati_Call": [
+    0,
+    0
+   ]
+  }
+ }
+]

@@ -1,0 +1,150 @@
+{
+ "program": "s15a_g_packaging_filler_g_packaging_filler_bomb",
+ "version": "v1",
+ "module_order": [
+  "GPackagingFill"
+ ],
+ "rule_count": 9,
+ "rules": [
+  {
+   "id": "GPackagingFill0001P0",
+   "module": "GPackagingFill",
+   "title": "OUT fill_valve @rung1",
+   "guard": "(I_GPackagingFill_bottle_present & !I_GPackagingFill_full & I_GPackagingFill_start)",
+   "reads": [
+    "I_GPackagingFill_bottle_present",
+    "I_GPackagingFill_full=0",
+    "I_GPackagingFill_start"
+   ],
+   "writes": [
+    "O_GPackagingFill_fill_valve:=1"
+   ],
+   "action": "O_GPackagingFill_fill_valve := 1",
+   "note": "source=OUT fill_valve; arm=energise"
+  },
+  {
+   "id": "GPackagingFill0001P1",
+   "module": "GPackagingFill",
+   "title": "OUT fill_valve @rung1",
+   "guard": "(I_GPackagingFill_bottle_present & I_GPackagingFill_full & I_GPackagingFill_maint & I_GPackagingFill_start)",
+   "reads": [
+    "I_GPackagingFill_bottle_present",
+    "I_GPackagingFill_full",
+    "I_GPackagingFill_maint",
+    "I_GPackagingFill_start"
+   ],
+   "writes": [
+    "O_GPackagingFill_fill_valve:=1"
+   ],
+   "action": "O_GPackagingFill_fill_valve := 1",
+   "note": "source=OUT fill_valve; arm=energise"
+  },
+  {
+   "id": "GPackagingFill0001N0",
+   "module": "GPackagingFill",
+   "title": "OUT fill_valve @rung1",
+   "guard": "(!I_GPackagingFill_bottle_present)",
+   "reads": [
+    "I_GPackagingFill_bottle_present=0"
+   ],
+   "writes": [
+    "O_GPackagingFill_fill_valve:=0"
+   ],
+   "action": "O_GPackagingFill_fill_valve := 0",
+   "note": "source=OUT fill_valve; arm=de-energise"
+  },
+  {
+   "id": "GPackagingFill0001N1",
+   "module": "GPackagingFill",
+   "title": "OUT fill_valve @rung1",
+   "guard": "(I_GPackagingFill_bottle_present & I_GPackagingFill_full & !I_GPackagingFill_maint)",
+   "reads": [
+    "I_GPackagingFill_bottle_present",
+    "I_GPackagingFill_full",
+    "I_GPackagingFill_maint=0"
+   ],
+   "writes": [
+    "O_GPackagingFill_fill_valve:=0"
+   ],
+   "action": "O_GPackagingFill_fill_valve := 0",
+   "note": "source=OUT fill_valve; arm=de-energise"
+  },
+  {
+   "id": "GPackagingFill0001N2",
+   "module": "GPackagingFill",
+   "title": "OUT fill_valve @rung1",
+   "guard": "(I_GPackagingFill_bottle_present & !I_GPackagingFill_full & !I_GPackagingFill_start)",
+   "reads": [
+    "I_GPackagingFill_bottle_present",
+    "I_GPackagingFill_full=0",
+    "I_GPackagingFill_start=0"
+   ],
+   "writes": [
+    "O_GPackagingFill_fill_valve:=0"
+   ],
+   "action": "O_GPackagingFill_fill_valve := 0",
+   "note": "source=OUT fill_valve; arm=de-energise"
+  },
+  {
+   "id": "GPackagingFill0001N3",
+   "module": "GPackagingFill",
+   "title": "OUT fill_valve @rung1",
+   "guard": "(I_GPackagingFill_bottle_present & I_GPackagingFill_full & I_GPackagingFill_maint & !I_GPackagingFill_start)",
+   "reads": [
+    "I_GPackagingFill_bottle_present",
+    "I_GPackagingFill_full",
+    "I_GPackagingFill_maint",
+    "I_GPackagingFill_start=0"
+   ],
+   "writes": [
+    "O_GPackagingFill_fill_valve:=0"
+   ],
+   "action": "O_GPackagingFill_fill_valve := 0",
+   "note": "source=OUT fill_valve; arm=de-energise"
+  },
+  {
+   "id": "GPackagingFill0002P0",
+   "module": "GPackagingFill",
+   "title": "OUT reject @rung2",
+   "guard": "(!I_GPackagingFill_bottle_present & I_GPackagingFill_start)",
+   "reads": [
+    "I_GPackagingFill_bottle_present=0",
+    "I_GPackagingFill_start"
+   ],
+   "writes": [
+    "O_GPackagingFill_reject:=1"
+   ],
+   "action": "O_GPackagingFill_reject := 1",
+   "note": "source=OUT reject; arm=energise"
+  },
+  {
+   "id": "GPackagingFill0002N0",
+   "module": "GPackagingFill",
+   "title": "OUT reject @rung2",
+   "guard": "(I_GPackagingFill_bottle_present)",
+   "reads": [
+    "I_GPackagingFill_bottle_present"
+   ],
+   "writes": [
+    "O_GPackagingFill_reject:=0"
+   ],
+   "action": "O_GPackagingFill_reject := 0",
+   "note": "source=OUT reject; arm=de-energise"
+  },
+  {
+   "id": "GPackagingFill0002N1",
+   "module": "GPackagingFill",
+   "title": "OUT reject @rung2",
+   "guard": "(!I_GPackagingFill_bottle_present & !I_GPackagingFill_start)",
+   "reads": [
+    "I_GPackagingFill_bottle_present=0",
+    "I_GPackagingFill_start=0"
+   ],
+   "writes": [
+    "O_GPackagingFill_reject:=0"
+   ],
+   "action": "O_GPackagingFill_reject := 0",
+   "note": "source=OUT reject; arm=de-energise"
+  }
+ ]
+}

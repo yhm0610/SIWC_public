@@ -1,0 +1,5 @@
+{
+ "program_label": "emergency_shutdown_emergencyshutdown",
+ "variable_registry": "program/variables.json",
+ "rules_file": "program/rules.json"
+}

@@ -1,0 +1,394 @@
+[
+ {
+  "group": "S",
+  "rule_i": "ParSetLogic0002P0",
+  "rule_j": "ParSetLogic0003P0",
+  "original_rule_i": "ParSetLogic0002P0",
+  "original_rule_j": "ParSetLogic0003P0",
+  "value_kind": "same",
+  "variables": {
+   "M_ParSetLogic_Par_Cast": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "S",
+  "rule_i": "ParSetLogic0002P0",
+  "rule_j": "ParSetLogic0004P0",
+  "original_rule_i": "ParSetLogic0002P0",
+  "original_rule_j": "ParSetLogic0004P0",
+  "value_kind": "same",
+  "variables": {
+   "M_ParSetLogic_Par_Cast": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "S",
+  "rule_i": "ParSetLogic0002P0",
+  "rule_j": "ParSetLogic0005P0",
+  "original_rule_i": "ParSetLogic0002P0",
+  "original_rule_j": "ParSetLogic0005P0",
+  "value_kind": "same",
+  "variables": {
+   "M_ParSetLogic_Par_Cast": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "S",
+  "rule_i": "ParSetLogic0002P0",
+  "rule_j": "ParSetLogic0006P0",
+  "original_rule_i": "ParSetLogic0002P0",
+  "original_rule_j": "ParSetLogic0006P0",
+  "value_kind": "same",
+  "variables": {
+   "M_ParSetLogic_Par_Cast": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "S",
+  "rule_i": "ParSetLogic0002P0",
+  "rule_j": "ParSetLogic0007P0",
+  "original_rule_i": "ParSetLogic0002P0",
+  "original_rule_j": "ParSetLogic0007P0",
+  "value_kind": "same",
+  "variables": {
+   "M_ParSetLogic_Par_Cast": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "S",
+  "rule_i": "ParSetLogic0002P0",
+  "rule_j": "ParSetLogic0008P0",
+  "original_rule_i": "ParSetLogic0002P0",
+  "original_rule_j": "ParSetLogic0008P0",
+  "value_kind": "same",
+  "variables": {
+   "M_ParSetLogic_Par_Cast": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "S",
+  "rule_i": "ParSetLogic0002P0",
+  "rule_j": "ParSetLogic0009P0",
+  "original_rule_i": "ParSetLogic0002P0",
+  "original_rule_j": "ParSetLogic0009P0",
+  "value_kind": "same",
+  "variables": {
+   "M_ParSetLogic_Par_Cast": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "S",
+  "rule_i": "ParSetLogic0003P0",
+  "rule_j": "ParSetLogic0004P0",
+  "original_rule_i": "ParSetLogic0003P0",
+  "original_rule_j": "ParSetLogic0004P0",
+  "value_kind": "same",
+  "variables": {
+   "M_ParSetLogic_Par_Cast": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "S",
+  "rule_i": "ParSetLogic0003P0",
+  "rule_j": "ParSetLogic0005P0",
+  "original_rule_i": "ParSetLogic0003P0",
+  "original_rule_j": "ParSetLogic0005P0",
+  "value_kind": "same",
+  "variables": {
+   "M_ParSetLogic_Par_Cast": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "S",
+  "rule_i": "ParSetLogic0003P0",
+  "rule_j": "ParSetLogic0006P0",
+  "original_rule_i": "ParSetLogic0003P0",
+  "original_rule_j": "ParSetLogic0006P0",
+  "value_kind": "same",
+  "variables": {
+   "M_ParSetLogic_Par_Cast": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "S",
+  "rule_i": "ParSetLogic0003P0",
+  "rule_j": "ParSetLogic0007P0",
+  "original_rule_i": "ParSetLogic0003P0",
+  "original_rule_j": "ParSetLogic0007P0",
+  "value_kind": "same",
+  "variables": {
+   "M_ParSetLogic_Par_Cast": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "S",
+  "rule_i": "ParSetLogic0003P0",
+  "rule_j": "ParSetLogic0008P0",
+  "original_rule_i": "ParSetLogic0003P0",
+  "original_rule_j": "ParSetLogic0008P0",
+  "value_kind": "same",
+  "variables": {
+   "M_ParSetLogic_Par_Cast": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "S",
+  "rule_i": "ParSetLogic0003P0",
+  "rule_j": "ParSetLogic0009P0",
+  "original_rule_i": "ParSetLogic0003P0",
+  "original_rule_j": "ParSetLogic0009P0",
+  "value_kind": "same",
+  "variables": {
+   "M_ParSetLogic_Par_Cast": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "S",
+  "rule_i": "ParSetLogic0004P0",
+  "rule_j": "ParSetLogic0005P0",
+  "original_rule_i": "ParSetLogic0004P0",
+  "original_rule_j": "ParSetLogic0005P0",
+  "value_kind": "same",
+  "variables": {
+   "M_ParSetLogic_Par_Cast": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "S",
+  "rule_i": "ParSetLogic0004P0",
+  "rule_j": "ParSetLogic0006P0",
+  "original_rule_i": "ParSetLogic0004P0",
+  "original_rule_j": "ParSetLogic0006P0",
+  "value_kind": "same",
+  "variables": {
+   "M_ParSetLogic_Par_Cast": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "S",
+  "rule_i": "ParSetLogic0004P0",
+  "rule_j": "ParSetLogic0007P0",
+  "original_rule_i": "ParSetLogic0004P0",
+  "original_rule_j": "ParSetLogic0007P0",
+  "value_kind": "same",
+  "variables": {
+   "M_ParSetLogic_Par_Cast": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "S",
+  "rule_i": "ParSetLogic0004P0",
+  "rule_j": "ParSetLogic0008P0",
+  "original_rule_i": "ParSetLogic0004P0",
+  "original_rule_j": "ParSetLogic0008P0",
+  "value_kind": "same",
+  "variables": {
+   "M_ParSetLogic_Par_Cast": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "S",
+  "rule_i": "ParSetLogic0004P0",
+  "rule_j": "ParSetLogic0009P0",
+  "original_rule_i": "ParSetLogic0004P0",
+  "original_rule_j": "ParSetLogic0009P0",
+  "value_kind": "same",
+  "variables": {
+   "M_ParSetLogic_Par_Cast": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "S",
+  "rule_i": "ParSetLogic0005P0",
+  "rule_j": "ParSetLogic0006P0",
+  "original_rule_i": "ParSetLogic0005P0",
+  "original_rule_j": "ParSetLogic0006P0",
+  "value_kind": "same",
+  "variables": {
+   "M_ParSetLogic_Par_Cast": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "S",
+  "rule_i": "ParSetLogic0005P0",
+  "rule_j": "ParSetLogic0007P0",
+  "original_rule_i": "ParSetLogic0005P0",
+  "original_rule_j": "ParSetLogic0007P0",
+  "value_kind": "same",
+  "variables": {
+   "M_ParSetLogic_Par_Cast": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "S",
+  "rule_i": "ParSetLogic0005P0",
+  "rule_j": "ParSetLogic0008P0",
+  "original_rule_i": "ParSetLogic0005P0",
+  "original_rule_j": "ParSetLogic0008P0",
+  "value_kind": "same",
+  "variables": {
+   "M_ParSetLogic_Par_Cast": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "S",
+  "rule_i": "ParSetLogic0005P0",
+  "rule_j": "ParSetLogic0009P0",
+  "original_rule_i": "ParSetLogic0005P0",
+  "original_rule_j": "ParSetLogic0009P0",
+  "value_kind": "same",
+  "variables": {
+   "M_ParSetLogic_Par_Cast": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "S",
+  "rule_i": "ParSetLogic0006P0",
+  "rule_j": "ParSetLogic0007P0",
+  "original_rule_i": "ParSetLogic0006P0",
+  "original_rule_j": "ParSetLogic0007P0",
+  "value_kind": "same",
+  "variables": {
+   "M_ParSetLogic_Par_Cast": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "S",
+  "rule_i": "ParSetLogic0006P0",
+  "rule_j": "ParSetLogic0008P0",
+  "original_rule_i": "ParSetLogic0006P0",
+  "original_rule_j": "ParSetLogic0008P0",
+  "value_kind": "same",
+  "variables": {
+   "M_ParSetLogic_Par_Cast": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "S",
+  "rule_i": "ParSetLogic0006P0",
+  "rule_j": "ParSetLogic0009P0",
+  "original_rule_i": "ParSetLogic0006P0",
+  "original_rule_j": "ParSetLogic0009P0",
+  "value_kind": "same",
+  "variables": {
+   "M_ParSetLogic_Par_Cast": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "S",
+  "rule_i": "ParSetLogic0007P0",
+  "rule_j": "ParSetLogic0008P0",
+  "original_rule_i": "ParSetLogic0007P0",
+  "original_rule_j": "ParSetLogic0008P0",
+  "value_kind": "same",
+  "variables": {
+   "M_ParSetLogic_Par_Cast": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "S",
+  "rule_i": "ParSetLogic0007P0",
+  "rule_j": "ParSetLogic0009P0",
+  "original_rule_i": "ParSetLogic0007P0",
+  "original_rule_j": "ParSetLogic0009P0",
+  "value_kind": "same",
+  "variables": {
+   "M_ParSetLogic_Par_Cast": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "S",
+  "rule_i": "ParSetLogic0008P0",
+  "rule_j": "ParSetLogic0009P0",
+  "original_rule_i": "ParSetLogic0008P0",
+  "original_rule_j": "ParSetLogic0009P0",
+  "value_kind": "same",
+  "variables": {
+   "M_ParSetLogic_Par_Cast": [
+    1,
+    1
+   ]
+  }
+ }
+]

@@ -1,0 +1,218 @@
+{
+ "program": "s15a_g_fwd_rev_interlock_main",
+ "version": "v1",
+ "module_order": [
+  "Main"
+ ],
+ "rule_count": 13,
+ "rules": [
+  {
+   "id": "Main0001P0",
+   "module": "Main",
+   "title": "OUT M1_FWD @rung1",
+   "guard": "(M_Main_M1_FWD & !M_Main_M2_REV & !M_Main_STOP)",
+   "reads": [
+    "M_Main_M1_FWD",
+    "M_Main_M2_REV=0",
+    "M_Main_STOP=0"
+   ],
+   "writes": [
+    "M_Main_M1_FWD:=1"
+   ],
+   "action": "M_Main_M1_FWD := 1",
+   "note": "source=OUT M1_FWD; arm=energise"
+  },
+  {
+   "id": "Main0001P1",
+   "module": "Main",
+   "title": "OUT M1_FWD @rung1",
+   "guard": "(!M_Main_M1_FWD & !M_Main_M2_REV & M_Main_START_FWD & !M_Main_STOP)",
+   "reads": [
+    "M_Main_M1_FWD=0",
+    "M_Main_M2_REV=0",
+    "M_Main_START_FWD",
+    "M_Main_STOP=0"
+   ],
+   "writes": [
+    "M_Main_M1_FWD:=1"
+   ],
+   "action": "M_Main_M1_FWD := 1",
+   "note": "source=OUT M1_FWD; arm=energise"
+  },
+  {
+   "id": "Main0001N0",
+   "module": "Main",
+   "title": "OUT M1_FWD @rung1",
+   "guard": "(!M_Main_M1_FWD & !M_Main_START_FWD)",
+   "reads": [
+    "M_Main_M1_FWD=0",
+    "M_Main_START_FWD=0"
+   ],
+   "writes": [
+    "M_Main_M1_FWD:=0"
+   ],
+   "action": "M_Main_M1_FWD := 0",
+   "note": "source=OUT M1_FWD; arm=de-energise"
+  },
+  {
+   "id": "Main0001N1",
+   "module": "Main",
+   "title": "OUT M1_FWD @rung1",
+   "guard": "(M_Main_M1_FWD & M_Main_M2_REV)",
+   "reads": [
+    "M_Main_M1_FWD",
+    "M_Main_M2_REV"
+   ],
+   "writes": [
+    "M_Main_M1_FWD:=0"
+   ],
+   "action": "M_Main_M1_FWD := 0",
+   "note": "source=OUT M1_FWD; arm=de-energise"
+  },
+  {
+   "id": "Main0001N2",
+   "module": "Main",
+   "title": "OUT M1_FWD @rung1",
+   "guard": "(!M_Main_M1_FWD & M_Main_M2_REV & M_Main_START_FWD)",
+   "reads": [
+    "M_Main_M1_FWD=0",
+    "M_Main_M2_REV",
+    "M_Main_START_FWD"
+   ],
+   "writes": [
+    "M_Main_M1_FWD:=0"
+   ],
+   "action": "M_Main_M1_FWD := 0",
+   "note": "source=OUT M1_FWD; arm=de-energise"
+  },
+  {
+   "id": "Main0001N3",
+   "module": "Main",
+   "title": "OUT M1_FWD @rung1",
+   "guard": "(M_Main_M1_FWD & !M_Main_M2_REV & M_Main_STOP)",
+   "reads": [
+    "M_Main_M1_FWD",
+    "M_Main_M2_REV=0",
+    "M_Main_STOP"
+   ],
+   "writes": [
+    "M_Main_M1_FWD:=0"
+   ],
+   "action": "M_Main_M1_FWD := 0",
+   "note": "source=OUT M1_FWD; arm=de-energise"
+  },
+  {
+   "id": "Main0001N4",
+   "module": "Main",
+   "title": "OUT M1_FWD @rung1",
+   "guard": "(!M_Main_M1_FWD & !M_Main_M2_REV & M_Main_START_FWD & M_Main_STOP)",
+   "reads": [
+    "M_Main_M1_FWD=0",
+    "M_Main_M2_REV=0",
+    "M_Main_START_FWD",
+    "M_Main_STOP"
+   ],
+   "writes": [
+    "M_Main_M1_FWD:=0"
+   ],
+   "action": "M_Main_M1_FWD := 0",
+   "note": "source=OUT M1_FWD; arm=de-energise"
+  },
+  {
+   "id": "Main0002P0",
+   "module": "Main",
+   "title": "OUT M2_REV @rung2",
+   "guard": "(!M_Main_M1_FWD & M_Main_M2_REV & !M_Main_STOP)",
+   "reads": [
+    "M_Main_M1_FWD=0",
+    "M_Main_M2_REV",
+    "M_Main_STOP=0"
+   ],
+   "writes": [
+    "M_Main_M2_REV:=1"
+   ],
+   "action": "M_Main_M2_REV := 1",
+   "note": "source=OUT M2_REV; arm=energise"
+  },
+  {
+   "id": "Main0002P1",
+   "module": "Main",
+   "title": "OUT M2_REV @rung2",
+   "guard": "(!M_Main_M1_FWD & !M_Main_M2_REV & M_Main_START_REV & !M_Main_STOP)",
+   "reads": [
+    "M_Main_M1_FWD=0",
+    "M_Main_M2_REV=0",
+    "M_Main_START_REV",
+    "M_Main_STOP=0"
+   ],
+   "writes": [
+    "M_Main_M2_REV:=1"
+   ],
+   "action": "M_Main_M2_REV := 1",
+   "note": "source=OUT M2_REV; arm=energise"
+  },
+  {
+   "id": "Main0002N0",
+   "module": "Main",
+   "title": "OUT M2_REV @rung2",
+   "guard": "(M_Main_M1_FWD)",
+   "reads": [
+    "M_Main_M1_FWD"
+   ],
+   "writes": [
+    "M_Main_M2_REV:=0"
+   ],
+   "action": "M_Main_M2_REV := 0",
+   "note": "source=OUT M2_REV; arm=de-energise"
+  },
+  {
+   "id": "Main0002N1",
+   "module": "Main",
+   "title": "OUT M2_REV @rung2",
+   "guard": "(!M_Main_M1_FWD & !M_Main_M2_REV & !M_Main_START_REV)",
+   "reads": [
+    "M_Main_M1_FWD=0",
+    "M_Main_M2_REV=0",
+    "M_Main_START_REV=0"
+   ],
+   "writes": [
+    "M_Main_M2_REV:=0"
+   ],
+   "action": "M_Main_M2_REV := 0",
+   "note": "source=OUT M2_REV; arm=de-energise"
+  },
+  {
+   "id": "Main0002N2",
+   "module": "Main",
+   "title": "OUT M2_REV @rung2",
+   "guard": "(!M_Main_M1_FWD & M_Main_M2_REV & M_Main_STOP)",
+   "reads": [
+    "M_Main_M1_FWD=0",
+    "M_Main_M2_REV",
+    "M_Main_STOP"
+   ],
+   "writes": [
+    "M_Main_M2_REV:=0"
+   ],
+   "action": "M_Main_M2_REV := 0",
+   "note": "source=OUT M2_REV; arm=de-energise"
+  },
+  {
+   "id": "Main0002N3",
+   "module": "Main",
+   "title": "OUT M2_REV @rung2",
+   "guard": "(!M_Main_M1_FWD & !M_Main_M2_REV & M_Main_START_REV & M_Main_STOP)",
+   "reads": [
+    "M_Main_M1_FWD=0",
+    "M_Main_M2_REV=0",
+    "M_Main_START_REV",
+    "M_Main_STOP"
+   ],
+   "writes": [
+    "M_Main_M2_REV:=0"
+   ],
+   "action": "M_Main_M2_REV := 0",
+   "note": "source=OUT M2_REV; arm=de-energise"
+  }
+ ]
+}

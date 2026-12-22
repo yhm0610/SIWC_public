@@ -1,0 +1,5 @@
+{
+ "program_label": "s15a_g_door_reversal_g_door_reversal",
+ "variable_registry": "program/variables.json",
+ "rules_file": "program/rules.json"
+}

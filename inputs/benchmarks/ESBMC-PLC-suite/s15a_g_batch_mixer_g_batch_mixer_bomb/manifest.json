@@ -1,0 +1,5 @@
+{
+ "program_label": "s15a_g_batch_mixer_g_batch_mixer_bomb",
+ "variable_registry": "program/variables.json",
+ "rules_file": "program/rules.json"
+}

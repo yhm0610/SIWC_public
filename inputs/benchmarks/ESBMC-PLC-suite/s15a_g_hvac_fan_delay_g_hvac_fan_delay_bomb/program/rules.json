@@ -1,0 +1,194 @@
+{
+ "program": "s15a_g_hvac_fan_delay_g_hvac_fan_delay_bomb",
+ "version": "v1",
+ "module_order": [
+  "GHvacFanDelayB"
+ ],
+ "rule_count": 12,
+ "rules": [
+  {
+   "id": "GHvacFanDelayB0001P0",
+   "module": "GHvacFanDelayB",
+   "title": "OUT heat @rung1",
+   "guard": "(!I_GHvacFanDelayB_cool_call & I_GHvacFanDelayB_enable & I_GHvacFanDelayB_heat_call)",
+   "reads": [
+    "I_GHvacFanDelayB_cool_call=0",
+    "I_GHvacFanDelayB_enable",
+    "I_GHvacFanDelayB_heat_call"
+   ],
+   "writes": [
+    "O_GHvacFanDelayB_heat:=1"
+   ],
+   "action": "O_GHvacFanDelayB_heat := 1",
+   "note": "source=OUT heat; arm=energise"
+  },
+  {
+   "id": "GHvacFanDelayB0001P1",
+   "module": "GHvacFanDelayB",
+   "title": "OUT heat @rung1",
+   "guard": "(I_GHvacFanDelayB_cool_call & I_GHvacFanDelayB_enable & I_GHvacFanDelayB_heat_call & I_GHvacFanDelayB_maint)",
+   "reads": [
+    "I_GHvacFanDelayB_cool_call",
+    "I_GHvacFanDelayB_enable",
+    "I_GHvacFanDelayB_heat_call",
+    "I_GHvacFanDelayB_maint"
+   ],
+   "writes": [
+    "O_GHvacFanDelayB_heat:=1"
+   ],
+   "action": "O_GHvacFanDelayB_heat := 1",
+   "note": "source=OUT heat; arm=energise"
+  },
+  {
+   "id": "GHvacFanDelayB0001N0",
+   "module": "GHvacFanDelayB",
+   "title": "OUT heat @rung1",
+   "guard": "(I_GHvacFanDelayB_cool_call & !I_GHvacFanDelayB_maint)",
+   "reads": [
+    "I_GHvacFanDelayB_cool_call",
+    "I_GHvacFanDelayB_maint=0"
+   ],
+   "writes": [
+    "O_GHvacFanDelayB_heat:=0"
+   ],
+   "action": "O_GHvacFanDelayB_heat := 0",
+   "note": "source=OUT heat; arm=de-energise"
+  },
+  {
+   "id": "GHvacFanDelayB0001N1",
+   "module": "GHvacFanDelayB",
+   "title": "OUT heat @rung1",
+   "guard": "(!I_GHvacFanDelayB_cool_call & !I_GHvacFanDelayB_enable)",
+   "reads": [
+    "I_GHvacFanDelayB_cool_call=0",
+    "I_GHvacFanDelayB_enable=0"
+   ],
+   "writes": [
+    "O_GHvacFanDelayB_heat:=0"
+   ],
+   "action": "O_GHvacFanDelayB_heat := 0",
+   "note": "source=OUT heat; arm=de-energise"
+  },
+  {
+   "id": "GHvacFanDelayB0001N2",
+   "module": "GHvacFanDelayB",
+   "title": "OUT heat @rung1",
+   "guard": "(I_GHvacFanDelayB_cool_call & !I_GHvacFanDelayB_enable & I_GHvacFanDelayB_maint)",
+   "reads": [
+    "I_GHvacFanDelayB_cool_call",
+    "I_GHvacFanDelayB_enable=0",
+    "I_GHvacFanDelayB_maint"
+   ],
+   "writes": [
+    "O_GHvacFanDelayB_heat:=0"
+   ],
+   "action": "O_GHvacFanDelayB_heat := 0",
+   "note": "source=OUT heat; arm=de-energise"
+  },
+  {
+   "id": "GHvacFanDelayB0001N3",
+   "module": "GHvacFanDelayB",
+   "title": "OUT heat @rung1",
+   "guard": "(!I_GHvacFanDelayB_cool_call & I_GHvacFanDelayB_enable & !I_GHvacFanDelayB_heat_call)",
+   "reads": [
+    "I_GHvacFanDelayB_cool_call=0",
+    "I_GHvacFanDelayB_enable",
+    "I_GHvacFanDelayB_heat_call=0"
+   ],
+   "writes": [
+    "O_GHvacFanDelayB_heat:=0"
+   ],
+   "action": "O_GHvacFanDelayB_heat := 0",
+   "note": "source=OUT heat; arm=de-energise"
+  },
+  {
+   "id": "GHvacFanDelayB0001N4",
+   "module": "GHvacFanDelayB",
+   "title": "OUT heat @rung1",
+   "guard": "(I_GHvacFanDelayB_cool_call & I_GHvacFanDelayB_enable & !I_GHvacFanDelayB_heat_call & I_GHvacFanDelayB_maint)",
+   "reads": [
+    "I_GHvacFanDelayB_cool_call",
+    "I_GHvacFanDelayB_enable",
+    "I_GHvacFanDelayB_heat_call=0",
+    "I_GHvacFanDelayB_maint"
+   ],
+   "writes": [
+    "O_GHvacFanDelayB_heat:=0"
+   ],
+   "action": "O_GHvacFanDelayB_heat := 0",
+   "note": "source=OUT heat; arm=de-energise"
+  },
+  {
+   "id": "GHvacFanDelayB0002P0",
+   "module": "GHvacFanDelayB",
+   "title": "OUT cool @rung2",
+   "guard": "(I_GHvacFanDelayB_cool_call & I_GHvacFanDelayB_enable)",
+   "reads": [
+    "I_GHvacFanDelayB_cool_call",
+    "I_GHvacFanDelayB_enable"
+   ],
+   "writes": [
+    "O_GHvacFanDelayB_cool:=1"
+   ],
+   "action": "O_GHvacFanDelayB_cool := 1",
+   "note": "source=OUT cool; arm=energise"
+  },
+  {
+   "id": "GHvacFanDelayB0002N0",
+   "module": "GHvacFanDelayB",
+   "title": "OUT cool @rung2",
+   "guard": "(!I_GHvacFanDelayB_cool_call)",
+   "reads": [
+    "I_GHvacFanDelayB_cool_call=0"
+   ],
+   "writes": [
+    "O_GHvacFanDelayB_cool:=0"
+   ],
+   "action": "O_GHvacFanDelayB_cool := 0",
+   "note": "source=OUT cool; arm=de-energise"
+  },
+  {
+   "id": "GHvacFanDelayB0002N1",
+   "module": "GHvacFanDelayB",
+   "title": "OUT cool @rung2",
+   "guard": "(I_GHvacFanDelayB_cool_call & !I_GHvacFanDelayB_enable)",
+   "reads": [
+    "I_GHvacFanDelayB_cool_call",
+    "I_GHvacFanDelayB_enable=0"
+   ],
+   "writes": [
+    "O_GHvacFanDelayB_cool:=0"
+   ],
+   "action": "O_GHvacFanDelayB_cool := 0",
+   "note": "source=OUT cool; arm=de-energise"
+  },
+  {
+   "id": "GHvacFanDelayB0003P0",
+   "module": "GHvacFanDelayB",
+   "title": "OUT fan @rung3",
+   "guard": "(I_GHvacFanDelayB_enable)",
+   "reads": [
+    "I_GHvacFanDelayB_enable"
+   ],
+   "writes": [
+    "O_GHvacFanDelayB_fan:=1"
+   ],
+   "action": "O_GHvacFanDelayB_fan := 1",
+   "note": "source=OUT fan; arm=energise"
+  },
+  {
+   "id": "GHvacFanDelayB0003N0",
+   "module": "GHvacFanDelayB",
+   "title": "OUT fan @rung3",
+   "guard": "(!I_GHvacFanDelayB_enable)",
+   "reads": [
+    "I_GHvacFanDelayB_enable=0"
+   ],
+   "writes": [
+    "O_GHvacFanDelayB_fan:=0"
+   ],
+   "action": "O_GHvacFanDelayB_fan := 0",
+   "note": "source=OUT fan; arm=de-energise"
+  }
+ ]
+}

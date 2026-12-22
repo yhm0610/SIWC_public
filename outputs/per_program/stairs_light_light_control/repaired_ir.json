@@ -1,0 +1,432 @@
+{
+ "program": "stairs_light_light_control",
+ "annotations": false,
+ "configuration": {
+  "coupling": "sequential",
+  "scope": "full",
+  "method": "priority",
+  "placement": "virtual"
+ },
+ "compacted": true,
+ "semantics": "D1-D6: one pass in list order, rules hold their value when the guard is false",
+ "variables": [
+  {
+   "name": "I_LightControl_TOF0_Q",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_LightControl_control_button_down_RISE",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_LightControl_control_button_up_RISE",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "M_LightControl_lights_buttons_state",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "O_LightControl_stairs_light",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "M_PRIO_F1_LightControl0001P0__MR2_1",
+   "class": "internal",
+   "auxiliary": "fired1"
+  },
+  {
+   "name": "M_PRIO_F0_LightControl0001P0__MR2_1",
+   "class": "internal",
+   "auxiliary": "fired0"
+  },
+  {
+   "name": "M_PRIO_P_LightControl0001P1__MR2_LightControl0001P0__MR2",
+   "class": "internal",
+   "auxiliary": "select"
+  },
+  {
+   "name": "M_PRIO_F1_LightControl0001P1__MR2_1",
+   "class": "internal",
+   "auxiliary": "fired1"
+  },
+  {
+   "name": "M_PRIO_F0_LightControl0001P1__MR2_1",
+   "class": "internal",
+   "auxiliary": "fired0"
+  },
+  {
+   "name": "M_PRIO_P_LightControl0002P0__MR2_LightControl0001P1__MR2",
+   "class": "internal",
+   "auxiliary": "select"
+  },
+  {
+   "name": "M_PRIO_N_LightControl0002P0__MR2_3",
+   "class": "internal",
+   "auxiliary": "vneg"
+  },
+  {
+   "name": "M_PRIO_F0_LightControl0002P0__MR2_1",
+   "class": "internal",
+   "auxiliary": "fired0"
+  },
+  {
+   "name": "M_PRIO_P_LightControl0002P1__MR2_LightControl0001P1__MR2",
+   "class": "internal",
+   "auxiliary": "select"
+  },
+  {
+   "name": "M_PRIO_N_LightControl0002P1__MR2_3",
+   "class": "internal",
+   "auxiliary": "vneg"
+  },
+  {
+   "name": "M_PRIO_F0_LightControl0002P1__MR2_1",
+   "class": "internal",
+   "auxiliary": "fired0"
+  }
+ ],
+ "rules": [
+  {
+   "rule_id": "PRIO_F1__LightControl0001P0__MR2__1",
+   "original_rule_id": "LightControl0001P0",
+   "role": "T",
+   "scan_kind": "T",
+   "order_key": [
+    0,
+    0,
+    0
+   ],
+   "reads": {
+    "I_LightControl_control_button_down_RISE": 1,
+    "M_LightControl_lights_buttons_state": 0
+   },
+   "writes": {
+    "M_PRIO_F1_LightControl0001P0__MR2_1": 1
+   }
+  },
+  {
+   "rule_id": "PRIO_F0__LightControl0001P0__MR2__1",
+   "original_rule_id": "LightControl0001P0",
+   "role": "T",
+   "scan_kind": "T",
+   "order_key": [
+    1,
+    0,
+    1
+   ],
+   "reads": {
+    "I_LightControl_control_button_down_RISE": 1,
+    "M_LightControl_lights_buttons_state": 0
+   },
+   "writes": {
+    "M_PRIO_F0_LightControl0001P0__MR2_1": 1
+   }
+  },
+  {
+   "rule_id": "PRIO_P__LightControl0001P1__MR2__LightControl0001P0__MR2__LightControl0002P0__MR2__3",
+   "original_rule_id": "LightControl0001P1",
+   "role": "T",
+   "scan_kind": "T",
+   "order_key": [
+    2,
+    0,
+    2
+   ],
+   "reads": {
+    "M_PRIO_F1_LightControl0001P0__MR2_1": 1,
+    "M_PRIO_F0_LightControl0001P0__MR2_1": 1
+   },
+   "writes": {
+    "M_PRIO_P_LightControl0001P1__MR2_LightControl0001P0__MR2": 1
+   }
+  },
+  {
+   "rule_id": "PRIO_F1__LightControl0001P1__MR2__1",
+   "original_rule_id": "LightControl0001P1",
+   "role": "T",
+   "scan_kind": "T",
+   "order_key": [
+    3,
+    0,
+    3
+   ],
+   "reads": {
+    "I_LightControl_control_button_down_RISE": 0,
+    "I_LightControl_control_button_up_RISE": 1,
+    "M_LightControl_lights_buttons_state": 0,
+    "M_PRIO_P_LightControl0001P1__MR2_LightControl0001P0__MR2": 0
+   },
+   "writes": {
+    "M_PRIO_F1_LightControl0001P1__MR2_1": 1
+   }
+  },
+  {
+   "rule_id": "PRIO_F0__LightControl0001P1__MR2__1",
+   "original_rule_id": "LightControl0001P1",
+   "role": "T",
+   "scan_kind": "T",
+   "order_key": [
+    4,
+    0,
+    4
+   ],
+   "reads": {
+    "I_LightControl_control_button_down_RISE": 0,
+    "I_LightControl_control_button_up_RISE": 1,
+    "M_LightControl_lights_buttons_state": 0,
+    "M_PRIO_P_LightControl0001P1__MR2_LightControl0001P0__MR2": 0
+   },
+   "writes": {
+    "M_PRIO_F0_LightControl0001P1__MR2_1": 1
+   }
+  },
+  {
+   "rule_id": "PRIO_P__LightControl0002P0__MR2__LightControl0001P1__MR2__LightControl0002P1__MR2__3",
+   "original_rule_id": "LightControl0002P0",
+   "role": "T",
+   "scan_kind": "T",
+   "order_key": [
+    5,
+    0,
+    5
+   ],
+   "reads": {
+    "M_PRIO_F1_LightControl0001P1__MR2_1": 1,
+    "M_PRIO_F0_LightControl0001P1__MR2_1": 1
+   },
+   "writes": {
+    "M_PRIO_P_LightControl0002P0__MR2_LightControl0001P1__MR2": 1
+   }
+  },
+  {
+   "rule_id": "PRIO_N__LightControl0002P0__MR2__3",
+   "original_rule_id": "LightControl0002P0",
+   "role": "T",
+   "scan_kind": "T",
+   "order_key": [
+    6,
+    0,
+    6
+   ],
+   "reads": {
+    "M_LightControl_lights_buttons_state": 0,
+    "M_PRIO_P_LightControl0001P1__MR2_LightControl0001P0__MR2": 0,
+    "M_PRIO_P_LightControl0002P0__MR2_LightControl0001P1__MR2": 0
+   },
+   "writes": {
+    "M_PRIO_N_LightControl0002P0__MR2_3": 1
+   }
+  },
+  {
+   "rule_id": "PRIO_F0__LightControl0002P0__MR2__1",
+   "original_rule_id": "LightControl0002P0",
+   "role": "T",
+   "scan_kind": "T",
+   "order_key": [
+    7,
+    0,
+    7
+   ],
+   "reads": {
+    "I_LightControl_control_button_down_RISE": 1,
+    "M_PRIO_N_LightControl0002P0__MR2_3": 0
+   },
+   "writes": {
+    "M_PRIO_F0_LightControl0002P0__MR2_1": 1
+   }
+  },
+  {
+   "rule_id": "LightControl0002P0__MR2",
+   "original_rule_id": "LightControl0002P0",
+   "role": "T",
+   "scan_kind": "T",
+   "order_key": [
+    8,
+    0,
+    8
+   ],
+   "reads": {
+    "I_LightControl_control_button_down_RISE": 1,
+    "M_PRIO_N_LightControl0002P0__MR2_3": 0,
+    "M_PRIO_F0_LightControl0002P0__MR2_1": 1
+   },
+   "writes": {
+    "M_LightControl_lights_buttons_state": 0
+   }
+  },
+  {
+   "rule_id": "LightControl0001P0__MR2__PRV1_1",
+   "original_rule_id": "LightControl0001P0",
+   "role": "T",
+   "scan_kind": "T",
+   "order_key": [
+    9,
+    0,
+    9
+   ],
+   "reads": {
+    "M_PRIO_F1_LightControl0001P0__MR2_1": 1,
+    "M_PRIO_F0_LightControl0001P0__MR2_1": 1,
+    "M_PRIO_F0_LightControl0002P0__MR2_1": 0
+   },
+   "writes": {
+    "M_LightControl_lights_buttons_state": 1
+   }
+  },
+  {
+   "rule_id": "PRIO_P__LightControl0002P1__MR2__LightControl0001P1__MR2__LightControl0002P1__MR2__3",
+   "original_rule_id": "LightControl0002P1",
+   "role": "T",
+   "scan_kind": "T",
+   "order_key": [
+    10,
+    0,
+    10
+   ],
+   "reads": {
+    "M_PRIO_F1_LightControl0001P1__MR2_1": 1,
+    "M_PRIO_F0_LightControl0001P1__MR2_1": 1,
+    "M_PRIO_F0_LightControl0002P0__MR2_1": 0
+   },
+   "writes": {
+    "M_PRIO_P_LightControl0002P1__MR2_LightControl0001P1__MR2": 1
+   }
+  },
+  {
+   "rule_id": "PRIO_N__LightControl0002P1__MR2__3",
+   "original_rule_id": "LightControl0002P1",
+   "role": "T",
+   "scan_kind": "T",
+   "order_key": [
+    11,
+    0,
+    11
+   ],
+   "reads": {
+    "M_LightControl_lights_buttons_state": 0,
+    "M_PRIO_P_LightControl0002P1__MR2_LightControl0001P1__MR2": 0
+   },
+   "writes": {
+    "M_PRIO_N_LightControl0002P1__MR2_3": 1
+   }
+  },
+  {
+   "rule_id": "PRIO_F0__LightControl0002P1__MR2__1",
+   "original_rule_id": "LightControl0002P1",
+   "role": "T",
+   "scan_kind": "T",
+   "order_key": [
+    12,
+    0,
+    12
+   ],
+   "reads": {
+    "I_LightControl_control_button_down_RISE": 0,
+    "I_LightControl_control_button_up_RISE": 1,
+    "M_PRIO_N_LightControl0002P1__MR2_3": 0
+   },
+   "writes": {
+    "M_PRIO_F0_LightControl0002P1__MR2_1": 1
+   }
+  },
+  {
+   "rule_id": "LightControl0002P1__MR2",
+   "original_rule_id": "LightControl0002P1",
+   "role": "T",
+   "scan_kind": "T",
+   "order_key": [
+    13,
+    0,
+    13
+   ],
+   "reads": {
+    "I_LightControl_control_button_down_RISE": 0,
+    "I_LightControl_control_button_up_RISE": 1,
+    "M_PRIO_N_LightControl0002P1__MR2_3": 0,
+    "M_PRIO_F0_LightControl0002P1__MR2_1": 1
+   },
+   "writes": {
+    "M_LightControl_lights_buttons_state": 0
+   }
+  },
+  {
+   "rule_id": "LightControl0001P1__MR2__PRV1_1",
+   "original_rule_id": "LightControl0001P1",
+   "role": "T",
+   "scan_kind": "T",
+   "order_key": [
+    14,
+    0,
+    14
+   ],
+   "reads": {
+    "M_PRIO_F1_LightControl0001P1__MR2_1": 1,
+    "M_PRIO_F0_LightControl0001P1__MR2_1": 1,
+    "M_PRIO_F0_LightControl0002P0__MR2_1": 0,
+    "M_PRIO_F0_LightControl0002P1__MR2_1": 0
+   },
+   "writes": {
+    "M_LightControl_lights_buttons_state": 1
+   }
+  },
+  {
+   "rule_id": "LightControl0003P0__EE2",
+   "original_rule_id": "LightControl0003P0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    15,
+    0,
+    15
+   ],
+   "reads": {
+    "I_LightControl_TOF0_Q": 1
+   },
+   "writes": {
+    "O_LightControl_stairs_light": 1
+   }
+  },
+  {
+   "rule_id": "LightControl0003P1__MR2",
+   "original_rule_id": "LightControl0003P1",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    16,
+    0,
+    16
+   ],
+   "reads": {
+    "I_LightControl_TOF0_Q": 0,
+    "M_LightControl_lights_buttons_state": 1
+   },
+   "writes": {
+    "O_LightControl_stairs_light": 1
+   }
+  },
+  {
+   "rule_id": "LightControl0003N0__MR2",
+   "original_rule_id": "LightControl0003N0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    17,
+    0,
+    17
+   ],
+   "reads": {
+    "I_LightControl_TOF0_Q": 0,
+    "M_LightControl_lights_buttons_state": 0
+   },
+   "writes": {
+    "O_LightControl_stairs_light": 0
+   }
+  }
+ ]
+}

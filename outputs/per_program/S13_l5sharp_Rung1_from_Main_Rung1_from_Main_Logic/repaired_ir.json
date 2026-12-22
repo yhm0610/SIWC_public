@@ -1,0 +1,1853 @@
+{
+ "program": "S13_l5sharp_Rung1_from_Main_Rung1_from_Main_Logic",
+ "annotations": false,
+ "configuration": {
+  "coupling": "sequential",
+  "scope": "full",
+  "method": "priority",
+  "placement": "virtual"
+ },
+ "compacted": true,
+ "semantics": "D1-D6: one pass in list order, rules hold their value when the guard is false",
+ "variables": [
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt00_Data",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt00_Fault",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt01_Data",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt01_Fault",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt02_Data",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt02_Fault",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt03_Data",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt03_Fault",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt04_Data",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt04_Fault",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt05_Data",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt05_Fault",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt06_Data",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt06_Fault",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt07_Data",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt07_Fault",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt08_Data",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt08_Fault",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt09_Data",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt09_Fault",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt10_Data",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt10_Fault",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt11_Data",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt11_Fault",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt12_Data",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt12_Fault",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt13_Data",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt13_Fault",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt14_Data",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt14_Fault",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt15_Data",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt15_Fault",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch0_ChData",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch0_ChFault",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch10_ChData",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch10_ChFault",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch11_ChData",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch11_ChFault",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch12_ChData",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch12_ChFault",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch13_ChData",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch13_ChFault",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch14_ChData",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch14_ChFault",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch15_ChData",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch15_ChFault",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch1_ChData",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch1_ChFault",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch2_ChData",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch2_ChFault",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch3_ChData",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch3_ChFault",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch4_ChData",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch4_ChFault",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch5_ChData",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch5_ChFault",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch6_ChData",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch6_ChFault",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch7_ChData",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch7_ChFault",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch8_ChData",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch8_ChFault",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch9_ChData",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch9_ChFault",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_Rung1FromMainL_IO_Faults",
+   "class": "internal",
+   "auxiliary": null
+  }
+ ],
+ "rules": [
+  {
+   "rule_id": "Rung1FromMainL0000P0",
+   "original_rule_id": "Rung1FromMainL0000P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    0,
+    0,
+    0
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt00_Data": 1
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch0_ChData": 1
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0000N0",
+   "original_rule_id": "Rung1FromMainL0000N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    1,
+    0,
+    1
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt00_Data": 0
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch0_ChData": 0
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0001P0",
+   "original_rule_id": "Rung1FromMainL0001P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    2,
+    0,
+    2
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt00_Fault": 1
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch0_ChFault": 1
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0001N0",
+   "original_rule_id": "Rung1FromMainL0001N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    3,
+    0,
+    3
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt00_Fault": 0
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch0_ChFault": 0
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0002P0",
+   "original_rule_id": "Rung1FromMainL0002P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    4,
+    0,
+    4
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt01_Data": 1
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch1_ChData": 1
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0002N0",
+   "original_rule_id": "Rung1FromMainL0002N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    5,
+    0,
+    5
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt01_Data": 0
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch1_ChData": 0
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0003P0",
+   "original_rule_id": "Rung1FromMainL0003P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    6,
+    0,
+    6
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt01_Fault": 1
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch1_ChFault": 1
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0003N0",
+   "original_rule_id": "Rung1FromMainL0003N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    7,
+    0,
+    7
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt01_Fault": 0
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch1_ChFault": 0
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0004P0",
+   "original_rule_id": "Rung1FromMainL0004P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    8,
+    0,
+    8
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt02_Data": 1
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch2_ChData": 1
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0004N0",
+   "original_rule_id": "Rung1FromMainL0004N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    9,
+    0,
+    9
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt02_Data": 0
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch2_ChData": 0
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0005P0",
+   "original_rule_id": "Rung1FromMainL0005P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    10,
+    0,
+    10
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt02_Fault": 1
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch2_ChFault": 1
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0005N0",
+   "original_rule_id": "Rung1FromMainL0005N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    11,
+    0,
+    11
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt02_Fault": 0
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch2_ChFault": 0
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0006P0",
+   "original_rule_id": "Rung1FromMainL0006P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    12,
+    0,
+    12
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt03_Data": 1
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch3_ChData": 1
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0006N0",
+   "original_rule_id": "Rung1FromMainL0006N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    13,
+    0,
+    13
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt03_Data": 0
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch3_ChData": 0
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0007P0",
+   "original_rule_id": "Rung1FromMainL0007P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    14,
+    0,
+    14
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt03_Fault": 1
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch3_ChFault": 1
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0007N0",
+   "original_rule_id": "Rung1FromMainL0007N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    15,
+    0,
+    15
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt03_Fault": 0
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch3_ChFault": 0
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0008P0",
+   "original_rule_id": "Rung1FromMainL0008P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    16,
+    0,
+    16
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt04_Data": 1
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch4_ChData": 1
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0008N0",
+   "original_rule_id": "Rung1FromMainL0008N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    17,
+    0,
+    17
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt04_Data": 0
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch4_ChData": 0
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0009P0",
+   "original_rule_id": "Rung1FromMainL0009P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    18,
+    0,
+    18
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt04_Fault": 1
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch4_ChFault": 1
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0009N0",
+   "original_rule_id": "Rung1FromMainL0009N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    19,
+    0,
+    19
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt04_Fault": 0
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch4_ChFault": 0
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0010P0",
+   "original_rule_id": "Rung1FromMainL0010P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    20,
+    0,
+    20
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt05_Data": 1
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch5_ChData": 1
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0010N0",
+   "original_rule_id": "Rung1FromMainL0010N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    21,
+    0,
+    21
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt05_Data": 0
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch5_ChData": 0
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0011P0",
+   "original_rule_id": "Rung1FromMainL0011P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    22,
+    0,
+    22
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt05_Fault": 1
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch5_ChFault": 1
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0011N0",
+   "original_rule_id": "Rung1FromMainL0011N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    23,
+    0,
+    23
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt05_Fault": 0
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch5_ChFault": 0
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0012P0",
+   "original_rule_id": "Rung1FromMainL0012P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    24,
+    0,
+    24
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt06_Data": 1
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch6_ChData": 1
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0012N0",
+   "original_rule_id": "Rung1FromMainL0012N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    25,
+    0,
+    25
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt06_Data": 0
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch6_ChData": 0
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0013P0",
+   "original_rule_id": "Rung1FromMainL0013P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    26,
+    0,
+    26
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt06_Fault": 1
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch6_ChFault": 1
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0013N0",
+   "original_rule_id": "Rung1FromMainL0013N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    27,
+    0,
+    27
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt06_Fault": 0
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch6_ChFault": 0
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0014P0",
+   "original_rule_id": "Rung1FromMainL0014P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    28,
+    0,
+    28
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt07_Data": 1
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch7_ChData": 1
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0014N0",
+   "original_rule_id": "Rung1FromMainL0014N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    29,
+    0,
+    29
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt07_Data": 0
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch7_ChData": 0
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0015P0",
+   "original_rule_id": "Rung1FromMainL0015P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    30,
+    0,
+    30
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt07_Fault": 1
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch7_ChFault": 1
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0015N0",
+   "original_rule_id": "Rung1FromMainL0015N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    31,
+    0,
+    31
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt07_Fault": 0
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch7_ChFault": 0
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0016P0",
+   "original_rule_id": "Rung1FromMainL0016P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    32,
+    0,
+    32
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt08_Data": 1
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch8_ChData": 1
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0016N0",
+   "original_rule_id": "Rung1FromMainL0016N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    33,
+    0,
+    33
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt08_Data": 0
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch8_ChData": 0
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0017P0",
+   "original_rule_id": "Rung1FromMainL0017P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    34,
+    0,
+    34
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt08_Fault": 1
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch8_ChFault": 1
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0017N0",
+   "original_rule_id": "Rung1FromMainL0017N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    35,
+    0,
+    35
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt08_Fault": 0
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch8_ChFault": 0
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0018P0",
+   "original_rule_id": "Rung1FromMainL0018P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    36,
+    0,
+    36
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt09_Data": 1
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch9_ChData": 1
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0018N0",
+   "original_rule_id": "Rung1FromMainL0018N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    37,
+    0,
+    37
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt09_Data": 0
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch9_ChData": 0
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0019P0",
+   "original_rule_id": "Rung1FromMainL0019P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    38,
+    0,
+    38
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt09_Fault": 1
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch9_ChFault": 1
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0019N0",
+   "original_rule_id": "Rung1FromMainL0019N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    39,
+    0,
+    39
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt09_Fault": 0
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch9_ChFault": 0
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0020P0",
+   "original_rule_id": "Rung1FromMainL0020P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    40,
+    0,
+    40
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt10_Data": 1
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch10_ChData": 1
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0020N0",
+   "original_rule_id": "Rung1FromMainL0020N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    41,
+    0,
+    41
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt10_Data": 0
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch10_ChData": 0
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0021P0",
+   "original_rule_id": "Rung1FromMainL0021P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    42,
+    0,
+    42
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt10_Fault": 1
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch10_ChFault": 1
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0021N0",
+   "original_rule_id": "Rung1FromMainL0021N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    43,
+    0,
+    43
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt10_Fault": 0
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch10_ChFault": 0
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0022P0",
+   "original_rule_id": "Rung1FromMainL0022P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    44,
+    0,
+    44
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt11_Data": 1
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch11_ChData": 1
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0022N0",
+   "original_rule_id": "Rung1FromMainL0022N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    45,
+    0,
+    45
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt11_Data": 0
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch11_ChData": 0
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0023P0",
+   "original_rule_id": "Rung1FromMainL0023P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    46,
+    0,
+    46
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt11_Fault": 1
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch11_ChFault": 1
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0023N0",
+   "original_rule_id": "Rung1FromMainL0023N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    47,
+    0,
+    47
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt11_Fault": 0
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch11_ChFault": 0
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0024P0",
+   "original_rule_id": "Rung1FromMainL0024P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    48,
+    0,
+    48
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt12_Data": 1
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch12_ChData": 1
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0024N0",
+   "original_rule_id": "Rung1FromMainL0024N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    49,
+    0,
+    49
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt12_Data": 0
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch12_ChData": 0
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0025P0",
+   "original_rule_id": "Rung1FromMainL0025P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    50,
+    0,
+    50
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt12_Fault": 1
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch12_ChFault": 1
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0025N0",
+   "original_rule_id": "Rung1FromMainL0025N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    51,
+    0,
+    51
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt12_Fault": 0
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch12_ChFault": 0
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0026P0",
+   "original_rule_id": "Rung1FromMainL0026P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    52,
+    0,
+    52
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt13_Data": 1
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch13_ChData": 1
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0026N0",
+   "original_rule_id": "Rung1FromMainL0026N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    53,
+    0,
+    53
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt13_Data": 0
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch13_ChData": 0
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0027P0",
+   "original_rule_id": "Rung1FromMainL0027P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    54,
+    0,
+    54
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt13_Fault": 1
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch13_ChFault": 1
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0027N0",
+   "original_rule_id": "Rung1FromMainL0027N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    55,
+    0,
+    55
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt13_Fault": 0
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch13_ChFault": 0
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0028P0",
+   "original_rule_id": "Rung1FromMainL0028P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    56,
+    0,
+    56
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt14_Data": 1
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch14_ChData": 1
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0028N0",
+   "original_rule_id": "Rung1FromMainL0028N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    57,
+    0,
+    57
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt14_Data": 0
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch14_ChData": 0
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0029P0",
+   "original_rule_id": "Rung1FromMainL0029P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    58,
+    0,
+    58
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt14_Fault": 1
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch14_ChFault": 1
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0029N0",
+   "original_rule_id": "Rung1FromMainL0029N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    59,
+    0,
+    59
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt14_Fault": 0
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch14_ChFault": 0
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0030P0",
+   "original_rule_id": "Rung1FromMainL0030P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    60,
+    0,
+    60
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt15_Data": 1
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch15_ChData": 1
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0030N0",
+   "original_rule_id": "Rung1FromMainL0030N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    61,
+    0,
+    61
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt15_Data": 0
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch15_ChData": 0
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0031P0",
+   "original_rule_id": "Rung1FromMainL0031P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    62,
+    0,
+    62
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt15_Fault": 1
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch15_ChFault": 1
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0031N0",
+   "original_rule_id": "Rung1FromMainL0031N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    63,
+    0,
+    63
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt15_Fault": 0
+   },
+   "writes": {
+    "M_Rung1FromMainL_Ch15_ChFault": 0
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0032P0",
+   "original_rule_id": "Rung1FromMainL0032P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    64,
+    0,
+    64
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt00_Fault": 1
+   },
+   "writes": {
+    "M_Rung1FromMainL_IO_Faults": 1
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0032P1",
+   "original_rule_id": "Rung1FromMainL0032P1",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    65,
+    0,
+    65
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt00_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt01_Fault": 1
+   },
+   "writes": {
+    "M_Rung1FromMainL_IO_Faults": 1
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0032P2",
+   "original_rule_id": "Rung1FromMainL0032P2",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    66,
+    0,
+    66
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt00_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt01_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt02_Fault": 1
+   },
+   "writes": {
+    "M_Rung1FromMainL_IO_Faults": 1
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0032P3",
+   "original_rule_id": "Rung1FromMainL0032P3",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    67,
+    0,
+    67
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt00_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt01_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt02_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt03_Fault": 1
+   },
+   "writes": {
+    "M_Rung1FromMainL_IO_Faults": 1
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0032P4",
+   "original_rule_id": "Rung1FromMainL0032P4",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    68,
+    0,
+    68
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt00_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt01_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt02_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt03_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt04_Fault": 1
+   },
+   "writes": {
+    "M_Rung1FromMainL_IO_Faults": 1
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0032P5",
+   "original_rule_id": "Rung1FromMainL0032P5",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    69,
+    0,
+    69
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt00_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt01_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt02_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt03_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt04_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt05_Fault": 1
+   },
+   "writes": {
+    "M_Rung1FromMainL_IO_Faults": 1
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0032P6",
+   "original_rule_id": "Rung1FromMainL0032P6",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    70,
+    0,
+    70
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt00_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt01_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt02_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt03_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt04_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt05_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt06_Fault": 1
+   },
+   "writes": {
+    "M_Rung1FromMainL_IO_Faults": 1
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0032P7",
+   "original_rule_id": "Rung1FromMainL0032P7",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    71,
+    0,
+    71
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt00_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt01_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt02_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt03_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt04_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt05_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt06_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt07_Fault": 1
+   },
+   "writes": {
+    "M_Rung1FromMainL_IO_Faults": 1
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0032P8",
+   "original_rule_id": "Rung1FromMainL0032P8",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    72,
+    0,
+    72
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt00_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt01_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt02_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt03_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt04_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt05_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt06_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt07_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt08_Fault": 1
+   },
+   "writes": {
+    "M_Rung1FromMainL_IO_Faults": 1
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0032P9",
+   "original_rule_id": "Rung1FromMainL0032P9",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    73,
+    0,
+    73
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt00_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt01_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt02_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt03_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt04_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt05_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt06_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt07_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt08_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt09_Fault": 1
+   },
+   "writes": {
+    "M_Rung1FromMainL_IO_Faults": 1
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0032P10",
+   "original_rule_id": "Rung1FromMainL0032P10",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    74,
+    0,
+    74
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt00_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt01_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt02_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt03_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt04_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt05_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt06_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt07_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt08_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt09_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt10_Fault": 1
+   },
+   "writes": {
+    "M_Rung1FromMainL_IO_Faults": 1
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0032P11",
+   "original_rule_id": "Rung1FromMainL0032P11",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    75,
+    0,
+    75
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt00_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt01_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt02_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt03_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt04_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt05_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt06_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt07_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt08_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt09_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt10_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt11_Fault": 1
+   },
+   "writes": {
+    "M_Rung1FromMainL_IO_Faults": 1
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0032P12",
+   "original_rule_id": "Rung1FromMainL0032P12",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    76,
+    0,
+    76
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt00_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt01_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt02_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt03_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt04_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt05_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt06_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt07_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt08_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt09_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt10_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt11_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt12_Fault": 1
+   },
+   "writes": {
+    "M_Rung1FromMainL_IO_Faults": 1
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0032P13",
+   "original_rule_id": "Rung1FromMainL0032P13",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    77,
+    0,
+    77
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt00_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt01_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt02_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt03_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt04_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt05_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt06_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt07_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt08_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt09_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt10_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt11_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt12_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt13_Fault": 1
+   },
+   "writes": {
+    "M_Rung1FromMainL_IO_Faults": 1
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0032P14",
+   "original_rule_id": "Rung1FromMainL0032P14",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    78,
+    0,
+    78
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt00_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt01_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt02_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt03_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt04_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt05_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt06_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt07_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt08_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt09_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt10_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt11_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt12_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt13_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt14_Fault": 1
+   },
+   "writes": {
+    "M_Rung1FromMainL_IO_Faults": 1
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0032P15",
+   "original_rule_id": "Rung1FromMainL0032P15",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    79,
+    0,
+    79
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt00_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt01_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt02_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt03_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt04_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt05_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt06_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt07_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt08_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt09_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt10_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt11_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt12_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt13_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt14_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt15_Fault": 1
+   },
+   "writes": {
+    "M_Rung1FromMainL_IO_Faults": 1
+   }
+  },
+  {
+   "rule_id": "Rung1FromMainL0032N0",
+   "original_rule_id": "Rung1FromMainL0032N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    80,
+    0,
+    80
+   ],
+   "reads": {
+    "I_Rung1FromMainL_Input_Data_Pt00_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt01_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt02_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt03_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt04_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt05_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt06_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt07_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt08_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt09_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt10_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt11_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt12_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt13_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt14_Fault": 0,
+    "I_Rung1FromMainL_Input_Data_Pt15_Fault": 0
+   },
+   "writes": {
+    "M_Rung1FromMainL_IO_Faults": 0
+   }
+  }
+ ]
+}

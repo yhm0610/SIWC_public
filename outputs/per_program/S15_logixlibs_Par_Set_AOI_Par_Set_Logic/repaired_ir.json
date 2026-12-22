@@ -1,0 +1,253 @@
+{
+ "program": "S15_logixlibs_Par_Set_AOI_Par_Set_Logic",
+ "annotations": false,
+ "configuration": {
+  "coupling": "sequential",
+  "scope": "full",
+  "method": "priority",
+  "placement": "virtual"
+ },
+ "compacted": true,
+ "semantics": "D1-D6: one pass in list order, rules hold their value when the guard is false",
+ "variables": [
+  {
+   "name": "I_ParSetLogic_CMP_EQU_Type_1",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_ParSetLogic_CMP_EQU_Type_2",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_ParSetLogic_CMP_EQU_Type_3",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_ParSetLogic_CMP_EQU_Type_4",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_ParSetLogic_CMP_EQU_Type_5",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_ParSetLogic_CMP_EQU_Type_6",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_ParSetLogic_CMP_EQU_Type_7",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_ParSetLogic_CMP_EQU_Type_8",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_ParSetLogic_CMP_EQU_Type_9",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_ParSetLogic_asBOOL",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "M_ParSetLogic_Par_Cast",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_ParSetLogic_Par_Cast_Bit0",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_ParSetLogic_Par_Cast_Bit1",
+   "class": "internal",
+   "auxiliary": null
+  }
+ ],
+ "rules": [
+  {
+   "rule_id": "ParSetLogic0000P0",
+   "original_rule_id": "ParSetLogic0000P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    0,
+    0,
+    0
+   ],
+   "reads": {
+    "I_ParSetLogic_CMP_EQU_Type_1": 1,
+    "I_ParSetLogic_asBOOL": 1
+   },
+   "writes": {
+    "M_ParSetLogic_Par_Cast_Bit0": 1
+   }
+  },
+  {
+   "rule_id": "ParSetLogic0001P0",
+   "original_rule_id": "ParSetLogic0001P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    1,
+    0,
+    1
+   ],
+   "reads": {
+    "I_ParSetLogic_CMP_EQU_Type_1": 1,
+    "I_ParSetLogic_asBOOL": 0
+   },
+   "writes": {
+    "M_ParSetLogic_Par_Cast_Bit1": 0
+   }
+  },
+  {
+   "rule_id": "ParSetLogic0002P0",
+   "original_rule_id": "ParSetLogic0002P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    2,
+    0,
+    2
+   ],
+   "reads": {
+    "I_ParSetLogic_CMP_EQU_Type_2": 1
+   },
+   "writes": {
+    "M_ParSetLogic_Par_Cast": 1
+   }
+  },
+  {
+   "rule_id": "ParSetLogic0003P0",
+   "original_rule_id": "ParSetLogic0003P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    3,
+    0,
+    3
+   ],
+   "reads": {
+    "I_ParSetLogic_CMP_EQU_Type_3": 1
+   },
+   "writes": {
+    "M_ParSetLogic_Par_Cast": 1
+   }
+  },
+  {
+   "rule_id": "ParSetLogic0004P0",
+   "original_rule_id": "ParSetLogic0004P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    4,
+    0,
+    4
+   ],
+   "reads": {
+    "I_ParSetLogic_CMP_EQU_Type_4": 1
+   },
+   "writes": {
+    "M_ParSetLogic_Par_Cast": 1
+   }
+  },
+  {
+   "rule_id": "ParSetLogic0005P0",
+   "original_rule_id": "ParSetLogic0005P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    5,
+    0,
+    5
+   ],
+   "reads": {
+    "I_ParSetLogic_CMP_EQU_Type_5": 1
+   },
+   "writes": {
+    "M_ParSetLogic_Par_Cast": 1
+   }
+  },
+  {
+   "rule_id": "ParSetLogic0006P0",
+   "original_rule_id": "ParSetLogic0006P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    6,
+    0,
+    6
+   ],
+   "reads": {
+    "I_ParSetLogic_CMP_EQU_Type_6": 1
+   },
+   "writes": {
+    "M_ParSetLogic_Par_Cast": 1
+   }
+  },
+  {
+   "rule_id": "ParSetLogic0007P0",
+   "original_rule_id": "ParSetLogic0007P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    7,
+    0,
+    7
+   ],
+   "reads": {
+    "I_ParSetLogic_CMP_EQU_Type_7": 1
+   },
+   "writes": {
+    "M_ParSetLogic_Par_Cast": 1
+   }
+  },
+  {
+   "rule_id": "ParSetLogic0008P0",
+   "original_rule_id": "ParSetLogic0008P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    8,
+    0,
+    8
+   ],
+   "reads": {
+    "I_ParSetLogic_CMP_EQU_Type_8": 1
+   },
+   "writes": {
+    "M_ParSetLogic_Par_Cast": 1
+   }
+  },
+  {
+   "rule_id": "ParSetLogic0009P0",
+   "original_rule_id": "ParSetLogic0009P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    9,
+    0,
+    9
+   ],
+   "reads": {
+    "I_ParSetLogic_CMP_EQU_Type_9": 1
+   },
+   "writes": {
+    "M_ParSetLogic_Par_Cast": 1
+   }
+  }
+ ]
+}

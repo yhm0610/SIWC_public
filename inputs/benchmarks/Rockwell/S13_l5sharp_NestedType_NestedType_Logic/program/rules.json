@@ -1,0 +1,22 @@
+{
+ "program": "S13_l5sharp_NestedType_NestedType_Logic",
+ "version": "v1",
+ "module_order": [
+  "NestedtypeLogi"
+ ],
+ "rule_count": 1,
+ "rules": [
+  {
+   "id": "NestedtypeLogi0000P0",
+   "module": "NestedtypeLogi",
+   "title": "OUT InputTest @rung0",
+   "guard": "TRUE",
+   "reads": [],
+   "writes": [
+    "M_NestedtypeLogi_InputTest:=1"
+   ],
+   "action": "M_NestedtypeLogi_InputTest := 1",
+   "note": "routine=Logic; rung=0; source=OUT InputTest; arm=energise"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+MODULE main
+VAR
+  in_0 : boolean; -- I_GTimerLatchMix_Ack
+  in_1 : boolean; -- I_GTimerLatchMix_T0_Q
+  q_v2 : boolean; -- O_GTimerLatchMix_Alarm
+  p_v2 : boolean; -- O_GTimerLatchMix_Alarm
+  p_v3 : boolean; -- M_NORM_AUX_0001
+  p_v4 : boolean; -- M_NORM_AUX_0002
+DEFINE
+  q_g0 := in_1; -- GTimerLatchMix0001P0
+  q_x0_2 := q_g0 | q_v2;
+  q_g1 := in_0; -- GTimerLatchMix0002P0
+  q_x1_2 := !q_g1 & q_x0_2;
+  p_g0 := in_1; -- GTimerLatchMix0001P0__EE1
+  p_g1 := p_g0; -- GTimerLatchMix0001P0__EE2
+  p_x1_2 := p_g1 | p_v2;
+  p_g2 := in_0; -- GTimerLatchMix0002P0__EE1
+  p_g3 := p_g2; -- GTimerLatchMix0002P0__EE2
+  p_x3_2 := !p_g3 & p_x1_2;
+ASSIGN
+  init(q_v2) := FALSE;
+  next(q_v2) := q_x1_2;
+  init(p_v2) := FALSE;
+  next(p_v2) := p_x3_2;
+  init(p_v3) := FALSE;
+  next(p_v3) := p_g0;
+  init(p_v4) := FALSE;
+  next(p_v4) := p_g2;
+INVARSPEC NAME V4 := (q_x1_2 <-> p_x3_2)

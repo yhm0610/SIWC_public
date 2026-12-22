@@ -1,0 +1,99 @@
+{
+ "program": "mutual_exclusion_unsafe_mutexfail",
+ "annotations": false,
+ "configuration": {
+  "coupling": "sequential",
+  "scope": "full",
+  "method": "priority",
+  "placement": "virtual"
+ },
+ "compacted": true,
+ "semantics": "D1-D6: one pass in list order, rules hold their value when the guard is false",
+ "variables": [
+  {
+   "name": "I_Mutexfail_Enable",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "O_Mutexfail_A",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "O_Mutexfail_B",
+   "class": "external",
+   "auxiliary": null
+  }
+ ],
+ "rules": [
+  {
+   "rule_id": "Mutexfail0001P0__EE2",
+   "original_rule_id": "Mutexfail0001P0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    0,
+    0,
+    0
+   ],
+   "reads": {
+    "I_Mutexfail_Enable": 1
+   },
+   "writes": {
+    "O_Mutexfail_A": 1
+   }
+  },
+  {
+   "rule_id": "Mutexfail0001N0__EE2",
+   "original_rule_id": "Mutexfail0001N0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    1,
+    0,
+    1
+   ],
+   "reads": {
+    "I_Mutexfail_Enable": 0
+   },
+   "writes": {
+    "O_Mutexfail_A": 0
+   }
+  },
+  {
+   "rule_id": "Mutexfail0002P0__EE2",
+   "original_rule_id": "Mutexfail0002P0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    2,
+    0,
+    2
+   ],
+   "reads": {
+    "I_Mutexfail_Enable": 1
+   },
+   "writes": {
+    "O_Mutexfail_B": 1
+   }
+  },
+  {
+   "rule_id": "Mutexfail0002N0__EE2",
+   "original_rule_id": "Mutexfail0002N0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    3,
+    0,
+    3
+   ],
+   "reads": {
+    "I_Mutexfail_Enable": 0
+   },
+   "writes": {
+    "O_Mutexfail_B": 0
+   }
+  }
+ ]
+}

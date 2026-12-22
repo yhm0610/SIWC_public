@@ -1,0 +1,204 @@
+{
+ "program": "s15a_g_estop_reset_g_estop_reset",
+ "version": "v1",
+ "module_order": [
+  "GEstopReset"
+ ],
+ "rule_count": 13,
+ "rules": [
+  {
+   "id": "GEstopReset0001P0",
+   "module": "GEstopReset",
+   "title": "OUT ResetEdge @rung1",
+   "guard": "(!I_GEstopReset_Reset & O_GEstopReset_Reset_prev)",
+   "reads": [
+    "I_GEstopReset_Reset=0",
+    "O_GEstopReset_Reset_prev"
+   ],
+   "writes": [
+    "O_GEstopReset_ResetEdge:=1"
+   ],
+   "action": "O_GEstopReset_ResetEdge := 1",
+   "note": "source=OUT ResetEdge; arm=energise"
+  },
+  {
+   "id": "GEstopReset0001N0",
+   "module": "GEstopReset",
+   "title": "OUT ResetEdge @rung1",
+   "guard": "(I_GEstopReset_Reset)",
+   "reads": [
+    "I_GEstopReset_Reset"
+   ],
+   "writes": [
+    "O_GEstopReset_ResetEdge:=0"
+   ],
+   "action": "O_GEstopReset_ResetEdge := 0",
+   "note": "source=OUT ResetEdge; arm=de-energise"
+  },
+  {
+   "id": "GEstopReset0001N1",
+   "module": "GEstopReset",
+   "title": "OUT ResetEdge @rung1",
+   "guard": "(!I_GEstopReset_Reset & !O_GEstopReset_Reset_prev)",
+   "reads": [
+    "I_GEstopReset_Reset=0",
+    "O_GEstopReset_Reset_prev=0"
+   ],
+   "writes": [
+    "O_GEstopReset_ResetEdge:=0"
+   ],
+   "action": "O_GEstopReset_ResetEdge := 0",
+   "note": "source=OUT ResetEdge; arm=de-energise"
+  },
+  {
+   "id": "GEstopReset0002P0",
+   "module": "GEstopReset",
+   "title": "OUT Safe @rung2",
+   "guard": "(!I_GEstopReset_EStop & O_GEstopReset_ResetEdge)",
+   "reads": [
+    "I_GEstopReset_EStop=0",
+    "O_GEstopReset_ResetEdge"
+   ],
+   "writes": [
+    "O_GEstopReset_Safe:=1"
+   ],
+   "action": "O_GEstopReset_Safe := 1",
+   "note": "source=OUT Safe; arm=energise"
+  },
+  {
+   "id": "GEstopReset0002P1",
+   "module": "GEstopReset",
+   "title": "OUT Safe @rung2",
+   "guard": "(!I_GEstopReset_EStop & !O_GEstopReset_ResetEdge & O_GEstopReset_Safe)",
+   "reads": [
+    "I_GEstopReset_EStop=0",
+    "O_GEstopReset_ResetEdge=0",
+    "O_GEstopReset_Safe"
+   ],
+   "writes": [
+    "O_GEstopReset_Safe:=1"
+   ],
+   "action": "O_GEstopReset_Safe := 1",
+   "note": "source=OUT Safe; arm=energise"
+  },
+  {
+   "id": "GEstopReset0002N0",
+   "module": "GEstopReset",
+   "title": "OUT Safe @rung2",
+   "guard": "(I_GEstopReset_EStop)",
+   "reads": [
+    "I_GEstopReset_EStop"
+   ],
+   "writes": [
+    "O_GEstopReset_Safe:=0"
+   ],
+   "action": "O_GEstopReset_Safe := 0",
+   "note": "source=OUT Safe; arm=de-energise"
+  },
+  {
+   "id": "GEstopReset0002N1",
+   "module": "GEstopReset",
+   "title": "OUT Safe @rung2",
+   "guard": "(!I_GEstopReset_EStop & !O_GEstopReset_ResetEdge & !O_GEstopReset_Safe)",
+   "reads": [
+    "I_GEstopReset_EStop=0",
+    "O_GEstopReset_ResetEdge=0",
+    "O_GEstopReset_Safe=0"
+   ],
+   "writes": [
+    "O_GEstopReset_Safe:=0"
+   ],
+   "action": "O_GEstopReset_Safe := 0",
+   "note": "source=OUT Safe; arm=de-energise"
+  },
+  {
+   "id": "GEstopReset0003P0",
+   "module": "GEstopReset",
+   "title": "OUT Run @rung3",
+   "guard": "(!I_GEstopReset_EStop & O_GEstopReset_Safe & I_GEstopReset_Start)",
+   "reads": [
+    "I_GEstopReset_EStop=0",
+    "O_GEstopReset_Safe",
+    "I_GEstopReset_Start"
+   ],
+   "writes": [
+    "O_GEstopReset_Run:=1"
+   ],
+   "action": "O_GEstopReset_Run := 1",
+   "note": "source=OUT Run; arm=energise"
+  },
+  {
+   "id": "GEstopReset0003N0",
+   "module": "GEstopReset",
+   "title": "OUT Run @rung3",
+   "guard": "(I_GEstopReset_EStop)",
+   "reads": [
+    "I_GEstopReset_EStop"
+   ],
+   "writes": [
+    "O_GEstopReset_Run:=0"
+   ],
+   "action": "O_GEstopReset_Run := 0",
+   "note": "source=OUT Run; arm=de-energise"
+  },
+  {
+   "id": "GEstopReset0003N1",
+   "module": "GEstopReset",
+   "title": "OUT Run @rung3",
+   "guard": "(!I_GEstopReset_EStop & !O_GEstopReset_Safe)",
+   "reads": [
+    "I_GEstopReset_EStop=0",
+    "O_GEstopReset_Safe=0"
+   ],
+   "writes": [
+    "O_GEstopReset_Run:=0"
+   ],
+   "action": "O_GEstopReset_Run := 0",
+   "note": "source=OUT Run; arm=de-energise"
+  },
+  {
+   "id": "GEstopReset0003N2",
+   "module": "GEstopReset",
+   "title": "OUT Run @rung3",
+   "guard": "(!I_GEstopReset_EStop & O_GEstopReset_Safe & !I_GEstopReset_Start)",
+   "reads": [
+    "I_GEstopReset_EStop=0",
+    "O_GEstopReset_Safe",
+    "I_GEstopReset_Start=0"
+   ],
+   "writes": [
+    "O_GEstopReset_Run:=0"
+   ],
+   "action": "O_GEstopReset_Run := 0",
+   "note": "source=OUT Run; arm=de-energise"
+  },
+  {
+   "id": "GEstopReset0004P0",
+   "module": "GEstopReset",
+   "title": "OUT Reset_prev @rung4",
+   "guard": "(I_GEstopReset_Reset)",
+   "reads": [
+    "I_GEstopReset_Reset"
+   ],
+   "writes": [
+    "O_GEstopReset_Reset_prev:=1"
+   ],
+   "action": "O_GEstopReset_Reset_prev := 1",
+   "note": "source=OUT Reset_prev; arm=energise"
+  },
+  {
+   "id": "GEstopReset0004N0",
+   "module": "GEstopReset",
+   "title": "OUT Reset_prev @rung4",
+   "guard": "(!I_GEstopReset_Reset)",
+   "reads": [
+    "I_GEstopReset_Reset=0"
+   ],
+   "writes": [
+    "O_GEstopReset_Reset_prev:=0"
+   ],
+   "action": "O_GEstopReset_Reset_prev := 0",
+   "note": "source=OUT Reset_prev; arm=de-energise"
+  }
+ ]
+}

@@ -1,0 +1,159 @@
+{
+ "program": "s15a_g_door_reversal_g_door_reversal_momentary",
+ "version": "v1",
+ "module_order": [
+  "GDoorReversalM"
+ ],
+ "rule_count": 10,
+ "rules": [
+  {
+   "id": "GDoorReversalM0001P0",
+   "module": "GDoorReversalM",
+   "title": "OUT Reversing @rung1",
+   "guard": "(I_GDoorReversalM_Beam & !I_GDoorReversalM_TopLimit)",
+   "reads": [
+    "I_GDoorReversalM_Beam",
+    "I_GDoorReversalM_TopLimit=0"
+   ],
+   "writes": [
+    "O_GDoorReversalM_Reversing:=1"
+   ],
+   "action": "O_GDoorReversalM_Reversing := 1",
+   "note": "source=OUT Reversing; arm=energise"
+  },
+  {
+   "id": "GDoorReversalM0001N0",
+   "module": "GDoorReversalM",
+   "title": "OUT Reversing @rung1",
+   "guard": "(!I_GDoorReversalM_Beam)",
+   "reads": [
+    "I_GDoorReversalM_Beam=0"
+   ],
+   "writes": [
+    "O_GDoorReversalM_Reversing:=0"
+   ],
+   "action": "O_GDoorReversalM_Reversing := 0",
+   "note": "source=OUT Reversing; arm=de-energise"
+  },
+  {
+   "id": "GDoorReversalM0001N1",
+   "module": "GDoorReversalM",
+   "title": "OUT Reversing @rung1",
+   "guard": "(I_GDoorReversalM_Beam & I_GDoorReversalM_TopLimit)",
+   "reads": [
+    "I_GDoorReversalM_Beam",
+    "I_GDoorReversalM_TopLimit"
+   ],
+   "writes": [
+    "O_GDoorReversalM_Reversing:=0"
+   ],
+   "action": "O_GDoorReversalM_Reversing := 0",
+   "note": "source=OUT Reversing; arm=de-energise"
+  },
+  {
+   "id": "GDoorReversalM0002P0",
+   "module": "GDoorReversalM",
+   "title": "OUT MoveDown @rung2",
+   "guard": "(!I_GDoorReversalM_Beam & I_GDoorReversalM_CloseCmd & !O_GDoorReversalM_Reversing)",
+   "reads": [
+    "I_GDoorReversalM_Beam=0",
+    "I_GDoorReversalM_CloseCmd",
+    "O_GDoorReversalM_Reversing=0"
+   ],
+   "writes": [
+    "O_GDoorReversalM_MoveDown:=1"
+   ],
+   "action": "O_GDoorReversalM_MoveDown := 1",
+   "note": "source=OUT MoveDown; arm=energise"
+  },
+  {
+   "id": "GDoorReversalM0002N0",
+   "module": "GDoorReversalM",
+   "title": "OUT MoveDown @rung2",
+   "guard": "(I_GDoorReversalM_Beam)",
+   "reads": [
+    "I_GDoorReversalM_Beam"
+   ],
+   "writes": [
+    "O_GDoorReversalM_MoveDown:=0"
+   ],
+   "action": "O_GDoorReversalM_MoveDown := 0",
+   "note": "source=OUT MoveDown; arm=de-energise"
+  },
+  {
+   "id": "GDoorReversalM0002N1",
+   "module": "GDoorReversalM",
+   "title": "OUT MoveDown @rung2",
+   "guard": "(!I_GDoorReversalM_Beam & !I_GDoorReversalM_CloseCmd)",
+   "reads": [
+    "I_GDoorReversalM_Beam=0",
+    "I_GDoorReversalM_CloseCmd=0"
+   ],
+   "writes": [
+    "O_GDoorReversalM_MoveDown:=0"
+   ],
+   "action": "O_GDoorReversalM_MoveDown := 0",
+   "note": "source=OUT MoveDown; arm=de-energise"
+  },
+  {
+   "id": "GDoorReversalM0002N2",
+   "module": "GDoorReversalM",
+   "title": "OUT MoveDown @rung2",
+   "guard": "(!I_GDoorReversalM_Beam & I_GDoorReversalM_CloseCmd & O_GDoorReversalM_Reversing)",
+   "reads": [
+    "I_GDoorReversalM_Beam=0",
+    "I_GDoorReversalM_CloseCmd",
+    "O_GDoorReversalM_Reversing"
+   ],
+   "writes": [
+    "O_GDoorReversalM_MoveDown:=0"
+   ],
+   "action": "O_GDoorReversalM_MoveDown := 0",
+   "note": "source=OUT MoveDown; arm=de-energise"
+  },
+  {
+   "id": "GDoorReversalM0003P0",
+   "module": "GDoorReversalM",
+   "title": "OUT MoveUp @rung3",
+   "guard": "(I_GDoorReversalM_OpenCmd)",
+   "reads": [
+    "I_GDoorReversalM_OpenCmd"
+   ],
+   "writes": [
+    "O_GDoorReversalM_MoveUp:=1"
+   ],
+   "action": "O_GDoorReversalM_MoveUp := 1",
+   "note": "source=OUT MoveUp; arm=energise"
+  },
+  {
+   "id": "GDoorReversalM0003P1",
+   "module": "GDoorReversalM",
+   "title": "OUT MoveUp @rung3",
+   "guard": "(!I_GDoorReversalM_OpenCmd & O_GDoorReversalM_Reversing)",
+   "reads": [
+    "I_GDoorReversalM_OpenCmd=0",
+    "O_GDoorReversalM_Reversing"
+   ],
+   "writes": [
+    "O_GDoorReversalM_MoveUp:=1"
+   ],
+   "action": "O_GDoorReversalM_MoveUp := 1",
+   "note": "source=OUT MoveUp; arm=energise"
+  },
+  {
+   "id": "GDoorReversalM0003N0",
+   "module": "GDoorReversalM",
+   "title": "OUT MoveUp @rung3",
+   "guard": "(!I_GDoorReversalM_OpenCmd & !O_GDoorReversalM_Reversing)",
+   "reads": [
+    "I_GDoorReversalM_OpenCmd=0",
+    "O_GDoorReversalM_Reversing=0"
+   ],
+   "writes": [
+    "O_GDoorReversalM_MoveUp:=0"
+   ],
+   "action": "O_GDoorReversalM_MoveUp := 0",
+   "note": "source=OUT MoveUp; arm=de-energise"
+  }
+ ]
+}

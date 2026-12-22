@@ -1,0 +1,7 @@
+benchmark,placement,rungs_before_compaction,rows_before_compaction,rungs,rows,resolution_aux,siwc_at_redetection,redundant_at_redetection,mismatch
+first workcell,virtual,1116,1042,710,734,344,0,521,0.000 (0/60000)
+first workcell,exclusion only,616,521,425,407,44,122,425,0.308 (18497/60000)
+"first workcell, annotations",virtual,1123,1036,703,726,340,0,518,0.057 (3441/60000)
+"first workcell, annotations",exclusion only,618,518,421,400,40,122,422,0.340 (20374/60000)
+public total,virtual,2339,3071,1039,2282,41,0,72,0.000 (0/6900000)
+public total,exclusion only,2239,2972,984,2238,4,2,65,0.001 (3768/6900000)

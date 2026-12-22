@@ -1,0 +1,77 @@
+MODULE main
+VAR
+  in_0 : boolean; -- I_LightControl_TOF0_Q
+  in_1 : boolean; -- I_LightControl_control_button_down_RISE
+  in_2 : boolean; -- I_LightControl_control_button_up_RISE
+  q_v3 : boolean; -- M_LightControl_lights_buttons_state
+  q_v4 : boolean; -- O_LightControl_stairs_light
+  p_v3 : boolean; -- M_LightControl_lights_buttons_state
+  p_v4 : boolean; -- O_LightControl_stairs_light
+  p_v5 : boolean; -- M_PRIO_F1_LightControl0001P0__MR2_1
+  p_v6 : boolean; -- M_PRIO_F0_LightControl0001P0__MR2_1
+  p_v7 : boolean; -- M_PRIO_P_LightControl0001P1__MR2_LightControl0001P0__MR2
+  p_v8 : boolean; -- M_PRIO_F1_LightControl0001P1__MR2_1
+  p_v9 : boolean; -- M_PRIO_F0_LightControl0001P1__MR2_1
+  p_v10 : boolean; -- M_PRIO_P_LightControl0002P0__MR2_LightControl0001P1__MR2
+  p_v11 : boolean; -- M_PRIO_N_LightControl0002P0__MR2_3
+  p_v12 : boolean; -- M_PRIO_F0_LightControl0002P0__MR2_1
+  p_v13 : boolean; -- M_PRIO_P_LightControl0002P1__MR2_LightControl0001P1__MR2
+  p_v14 : boolean; -- M_PRIO_N_LightControl0002P1__MR2_3
+  p_v15 : boolean; -- M_PRIO_F0_LightControl0002P1__MR2_1
+DEFINE
+  q_g0 := in_1 & !q_v3; -- LightControl0001P0
+  q_x0_3 := q_g0 | q_v3;
+  q_g1 := in_2 & !in_1 & !q_x0_3; -- LightControl0001P1
+  q_x1_3 := q_g1 | q_x0_3;
+  q_g2 := in_1 & q_x1_3; -- LightControl0002P0
+  q_x2_3 := !q_g2 & q_x1_3;
+  q_g3 := in_2 & q_x2_3 & !in_1; -- LightControl0002P1
+  q_x3_3 := !q_g3 & q_x2_3;
+  q_g4 := in_0; -- LightControl0003P0
+  q_x4_4 := q_g4 | q_v4;
+  q_g5 := q_x3_3 & !in_0; -- LightControl0003P1
+  q_x5_4 := q_g5 | q_x4_4;
+  q_g6 := !in_0 & !q_x3_3; -- LightControl0003N0
+  q_x6_4 := !q_g6 & q_x5_4;
+  p_g0 := in_1 & !p_v3; -- PRIO_F1__LightControl0001P0__MR2__1
+  p_g1 := in_1 & !p_v3; -- PRIO_F0__LightControl0001P0__MR2__1
+  p_g2 := p_g0 & p_g1; -- PRIO_P__LightControl0001P1__MR2__LightControl0001P0__MR2__LightControl0002P0__MR2__3
+  p_g3 := in_2 & !in_1 & !p_v3 & !p_g2; -- PRIO_F1__LightControl0001P1__MR2__1
+  p_g4 := in_2 & !in_1 & !p_v3 & !p_g2; -- PRIO_F0__LightControl0001P1__MR2__1
+  p_g5 := p_g3 & p_g4; -- PRIO_P__LightControl0002P0__MR2__LightControl0001P1__MR2__LightControl0002P1__MR2__3
+  p_g6 := !p_v3 & !p_g2 & !p_g5; -- PRIO_N__LightControl0002P0__MR2__3
+  p_g7 := in_1 & !p_g6; -- PRIO_F0__LightControl0002P0__MR2__1
+  p_g8 := in_1 & p_g7 & !p_g6; -- LightControl0002P0__MR2
+  p_x8_3 := !p_g8 & p_v3;
+  p_g9 := p_g0 & p_g1 & !p_g7; -- LightControl0001P0__MR2__PRV1_1
+  p_x9_3 := p_g9 | p_x8_3;
+  p_g10 := p_g3 & p_g4 & !p_g7; -- PRIO_P__LightControl0002P1__MR2__LightControl0001P1__MR2__LightControl0002P1__MR2__3
+  p_g11 := !p_x9_3 & !p_g10; -- PRIO_N__LightControl0002P1__MR2__3
+  p_g12 := in_2 & !in_1 & !p_g11; -- PRIO_F0__LightControl0002P1__MR2__1
+  p_g13 := in_2 & p_g12 & !in_1 & !p_g11; -- LightControl0002P1__MR2
+  p_x13_3 := !p_g13 & p_x9_3;
+  p_g14 := p_g3 & p_g4 & !p_g7 & !p_g12; -- LightControl0001P1__MR2__PRV1_1
+  p_x14_3 := p_g14 | p_x13_3;
+  p_g15 := in_0; -- LightControl0003P0__EE2
+  p_x15_4 := p_g15 | p_v4;
+  p_g16 := p_x14_3 & !in_0; -- LightControl0003P1__MR2
+  p_x16_4 := p_g16 | p_x15_4;
+  p_g17 := !in_0 & !p_x14_3; -- LightControl0003N0__MR2
+  p_x17_4 := !p_g17 & p_x16_4;
+ASSIGN
+  next(q_v3) := q_x3_3;
+  next(q_v4) := q_x6_4;
+  next(p_v3) := p_x14_3;
+  next(p_v4) := p_x17_4;
+  next(p_v5) := p_g0;
+  next(p_v6) := p_g1;
+  next(p_v7) := p_g2;
+  next(p_v8) := p_g3;
+  next(p_v9) := p_g4;
+  next(p_v10) := p_g5;
+  next(p_v11) := p_g6;
+  next(p_v12) := p_g7;
+  next(p_v13) := p_g10;
+  next(p_v14) := p_g11;
+  next(p_v15) := p_g12;
+INVARSPEC NAME IND := ((q_v3 <-> p_v3) & (q_v4 <-> p_v4)) -> ((q_x3_3 <-> p_x14_3) & (q_x6_4 <-> p_x17_4))

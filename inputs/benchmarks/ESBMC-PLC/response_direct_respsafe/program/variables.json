@@ -1,0 +1,33 @@
+{
+ "program": "response_direct_respsafe",
+ "version": "v1",
+ "variables": [
+  {
+   "name": "I_Respsafe_Start",
+   "address": "Start:inputVars",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "Respsafe",
+    "group": "inputVars"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_Respsafe_Out",
+   "address": "Out:outputVars",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "Respsafe",
+    "group": "outputVars"
+   },
+   "addressed": true
+  }
+ ],
+ "partition_policy": {
+  "external_definition": "declared in an interface section the environment drives/observes, or carrying an address, or standing for a function-block output or edge pulse",
+  "internal_definition": "program-local state written by this program",
+  "encoding_basis": "address_presence"
+ }
+}

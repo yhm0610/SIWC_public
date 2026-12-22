@@ -1,0 +1,77 @@
+{
+ "program": "s15a_g_hvac_fan_delay_g_hvac_fan_delay_clean",
+ "version": "v1",
+ "variables": [
+  {
+   "name": "I_GHvacFanDelayC_cool_call",
+   "address": "cool_call:inputVars",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "GHvacFanDelayC",
+    "group": "inputVars"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_GHvacFanDelayC_enable",
+   "address": "enable:inputVars",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "GHvacFanDelayC",
+    "group": "inputVars"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_GHvacFanDelayC_heat_call",
+   "address": "heat_call:inputVars",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "GHvacFanDelayC",
+    "group": "inputVars"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_GHvacFanDelayC_cool",
+   "address": "cool:outputVars",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "GHvacFanDelayC",
+    "group": "outputVars"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_GHvacFanDelayC_fan",
+   "address": "fan:outputVars",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "GHvacFanDelayC",
+    "group": "outputVars"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_GHvacFanDelayC_heat",
+   "address": "heat:outputVars",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "GHvacFanDelayC",
+    "group": "outputVars"
+   },
+   "addressed": true
+  }
+ ],
+ "partition_policy": {
+  "external_definition": "declared in an interface section the environment drives/observes, or carrying an address, or standing for a function-block output or edge pulse",
+  "internal_definition": "program-local state written by this program",
+  "encoding_basis": "address_presence"
+ }
+}

@@ -1,0 +1,117 @@
+benchmark,program,rungs_original,rows_original,siwc_variables,siwc_rung_pairs,siwc_row_pairs,redundant_variables,redundant_rung_pairs,redundant_row_pairs,rungs_final,rows_final,resolution_aux,siwc_after,redundant_after_row_pairs
+first workcell,line3_packcell_a,357,152,119,246,255,116,250,282,710,734,344,0,521
+ESBMC-PLC,water_control_water_control,2,6,1,1,3,0,0,0,3,6,0,0,0
+ESBMC-PLC,stairs_light_light_control,3,7,1,1,2,0,0,0,16,18,11,0,0
+CONTROLLINO,dimmer_light_control_dimmer,5,11,0,0,0,0,0,0,5,11,0,0,0
+ESBMC-PLC,arithmetic_div_unsafe_arith,5,5,0,0,0,0,0,0,5,5,0,0,0
+ESBMC-PLC,conveyor_sequencing_conveyorsequencing,4,10,0,0,0,0,0,0,4,10,0,0,0
+ESBMC-PLC,emergency_shutdown_emergencyshutdown,5,10,1,1,1,1,3,3,7,11,1,0,3
+ESBMC-PLC,fault_injection_safe_guard,1,2,0,0,0,0,0,0,1,2,0,0,0
+ESBMC-PLC,function_blocks_safe_fb,1,2,0,0,0,0,0,0,1,2,0,0,0
+ESBMC-PLC,invariant_response_safe_signals,2,4,0,0,0,0,0,0,2,4,0,0,0
+ESBMC-PLC,missing_interlock_fail_missinginterlock,2,4,0,0,0,0,0,0,2,4,0,0,0
+ESBMC-PLC,motor_interlock_motorinterlock,2,10,0,0,0,0,0,0,2,10,0,0,0
+ESBMC-PLC,mutual_exclusion_unsafe_mutexfail,2,4,0,0,0,0,0,0,2,4,0,0,0
+ESBMC-PLC,response_blocked_fail_respfail,1,3,0,0,0,0,0,0,1,3,0,0,0
+ESBMC-PLC,response_direct_respsafe,1,2,0,0,0,0,0,0,1,2,0,0,0
+Rockwell,S13_l5sharp_ComplexType_ComplexType_Logic,4,4,0,0,0,0,0,0,4,4,0,0,0
+Rockwell,S13_l5sharp_Definitions_TestController_Logic,4,4,0,0,0,0,0,0,4,4,0,0,0
+Rockwell,S13_l5sharp_FBD_FBD_Logic,4,4,0,0,0,0,0,0,4,4,0,0,0
+Rockwell,S13_l5sharp_Instructions_aoi_Test_aoi_Test_Logic,4,4,0,0,0,0,0,0,4,4,0,0,0
+Rockwell,S13_l5sharp_LotOfTags_NProgram_Main,1,1,0,0,0,0,0,0,1,1,0,0,0
+Rockwell,S13_l5sharp_LotOfTags_TestController_Logic,4,4,0,0,0,0,0,0,4,4,0,0,0
+Rockwell,S13_l5sharp_Main_NProgram_Main,1,1,0,0,0,0,0,0,1,1,0,0,0
+Rockwell,S13_l5sharp_NestedType_NestedType_Logic,1,1,0,0,0,0,0,0,1,1,0,0,0
+Rockwell,S13_l5sharp_Rung1_from_Main_Rung1_from_Main_Logic,33,81,0,0,0,0,0,0,33,81,0,0,0
+Rockwell,S13_l5sharp_Rung2_from_Main_Rung2_from_Main_Logic,4,4,0,0,0,0,0,0,4,4,0,0,0
+Rockwell,S13_l5sharp_ST_ST_Logic,4,4,0,0,0,0,0,0,4,4,0,0,0
+Rockwell,S13_l5sharp_Simple_MainProgram_MainRoutine,1,2,0,0,0,0,0,0,1,2,0,0,0
+Rockwell,S13_l5sharp_TestProgram_TestProgram_Logic,4,4,0,0,0,0,0,0,4,4,0,0,0
+Rockwell,S13_l5sharp_Test_NProgram_Fault,1,1,0,0,0,0,0,0,1,1,0,0,0
+Rockwell,S13_l5sharp_Test_NProgram_Main,2,3,0,0,0,0,0,0,2,3,0,0,0
+Rockwell,S13_l5sharp_Test_TestController_Logic,4,4,0,0,0,0,0,0,4,4,0,0,0
+Rockwell,S13_l5sharp_aoi_Test_aoi_Test_Logic,1,1,0,0,0,0,0,0,1,1,0,0,0
+Rockwell,S14_acd_ACDTestsWithAOI_MainProgram_MainRoutine,2,4,0,0,0,0,0,0,2,4,0,0,0
+Rockwell,S15_logixlibs_Dev_PF525_Program_Dev_PF525_Interlocks,35,69,0,0,0,0,0,0,35,69,0,0,0
+Rockwell,S15_logixlibs_Dev_PF525_Program_Dev_PF525_Main,1,2,0,0,0,0,0,0,1,2,0,0,0
+Rockwell,S15_logixlibs_Dev_PF525_Program_Dev_PF525_Permissives,35,70,0,0,0,0,0,0,35,70,0,0,0
+Rockwell,S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S01_Clearing,33,65,0,0,0,0,0,0,33,65,0,0,0
+Rockwell,S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S02_Stopped,33,65,0,0,0,0,0,0,33,65,0,0,0
+Rockwell,S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S03_Starting,33,65,0,0,0,0,0,0,33,65,0,0,0
+Rockwell,S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S04_Idle,33,65,0,0,0,0,0,0,33,65,0,0,0
+Rockwell,S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S05_Suspended,33,65,0,0,0,0,0,0,33,65,0,0,0
+Rockwell,S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S06_Execute,32,64,0,0,0,0,0,0,32,64,0,0,0
+Rockwell,S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S07_Stopping,33,65,0,0,0,0,0,0,33,65,0,0,0
+Rockwell,S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S08_Aborting,33,65,0,0,0,0,0,0,33,65,0,0,0
+Rockwell,S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S09_Aborted,33,65,0,0,0,0,0,0,33,65,0,0,0
+Rockwell,S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S10_Holding,33,65,0,0,0,0,0,0,33,65,0,0,0
+Rockwell,S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S11_Held,33,65,0,0,0,0,0,0,33,65,0,0,0
+Rockwell,S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S12_UnHolding,33,65,0,0,0,0,0,0,33,65,0,0,0
+Rockwell,S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S13_Suspending,33,65,0,0,0,0,0,0,33,65,0,0,0
+Rockwell,S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S14_UnSuspendi,33,65,0,0,0,0,0,0,33,65,0,0,0
+Rockwell,S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S15_Resetting,33,65,0,0,0,0,0,0,33,65,0,0,0
+Rockwell,S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S16_Completing,33,65,0,0,0,0,0,0,33,65,0,0,0
+Rockwell,S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S17_Complete,33,65,0,0,0,0,0,0,33,65,0,0,0
+Rockwell,S15_logixlibs_Dev_Stacklight_Program_Dev_Stacklight_Main,18,38,0,0,0,0,0,0,18,38,0,0,0
+Rockwell,S15_logixlibs_Par_Set_AOI_Par_Set_Logic,3,10,0,0,0,1,28,28,3,10,0,0,28
+Rockwell,S13_l5sharp_LotOfTags_MainProgram_Main,9,13,2,2,2,1,1,1,14,18,5,0,1
+Rockwell,S13_l5sharp_Test_MainProgram_Main,10,14,2,2,2,1,1,1,15,19,5,0,1
+ESBMC-PLC suite,s15a_g_batch_mixer_g_batch_mixer_clean,2,6,0,0,0,0,0,0,2,6,0,0,0
+ESBMC-PLC suite,s15a_g_batch_mixer_g_batch_mixer_bomb,2,8,0,0,0,0,0,0,2,8,0,0,0
+ESBMC-PLC suite,s15a_g_batch_reactor_g_batch_reactor_clean,2,6,0,0,0,0,0,0,2,6,0,0,0
+ESBMC-PLC suite,s15a_g_batch_reactor_g_batch_reactor_bomb,2,8,0,0,0,0,0,0,2,8,0,0,0
+ESBMC-PLC suite,s15a_g_building_lighting_g_building_lighting_clean,2,5,0,0,0,0,0,0,2,5,0,0,0
+ESBMC-PLC suite,s15a_g_building_lighting_g_building_lighting_bomb,2,7,0,0,0,0,0,0,2,7,0,0,0
+ESBMC-PLC suite,s15a_g_burner_purge_g_burner_purge,4,16,0,0,0,1,1,1,4,16,0,0,1
+ESBMC-PLC suite,s15a_g_burner_purge_g_burner_purge_self_clearing,4,14,0,0,0,0,0,0,4,14,0,0,0
+ESBMC-PLC suite,s15a_g_bus_coupler_changeover_g_bus_coupler_changeover_clean,3,7,0,0,0,0,0,0,3,7,0,0,0
+ESBMC-PLC suite,s15a_g_bus_coupler_changeover_g_bus_coupler_changeover_bomb,3,8,0,0,0,0,0,0,3,8,0,0,0
+ESBMC-PLC suite,s15a_g_busbar_interlock_g_busbar_interlock_bomb,2,6,0,0,0,0,0,0,2,6,0,0,0
+ESBMC-PLC suite,s15a_g_comb_and_g_comb_and,1,4,0,0,0,0,0,0,1,4,0,0,0
+ESBMC-PLC suite,s15a_g_comb_mixed_g_comb_mixed,1,5,0,0,0,0,0,0,1,5,0,0,0
+ESBMC-PLC suite,s15a_g_comb_or_g_comb_or,1,3,0,0,0,0,0,0,1,3,0,0,0
+ESBMC-PLC suite,s15a_g_compressor_cycle_g_compressor_cycle,1,6,0,0,0,1,1,4,1,6,0,0,1
+ESBMC-PLC suite,s15a_g_compressor_cycle_g_compressor_cycle_short_cycle,1,5,0,0,0,1,1,3,1,5,0,0,1
+ESBMC-PLC suite,s15a_g_conveyor_interlock_g_conveyor_interlock_clean,2,6,0,0,0,0,0,0,2,6,0,0,0
+ESBMC-PLC suite,s15a_g_conveyor_interlock_g_conveyor_interlock_bomb,2,9,0,0,0,0,0,0,2,9,0,0,0
+ESBMC-PLC suite,s15a_g_dead_bus_close_check_g_dead_bus_close_check_clean,1,5,0,0,0,0,0,0,1,5,0,0,0
+ESBMC-PLC suite,s15a_g_dead_bus_close_check_g_dead_bus_close_check_bomb,1,7,0,0,0,0,0,0,1,7,0,0,0
+ESBMC-PLC suite,s15a_g_door_reversal_g_door_reversal,3,12,0,0,0,1,1,1,3,12,0,0,1
+ESBMC-PLC suite,s15a_g_door_reversal_g_door_reversal_momentary,3,10,0,0,0,0,0,0,3,10,0,0,0
+ESBMC-PLC suite,s15a_g_elevator_door_g_elevator_door_bomb,2,9,0,0,0,0,0,0,2,9,0,0,0
+ESBMC-PLC suite,s15a_g_estop_reset_g_estop_reset,4,13,0,0,0,0,0,0,4,13,0,0,0
+ESBMC-PLC suite,s15a_g_estop_reset_g_estop_reset_auto,2,6,0,0,0,0,0,0,2,6,0,0,0
+ESBMC-PLC suite,s15a_g_failsafe_motor_latch_main,1,7,0,0,0,1,1,3,1,7,0,0,3
+ESBMC-PLC suite,s15a_g_ftrig_edge_g_ftrig_edge,3,7,0,0,0,0,0,0,3,7,0,0,0
+ESBMC-PLC suite,s15a_g_fwd_rev_interlock_main,2,13,0,0,0,2,2,4,2,13,0,0,4
+ESBMC-PLC suite,s15a_g_guard_lock_g_guard_lock,2,7,0,0,0,0,0,0,2,7,0,0,0
+ESBMC-PLC suite,s15a_g_guard_lock_g_guard_lock_no_rundown,2,6,0,0,0,0,0,0,2,6,0,0,0
+ESBMC-PLC suite,s15a_g_hvac_fan_delay_g_hvac_fan_delay_clean,3,9,0,0,0,0,0,0,3,9,0,0,0
+ESBMC-PLC suite,s15a_g_hvac_fan_delay_g_hvac_fan_delay_bomb,3,12,0,0,0,0,0,0,3,12,0,0,0
+ESBMC-PLC suite,s15a_g_packaging_filler_g_packaging_filler_clean,2,7,0,0,0,0,0,0,2,7,0,0,0
+ESBMC-PLC suite,s15a_g_packaging_filler_g_packaging_filler_bomb,2,9,0,0,0,0,0,0,2,9,0,0,0
+ESBMC-PLC suite,s15a_g_phase_hold_permissive_g_phase_hold_permissive_clean,2,11,0,0,0,1,1,2,2,11,0,0,0
+ESBMC-PLC suite,s15a_g_phase_hold_permissive_g_phase_hold_permissive_bomb,2,14,0,0,0,1,1,2,2,14,0,0,0
+ESBMC-PLC suite,s15a_g_pump_alternation_g_pump_alternation,5,17,0,0,0,1,1,3,5,17,0,0,1
+ESBMC-PLC suite,s15a_g_pump_alternation_g_pump_alternation_stuck_duty,4,14,0,0,0,2,2,4,4,14,0,0,1
+ESBMC-PLC suite,s15a_g_rtrig_edge_g_rtrig_edge,3,7,0,0,0,0,0,0,3,7,0,0,0
+ESBMC-PLC suite,s15a_g_star_delta_g_star_delta,2,7,0,0,0,0,0,0,2,7,0,0,0
+ESBMC-PLC suite,s15a_g_star_delta_g_star_delta_no_deadtime,2,6,0,0,0,0,0,0,2,6,0,0,0
+ESBMC-PLC suite,s15a_g_substation_breaker_g_substation_breaker_clean,2,6,0,0,0,0,0,0,2,6,0,0,0
+ESBMC-PLC suite,s15a_g_substation_breaker_g_substation_breaker_bomb,2,8,0,0,0,0,0,0,2,8,0,0,0
+ESBMC-PLC suite,s15a_g_timer_latch_mix_g_timer_latch_mix,2,2,1,1,1,0,0,0,2,2,0,0,0
+ESBMC-PLC suite,s15a_g_traffic_light_g_traffic_light_clean,2,5,0,0,0,0,0,0,2,5,0,0,0
+ESBMC-PLC suite,s15a_g_traffic_light_g_traffic_light_bomb,2,7,0,0,0,0,0,0,2,7,0,0,0
+ESBMC-PLC suite,s15a_g_transformer_protect_g_transformer_protect_clean,2,6,0,0,0,0,0,0,2,6,0,0,0
+ESBMC-PLC suite,s15a_g_transformer_protect_g_transformer_protect_bomb,2,8,0,0,0,0,0,0,2,8,0,0,0
+ESBMC-PLC suite,s15a_g_trip_lockout_86_g_trip_lockout_86_clean,2,9,0,0,0,1,1,3,2,9,0,0,1
+ESBMC-PLC suite,s15a_g_trip_lockout_86_g_trip_lockout_86_bomb,2,13,0,0,0,1,1,3,2,13,0,0,1
+ESBMC-PLC suite,s15a_g_two_hand_g_two_hand,3,15,0,0,0,2,2,5,3,15,0,0,3
+ESBMC-PLC suite,s15a_g_two_hand_g_two_hand_type_i,3,8,0,0,0,0,0,0,3,8,0,0,0
+ESBMC-PLC suite,s15a_g_vessel_empty_permissive_g_vessel_empty_permissive_clean,2,7,0,0,0,0,0,0,2,7,0,0,0
+ESBMC-PLC suite,s15a_g_vessel_empty_permissive_g_vessel_empty_permissive_bomb,2,10,0,0,0,0,0,0,2,10,0,0,0
+Independent OpenPLC,s15b_ind_aas_mirror_mainprogram,35,70,0,0,0,0,0,0,35,70,0,0,0
+Independent OpenPLC,s15b_ind_cocktail_dispenser_main,8,32,0,0,0,0,0,0,8,32,0,0,0
+Independent OpenPLC,s15b_ind_press_safety_exercise5,12,92,2,2,2,0,0,0,20,96,4,0,0
+Independent OpenPLC,s15b_ind_roaster_s7_program0,11,43,3,3,3,6,6,12,38,65,15,0,19
+Independent OpenPLC,s15b_ind_step_sequencer_program0,5,18,0,0,0,1,1,2,5,18,0,0,2

@@ -1,0 +1,29 @@
+benchmark,inputs,compared,scans,mismatched_scans,ratio,scans_fired_together_original,scans_fired_together_final
+ESBMC-PLC,uniform,external outputs,780000,0,0.000 (0/780000),53496,0
+ESBMC-PLC,uniform,every non-input variable,780000,0,0.000 (0/780000),,
+ESBMC-PLC,biased,external outputs,780000,0,0.000 (0/780000),53135,0
+ESBMC-PLC,biased,every non-input variable,780000,0,0.000 (0/780000),,
+CONTROLLINO,uniform,external outputs,60000,0,0.000 (0/60000),0,0
+CONTROLLINO,uniform,every non-input variable,60000,0,0.000 (0/60000),,
+CONTROLLINO,biased,external outputs,60000,0,0.000 (0/60000),0,0
+CONTROLLINO,biased,every non-input variable,60000,0,0.000 (0/60000),,
+Rockwell,uniform,external outputs,2520000,0,0.000 (0/2520000),14994,0
+Rockwell,uniform,every non-input variable,2520000,0,0.000 (0/2520000),,
+Rockwell,biased,external outputs,2520000,0,0.000 (0/2520000),14240,0
+Rockwell,biased,every non-input variable,2520000,0,0.000 (0/2520000),,
+ESBMC-PLC suite,uniform,external outputs,3240000,0,0.000 (0/3240000),15196,0
+ESBMC-PLC suite,uniform,every non-input variable,3240000,0,0.000 (0/3240000),,
+ESBMC-PLC suite,biased,external outputs,3240000,0,0.000 (0/3240000),15216,0
+ESBMC-PLC suite,biased,every non-input variable,3240000,0,0.000 (0/3240000),,
+Independent OpenPLC,uniform,external outputs,300000,0,0.000 (0/300000),6975,0
+Independent OpenPLC,uniform,every non-input variable,300000,0,0.000 (0/300000),,
+Independent OpenPLC,biased,external outputs,300000,0,0.000 (0/300000),8243,0
+Independent OpenPLC,biased,every non-input variable,300000,0,0.000 (0/300000),,
+public total,uniform,external outputs,6900000,0,0.000 (0/6900000),90661,0
+public total,uniform,every non-input variable,6900000,0,0.000 (0/6900000),,
+public total,biased,external outputs,6900000,0,0.000 (0/6900000),90834,0
+public total,biased,every non-input variable,6900000,0,0.000 (0/6900000),,
+first workcell,uniform,external outputs,60000,0,0.000 (0/60000),47648,0
+first workcell,biased,external outputs,60000,0,0.000 (0/60000),33991,0
+"first workcell, annotations",uniform,external outputs,60000,3441,0.057 (3441/60000),,0
+"first workcell, annotations",biased,external outputs,60000,2401,0.040 (2401/60000),,0

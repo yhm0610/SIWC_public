@@ -1,0 +1,11 @@
+inputs,group,inverted_scans,runs_of_1,runs_of_2_to_5,runs_of_6_or_more,longest_run,inverted_scans_with_output_difference
+uniform,G1,0.000 (0/60000),0,0,0,0,n/a (0/0)
+uniform,G2,0.000 (29/60000),27,1,0,2,1.000 (29/29)
+uniform,G3,0.003 (177/60000),157,9,0,3,1.000 (177/177)
+uniform,G4,0.000 (0/60000),0,0,0,0,n/a (0/0)
+uniform,any group,0.003 (177/60000),,,,,1.000 (177/177)
+biased,G1,0.000 (0/60000),0,0,0,0,n/a (0/0)
+biased,G2,0.001 (54/60000),9,9,2,9,1.000 (54/54)
+biased,G3,0.005 (291/60000),23,22,22,15,1.000 (291/291)
+biased,G4,0.000 (0/60000),0,0,0,0,n/a (0/0)
+biased,any group,0.005 (291/60000),,,,,1.000 (291/291)

@@ -1,0 +1,49 @@
+This repository contains data and two helper scripts. They are licensed separately.
+
+Copyright (c) 2026 Hyeon Min Yun and Duck Young Kim
+
+
+1. Data: Creative Commons Attribution 4.0 International (CC BY 4.0)
+--------------------------------------------------------------------
+
+Everything outside the directory scripts/ (the intermediate representations in inputs/, the outputs,
+tables and figure data in outputs/, the NuSMV models and results in verification/, the PLCopen XML
+exports in exports/, and the documentation files) is licensed under the Creative Commons Attribution 4.0 International License.
+
+You may share and adapt the material for any purpose, provided that you give appropriate credit,
+provide a link to the licence, and indicate if changes were made.
+
+Licence text: https://creativecommons.org/licenses/by/4.0/legalcode
+SPDX identifier: CC-BY-4.0
+
+
+2. Scripts: MIT License
+-----------------------
+
+The files in scripts/ are licensed under the MIT License.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
+associated documentation files (the "Software"), to deal in the Software without restriction,
+including without limitation the rights to use, copy, modify, merge, publish, distribute,
+sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or
+substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT
+NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT
+OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+
+3. Third-party material
+-----------------------
+
+The original benchmark source files are not redistributed here. They keep their own licences,
+which are listed in inputs/sources.lock. The intermediate representations in inputs/benchmarks/
+are derived from those sources; when you reuse them, also credit the original source named in
+inputs/sources.lock. Files derived from a third-party source follow the licence of that source;
+the licence texts of the sources under the MIT and Apache-2.0 licences are in LICENSES/, copied
+unchanged from the pinned commit.

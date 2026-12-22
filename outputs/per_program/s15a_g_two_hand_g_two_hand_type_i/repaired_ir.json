@@ -1,0 +1,181 @@
+{
+ "program": "s15a_g_two_hand_g_two_hand_type_i",
+ "annotations": false,
+ "configuration": {
+  "coupling": "sequential",
+  "scope": "full",
+  "method": "priority",
+  "placement": "virtual"
+ },
+ "compacted": true,
+ "semantics": "D1-D6: one pass in list order, rules hold their value when the guard is false",
+ "variables": [
+  {
+   "name": "I_GTwoHandTypeI_LH",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_GTwoHandTypeI_RH",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "O_GTwoHandTypeI_Armed",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "O_GTwoHandTypeI_BothOff",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "O_GTwoHandTypeI_Stroke",
+   "class": "external",
+   "auxiliary": null
+  }
+ ],
+ "rules": [
+  {
+   "rule_id": "GTwoHandTypeI0001P0__EE2",
+   "original_rule_id": "GTwoHandTypeI0001P0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    0,
+    0,
+    0
+   ],
+   "reads": {
+    "I_GTwoHandTypeI_LH": 0,
+    "I_GTwoHandTypeI_RH": 0
+   },
+   "writes": {
+    "O_GTwoHandTypeI_BothOff": 1
+   }
+  },
+  {
+   "rule_id": "GTwoHandTypeI0001N0__EE2",
+   "original_rule_id": "GTwoHandTypeI0001N0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    1,
+    0,
+    1
+   ],
+   "reads": {
+    "I_GTwoHandTypeI_LH": 1
+   },
+   "writes": {
+    "O_GTwoHandTypeI_BothOff": 0
+   }
+  },
+  {
+   "rule_id": "GTwoHandTypeI0001N1__EE2",
+   "original_rule_id": "GTwoHandTypeI0001N1",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    2,
+    0,
+    2
+   ],
+   "reads": {
+    "I_GTwoHandTypeI_LH": 0,
+    "I_GTwoHandTypeI_RH": 1
+   },
+   "writes": {
+    "O_GTwoHandTypeI_BothOff": 0
+   }
+  },
+  {
+   "rule_id": "GTwoHandTypeI0002P0__EE2",
+   "original_rule_id": "GTwoHandTypeI0002P0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    3,
+    0,
+    3
+   ],
+   "reads": {
+    "O_GTwoHandTypeI_BothOff": 1
+   },
+   "writes": {
+    "O_GTwoHandTypeI_Armed": 1
+   }
+  },
+  {
+   "rule_id": "GTwoHandTypeI0002N0__EE2",
+   "original_rule_id": "GTwoHandTypeI0002N0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    4,
+    0,
+    4
+   ],
+   "reads": {
+    "O_GTwoHandTypeI_BothOff": 0
+   },
+   "writes": {
+    "O_GTwoHandTypeI_Armed": 0
+   }
+  },
+  {
+   "rule_id": "GTwoHandTypeI0003P0__EE2",
+   "original_rule_id": "GTwoHandTypeI0003P0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    5,
+    0,
+    5
+   ],
+   "reads": {
+    "I_GTwoHandTypeI_LH": 1,
+    "I_GTwoHandTypeI_RH": 1
+   },
+   "writes": {
+    "O_GTwoHandTypeI_Stroke": 1
+   }
+  },
+  {
+   "rule_id": "GTwoHandTypeI0003N0__EE2",
+   "original_rule_id": "GTwoHandTypeI0003N0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    6,
+    0,
+    6
+   ],
+   "reads": {
+    "I_GTwoHandTypeI_LH": 0
+   },
+   "writes": {
+    "O_GTwoHandTypeI_Stroke": 0
+   }
+  },
+  {
+   "rule_id": "GTwoHandTypeI0003N1__EE2",
+   "original_rule_id": "GTwoHandTypeI0003N1",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    7,
+    0,
+    7
+   ],
+   "reads": {
+    "I_GTwoHandTypeI_LH": 1,
+    "I_GTwoHandTypeI_RH": 0
+   },
+   "writes": {
+    "O_GTwoHandTypeI_Stroke": 0
+   }
+  }
+ ]
+}

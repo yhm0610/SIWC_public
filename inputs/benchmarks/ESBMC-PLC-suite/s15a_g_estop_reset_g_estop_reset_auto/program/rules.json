@@ -1,0 +1,99 @@
+{
+ "program": "s15a_g_estop_reset_g_estop_reset_auto",
+ "version": "v1",
+ "module_order": [
+  "GEstopResetAut"
+ ],
+ "rule_count": 6,
+ "rules": [
+  {
+   "id": "GEstopResetAut0001P0",
+   "module": "GEstopResetAut",
+   "title": "OUT Safe @rung1",
+   "guard": "(!I_GEstopResetAut_EStop)",
+   "reads": [
+    "I_GEstopResetAut_EStop=0"
+   ],
+   "writes": [
+    "O_GEstopResetAut_Safe:=1"
+   ],
+   "action": "O_GEstopResetAut_Safe := 1",
+   "note": "source=OUT Safe; arm=energise"
+  },
+  {
+   "id": "GEstopResetAut0001N0",
+   "module": "GEstopResetAut",
+   "title": "OUT Safe @rung1",
+   "guard": "(I_GEstopResetAut_EStop)",
+   "reads": [
+    "I_GEstopResetAut_EStop"
+   ],
+   "writes": [
+    "O_GEstopResetAut_Safe:=0"
+   ],
+   "action": "O_GEstopResetAut_Safe := 0",
+   "note": "source=OUT Safe; arm=de-energise"
+  },
+  {
+   "id": "GEstopResetAut0002P0",
+   "module": "GEstopResetAut",
+   "title": "OUT Run @rung2",
+   "guard": "(!I_GEstopResetAut_EStop & O_GEstopResetAut_Safe & I_GEstopResetAut_Start)",
+   "reads": [
+    "I_GEstopResetAut_EStop=0",
+    "O_GEstopResetAut_Safe",
+    "I_GEstopResetAut_Start"
+   ],
+   "writes": [
+    "O_GEstopResetAut_Run:=1"
+   ],
+   "action": "O_GEstopResetAut_Run := 1",
+   "note": "source=OUT Run; arm=energise"
+  },
+  {
+   "id": "GEstopResetAut0002N0",
+   "module": "GEstopResetAut",
+   "title": "OUT Run @rung2",
+   "guard": "(I_GEstopResetAut_EStop)",
+   "reads": [
+    "I_GEstopResetAut_EStop"
+   ],
+   "writes": [
+    "O_GEstopResetAut_Run:=0"
+   ],
+   "action": "O_GEstopResetAut_Run := 0",
+   "note": "source=OUT Run; arm=de-energise"
+  },
+  {
+   "id": "GEstopResetAut0002N1",
+   "module": "GEstopResetAut",
+   "title": "OUT Run @rung2",
+   "guard": "(!I_GEstopResetAut_EStop & !O_GEstopResetAut_Safe)",
+   "reads": [
+    "I_GEstopResetAut_EStop=0",
+    "O_GEstopResetAut_Safe=0"
+   ],
+   "writes": [
+    "O_GEstopResetAut_Run:=0"
+   ],
+   "action": "O_GEstopResetAut_Run := 0",
+   "note": "source=OUT Run; arm=de-energise"
+  },
+  {
+   "id": "GEstopResetAut0002N2",
+   "module": "GEstopResetAut",
+   "title": "OUT Run @rung2",
+   "guard": "(!I_GEstopResetAut_EStop & O_GEstopResetAut_Safe & !I_GEstopResetAut_Start)",
+   "reads": [
+    "I_GEstopResetAut_EStop=0",
+    "O_GEstopResetAut_Safe",
+    "I_GEstopResetAut_Start=0"
+   ],
+   "writes": [
+    "O_GEstopResetAut_Run:=0"
+   ],
+   "action": "O_GEstopResetAut_Run := 0",
+   "note": "source=OUT Run; arm=de-energise"
+  }
+ ]
+}

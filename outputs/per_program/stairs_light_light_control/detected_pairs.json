@@ -1,0 +1,30 @@
+[
+ {
+  "group": "T",
+  "rule_i": "LightControl0001P0__MR2",
+  "rule_j": "LightControl0002P0__MR2",
+  "original_rule_i": "LightControl0001P0",
+  "original_rule_j": "LightControl0002P0",
+  "value_kind": "opp",
+  "variables": {
+   "M_LightControl_lights_buttons_state": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "LightControl0001P1__MR2",
+  "rule_j": "LightControl0002P1__MR2",
+  "original_rule_i": "LightControl0001P1",
+  "original_rule_j": "LightControl0002P1",
+  "value_kind": "opp",
+  "variables": {
+   "M_LightControl_lights_buttons_state": [
+    1,
+    0
+   ]
+  }
+ }
+]

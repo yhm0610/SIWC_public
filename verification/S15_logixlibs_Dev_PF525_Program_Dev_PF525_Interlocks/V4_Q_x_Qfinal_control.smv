@@ -1,0 +1,431 @@
+MODULE main
+VAR
+  in_0 : boolean; -- I_DevPf525Interl_AlwaysFalse
+  in_1 : boolean; -- I_DevPf525Interl_Dvc_DI_Breaker_Sts
+  in_2 : boolean; -- I_DevPf525Interl_Dvc_DI_Disconnect_Sts
+  in_3 : boolean; -- I_DevPf525Interl_Dvc_Sts_Bypass
+  in_4 : boolean; -- I_DevPf525Interl_Dvc_Sts_Connected
+  in_5 : boolean; -- I_DevPf525Interl_Dvc_Sts_DigIn1
+  in_6 : boolean; -- I_DevPf525Interl_Dvc_Sts_Fault
+  in_7 : boolean; -- I_DevPf525Interl_Dvc_Sts_SafetyActive
+  in_8 : boolean; -- I_DevPf525Interl_Interlocks_Sts_NBOK
+  in_9 : boolean; -- I_DevPf525Interl_Interlocks_Sts_OK
+  q_v10 : boolean; -- M_DevPf525Interl_Dvc_Inp_IntlkOK
+  q_v11 : boolean; -- M_DevPf525Interl_Dvc_Inp_NBIntlkOK
+  q_v12 : boolean; -- M_DevPf525Interl_Interlocks_Inp_0
+  q_v13 : boolean; -- M_DevPf525Interl_Interlocks_Inp_1
+  q_v14 : boolean; -- M_DevPf525Interl_Interlocks_Inp_10
+  q_v15 : boolean; -- M_DevPf525Interl_Interlocks_Inp_11
+  q_v16 : boolean; -- M_DevPf525Interl_Interlocks_Inp_12
+  q_v17 : boolean; -- M_DevPf525Interl_Interlocks_Inp_13
+  q_v18 : boolean; -- M_DevPf525Interl_Interlocks_Inp_14
+  q_v19 : boolean; -- M_DevPf525Interl_Interlocks_Inp_15
+  q_v20 : boolean; -- M_DevPf525Interl_Interlocks_Inp_16
+  q_v21 : boolean; -- M_DevPf525Interl_Interlocks_Inp_17
+  q_v22 : boolean; -- M_DevPf525Interl_Interlocks_Inp_18
+  q_v23 : boolean; -- M_DevPf525Interl_Interlocks_Inp_19
+  q_v24 : boolean; -- M_DevPf525Interl_Interlocks_Inp_2
+  q_v25 : boolean; -- M_DevPf525Interl_Interlocks_Inp_20
+  q_v26 : boolean; -- M_DevPf525Interl_Interlocks_Inp_21
+  q_v27 : boolean; -- M_DevPf525Interl_Interlocks_Inp_22
+  q_v28 : boolean; -- M_DevPf525Interl_Interlocks_Inp_23
+  q_v29 : boolean; -- M_DevPf525Interl_Interlocks_Inp_24
+  q_v30 : boolean; -- M_DevPf525Interl_Interlocks_Inp_25
+  q_v31 : boolean; -- M_DevPf525Interl_Interlocks_Inp_26
+  q_v32 : boolean; -- M_DevPf525Interl_Interlocks_Inp_27
+  q_v33 : boolean; -- M_DevPf525Interl_Interlocks_Inp_28
+  q_v34 : boolean; -- M_DevPf525Interl_Interlocks_Inp_29
+  q_v35 : boolean; -- M_DevPf525Interl_Interlocks_Inp_3
+  q_v36 : boolean; -- M_DevPf525Interl_Interlocks_Inp_30
+  q_v37 : boolean; -- M_DevPf525Interl_Interlocks_Inp_31
+  q_v38 : boolean; -- M_DevPf525Interl_Interlocks_Inp_4
+  q_v39 : boolean; -- M_DevPf525Interl_Interlocks_Inp_5
+  q_v40 : boolean; -- M_DevPf525Interl_Interlocks_Inp_6
+  q_v41 : boolean; -- M_DevPf525Interl_Interlocks_Inp_7
+  q_v42 : boolean; -- M_DevPf525Interl_Interlocks_Inp_8
+  q_v43 : boolean; -- M_DevPf525Interl_Interlocks_Inp_9
+  q_v44 : boolean; -- M_DevPf525Interl_Interlocks_Inp_Bypass
+  p_v10 : boolean; -- M_DevPf525Interl_Dvc_Inp_IntlkOK
+  p_v11 : boolean; -- M_DevPf525Interl_Dvc_Inp_NBIntlkOK
+  p_v12 : boolean; -- M_DevPf525Interl_Interlocks_Inp_0
+  p_v13 : boolean; -- M_DevPf525Interl_Interlocks_Inp_1
+  p_v14 : boolean; -- M_DevPf525Interl_Interlocks_Inp_10
+  p_v15 : boolean; -- M_DevPf525Interl_Interlocks_Inp_11
+  p_v16 : boolean; -- M_DevPf525Interl_Interlocks_Inp_12
+  p_v17 : boolean; -- M_DevPf525Interl_Interlocks_Inp_13
+  p_v18 : boolean; -- M_DevPf525Interl_Interlocks_Inp_14
+  p_v19 : boolean; -- M_DevPf525Interl_Interlocks_Inp_15
+  p_v20 : boolean; -- M_DevPf525Interl_Interlocks_Inp_16
+  p_v21 : boolean; -- M_DevPf525Interl_Interlocks_Inp_17
+  p_v22 : boolean; -- M_DevPf525Interl_Interlocks_Inp_18
+  p_v23 : boolean; -- M_DevPf525Interl_Interlocks_Inp_19
+  p_v24 : boolean; -- M_DevPf525Interl_Interlocks_Inp_2
+  p_v25 : boolean; -- M_DevPf525Interl_Interlocks_Inp_20
+  p_v26 : boolean; -- M_DevPf525Interl_Interlocks_Inp_21
+  p_v27 : boolean; -- M_DevPf525Interl_Interlocks_Inp_22
+  p_v28 : boolean; -- M_DevPf525Interl_Interlocks_Inp_23
+  p_v29 : boolean; -- M_DevPf525Interl_Interlocks_Inp_24
+  p_v30 : boolean; -- M_DevPf525Interl_Interlocks_Inp_25
+  p_v31 : boolean; -- M_DevPf525Interl_Interlocks_Inp_26
+  p_v32 : boolean; -- M_DevPf525Interl_Interlocks_Inp_27
+  p_v33 : boolean; -- M_DevPf525Interl_Interlocks_Inp_28
+  p_v34 : boolean; -- M_DevPf525Interl_Interlocks_Inp_29
+  p_v35 : boolean; -- M_DevPf525Interl_Interlocks_Inp_3
+  p_v36 : boolean; -- M_DevPf525Interl_Interlocks_Inp_30
+  p_v37 : boolean; -- M_DevPf525Interl_Interlocks_Inp_31
+  p_v38 : boolean; -- M_DevPf525Interl_Interlocks_Inp_4
+  p_v39 : boolean; -- M_DevPf525Interl_Interlocks_Inp_5
+  p_v40 : boolean; -- M_DevPf525Interl_Interlocks_Inp_6
+  p_v41 : boolean; -- M_DevPf525Interl_Interlocks_Inp_7
+  p_v42 : boolean; -- M_DevPf525Interl_Interlocks_Inp_8
+  p_v43 : boolean; -- M_DevPf525Interl_Interlocks_Inp_9
+  p_v44 : boolean; -- M_DevPf525Interl_Interlocks_Inp_Bypass
+DEFINE
+  q_g0 := !in_6; -- DevPf525Interl0000P0
+  q_x0_12 := q_g0 | q_v12;
+  q_g1 := in_6; -- DevPf525Interl0000N0
+  q_x1_12 := !q_g1 & q_x0_12;
+  q_g2 := in_4; -- DevPf525Interl0001P0
+  q_x2_13 := q_g2 | q_v13;
+  q_g3 := !in_4; -- DevPf525Interl0001N0
+  q_x3_13 := !q_g3 & q_x2_13;
+  q_g4 := in_5; -- DevPf525Interl0002P0
+  q_x4_24 := q_g4 | q_v24;
+  q_g5 := !in_5; -- DevPf525Interl0002N0
+  q_x5_24 := !q_g5 & q_x4_24;
+  q_g6 := !in_7; -- DevPf525Interl0003P0
+  q_x6_35 := q_g6 | q_v35;
+  q_g7 := in_7; -- DevPf525Interl0003N0
+  q_x7_35 := !q_g7 & q_x6_35;
+  q_g8 := in_1; -- DevPf525Interl0004P0
+  q_x8_38 := q_g8 | q_v38;
+  q_g9 := !in_1; -- DevPf525Interl0004N0
+  q_x9_38 := !q_g9 & q_x8_38;
+  q_g10 := in_2; -- DevPf525Interl0005P0
+  q_x10_39 := q_g10 | q_v39;
+  q_g11 := !in_2; -- DevPf525Interl0005N0
+  q_x11_39 := !q_g11 & q_x10_39;
+  q_g12 := TRUE; -- DevPf525Interl0006P0
+  q_x12_40 := q_g12 | q_v40;
+  q_g13 := in_0; -- DevPf525Interl0007P0
+  q_x13_41 := q_g13 | q_v41;
+  q_g14 := !in_0; -- DevPf525Interl0007N0
+  q_x14_41 := !q_g14 & q_x13_41;
+  q_g15 := in_0; -- DevPf525Interl0008P0
+  q_x15_42 := q_g15 | q_v42;
+  q_g16 := !in_0; -- DevPf525Interl0008N0
+  q_x16_42 := !q_g16 & q_x15_42;
+  q_g17 := in_0; -- DevPf525Interl0009P0
+  q_x17_43 := q_g17 | q_v43;
+  q_g18 := !in_0; -- DevPf525Interl0009N0
+  q_x18_43 := !q_g18 & q_x17_43;
+  q_g19 := in_0; -- DevPf525Interl0010P0
+  q_x19_14 := q_g19 | q_v14;
+  q_g20 := !in_0; -- DevPf525Interl0010N0
+  q_x20_14 := !q_g20 & q_x19_14;
+  q_g21 := in_0; -- DevPf525Interl0011P0
+  q_x21_15 := q_g21 | q_v15;
+  q_g22 := !in_0; -- DevPf525Interl0011N0
+  q_x22_15 := !q_g22 & q_x21_15;
+  q_g23 := in_0; -- DevPf525Interl0012P0
+  q_x23_16 := q_g23 | q_v16;
+  q_g24 := !in_0; -- DevPf525Interl0012N0
+  q_x24_16 := !q_g24 & q_x23_16;
+  q_g25 := in_0; -- DevPf525Interl0013P0
+  q_x25_17 := q_g25 | q_v17;
+  q_g26 := !in_0; -- DevPf525Interl0013N0
+  q_x26_17 := !q_g26 & q_x25_17;
+  q_g27 := in_0; -- DevPf525Interl0014P0
+  q_x27_18 := q_g27 | q_v18;
+  q_g28 := !in_0; -- DevPf525Interl0014N0
+  q_x28_18 := !q_g28 & q_x27_18;
+  q_g29 := in_0; -- DevPf525Interl0015P0
+  q_x29_19 := q_g29 | q_v19;
+  q_g30 := !in_0; -- DevPf525Interl0015N0
+  q_x30_19 := !q_g30 & q_x29_19;
+  q_g31 := in_0; -- DevPf525Interl0016P0
+  q_x31_20 := q_g31 | q_v20;
+  q_g32 := !in_0; -- DevPf525Interl0016N0
+  q_x32_20 := !q_g32 & q_x31_20;
+  q_g33 := in_0; -- DevPf525Interl0017P0
+  q_x33_21 := q_g33 | q_v21;
+  q_g34 := !in_0; -- DevPf525Interl0017N0
+  q_x34_21 := !q_g34 & q_x33_21;
+  q_g35 := in_0; -- DevPf525Interl0018P0
+  q_x35_22 := q_g35 | q_v22;
+  q_g36 := !in_0; -- DevPf525Interl0018N0
+  q_x36_22 := !q_g36 & q_x35_22;
+  q_g37 := in_0; -- DevPf525Interl0019P0
+  q_x37_23 := q_g37 | q_v23;
+  q_g38 := !in_0; -- DevPf525Interl0019N0
+  q_x38_23 := !q_g38 & q_x37_23;
+  q_g39 := in_0; -- DevPf525Interl0020P0
+  q_x39_25 := q_g39 | q_v25;
+  q_g40 := !in_0; -- DevPf525Interl0020N0
+  q_x40_25 := !q_g40 & q_x39_25;
+  q_g41 := in_0; -- DevPf525Interl0021P0
+  q_x41_26 := q_g41 | q_v26;
+  q_g42 := !in_0; -- DevPf525Interl0021N0
+  q_x42_26 := !q_g42 & q_x41_26;
+  q_g43 := in_0; -- DevPf525Interl0022P0
+  q_x43_27 := q_g43 | q_v27;
+  q_g44 := !in_0; -- DevPf525Interl0022N0
+  q_x44_27 := !q_g44 & q_x43_27;
+  q_g45 := in_0; -- DevPf525Interl0023P0
+  q_x45_28 := q_g45 | q_v28;
+  q_g46 := !in_0; -- DevPf525Interl0023N0
+  q_x46_28 := !q_g46 & q_x45_28;
+  q_g47 := in_0; -- DevPf525Interl0024P0
+  q_x47_29 := q_g47 | q_v29;
+  q_g48 := !in_0; -- DevPf525Interl0024N0
+  q_x48_29 := !q_g48 & q_x47_29;
+  q_g49 := in_0; -- DevPf525Interl0025P0
+  q_x49_30 := q_g49 | q_v30;
+  q_g50 := !in_0; -- DevPf525Interl0025N0
+  q_x50_30 := !q_g50 & q_x49_30;
+  q_g51 := in_0; -- DevPf525Interl0026P0
+  q_x51_31 := q_g51 | q_v31;
+  q_g52 := !in_0; -- DevPf525Interl0026N0
+  q_x52_31 := !q_g52 & q_x51_31;
+  q_g53 := in_0; -- DevPf525Interl0027P0
+  q_x53_32 := q_g53 | q_v32;
+  q_g54 := !in_0; -- DevPf525Interl0027N0
+  q_x54_32 := !q_g54 & q_x53_32;
+  q_g55 := in_0; -- DevPf525Interl0028P0
+  q_x55_33 := q_g55 | q_v33;
+  q_g56 := !in_0; -- DevPf525Interl0028N0
+  q_x56_33 := !q_g56 & q_x55_33;
+  q_g57 := in_0; -- DevPf525Interl0029P0
+  q_x57_34 := q_g57 | q_v34;
+  q_g58 := !in_0; -- DevPf525Interl0029N0
+  q_x58_34 := !q_g58 & q_x57_34;
+  q_g59 := in_0; -- DevPf525Interl0030P0
+  q_x59_36 := q_g59 | q_v36;
+  q_g60 := !in_0; -- DevPf525Interl0030N0
+  q_x60_36 := !q_g60 & q_x59_36;
+  q_g61 := in_0; -- DevPf525Interl0031P0
+  q_x61_37 := q_g61 | q_v37;
+  q_g62 := !in_0; -- DevPf525Interl0031N0
+  q_x62_37 := !q_g62 & q_x61_37;
+  q_g63 := in_3; -- DevPf525Interl0032P0
+  q_x63_44 := q_g63 | q_v44;
+  q_g64 := !in_3; -- DevPf525Interl0032N0
+  q_x64_44 := !q_g64 & q_x63_44;
+  q_g65 := in_9; -- DevPf525Interl0033P0
+  q_x65_10 := q_g65 | q_v10;
+  q_g66 := !in_9; -- DevPf525Interl0033N0
+  q_x66_10 := !q_g66 & q_x65_10;
+  q_g67 := in_8; -- DevPf525Interl0034P0
+  q_x67_11 := q_g67 | q_v11;
+  q_g68 := !in_8; -- DevPf525Interl0034N0
+  q_x68_11 := !q_g68 & q_x67_11;
+  p_g0 := !in_6; -- DevPf525Interl0000P0
+  p_x0_12 := !p_g0 & p_v12;
+  p_g1 := in_6; -- DevPf525Interl0000N0
+  p_x1_12 := !p_g1 & p_x0_12;
+  p_g2 := in_4; -- DevPf525Interl0001P0
+  p_x2_13 := p_g2 | p_v13;
+  p_g3 := !in_4; -- DevPf525Interl0001N0
+  p_x3_13 := !p_g3 & p_x2_13;
+  p_g4 := in_5; -- DevPf525Interl0002P0
+  p_x4_24 := p_g4 | p_v24;
+  p_g5 := !in_5; -- DevPf525Interl0002N0
+  p_x5_24 := !p_g5 & p_x4_24;
+  p_g6 := !in_7; -- DevPf525Interl0003P0
+  p_x6_35 := p_g6 | p_v35;
+  p_g7 := in_7; -- DevPf525Interl0003N0
+  p_x7_35 := !p_g7 & p_x6_35;
+  p_g8 := in_1; -- DevPf525Interl0004P0
+  p_x8_38 := p_g8 | p_v38;
+  p_g9 := !in_1; -- DevPf525Interl0004N0
+  p_x9_38 := !p_g9 & p_x8_38;
+  p_g10 := in_2; -- DevPf525Interl0005P0
+  p_x10_39 := p_g10 | p_v39;
+  p_g11 := !in_2; -- DevPf525Interl0005N0
+  p_x11_39 := !p_g11 & p_x10_39;
+  p_g12 := TRUE; -- DevPf525Interl0006P0
+  p_x12_40 := p_g12 | p_v40;
+  p_g13 := in_0; -- DevPf525Interl0007P0
+  p_x13_41 := p_g13 | p_v41;
+  p_g14 := !in_0; -- DevPf525Interl0007N0
+  p_x14_41 := !p_g14 & p_x13_41;
+  p_g15 := in_0; -- DevPf525Interl0008P0
+  p_x15_42 := p_g15 | p_v42;
+  p_g16 := !in_0; -- DevPf525Interl0008N0
+  p_x16_42 := !p_g16 & p_x15_42;
+  p_g17 := in_0; -- DevPf525Interl0009P0
+  p_x17_43 := p_g17 | p_v43;
+  p_g18 := !in_0; -- DevPf525Interl0009N0
+  p_x18_43 := !p_g18 & p_x17_43;
+  p_g19 := in_0; -- DevPf525Interl0010P0
+  p_x19_14 := p_g19 | p_v14;
+  p_g20 := !in_0; -- DevPf525Interl0010N0
+  p_x20_14 := !p_g20 & p_x19_14;
+  p_g21 := in_0; -- DevPf525Interl0011P0
+  p_x21_15 := p_g21 | p_v15;
+  p_g22 := !in_0; -- DevPf525Interl0011N0
+  p_x22_15 := !p_g22 & p_x21_15;
+  p_g23 := in_0; -- DevPf525Interl0012P0
+  p_x23_16 := p_g23 | p_v16;
+  p_g24 := !in_0; -- DevPf525Interl0012N0
+  p_x24_16 := !p_g24 & p_x23_16;
+  p_g25 := in_0; -- DevPf525Interl0013P0
+  p_x25_17 := p_g25 | p_v17;
+  p_g26 := !in_0; -- DevPf525Interl0013N0
+  p_x26_17 := !p_g26 & p_x25_17;
+  p_g27 := in_0; -- DevPf525Interl0014P0
+  p_x27_18 := p_g27 | p_v18;
+  p_g28 := !in_0; -- DevPf525Interl0014N0
+  p_x28_18 := !p_g28 & p_x27_18;
+  p_g29 := in_0; -- DevPf525Interl0015P0
+  p_x29_19 := p_g29 | p_v19;
+  p_g30 := !in_0; -- DevPf525Interl0015N0
+  p_x30_19 := !p_g30 & p_x29_19;
+  p_g31 := in_0; -- DevPf525Interl0016P0
+  p_x31_20 := p_g31 | p_v20;
+  p_g32 := !in_0; -- DevPf525Interl0016N0
+  p_x32_20 := !p_g32 & p_x31_20;
+  p_g33 := in_0; -- DevPf525Interl0017P0
+  p_x33_21 := p_g33 | p_v21;
+  p_g34 := !in_0; -- DevPf525Interl0017N0
+  p_x34_21 := !p_g34 & p_x33_21;
+  p_g35 := in_0; -- DevPf525Interl0018P0
+  p_x35_22 := p_g35 | p_v22;
+  p_g36 := !in_0; -- DevPf525Interl0018N0
+  p_x36_22 := !p_g36 & p_x35_22;
+  p_g37 := in_0; -- DevPf525Interl0019P0
+  p_x37_23 := p_g37 | p_v23;
+  p_g38 := !in_0; -- DevPf525Interl0019N0
+  p_x38_23 := !p_g38 & p_x37_23;
+  p_g39 := in_0; -- DevPf525Interl0020P0
+  p_x39_25 := p_g39 | p_v25;
+  p_g40 := !in_0; -- DevPf525Interl0020N0
+  p_x40_25 := !p_g40 & p_x39_25;
+  p_g41 := in_0; -- DevPf525Interl0021P0
+  p_x41_26 := p_g41 | p_v26;
+  p_g42 := !in_0; -- DevPf525Interl0021N0
+  p_x42_26 := !p_g42 & p_x41_26;
+  p_g43 := in_0; -- DevPf525Interl0022P0
+  p_x43_27 := p_g43 | p_v27;
+  p_g44 := !in_0; -- DevPf525Interl0022N0
+  p_x44_27 := !p_g44 & p_x43_27;
+  p_g45 := in_0; -- DevPf525Interl0023P0
+  p_x45_28 := p_g45 | p_v28;
+  p_g46 := !in_0; -- DevPf525Interl0023N0
+  p_x46_28 := !p_g46 & p_x45_28;
+  p_g47 := in_0; -- DevPf525Interl0024P0
+  p_x47_29 := p_g47 | p_v29;
+  p_g48 := !in_0; -- DevPf525Interl0024N0
+  p_x48_29 := !p_g48 & p_x47_29;
+  p_g49 := in_0; -- DevPf525Interl0025P0
+  p_x49_30 := p_g49 | p_v30;
+  p_g50 := !in_0; -- DevPf525Interl0025N0
+  p_x50_30 := !p_g50 & p_x49_30;
+  p_g51 := in_0; -- DevPf525Interl0026P0
+  p_x51_31 := p_g51 | p_v31;
+  p_g52 := !in_0; -- DevPf525Interl0026N0
+  p_x52_31 := !p_g52 & p_x51_31;
+  p_g53 := in_0; -- DevPf525Interl0027P0
+  p_x53_32 := p_g53 | p_v32;
+  p_g54 := !in_0; -- DevPf525Interl0027N0
+  p_x54_32 := !p_g54 & p_x53_32;
+  p_g55 := in_0; -- DevPf525Interl0028P0
+  p_x55_33 := p_g55 | p_v33;
+  p_g56 := !in_0; -- DevPf525Interl0028N0
+  p_x56_33 := !p_g56 & p_x55_33;
+  p_g57 := in_0; -- DevPf525Interl0029P0
+  p_x57_34 := p_g57 | p_v34;
+  p_g58 := !in_0; -- DevPf525Interl0029N0
+  p_x58_34 := !p_g58 & p_x57_34;
+  p_g59 := in_0; -- DevPf525Interl0030P0
+  p_x59_36 := p_g59 | p_v36;
+  p_g60 := !in_0; -- DevPf525Interl0030N0
+  p_x60_36 := !p_g60 & p_x59_36;
+  p_g61 := in_0; -- DevPf525Interl0031P0
+  p_x61_37 := p_g61 | p_v37;
+  p_g62 := !in_0; -- DevPf525Interl0031N0
+  p_x62_37 := !p_g62 & p_x61_37;
+  p_g63 := in_3; -- DevPf525Interl0032P0
+  p_x63_44 := p_g63 | p_v44;
+  p_g64 := !in_3; -- DevPf525Interl0032N0
+  p_x64_44 := !p_g64 & p_x63_44;
+  p_g65 := in_9; -- DevPf525Interl0033P0
+  p_x65_10 := p_g65 | p_v10;
+  p_g66 := !in_9; -- DevPf525Interl0033N0
+  p_x66_10 := !p_g66 & p_x65_10;
+  p_g67 := in_8; -- DevPf525Interl0034P0
+  p_x67_11 := p_g67 | p_v11;
+  p_g68 := !in_8; -- DevPf525Interl0034N0
+  p_x68_11 := !p_g68 & p_x67_11;
+ASSIGN
+  next(q_v10) := q_x66_10;
+  next(q_v11) := q_x68_11;
+  next(q_v12) := q_x1_12;
+  next(q_v13) := q_x3_13;
+  next(q_v14) := q_x20_14;
+  next(q_v15) := q_x22_15;
+  next(q_v16) := q_x24_16;
+  next(q_v17) := q_x26_17;
+  next(q_v18) := q_x28_18;
+  next(q_v19) := q_x30_19;
+  next(q_v20) := q_x32_20;
+  next(q_v21) := q_x34_21;
+  next(q_v22) := q_x36_22;
+  next(q_v23) := q_x38_23;
+  next(q_v24) := q_x5_24;
+  next(q_v25) := q_x40_25;
+  next(q_v26) := q_x42_26;
+  next(q_v27) := q_x44_27;
+  next(q_v28) := q_x46_28;
+  next(q_v29) := q_x48_29;
+  next(q_v30) := q_x50_30;
+  next(q_v31) := q_x52_31;
+  next(q_v32) := q_x54_32;
+  next(q_v33) := q_x56_33;
+  next(q_v34) := q_x58_34;
+  next(q_v35) := q_x7_35;
+  next(q_v36) := q_x60_36;
+  next(q_v37) := q_x62_37;
+  next(q_v38) := q_x9_38;
+  next(q_v39) := q_x11_39;
+  next(q_v40) := q_x12_40;
+  next(q_v41) := q_x14_41;
+  next(q_v42) := q_x16_42;
+  next(q_v43) := q_x18_43;
+  next(q_v44) := q_x64_44;
+  next(p_v10) := p_x66_10;
+  next(p_v11) := p_x68_11;
+  next(p_v12) := p_x1_12;
+  next(p_v13) := p_x3_13;
+  next(p_v14) := p_x20_14;
+  next(p_v15) := p_x22_15;
+  next(p_v16) := p_x24_16;
+  next(p_v17) := p_x26_17;
+  next(p_v18) := p_x28_18;
+  next(p_v19) := p_x30_19;
+  next(p_v20) := p_x32_20;
+  next(p_v21) := p_x34_21;
+  next(p_v22) := p_x36_22;
+  next(p_v23) := p_x38_23;
+  next(p_v24) := p_x5_24;
+  next(p_v25) := p_x40_25;
+  next(p_v26) := p_x42_26;
+  next(p_v27) := p_x44_27;
+  next(p_v28) := p_x46_28;
+  next(p_v29) := p_x48_29;
+  next(p_v30) := p_x50_30;
+  next(p_v31) := p_x52_31;
+  next(p_v32) := p_x54_32;
+  next(p_v33) := p_x56_33;
+  next(p_v34) := p_x58_34;
+  next(p_v35) := p_x7_35;
+  next(p_v36) := p_x60_36;
+  next(p_v37) := p_x62_37;
+  next(p_v38) := p_x9_38;
+  next(p_v39) := p_x11_39;
+  next(p_v40) := p_x12_40;
+  next(p_v41) := p_x14_41;
+  next(p_v42) := p_x16_42;
+  next(p_v43) := p_x18_43;
+  next(p_v44) := p_x64_44;
+INVARSPEC NAME IND := ((q_v10 <-> p_v10) & (q_v11 <-> p_v11) & (q_v12 <-> p_v12) & (q_v13 <-> p_v13) & (q_v14 <-> p_v14) & (q_v15 <-> p_v15) & (q_v16 <-> p_v16) & (q_v17 <-> p_v17) & (q_v18 <-> p_v18) & (q_v19 <-> p_v19) & (q_v20 <-> p_v20) & (q_v21 <-> p_v21) & (q_v22 <-> p_v22) & (q_v23 <-> p_v23) & (q_v24 <-> p_v24) & (q_v25 <-> p_v25) & (q_v26 <-> p_v26) & (q_v27 <-> p_v27) & (q_v28 <-> p_v28) & (q_v29 <-> p_v29) & (q_v30 <-> p_v30) & (q_v31 <-> p_v31) & (q_v32 <-> p_v32) & (q_v33 <-> p_v33) & (q_v34 <-> p_v34) & (q_v35 <-> p_v35) & (q_v36 <-> p_v36) & (q_v37 <-> p_v37) & (q_v38 <-> p_v38) & (q_v39 <-> p_v39) & (q_v40 <-> p_v40) & (q_v41 <-> p_v41) & (q_v42 <-> p_v42) & (q_v43 <-> p_v43) & (q_v44 <-> p_v44)) -> ((q_x66_10 <-> p_x66_10) & (q_x68_11 <-> p_x68_11) & (q_x1_12 <-> p_x1_12) & (q_x3_13 <-> p_x3_13) & (q_x20_14 <-> p_x20_14) & (q_x22_15 <-> p_x22_15) & (q_x24_16 <-> p_x24_16) & (q_x26_17 <-> p_x26_17) & (q_x28_18 <-> p_x28_18) & (q_x30_19 <-> p_x30_19) & (q_x32_20 <-> p_x32_20) & (q_x34_21 <-> p_x34_21) & (q_x36_22 <-> p_x36_22) & (q_x38_23 <-> p_x38_23) & (q_x5_24 <-> p_x5_24) & (q_x40_25 <-> p_x40_25) & (q_x42_26 <-> p_x42_26) & (q_x44_27 <-> p_x44_27) & (q_x46_28 <-> p_x46_28) & (q_x48_29 <-> p_x48_29) & (q_x50_30 <-> p_x50_30) & (q_x52_31 <-> p_x52_31) & (q_x54_32 <-> p_x54_32) & (q_x56_33 <-> p_x56_33) & (q_x58_34 <-> p_x58_34) & (q_x7_35 <-> p_x7_35) & (q_x60_36 <-> p_x60_36) & (q_x62_37 <-> p_x62_37) & (q_x9_38 <-> p_x9_38) & (q_x11_39 <-> p_x11_39) & (q_x12_40 <-> p_x12_40) & (q_x14_41 <-> p_x14_41) & (q_x16_42 <-> p_x16_42) & (q_x18_43 <-> p_x18_43) & (q_x64_44 <-> p_x64_44))

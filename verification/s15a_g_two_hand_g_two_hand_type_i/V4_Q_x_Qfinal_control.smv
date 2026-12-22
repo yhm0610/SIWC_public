@@ -1,0 +1,51 @@
+MODULE main
+VAR
+  in_0 : boolean; -- I_GTwoHandTypeI_LH
+  in_1 : boolean; -- I_GTwoHandTypeI_RH
+  q_v2 : boolean; -- O_GTwoHandTypeI_Armed
+  q_v3 : boolean; -- O_GTwoHandTypeI_BothOff
+  q_v4 : boolean; -- O_GTwoHandTypeI_Stroke
+  p_v2 : boolean; -- O_GTwoHandTypeI_Armed
+  p_v3 : boolean; -- O_GTwoHandTypeI_BothOff
+  p_v4 : boolean; -- O_GTwoHandTypeI_Stroke
+DEFINE
+  q_g0 := !in_0 & !in_1; -- GTwoHandTypeI0001P0
+  q_x0_3 := q_g0 | q_v3;
+  q_g1 := in_0; -- GTwoHandTypeI0001N0
+  q_x1_3 := !q_g1 & q_x0_3;
+  q_g2 := in_1 & !in_0; -- GTwoHandTypeI0001N1
+  q_x2_3 := !q_g2 & q_x1_3;
+  q_g3 := q_x2_3; -- GTwoHandTypeI0002P0
+  q_x3_2 := q_g3 | q_v2;
+  q_g4 := !q_x2_3; -- GTwoHandTypeI0002N0
+  q_x4_2 := !q_g4 & q_x3_2;
+  q_g5 := in_0 & in_1; -- GTwoHandTypeI0003P0
+  q_x5_4 := q_g5 | q_v4;
+  q_g6 := !in_0; -- GTwoHandTypeI0003N0
+  q_x6_4 := !q_g6 & q_x5_4;
+  q_g7 := in_0 & !in_1; -- GTwoHandTypeI0003N1
+  q_x7_4 := !q_g7 & q_x6_4;
+  p_g0 := !in_0 & !in_1; -- GTwoHandTypeI0001P0__EE2
+  p_x0_3 := !p_g0 & p_v3;
+  p_g1 := in_0; -- GTwoHandTypeI0001N0__EE2
+  p_x1_3 := !p_g1 & p_x0_3;
+  p_g2 := in_1 & !in_0; -- GTwoHandTypeI0001N1__EE2
+  p_x2_3 := !p_g2 & p_x1_3;
+  p_g3 := p_x2_3; -- GTwoHandTypeI0002P0__EE2
+  p_x3_2 := p_g3 | p_v2;
+  p_g4 := !p_x2_3; -- GTwoHandTypeI0002N0__EE2
+  p_x4_2 := !p_g4 & p_x3_2;
+  p_g5 := in_0 & in_1; -- GTwoHandTypeI0003P0__EE2
+  p_x5_4 := p_g5 | p_v4;
+  p_g6 := !in_0; -- GTwoHandTypeI0003N0__EE2
+  p_x6_4 := !p_g6 & p_x5_4;
+  p_g7 := in_0 & !in_1; -- GTwoHandTypeI0003N1__EE2
+  p_x7_4 := !p_g7 & p_x6_4;
+ASSIGN
+  next(q_v2) := q_x4_2;
+  next(q_v3) := q_x2_3;
+  next(q_v4) := q_x7_4;
+  next(p_v2) := p_x4_2;
+  next(p_v3) := p_x2_3;
+  next(p_v4) := p_x7_4;
+INVARSPEC NAME IND := ((q_v2 <-> p_v2) & (q_v3 <-> p_v3) & (q_v4 <-> p_v4)) -> ((q_x4_2 <-> p_x4_2) & (q_x2_3 <-> p_x2_3) & (q_x7_4 <-> p_x7_4))

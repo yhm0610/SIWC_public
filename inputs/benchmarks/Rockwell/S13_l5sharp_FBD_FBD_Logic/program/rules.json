@@ -1,0 +1,62 @@
+{
+ "program": "S13_l5sharp_FBD_FBD_Logic",
+ "version": "v1",
+ "module_order": [
+  "FbdLogic"
+ ],
+ "rule_count": 4,
+ "rules": [
+  {
+   "id": "FbdLogic0000P0",
+   "module": "FbdLogic",
+   "title": "OUT InputTest @rung0",
+   "guard": "TRUE",
+   "reads": [],
+   "writes": [
+    "M_FbdLogic_InputTest:=1"
+   ],
+   "action": "M_FbdLogic_InputTest := 1",
+   "note": "routine=Logic; rung=0; source=OUT InputTest; arm=energise"
+  },
+  {
+   "id": "FbdLogic0001P0",
+   "module": "FbdLogic",
+   "title": "SET LocalBool @rung1",
+   "guard": "(I_FbdLogic_InOutTest_BoolMember)",
+   "reads": [
+    "I_FbdLogic_InOutTest_BoolMember"
+   ],
+   "writes": [
+    "M_FbdLogic_LocalBool:=1"
+   ],
+   "action": "M_FbdLogic_LocalBool := 1",
+   "note": "routine=Logic; rung=1; source=SET LocalBool; arm=energise"
+  },
+  {
+   "id": "FbdLogic0002P0",
+   "module": "FbdLogic",
+   "title": "WORD_WRITE InOutArray[0] @rung2",
+   "guard": "(I_FbdLogic_CMP_EQU_Config_LocalArray_0)",
+   "reads": [
+    "I_FbdLogic_CMP_EQU_Config_LocalArray_0"
+   ],
+   "writes": [
+    "M_FbdLogic_InOutArray_0:=1"
+   ],
+   "action": "M_FbdLogic_InOutArray_0 := 1",
+   "note": "routine=Logic; rung=2; source=WORD_WRITE InOutArray[0]; arm=energise; mov_src=Config"
+  },
+  {
+   "id": "FbdLogic0003P0",
+   "module": "FbdLogic",
+   "title": "WORD_WRITE LocalArray[2] @rung3",
+   "guard": "TRUE",
+   "reads": [],
+   "writes": [
+    "M_FbdLogic_LocalArray_2:=1"
+   ],
+   "action": "M_FbdLogic_LocalArray_2 := 1",
+   "note": "routine=Logic; rung=3; source=WORD_WRITE LocalArray[2]; arm=energise; mov_src=100"
+  }
+ ]
+}

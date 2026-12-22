@@ -1,0 +1,5 @@
+{
+ "program_label": "S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S16_Completing",
+ "variable_registry": "program/variables.json",
+ "rules_file": "program/rules.json"
+}

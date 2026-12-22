@@ -1,0 +1,319 @@
+{
+ "program": "s15a_g_two_hand_g_two_hand",
+ "annotations": false,
+ "configuration": {
+  "coupling": "sequential",
+  "scope": "full",
+  "method": "priority",
+  "placement": "virtual"
+ },
+ "compacted": true,
+ "semantics": "D1-D6: one pass in list order, rules hold their value when the guard is false",
+ "variables": [
+  {
+   "name": "I_GTwoHand_LH",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_GTwoHand_RH",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "O_GTwoHand_Armed",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "O_GTwoHand_BothOff",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "O_GTwoHand_Stroke",
+   "class": "external",
+   "auxiliary": null
+  }
+ ],
+ "rules": [
+  {
+   "rule_id": "GTwoHand0001P0__EE2",
+   "original_rule_id": "GTwoHand0001P0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    0,
+    0,
+    0
+   ],
+   "reads": {
+    "I_GTwoHand_LH": 0,
+    "I_GTwoHand_RH": 0
+   },
+   "writes": {
+    "O_GTwoHand_BothOff": 1
+   }
+  },
+  {
+   "rule_id": "GTwoHand0001N0__EE2",
+   "original_rule_id": "GTwoHand0001N0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    1,
+    0,
+    1
+   ],
+   "reads": {
+    "I_GTwoHand_LH": 1
+   },
+   "writes": {
+    "O_GTwoHand_BothOff": 0
+   }
+  },
+  {
+   "rule_id": "GTwoHand0001N1__EE2",
+   "original_rule_id": "GTwoHand0001N1",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    2,
+    0,
+    2
+   ],
+   "reads": {
+    "I_GTwoHand_LH": 0,
+    "I_GTwoHand_RH": 1
+   },
+   "writes": {
+    "O_GTwoHand_BothOff": 0
+   }
+  },
+  {
+   "rule_id": "GTwoHand0002P0__EE2",
+   "original_rule_id": "GTwoHand0002P0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    3,
+    0,
+    3
+   ],
+   "reads": {
+    "O_GTwoHand_Armed": 1,
+    "O_GTwoHand_Stroke": 0
+   },
+   "writes": {
+    "O_GTwoHand_Armed": 1
+   }
+  },
+  {
+   "rule_id": "GTwoHand0002P1__EE2",
+   "original_rule_id": "GTwoHand0002P1",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    4,
+    0,
+    4
+   ],
+   "reads": {
+    "O_GTwoHand_Armed": 0,
+    "O_GTwoHand_BothOff": 1,
+    "O_GTwoHand_Stroke": 0
+   },
+   "writes": {
+    "O_GTwoHand_Armed": 1
+   }
+  },
+  {
+   "rule_id": "GTwoHand0002N0__EE2",
+   "original_rule_id": "GTwoHand0002N0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    5,
+    0,
+    5
+   ],
+   "reads": {
+    "O_GTwoHand_Armed": 0,
+    "O_GTwoHand_BothOff": 0
+   },
+   "writes": {
+    "O_GTwoHand_Armed": 0
+   }
+  },
+  {
+   "rule_id": "GTwoHand0002N1__EE2",
+   "original_rule_id": "GTwoHand0002N1",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    6,
+    0,
+    6
+   ],
+   "reads": {
+    "O_GTwoHand_Armed": 1,
+    "O_GTwoHand_Stroke": 1
+   },
+   "writes": {
+    "O_GTwoHand_Armed": 0
+   }
+  },
+  {
+   "rule_id": "GTwoHand0002N2__EE2",
+   "original_rule_id": "GTwoHand0002N2",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    7,
+    0,
+    7
+   ],
+   "reads": {
+    "O_GTwoHand_Armed": 0,
+    "O_GTwoHand_BothOff": 1,
+    "O_GTwoHand_Stroke": 1
+   },
+   "writes": {
+    "O_GTwoHand_Armed": 0
+   }
+  },
+  {
+   "rule_id": "GTwoHand0003P0__EE2",
+   "original_rule_id": "GTwoHand0003P0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    8,
+    0,
+    8
+   ],
+   "reads": {
+    "I_GTwoHand_LH": 1,
+    "I_GTwoHand_RH": 1,
+    "O_GTwoHand_Armed": 1
+   },
+   "writes": {
+    "O_GTwoHand_Stroke": 1
+   }
+  },
+  {
+   "rule_id": "GTwoHand0003P1__EE2",
+   "original_rule_id": "GTwoHand0003P1",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    9,
+    0,
+    9
+   ],
+   "reads": {
+    "I_GTwoHand_LH": 1,
+    "I_GTwoHand_RH": 1,
+    "O_GTwoHand_Armed": 0,
+    "O_GTwoHand_Stroke": 1
+   },
+   "writes": {
+    "O_GTwoHand_Stroke": 1
+   }
+  },
+  {
+   "rule_id": "GTwoHand0003N0__EE2",
+   "original_rule_id": "GTwoHand0003N0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    10,
+    0,
+    10
+   ],
+   "reads": {
+    "O_GTwoHand_Armed": 0,
+    "O_GTwoHand_Stroke": 0
+   },
+   "writes": {
+    "O_GTwoHand_Stroke": 0
+   }
+  },
+  {
+   "rule_id": "GTwoHand0003N1__EE2",
+   "original_rule_id": "GTwoHand0003N1",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    11,
+    0,
+    11
+   ],
+   "reads": {
+    "I_GTwoHand_LH": 0,
+    "O_GTwoHand_Armed": 1
+   },
+   "writes": {
+    "O_GTwoHand_Stroke": 0
+   }
+  },
+  {
+   "rule_id": "GTwoHand0003N2__EE2",
+   "original_rule_id": "GTwoHand0003N2",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    12,
+    0,
+    12
+   ],
+   "reads": {
+    "I_GTwoHand_LH": 0,
+    "O_GTwoHand_Armed": 0,
+    "O_GTwoHand_Stroke": 1
+   },
+   "writes": {
+    "O_GTwoHand_Stroke": 0
+   }
+  },
+  {
+   "rule_id": "GTwoHand0003N3__EE2",
+   "original_rule_id": "GTwoHand0003N3",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    13,
+    0,
+    13
+   ],
+   "reads": {
+    "I_GTwoHand_LH": 1,
+    "I_GTwoHand_RH": 0,
+    "O_GTwoHand_Armed": 1
+   },
+   "writes": {
+    "O_GTwoHand_Stroke": 0
+   }
+  },
+  {
+   "rule_id": "GTwoHand0003N4__EE2",
+   "original_rule_id": "GTwoHand0003N4",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    14,
+    0,
+    14
+   ],
+   "reads": {
+    "I_GTwoHand_LH": 1,
+    "I_GTwoHand_RH": 0,
+    "O_GTwoHand_Armed": 0,
+    "O_GTwoHand_Stroke": 1
+   },
+   "writes": {
+    "O_GTwoHand_Stroke": 0
+   }
+  }
+ ]
+}

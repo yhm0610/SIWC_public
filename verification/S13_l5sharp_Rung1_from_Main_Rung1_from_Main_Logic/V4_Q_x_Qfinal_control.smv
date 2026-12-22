@@ -1,0 +1,493 @@
+MODULE main
+VAR
+  in_0 : boolean; -- I_Rung1FromMainL_Input_Data_Pt00_Data
+  in_1 : boolean; -- I_Rung1FromMainL_Input_Data_Pt00_Fault
+  in_2 : boolean; -- I_Rung1FromMainL_Input_Data_Pt01_Data
+  in_3 : boolean; -- I_Rung1FromMainL_Input_Data_Pt01_Fault
+  in_4 : boolean; -- I_Rung1FromMainL_Input_Data_Pt02_Data
+  in_5 : boolean; -- I_Rung1FromMainL_Input_Data_Pt02_Fault
+  in_6 : boolean; -- I_Rung1FromMainL_Input_Data_Pt03_Data
+  in_7 : boolean; -- I_Rung1FromMainL_Input_Data_Pt03_Fault
+  in_8 : boolean; -- I_Rung1FromMainL_Input_Data_Pt04_Data
+  in_9 : boolean; -- I_Rung1FromMainL_Input_Data_Pt04_Fault
+  in_10 : boolean; -- I_Rung1FromMainL_Input_Data_Pt05_Data
+  in_11 : boolean; -- I_Rung1FromMainL_Input_Data_Pt05_Fault
+  in_12 : boolean; -- I_Rung1FromMainL_Input_Data_Pt06_Data
+  in_13 : boolean; -- I_Rung1FromMainL_Input_Data_Pt06_Fault
+  in_14 : boolean; -- I_Rung1FromMainL_Input_Data_Pt07_Data
+  in_15 : boolean; -- I_Rung1FromMainL_Input_Data_Pt07_Fault
+  in_16 : boolean; -- I_Rung1FromMainL_Input_Data_Pt08_Data
+  in_17 : boolean; -- I_Rung1FromMainL_Input_Data_Pt08_Fault
+  in_18 : boolean; -- I_Rung1FromMainL_Input_Data_Pt09_Data
+  in_19 : boolean; -- I_Rung1FromMainL_Input_Data_Pt09_Fault
+  in_20 : boolean; -- I_Rung1FromMainL_Input_Data_Pt10_Data
+  in_21 : boolean; -- I_Rung1FromMainL_Input_Data_Pt10_Fault
+  in_22 : boolean; -- I_Rung1FromMainL_Input_Data_Pt11_Data
+  in_23 : boolean; -- I_Rung1FromMainL_Input_Data_Pt11_Fault
+  in_24 : boolean; -- I_Rung1FromMainL_Input_Data_Pt12_Data
+  in_25 : boolean; -- I_Rung1FromMainL_Input_Data_Pt12_Fault
+  in_26 : boolean; -- I_Rung1FromMainL_Input_Data_Pt13_Data
+  in_27 : boolean; -- I_Rung1FromMainL_Input_Data_Pt13_Fault
+  in_28 : boolean; -- I_Rung1FromMainL_Input_Data_Pt14_Data
+  in_29 : boolean; -- I_Rung1FromMainL_Input_Data_Pt14_Fault
+  in_30 : boolean; -- I_Rung1FromMainL_Input_Data_Pt15_Data
+  in_31 : boolean; -- I_Rung1FromMainL_Input_Data_Pt15_Fault
+  q_v32 : boolean; -- M_Rung1FromMainL_Ch0_ChData
+  q_v33 : boolean; -- M_Rung1FromMainL_Ch0_ChFault
+  q_v34 : boolean; -- M_Rung1FromMainL_Ch10_ChData
+  q_v35 : boolean; -- M_Rung1FromMainL_Ch10_ChFault
+  q_v36 : boolean; -- M_Rung1FromMainL_Ch11_ChData
+  q_v37 : boolean; -- M_Rung1FromMainL_Ch11_ChFault
+  q_v38 : boolean; -- M_Rung1FromMainL_Ch12_ChData
+  q_v39 : boolean; -- M_Rung1FromMainL_Ch12_ChFault
+  q_v40 : boolean; -- M_Rung1FromMainL_Ch13_ChData
+  q_v41 : boolean; -- M_Rung1FromMainL_Ch13_ChFault
+  q_v42 : boolean; -- M_Rung1FromMainL_Ch14_ChData
+  q_v43 : boolean; -- M_Rung1FromMainL_Ch14_ChFault
+  q_v44 : boolean; -- M_Rung1FromMainL_Ch15_ChData
+  q_v45 : boolean; -- M_Rung1FromMainL_Ch15_ChFault
+  q_v46 : boolean; -- M_Rung1FromMainL_Ch1_ChData
+  q_v47 : boolean; -- M_Rung1FromMainL_Ch1_ChFault
+  q_v48 : boolean; -- M_Rung1FromMainL_Ch2_ChData
+  q_v49 : boolean; -- M_Rung1FromMainL_Ch2_ChFault
+  q_v50 : boolean; -- M_Rung1FromMainL_Ch3_ChData
+  q_v51 : boolean; -- M_Rung1FromMainL_Ch3_ChFault
+  q_v52 : boolean; -- M_Rung1FromMainL_Ch4_ChData
+  q_v53 : boolean; -- M_Rung1FromMainL_Ch4_ChFault
+  q_v54 : boolean; -- M_Rung1FromMainL_Ch5_ChData
+  q_v55 : boolean; -- M_Rung1FromMainL_Ch5_ChFault
+  q_v56 : boolean; -- M_Rung1FromMainL_Ch6_ChData
+  q_v57 : boolean; -- M_Rung1FromMainL_Ch6_ChFault
+  q_v58 : boolean; -- M_Rung1FromMainL_Ch7_ChData
+  q_v59 : boolean; -- M_Rung1FromMainL_Ch7_ChFault
+  q_v60 : boolean; -- M_Rung1FromMainL_Ch8_ChData
+  q_v61 : boolean; -- M_Rung1FromMainL_Ch8_ChFault
+  q_v62 : boolean; -- M_Rung1FromMainL_Ch9_ChData
+  q_v63 : boolean; -- M_Rung1FromMainL_Ch9_ChFault
+  q_v64 : boolean; -- M_Rung1FromMainL_IO_Faults
+  p_v32 : boolean; -- M_Rung1FromMainL_Ch0_ChData
+  p_v33 : boolean; -- M_Rung1FromMainL_Ch0_ChFault
+  p_v34 : boolean; -- M_Rung1FromMainL_Ch10_ChData
+  p_v35 : boolean; -- M_Rung1FromMainL_Ch10_ChFault
+  p_v36 : boolean; -- M_Rung1FromMainL_Ch11_ChData
+  p_v37 : boolean; -- M_Rung1FromMainL_Ch11_ChFault
+  p_v38 : boolean; -- M_Rung1FromMainL_Ch12_ChData
+  p_v39 : boolean; -- M_Rung1FromMainL_Ch12_ChFault
+  p_v40 : boolean; -- M_Rung1FromMainL_Ch13_ChData
+  p_v41 : boolean; -- M_Rung1FromMainL_Ch13_ChFault
+  p_v42 : boolean; -- M_Rung1FromMainL_Ch14_ChData
+  p_v43 : boolean; -- M_Rung1FromMainL_Ch14_ChFault
+  p_v44 : boolean; -- M_Rung1FromMainL_Ch15_ChData
+  p_v45 : boolean; -- M_Rung1FromMainL_Ch15_ChFault
+  p_v46 : boolean; -- M_Rung1FromMainL_Ch1_ChData
+  p_v47 : boolean; -- M_Rung1FromMainL_Ch1_ChFault
+  p_v48 : boolean; -- M_Rung1FromMainL_Ch2_ChData
+  p_v49 : boolean; -- M_Rung1FromMainL_Ch2_ChFault
+  p_v50 : boolean; -- M_Rung1FromMainL_Ch3_ChData
+  p_v51 : boolean; -- M_Rung1FromMainL_Ch3_ChFault
+  p_v52 : boolean; -- M_Rung1FromMainL_Ch4_ChData
+  p_v53 : boolean; -- M_Rung1FromMainL_Ch4_ChFault
+  p_v54 : boolean; -- M_Rung1FromMainL_Ch5_ChData
+  p_v55 : boolean; -- M_Rung1FromMainL_Ch5_ChFault
+  p_v56 : boolean; -- M_Rung1FromMainL_Ch6_ChData
+  p_v57 : boolean; -- M_Rung1FromMainL_Ch6_ChFault
+  p_v58 : boolean; -- M_Rung1FromMainL_Ch7_ChData
+  p_v59 : boolean; -- M_Rung1FromMainL_Ch7_ChFault
+  p_v60 : boolean; -- M_Rung1FromMainL_Ch8_ChData
+  p_v61 : boolean; -- M_Rung1FromMainL_Ch8_ChFault
+  p_v62 : boolean; -- M_Rung1FromMainL_Ch9_ChData
+  p_v63 : boolean; -- M_Rung1FromMainL_Ch9_ChFault
+  p_v64 : boolean; -- M_Rung1FromMainL_IO_Faults
+DEFINE
+  q_g0 := in_0; -- Rung1FromMainL0000P0
+  q_x0_32 := q_g0 | q_v32;
+  q_g1 := !in_0; -- Rung1FromMainL0000N0
+  q_x1_32 := !q_g1 & q_x0_32;
+  q_g2 := in_1; -- Rung1FromMainL0001P0
+  q_x2_33 := q_g2 | q_v33;
+  q_g3 := !in_1; -- Rung1FromMainL0001N0
+  q_x3_33 := !q_g3 & q_x2_33;
+  q_g4 := in_2; -- Rung1FromMainL0002P0
+  q_x4_46 := q_g4 | q_v46;
+  q_g5 := !in_2; -- Rung1FromMainL0002N0
+  q_x5_46 := !q_g5 & q_x4_46;
+  q_g6 := in_3; -- Rung1FromMainL0003P0
+  q_x6_47 := q_g6 | q_v47;
+  q_g7 := !in_3; -- Rung1FromMainL0003N0
+  q_x7_47 := !q_g7 & q_x6_47;
+  q_g8 := in_4; -- Rung1FromMainL0004P0
+  q_x8_48 := q_g8 | q_v48;
+  q_g9 := !in_4; -- Rung1FromMainL0004N0
+  q_x9_48 := !q_g9 & q_x8_48;
+  q_g10 := in_5; -- Rung1FromMainL0005P0
+  q_x10_49 := q_g10 | q_v49;
+  q_g11 := !in_5; -- Rung1FromMainL0005N0
+  q_x11_49 := !q_g11 & q_x10_49;
+  q_g12 := in_6; -- Rung1FromMainL0006P0
+  q_x12_50 := q_g12 | q_v50;
+  q_g13 := !in_6; -- Rung1FromMainL0006N0
+  q_x13_50 := !q_g13 & q_x12_50;
+  q_g14 := in_7; -- Rung1FromMainL0007P0
+  q_x14_51 := q_g14 | q_v51;
+  q_g15 := !in_7; -- Rung1FromMainL0007N0
+  q_x15_51 := !q_g15 & q_x14_51;
+  q_g16 := in_8; -- Rung1FromMainL0008P0
+  q_x16_52 := q_g16 | q_v52;
+  q_g17 := !in_8; -- Rung1FromMainL0008N0
+  q_x17_52 := !q_g17 & q_x16_52;
+  q_g18 := in_9; -- Rung1FromMainL0009P0
+  q_x18_53 := q_g18 | q_v53;
+  q_g19 := !in_9; -- Rung1FromMainL0009N0
+  q_x19_53 := !q_g19 & q_x18_53;
+  q_g20 := in_10; -- Rung1FromMainL0010P0
+  q_x20_54 := q_g20 | q_v54;
+  q_g21 := !in_10; -- Rung1FromMainL0010N0
+  q_x21_54 := !q_g21 & q_x20_54;
+  q_g22 := in_11; -- Rung1FromMainL0011P0
+  q_x22_55 := q_g22 | q_v55;
+  q_g23 := !in_11; -- Rung1FromMainL0011N0
+  q_x23_55 := !q_g23 & q_x22_55;
+  q_g24 := in_12; -- Rung1FromMainL0012P0
+  q_x24_56 := q_g24 | q_v56;
+  q_g25 := !in_12; -- Rung1FromMainL0012N0
+  q_x25_56 := !q_g25 & q_x24_56;
+  q_g26 := in_13; -- Rung1FromMainL0013P0
+  q_x26_57 := q_g26 | q_v57;
+  q_g27 := !in_13; -- Rung1FromMainL0013N0
+  q_x27_57 := !q_g27 & q_x26_57;
+  q_g28 := in_14; -- Rung1FromMainL0014P0
+  q_x28_58 := q_g28 | q_v58;
+  q_g29 := !in_14; -- Rung1FromMainL0014N0
+  q_x29_58 := !q_g29 & q_x28_58;
+  q_g30 := in_15; -- Rung1FromMainL0015P0
+  q_x30_59 := q_g30 | q_v59;
+  q_g31 := !in_15; -- Rung1FromMainL0015N0
+  q_x31_59 := !q_g31 & q_x30_59;
+  q_g32 := in_16; -- Rung1FromMainL0016P0
+  q_x32_60 := q_g32 | q_v60;
+  q_g33 := !in_16; -- Rung1FromMainL0016N0
+  q_x33_60 := !q_g33 & q_x32_60;
+  q_g34 := in_17; -- Rung1FromMainL0017P0
+  q_x34_61 := q_g34 | q_v61;
+  q_g35 := !in_17; -- Rung1FromMainL0017N0
+  q_x35_61 := !q_g35 & q_x34_61;
+  q_g36 := in_18; -- Rung1FromMainL0018P0
+  q_x36_62 := q_g36 | q_v62;
+  q_g37 := !in_18; -- Rung1FromMainL0018N0
+  q_x37_62 := !q_g37 & q_x36_62;
+  q_g38 := in_19; -- Rung1FromMainL0019P0
+  q_x38_63 := q_g38 | q_v63;
+  q_g39 := !in_19; -- Rung1FromMainL0019N0
+  q_x39_63 := !q_g39 & q_x38_63;
+  q_g40 := in_20; -- Rung1FromMainL0020P0
+  q_x40_34 := q_g40 | q_v34;
+  q_g41 := !in_20; -- Rung1FromMainL0020N0
+  q_x41_34 := !q_g41 & q_x40_34;
+  q_g42 := in_21; -- Rung1FromMainL0021P0
+  q_x42_35 := q_g42 | q_v35;
+  q_g43 := !in_21; -- Rung1FromMainL0021N0
+  q_x43_35 := !q_g43 & q_x42_35;
+  q_g44 := in_22; -- Rung1FromMainL0022P0
+  q_x44_36 := q_g44 | q_v36;
+  q_g45 := !in_22; -- Rung1FromMainL0022N0
+  q_x45_36 := !q_g45 & q_x44_36;
+  q_g46 := in_23; -- Rung1FromMainL0023P0
+  q_x46_37 := q_g46 | q_v37;
+  q_g47 := !in_23; -- Rung1FromMainL0023N0
+  q_x47_37 := !q_g47 & q_x46_37;
+  q_g48 := in_24; -- Rung1FromMainL0024P0
+  q_x48_38 := q_g48 | q_v38;
+  q_g49 := !in_24; -- Rung1FromMainL0024N0
+  q_x49_38 := !q_g49 & q_x48_38;
+  q_g50 := in_25; -- Rung1FromMainL0025P0
+  q_x50_39 := q_g50 | q_v39;
+  q_g51 := !in_25; -- Rung1FromMainL0025N0
+  q_x51_39 := !q_g51 & q_x50_39;
+  q_g52 := in_26; -- Rung1FromMainL0026P0
+  q_x52_40 := q_g52 | q_v40;
+  q_g53 := !in_26; -- Rung1FromMainL0026N0
+  q_x53_40 := !q_g53 & q_x52_40;
+  q_g54 := in_27; -- Rung1FromMainL0027P0
+  q_x54_41 := q_g54 | q_v41;
+  q_g55 := !in_27; -- Rung1FromMainL0027N0
+  q_x55_41 := !q_g55 & q_x54_41;
+  q_g56 := in_28; -- Rung1FromMainL0028P0
+  q_x56_42 := q_g56 | q_v42;
+  q_g57 := !in_28; -- Rung1FromMainL0028N0
+  q_x57_42 := !q_g57 & q_x56_42;
+  q_g58 := in_29; -- Rung1FromMainL0029P0
+  q_x58_43 := q_g58 | q_v43;
+  q_g59 := !in_29; -- Rung1FromMainL0029N0
+  q_x59_43 := !q_g59 & q_x58_43;
+  q_g60 := in_30; -- Rung1FromMainL0030P0
+  q_x60_44 := q_g60 | q_v44;
+  q_g61 := !in_30; -- Rung1FromMainL0030N0
+  q_x61_44 := !q_g61 & q_x60_44;
+  q_g62 := in_31; -- Rung1FromMainL0031P0
+  q_x62_45 := q_g62 | q_v45;
+  q_g63 := !in_31; -- Rung1FromMainL0031N0
+  q_x63_45 := !q_g63 & q_x62_45;
+  q_g64 := in_1; -- Rung1FromMainL0032P0
+  q_x64_64 := q_g64 | q_v64;
+  q_g65 := in_3 & !in_1; -- Rung1FromMainL0032P1
+  q_x65_64 := q_g65 | q_x64_64;
+  q_g66 := in_5 & !in_1 & !in_3; -- Rung1FromMainL0032P2
+  q_x66_64 := q_g66 | q_x65_64;
+  q_g67 := in_7 & !in_1 & !in_3 & !in_5; -- Rung1FromMainL0032P3
+  q_x67_64 := q_g67 | q_x66_64;
+  q_g68 := in_9 & !in_1 & !in_3 & !in_5 & !in_7; -- Rung1FromMainL0032P4
+  q_x68_64 := q_g68 | q_x67_64;
+  q_g69 := in_11 & !in_1 & !in_3 & !in_5 & !in_7 & !in_9; -- Rung1FromMainL0032P5
+  q_x69_64 := q_g69 | q_x68_64;
+  q_g70 := in_13 & !in_1 & !in_3 & !in_5 & !in_7 & !in_9 & !in_11; -- Rung1FromMainL0032P6
+  q_x70_64 := q_g70 | q_x69_64;
+  q_g71 := in_15 & !in_1 & !in_3 & !in_5 & !in_7 & !in_9 & !in_11 & !in_13; -- Rung1FromMainL0032P7
+  q_x71_64 := q_g71 | q_x70_64;
+  q_g72 := in_17 & !in_1 & !in_3 & !in_5 & !in_7 & !in_9 & !in_11 & !in_13 & !in_15; -- Rung1FromMainL0032P8
+  q_x72_64 := q_g72 | q_x71_64;
+  q_g73 := in_19 & !in_1 & !in_3 & !in_5 & !in_7 & !in_9 & !in_11 & !in_13 & !in_15 & !in_17; -- Rung1FromMainL0032P9
+  q_x73_64 := q_g73 | q_x72_64;
+  q_g74 := in_21 & !in_1 & !in_3 & !in_5 & !in_7 & !in_9 & !in_11 & !in_13 & !in_15 & !in_17 & !in_19; -- Rung1FromMainL0032P10
+  q_x74_64 := q_g74 | q_x73_64;
+  q_g75 := in_23 & !in_1 & !in_3 & !in_5 & !in_7 & !in_9 & !in_11 & !in_13 & !in_15 & !in_17 & !in_19 & !in_21; -- Rung1FromMainL0032P11
+  q_x75_64 := q_g75 | q_x74_64;
+  q_g76 := in_25 & !in_1 & !in_3 & !in_5 & !in_7 & !in_9 & !in_11 & !in_13 & !in_15 & !in_17 & !in_19 & !in_21 & !in_23; -- Rung1FromMainL0032P12
+  q_x76_64 := q_g76 | q_x75_64;
+  q_g77 := in_27 & !in_1 & !in_3 & !in_5 & !in_7 & !in_9 & !in_11 & !in_13 & !in_15 & !in_17 & !in_19 & !in_21 & !in_23 & !in_25; -- Rung1FromMainL0032P13
+  q_x77_64 := q_g77 | q_x76_64;
+  q_g78 := in_29 & !in_1 & !in_3 & !in_5 & !in_7 & !in_9 & !in_11 & !in_13 & !in_15 & !in_17 & !in_19 & !in_21 & !in_23 & !in_25 & !in_27; -- Rung1FromMainL0032P14
+  q_x78_64 := q_g78 | q_x77_64;
+  q_g79 := in_31 & !in_1 & !in_3 & !in_5 & !in_7 & !in_9 & !in_11 & !in_13 & !in_15 & !in_17 & !in_19 & !in_21 & !in_23 & !in_25 & !in_27 & !in_29; -- Rung1FromMainL0032P15
+  q_x79_64 := q_g79 | q_x78_64;
+  q_g80 := !in_1 & !in_3 & !in_5 & !in_7 & !in_9 & !in_11 & !in_13 & !in_15 & !in_17 & !in_19 & !in_21 & !in_23 & !in_25 & !in_27 & !in_29 & !in_31; -- Rung1FromMainL0032N0
+  q_x80_64 := !q_g80 & q_x79_64;
+  p_g0 := in_0; -- Rung1FromMainL0000P0
+  p_x0_32 := !p_g0 & p_v32;
+  p_g1 := !in_0; -- Rung1FromMainL0000N0
+  p_x1_32 := !p_g1 & p_x0_32;
+  p_g2 := in_1; -- Rung1FromMainL0001P0
+  p_x2_33 := p_g2 | p_v33;
+  p_g3 := !in_1; -- Rung1FromMainL0001N0
+  p_x3_33 := !p_g3 & p_x2_33;
+  p_g4 := in_2; -- Rung1FromMainL0002P0
+  p_x4_46 := p_g4 | p_v46;
+  p_g5 := !in_2; -- Rung1FromMainL0002N0
+  p_x5_46 := !p_g5 & p_x4_46;
+  p_g6 := in_3; -- Rung1FromMainL0003P0
+  p_x6_47 := p_g6 | p_v47;
+  p_g7 := !in_3; -- Rung1FromMainL0003N0
+  p_x7_47 := !p_g7 & p_x6_47;
+  p_g8 := in_4; -- Rung1FromMainL0004P0
+  p_x8_48 := p_g8 | p_v48;
+  p_g9 := !in_4; -- Rung1FromMainL0004N0
+  p_x9_48 := !p_g9 & p_x8_48;
+  p_g10 := in_5; -- Rung1FromMainL0005P0
+  p_x10_49 := p_g10 | p_v49;
+  p_g11 := !in_5; -- Rung1FromMainL0005N0
+  p_x11_49 := !p_g11 & p_x10_49;
+  p_g12 := in_6; -- Rung1FromMainL0006P0
+  p_x12_50 := p_g12 | p_v50;
+  p_g13 := !in_6; -- Rung1FromMainL0006N0
+  p_x13_50 := !p_g13 & p_x12_50;
+  p_g14 := in_7; -- Rung1FromMainL0007P0
+  p_x14_51 := p_g14 | p_v51;
+  p_g15 := !in_7; -- Rung1FromMainL0007N0
+  p_x15_51 := !p_g15 & p_x14_51;
+  p_g16 := in_8; -- Rung1FromMainL0008P0
+  p_x16_52 := p_g16 | p_v52;
+  p_g17 := !in_8; -- Rung1FromMainL0008N0
+  p_x17_52 := !p_g17 & p_x16_52;
+  p_g18 := in_9; -- Rung1FromMainL0009P0
+  p_x18_53 := p_g18 | p_v53;
+  p_g19 := !in_9; -- Rung1FromMainL0009N0
+  p_x19_53 := !p_g19 & p_x18_53;
+  p_g20 := in_10; -- Rung1FromMainL0010P0
+  p_x20_54 := p_g20 | p_v54;
+  p_g21 := !in_10; -- Rung1FromMainL0010N0
+  p_x21_54 := !p_g21 & p_x20_54;
+  p_g22 := in_11; -- Rung1FromMainL0011P0
+  p_x22_55 := p_g22 | p_v55;
+  p_g23 := !in_11; -- Rung1FromMainL0011N0
+  p_x23_55 := !p_g23 & p_x22_55;
+  p_g24 := in_12; -- Rung1FromMainL0012P0
+  p_x24_56 := p_g24 | p_v56;
+  p_g25 := !in_12; -- Rung1FromMainL0012N0
+  p_x25_56 := !p_g25 & p_x24_56;
+  p_g26 := in_13; -- Rung1FromMainL0013P0
+  p_x26_57 := p_g26 | p_v57;
+  p_g27 := !in_13; -- Rung1FromMainL0013N0
+  p_x27_57 := !p_g27 & p_x26_57;
+  p_g28 := in_14; -- Rung1FromMainL0014P0
+  p_x28_58 := p_g28 | p_v58;
+  p_g29 := !in_14; -- Rung1FromMainL0014N0
+  p_x29_58 := !p_g29 & p_x28_58;
+  p_g30 := in_15; -- Rung1FromMainL0015P0
+  p_x30_59 := p_g30 | p_v59;
+  p_g31 := !in_15; -- Rung1FromMainL0015N0
+  p_x31_59 := !p_g31 & p_x30_59;
+  p_g32 := in_16; -- Rung1FromMainL0016P0
+  p_x32_60 := p_g32 | p_v60;
+  p_g33 := !in_16; -- Rung1FromMainL0016N0
+  p_x33_60 := !p_g33 & p_x32_60;
+  p_g34 := in_17; -- Rung1FromMainL0017P0
+  p_x34_61 := p_g34 | p_v61;
+  p_g35 := !in_17; -- Rung1FromMainL0017N0
+  p_x35_61 := !p_g35 & p_x34_61;
+  p_g36 := in_18; -- Rung1FromMainL0018P0
+  p_x36_62 := p_g36 | p_v62;
+  p_g37 := !in_18; -- Rung1FromMainL0018N0
+  p_x37_62 := !p_g37 & p_x36_62;
+  p_g38 := in_19; -- Rung1FromMainL0019P0
+  p_x38_63 := p_g38 | p_v63;
+  p_g39 := !in_19; -- Rung1FromMainL0019N0
+  p_x39_63 := !p_g39 & p_x38_63;
+  p_g40 := in_20; -- Rung1FromMainL0020P0
+  p_x40_34 := p_g40 | p_v34;
+  p_g41 := !in_20; -- Rung1FromMainL0020N0
+  p_x41_34 := !p_g41 & p_x40_34;
+  p_g42 := in_21; -- Rung1FromMainL0021P0
+  p_x42_35 := p_g42 | p_v35;
+  p_g43 := !in_21; -- Rung1FromMainL0021N0
+  p_x43_35 := !p_g43 & p_x42_35;
+  p_g44 := in_22; -- Rung1FromMainL0022P0
+  p_x44_36 := p_g44 | p_v36;
+  p_g45 := !in_22; -- Rung1FromMainL0022N0
+  p_x45_36 := !p_g45 & p_x44_36;
+  p_g46 := in_23; -- Rung1FromMainL0023P0
+  p_x46_37 := p_g46 | p_v37;
+  p_g47 := !in_23; -- Rung1FromMainL0023N0
+  p_x47_37 := !p_g47 & p_x46_37;
+  p_g48 := in_24; -- Rung1FromMainL0024P0
+  p_x48_38 := p_g48 | p_v38;
+  p_g49 := !in_24; -- Rung1FromMainL0024N0
+  p_x49_38 := !p_g49 & p_x48_38;
+  p_g50 := in_25; -- Rung1FromMainL0025P0
+  p_x50_39 := p_g50 | p_v39;
+  p_g51 := !in_25; -- Rung1FromMainL0025N0
+  p_x51_39 := !p_g51 & p_x50_39;
+  p_g52 := in_26; -- Rung1FromMainL0026P0
+  p_x52_40 := p_g52 | p_v40;
+  p_g53 := !in_26; -- Rung1FromMainL0026N0
+  p_x53_40 := !p_g53 & p_x52_40;
+  p_g54 := in_27; -- Rung1FromMainL0027P0
+  p_x54_41 := p_g54 | p_v41;
+  p_g55 := !in_27; -- Rung1FromMainL0027N0
+  p_x55_41 := !p_g55 & p_x54_41;
+  p_g56 := in_28; -- Rung1FromMainL0028P0
+  p_x56_42 := p_g56 | p_v42;
+  p_g57 := !in_28; -- Rung1FromMainL0028N0
+  p_x57_42 := !p_g57 & p_x56_42;
+  p_g58 := in_29; -- Rung1FromMainL0029P0
+  p_x58_43 := p_g58 | p_v43;
+  p_g59 := !in_29; -- Rung1FromMainL0029N0
+  p_x59_43 := !p_g59 & p_x58_43;
+  p_g60 := in_30; -- Rung1FromMainL0030P0
+  p_x60_44 := p_g60 | p_v44;
+  p_g61 := !in_30; -- Rung1FromMainL0030N0
+  p_x61_44 := !p_g61 & p_x60_44;
+  p_g62 := in_31; -- Rung1FromMainL0031P0
+  p_x62_45 := p_g62 | p_v45;
+  p_g63 := !in_31; -- Rung1FromMainL0031N0
+  p_x63_45 := !p_g63 & p_x62_45;
+  p_g64 := in_1; -- Rung1FromMainL0032P0
+  p_x64_64 := p_g64 | p_v64;
+  p_g65 := in_3 & !in_1; -- Rung1FromMainL0032P1
+  p_x65_64 := p_g65 | p_x64_64;
+  p_g66 := in_5 & !in_1 & !in_3; -- Rung1FromMainL0032P2
+  p_x66_64 := p_g66 | p_x65_64;
+  p_g67 := in_7 & !in_1 & !in_3 & !in_5; -- Rung1FromMainL0032P3
+  p_x67_64 := p_g67 | p_x66_64;
+  p_g68 := in_9 & !in_1 & !in_3 & !in_5 & !in_7; -- Rung1FromMainL0032P4
+  p_x68_64 := p_g68 | p_x67_64;
+  p_g69 := in_11 & !in_1 & !in_3 & !in_5 & !in_7 & !in_9; -- Rung1FromMainL0032P5
+  p_x69_64 := p_g69 | p_x68_64;
+  p_g70 := in_13 & !in_1 & !in_3 & !in_5 & !in_7 & !in_9 & !in_11; -- Rung1FromMainL0032P6
+  p_x70_64 := p_g70 | p_x69_64;
+  p_g71 := in_15 & !in_1 & !in_3 & !in_5 & !in_7 & !in_9 & !in_11 & !in_13; -- Rung1FromMainL0032P7
+  p_x71_64 := p_g71 | p_x70_64;
+  p_g72 := in_17 & !in_1 & !in_3 & !in_5 & !in_7 & !in_9 & !in_11 & !in_13 & !in_15; -- Rung1FromMainL0032P8
+  p_x72_64 := p_g72 | p_x71_64;
+  p_g73 := in_19 & !in_1 & !in_3 & !in_5 & !in_7 & !in_9 & !in_11 & !in_13 & !in_15 & !in_17; -- Rung1FromMainL0032P9
+  p_x73_64 := p_g73 | p_x72_64;
+  p_g74 := in_21 & !in_1 & !in_3 & !in_5 & !in_7 & !in_9 & !in_11 & !in_13 & !in_15 & !in_17 & !in_19; -- Rung1FromMainL0032P10
+  p_x74_64 := p_g74 | p_x73_64;
+  p_g75 := in_23 & !in_1 & !in_3 & !in_5 & !in_7 & !in_9 & !in_11 & !in_13 & !in_15 & !in_17 & !in_19 & !in_21; -- Rung1FromMainL0032P11
+  p_x75_64 := p_g75 | p_x74_64;
+  p_g76 := in_25 & !in_1 & !in_3 & !in_5 & !in_7 & !in_9 & !in_11 & !in_13 & !in_15 & !in_17 & !in_19 & !in_21 & !in_23; -- Rung1FromMainL0032P12
+  p_x76_64 := p_g76 | p_x75_64;
+  p_g77 := in_27 & !in_1 & !in_3 & !in_5 & !in_7 & !in_9 & !in_11 & !in_13 & !in_15 & !in_17 & !in_19 & !in_21 & !in_23 & !in_25; -- Rung1FromMainL0032P13
+  p_x77_64 := p_g77 | p_x76_64;
+  p_g78 := in_29 & !in_1 & !in_3 & !in_5 & !in_7 & !in_9 & !in_11 & !in_13 & !in_15 & !in_17 & !in_19 & !in_21 & !in_23 & !in_25 & !in_27; -- Rung1FromMainL0032P14
+  p_x78_64 := p_g78 | p_x77_64;
+  p_g79 := in_31 & !in_1 & !in_3 & !in_5 & !in_7 & !in_9 & !in_11 & !in_13 & !in_15 & !in_17 & !in_19 & !in_21 & !in_23 & !in_25 & !in_27 & !in_29; -- Rung1FromMainL0032P15
+  p_x79_64 := p_g79 | p_x78_64;
+  p_g80 := !in_1 & !in_3 & !in_5 & !in_7 & !in_9 & !in_11 & !in_13 & !in_15 & !in_17 & !in_19 & !in_21 & !in_23 & !in_25 & !in_27 & !in_29 & !in_31; -- Rung1FromMainL0032N0
+  p_x80_64 := !p_g80 & p_x79_64;
+ASSIGN
+  next(q_v32) := q_x1_32;
+  next(q_v33) := q_x3_33;
+  next(q_v34) := q_x41_34;
+  next(q_v35) := q_x43_35;
+  next(q_v36) := q_x45_36;
+  next(q_v37) := q_x47_37;
+  next(q_v38) := q_x49_38;
+  next(q_v39) := q_x51_39;
+  next(q_v40) := q_x53_40;
+  next(q_v41) := q_x55_41;
+  next(q_v42) := q_x57_42;
+  next(q_v43) := q_x59_43;
+  next(q_v44) := q_x61_44;
+  next(q_v45) := q_x63_45;
+  next(q_v46) := q_x5_46;
+  next(q_v47) := q_x7_47;
+  next(q_v48) := q_x9_48;
+  next(q_v49) := q_x11_49;
+  next(q_v50) := q_x13_50;
+  next(q_v51) := q_x15_51;
+  next(q_v52) := q_x17_52;
+  next(q_v53) := q_x19_53;
+  next(q_v54) := q_x21_54;
+  next(q_v55) := q_x23_55;
+  next(q_v56) := q_x25_56;
+  next(q_v57) := q_x27_57;
+  next(q_v58) := q_x29_58;
+  next(q_v59) := q_x31_59;
+  next(q_v60) := q_x33_60;
+  next(q_v61) := q_x35_61;
+  next(q_v62) := q_x37_62;
+  next(q_v63) := q_x39_63;
+  next(q_v64) := q_x80_64;
+  next(p_v32) := p_x1_32;
+  next(p_v33) := p_x3_33;
+  next(p_v34) := p_x41_34;
+  next(p_v35) := p_x43_35;
+  next(p_v36) := p_x45_36;
+  next(p_v37) := p_x47_37;
+  next(p_v38) := p_x49_38;
+  next(p_v39) := p_x51_39;
+  next(p_v40) := p_x53_40;
+  next(p_v41) := p_x55_41;
+  next(p_v42) := p_x57_42;
+  next(p_v43) := p_x59_43;
+  next(p_v44) := p_x61_44;
+  next(p_v45) := p_x63_45;
+  next(p_v46) := p_x5_46;
+  next(p_v47) := p_x7_47;
+  next(p_v48) := p_x9_48;
+  next(p_v49) := p_x11_49;
+  next(p_v50) := p_x13_50;
+  next(p_v51) := p_x15_51;
+  next(p_v52) := p_x17_52;
+  next(p_v53) := p_x19_53;
+  next(p_v54) := p_x21_54;
+  next(p_v55) := p_x23_55;
+  next(p_v56) := p_x25_56;
+  next(p_v57) := p_x27_57;
+  next(p_v58) := p_x29_58;
+  next(p_v59) := p_x31_59;
+  next(p_v60) := p_x33_60;
+  next(p_v61) := p_x35_61;
+  next(p_v62) := p_x37_62;
+  next(p_v63) := p_x39_63;
+  next(p_v64) := p_x80_64;
+INVARSPEC NAME IND := ((q_v32 <-> p_v32) & (q_v33 <-> p_v33) & (q_v34 <-> p_v34) & (q_v35 <-> p_v35) & (q_v36 <-> p_v36) & (q_v37 <-> p_v37) & (q_v38 <-> p_v38) & (q_v39 <-> p_v39) & (q_v40 <-> p_v40) & (q_v41 <-> p_v41) & (q_v42 <-> p_v42) & (q_v43 <-> p_v43) & (q_v44 <-> p_v44) & (q_v45 <-> p_v45) & (q_v46 <-> p_v46) & (q_v47 <-> p_v47) & (q_v48 <-> p_v48) & (q_v49 <-> p_v49) & (q_v50 <-> p_v50) & (q_v51 <-> p_v51) & (q_v52 <-> p_v52) & (q_v53 <-> p_v53) & (q_v54 <-> p_v54) & (q_v55 <-> p_v55) & (q_v56 <-> p_v56) & (q_v57 <-> p_v57) & (q_v58 <-> p_v58) & (q_v59 <-> p_v59) & (q_v60 <-> p_v60) & (q_v61 <-> p_v61) & (q_v62 <-> p_v62) & (q_v63 <-> p_v63) & (q_v64 <-> p_v64)) -> ((q_x1_32 <-> p_x1_32) & (q_x3_33 <-> p_x3_33) & (q_x41_34 <-> p_x41_34) & (q_x43_35 <-> p_x43_35) & (q_x45_36 <-> p_x45_36) & (q_x47_37 <-> p_x47_37) & (q_x49_38 <-> p_x49_38) & (q_x51_39 <-> p_x51_39) & (q_x53_40 <-> p_x53_40) & (q_x55_41 <-> p_x55_41) & (q_x57_42 <-> p_x57_42) & (q_x59_43 <-> p_x59_43) & (q_x61_44 <-> p_x61_44) & (q_x63_45 <-> p_x63_45) & (q_x5_46 <-> p_x5_46) & (q_x7_47 <-> p_x7_47) & (q_x9_48 <-> p_x9_48) & (q_x11_49 <-> p_x11_49) & (q_x13_50 <-> p_x13_50) & (q_x15_51 <-> p_x15_51) & (q_x17_52 <-> p_x17_52) & (q_x19_53 <-> p_x19_53) & (q_x21_54 <-> p_x21_54) & (q_x23_55 <-> p_x23_55) & (q_x25_56 <-> p_x25_56) & (q_x27_57 <-> p_x27_57) & (q_x29_58 <-> p_x29_58) & (q_x31_59 <-> p_x31_59) & (q_x33_60 <-> p_x33_60) & (q_x35_61 <-> p_x35_61) & (q_x37_62 <-> p_x37_62) & (q_x39_63 <-> p_x39_63) & (q_x80_64 <-> p_x80_64))

@@ -1,0 +1,116 @@
+{
+ "program": "s15a_g_building_lighting_g_building_lighting_bomb",
+ "version": "v1",
+ "module_order": [
+  "GBuildingLight"
+ ],
+ "rule_count": 7,
+ "rules": [
+  {
+   "id": "GBuildingLight0001P0",
+   "module": "GBuildingLight",
+   "title": "OUT lights @rung1",
+   "guard": "(I_GBuildingLight_demand & I_GBuildingLight_maint & I_GBuildingLight_master_off)",
+   "reads": [
+    "I_GBuildingLight_demand",
+    "I_GBuildingLight_maint",
+    "I_GBuildingLight_master_off"
+   ],
+   "writes": [
+    "O_GBuildingLight_lights:=1"
+   ],
+   "action": "O_GBuildingLight_lights := 1",
+   "note": "source=OUT lights; arm=energise"
+  },
+  {
+   "id": "GBuildingLight0001P1",
+   "module": "GBuildingLight",
+   "title": "OUT lights @rung1",
+   "guard": "(I_GBuildingLight_demand & !I_GBuildingLight_maint & !I_GBuildingLight_master_off)",
+   "reads": [
+    "I_GBuildingLight_demand",
+    "I_GBuildingLight_maint=0",
+    "I_GBuildingLight_master_off=0"
+   ],
+   "writes": [
+    "O_GBuildingLight_lights:=1"
+   ],
+   "action": "O_GBuildingLight_lights := 1",
+   "note": "source=OUT lights; arm=energise"
+  },
+  {
+   "id": "GBuildingLight0001P2",
+   "module": "GBuildingLight",
+   "title": "OUT lights @rung1",
+   "guard": "(I_GBuildingLight_demand & I_GBuildingLight_maint & !I_GBuildingLight_master_off)",
+   "reads": [
+    "I_GBuildingLight_demand",
+    "I_GBuildingLight_maint",
+    "I_GBuildingLight_master_off=0"
+   ],
+   "writes": [
+    "O_GBuildingLight_lights:=1"
+   ],
+   "action": "O_GBuildingLight_lights := 1",
+   "note": "source=OUT lights; arm=energise"
+  },
+  {
+   "id": "GBuildingLight0001N0",
+   "module": "GBuildingLight",
+   "title": "OUT lights @rung1",
+   "guard": "(!I_GBuildingLight_demand)",
+   "reads": [
+    "I_GBuildingLight_demand=0"
+   ],
+   "writes": [
+    "O_GBuildingLight_lights:=0"
+   ],
+   "action": "O_GBuildingLight_lights := 0",
+   "note": "source=OUT lights; arm=de-energise"
+  },
+  {
+   "id": "GBuildingLight0001N1",
+   "module": "GBuildingLight",
+   "title": "OUT lights @rung1",
+   "guard": "(I_GBuildingLight_demand & !I_GBuildingLight_maint & I_GBuildingLight_master_off)",
+   "reads": [
+    "I_GBuildingLight_demand",
+    "I_GBuildingLight_maint=0",
+    "I_GBuildingLight_master_off"
+   ],
+   "writes": [
+    "O_GBuildingLight_lights:=0"
+   ],
+   "action": "O_GBuildingLight_lights := 0",
+   "note": "source=OUT lights; arm=de-energise"
+  },
+  {
+   "id": "GBuildingLight0002P0",
+   "module": "GBuildingLight",
+   "title": "OUT setback @rung2",
+   "guard": "(I_GBuildingLight_master_off)",
+   "reads": [
+    "I_GBuildingLight_master_off"
+   ],
+   "writes": [
+    "O_GBuildingLight_setback:=1"
+   ],
+   "action": "O_GBuildingLight_setback := 1",
+   "note": "source=OUT setback; arm=energise"
+  },
+  {
+   "id": "GBuildingLight0002N0",
+   "module": "GBuildingLight",
+   "title": "OUT setback @rung2",
+   "guard": "(!I_GBuildingLight_master_off)",
+   "reads": [
+    "I_GBuildingLight_master_off=0"
+   ],
+   "writes": [
+    "O_GBuildingLight_setback:=0"
+   ],
+   "action": "O_GBuildingLight_setback := 0",
+   "note": "source=OUT setback; arm=de-energise"
+  }
+ ]
+}

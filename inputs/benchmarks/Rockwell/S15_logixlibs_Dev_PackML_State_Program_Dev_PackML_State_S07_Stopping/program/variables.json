@@ -1,0 +1,430 @@
+{
+ "program": "S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S07_Stopping",
+ "version": "v1",
+ "variables": [
+  {
+   "name": "I_DevPackmlState_AlwaysFalse",
+   "address": "AlwaysFalse:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "DevPackmlState",
+    "group": "read_only"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_DevPackmlState_StatePerms_7_Sts_OK",
+   "address": "StatePerms[7].Sts_OK:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "DevPackmlState",
+    "group": "read_only"
+   },
+   "addressed": true,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPackmlState_StatePerms_7_Inp_0",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPackmlState",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPackmlState_StatePerms_7_Inp_1",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPackmlState",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPackmlState_StatePerms_7_Inp_10",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPackmlState",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPackmlState_StatePerms_7_Inp_11",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPackmlState",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPackmlState_StatePerms_7_Inp_12",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPackmlState",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPackmlState_StatePerms_7_Inp_13",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPackmlState",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPackmlState_StatePerms_7_Inp_14",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPackmlState",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPackmlState_StatePerms_7_Inp_15",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPackmlState",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPackmlState_StatePerms_7_Inp_16",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPackmlState",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPackmlState_StatePerms_7_Inp_17",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPackmlState",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPackmlState_StatePerms_7_Inp_18",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPackmlState",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPackmlState_StatePerms_7_Inp_19",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPackmlState",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPackmlState_StatePerms_7_Inp_2",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPackmlState",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPackmlState_StatePerms_7_Inp_20",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPackmlState",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPackmlState_StatePerms_7_Inp_21",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPackmlState",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPackmlState_StatePerms_7_Inp_22",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPackmlState",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPackmlState_StatePerms_7_Inp_23",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPackmlState",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPackmlState_StatePerms_7_Inp_24",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPackmlState",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPackmlState_StatePerms_7_Inp_25",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPackmlState",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPackmlState_StatePerms_7_Inp_26",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPackmlState",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPackmlState_StatePerms_7_Inp_27",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPackmlState",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPackmlState_StatePerms_7_Inp_28",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPackmlState",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPackmlState_StatePerms_7_Inp_29",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPackmlState",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPackmlState_StatePerms_7_Inp_3",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPackmlState",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPackmlState_StatePerms_7_Inp_30",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPackmlState",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPackmlState_StatePerms_7_Inp_31",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPackmlState",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPackmlState_StatePerms_7_Inp_4",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPackmlState",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPackmlState_StatePerms_7_Inp_5",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPackmlState",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPackmlState_StatePerms_7_Inp_6",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPackmlState",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPackmlState_StatePerms_7_Inp_7",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPackmlState",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPackmlState_StatePerms_7_Inp_8",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPackmlState",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPackmlState_StatePerms_7_Inp_9",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPackmlState",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPackmlState_State_PCmd_SC",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPackmlState",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_PackMLState, modelled as a boolean flag"
+  }
+ ],
+ "partition_policy": {
+  "external_definition": "read but never written by this routine, or standing for a one-shot pulse, comparison result or timer/counter output",
+  "internal_definition": "written by this routine",
+  "encoding_basis": "address_presence"
+ }
+}

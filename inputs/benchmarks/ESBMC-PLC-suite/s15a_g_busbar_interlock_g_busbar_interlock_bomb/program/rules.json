@@ -1,0 +1,99 @@
+{
+ "program": "s15a_g_busbar_interlock_g_busbar_interlock_bomb",
+ "version": "v1",
+ "module_order": [
+  "GBusbarInterlo"
+ ],
+ "rule_count": 6,
+ "rules": [
+  {
+   "id": "GBusbarInterlo0001P0",
+   "module": "GBusbarInterlo",
+   "title": "OUT feeder_a @rung1",
+   "guard": "(I_GBusbarInterlo_feeder_a_cmd & !I_GBusbarInterlo_feeder_b_cmd)",
+   "reads": [
+    "I_GBusbarInterlo_feeder_a_cmd",
+    "I_GBusbarInterlo_feeder_b_cmd=0"
+   ],
+   "writes": [
+    "O_GBusbarInterlo_feeder_a:=1"
+   ],
+   "action": "O_GBusbarInterlo_feeder_a := 1",
+   "note": "source=OUT feeder_a; arm=energise"
+  },
+  {
+   "id": "GBusbarInterlo0001P1",
+   "module": "GBusbarInterlo",
+   "title": "OUT feeder_a @rung1",
+   "guard": "(I_GBusbarInterlo_feeder_a_cmd & I_GBusbarInterlo_feeder_b_cmd & I_GBusbarInterlo_maint)",
+   "reads": [
+    "I_GBusbarInterlo_feeder_a_cmd",
+    "I_GBusbarInterlo_feeder_b_cmd",
+    "I_GBusbarInterlo_maint"
+   ],
+   "writes": [
+    "O_GBusbarInterlo_feeder_a:=1"
+   ],
+   "action": "O_GBusbarInterlo_feeder_a := 1",
+   "note": "source=OUT feeder_a; arm=energise"
+  },
+  {
+   "id": "GBusbarInterlo0001N0",
+   "module": "GBusbarInterlo",
+   "title": "OUT feeder_a @rung1",
+   "guard": "(!I_GBusbarInterlo_feeder_a_cmd)",
+   "reads": [
+    "I_GBusbarInterlo_feeder_a_cmd=0"
+   ],
+   "writes": [
+    "O_GBusbarInterlo_feeder_a:=0"
+   ],
+   "action": "O_GBusbarInterlo_feeder_a := 0",
+   "note": "source=OUT feeder_a; arm=de-energise"
+  },
+  {
+   "id": "GBusbarInterlo0001N1",
+   "module": "GBusbarInterlo",
+   "title": "OUT feeder_a @rung1",
+   "guard": "(I_GBusbarInterlo_feeder_a_cmd & I_GBusbarInterlo_feeder_b_cmd & !I_GBusbarInterlo_maint)",
+   "reads": [
+    "I_GBusbarInterlo_feeder_a_cmd",
+    "I_GBusbarInterlo_feeder_b_cmd",
+    "I_GBusbarInterlo_maint=0"
+   ],
+   "writes": [
+    "O_GBusbarInterlo_feeder_a:=0"
+   ],
+   "action": "O_GBusbarInterlo_feeder_a := 0",
+   "note": "source=OUT feeder_a; arm=de-energise"
+  },
+  {
+   "id": "GBusbarInterlo0002P0",
+   "module": "GBusbarInterlo",
+   "title": "OUT feeder_b @rung2",
+   "guard": "(I_GBusbarInterlo_feeder_b_cmd)",
+   "reads": [
+    "I_GBusbarInterlo_feeder_b_cmd"
+   ],
+   "writes": [
+    "O_GBusbarInterlo_feeder_b:=1"
+   ],
+   "action": "O_GBusbarInterlo_feeder_b := 1",
+   "note": "source=OUT feeder_b; arm=energise"
+  },
+  {
+   "id": "GBusbarInterlo0002N0",
+   "module": "GBusbarInterlo",
+   "title": "OUT feeder_b @rung2",
+   "guard": "(!I_GBusbarInterlo_feeder_b_cmd)",
+   "reads": [
+    "I_GBusbarInterlo_feeder_b_cmd=0"
+   ],
+   "writes": [
+    "O_GBusbarInterlo_feeder_b:=0"
+   ],
+   "action": "O_GBusbarInterlo_feeder_b := 0",
+   "note": "source=OUT feeder_b; arm=de-energise"
+  }
+ ]
+}

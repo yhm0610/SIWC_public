@@ -1,0 +1,15 @@
+MODULE main
+VAR
+  q_v0 : boolean; -- M_NestedtypeLogi_InputTest
+  p_v0 : boolean; -- M_NestedtypeLogi_InputTest
+DEFINE
+  q_g0 := TRUE; -- NestedtypeLogi0000P0
+  q_x0_0 := q_g0 | q_v0;
+  p_g0 := TRUE; -- NestedtypeLogi0000P0
+  p_x0_0 := p_g0 | p_v0;
+ASSIGN
+  init(q_v0) := FALSE;
+  next(q_v0) := q_x0_0;
+  init(p_v0) := FALSE;
+  next(p_v0) := p_x0_0;
+INVARSPEC NAME V4 := TRUE

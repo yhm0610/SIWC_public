@@ -1,0 +1,99 @@
+{
+ "program": "s15a_g_batch_reactor_g_batch_reactor_clean",
+ "version": "v1",
+ "module_order": [
+  "GBatchReactorC"
+ ],
+ "rule_count": 6,
+ "rules": [
+  {
+   "id": "GBatchReactorC0001P0",
+   "module": "GBatchReactorC",
+   "title": "OUT feed_valve @rung1",
+   "guard": "(I_GBatchReactorC_enable & I_GBatchReactorC_feed_cmd & !I_GBatchReactorC_overpressure)",
+   "reads": [
+    "I_GBatchReactorC_enable",
+    "I_GBatchReactorC_feed_cmd",
+    "I_GBatchReactorC_overpressure=0"
+   ],
+   "writes": [
+    "O_GBatchReactorC_feed_valve:=1"
+   ],
+   "action": "O_GBatchReactorC_feed_valve := 1",
+   "note": "source=OUT feed_valve; arm=energise"
+  },
+  {
+   "id": "GBatchReactorC0001N0",
+   "module": "GBatchReactorC",
+   "title": "OUT feed_valve @rung1",
+   "guard": "(!I_GBatchReactorC_enable)",
+   "reads": [
+    "I_GBatchReactorC_enable=0"
+   ],
+   "writes": [
+    "O_GBatchReactorC_feed_valve:=0"
+   ],
+   "action": "O_GBatchReactorC_feed_valve := 0",
+   "note": "source=OUT feed_valve; arm=de-energise"
+  },
+  {
+   "id": "GBatchReactorC0001N1",
+   "module": "GBatchReactorC",
+   "title": "OUT feed_valve @rung1",
+   "guard": "(I_GBatchReactorC_enable & !I_GBatchReactorC_feed_cmd)",
+   "reads": [
+    "I_GBatchReactorC_enable",
+    "I_GBatchReactorC_feed_cmd=0"
+   ],
+   "writes": [
+    "O_GBatchReactorC_feed_valve:=0"
+   ],
+   "action": "O_GBatchReactorC_feed_valve := 0",
+   "note": "source=OUT feed_valve; arm=de-energise"
+  },
+  {
+   "id": "GBatchReactorC0001N2",
+   "module": "GBatchReactorC",
+   "title": "OUT feed_valve @rung1",
+   "guard": "(I_GBatchReactorC_enable & I_GBatchReactorC_feed_cmd & I_GBatchReactorC_overpressure)",
+   "reads": [
+    "I_GBatchReactorC_enable",
+    "I_GBatchReactorC_feed_cmd",
+    "I_GBatchReactorC_overpressure"
+   ],
+   "writes": [
+    "O_GBatchReactorC_feed_valve:=0"
+   ],
+   "action": "O_GBatchReactorC_feed_valve := 0",
+   "note": "source=OUT feed_valve; arm=de-energise"
+  },
+  {
+   "id": "GBatchReactorC0002P0",
+   "module": "GBatchReactorC",
+   "title": "OUT vent @rung2",
+   "guard": "(I_GBatchReactorC_overpressure)",
+   "reads": [
+    "I_GBatchReactorC_overpressure"
+   ],
+   "writes": [
+    "O_GBatchReactorC_vent:=1"
+   ],
+   "action": "O_GBatchReactorC_vent := 1",
+   "note": "source=OUT vent; arm=energise"
+  },
+  {
+   "id": "GBatchReactorC0002N0",
+   "module": "GBatchReactorC",
+   "title": "OUT vent @rung2",
+   "guard": "(!I_GBatchReactorC_overpressure)",
+   "reads": [
+    "I_GBatchReactorC_overpressure=0"
+   ],
+   "writes": [
+    "O_GBatchReactorC_vent:=0"
+   ],
+   "action": "O_GBatchReactorC_vent := 0",
+   "note": "source=OUT vent; arm=de-energise"
+  }
+ ]
+}

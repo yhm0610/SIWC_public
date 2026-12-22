@@ -1,0 +1,5 @@
+{
+ "program_label": "s15a_g_transformer_protect_g_transformer_protect_clean",
+ "variable_registry": "program/variables.json",
+ "rules_file": "program/rules.json"
+}

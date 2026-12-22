@@ -1,0 +1,547 @@
+{
+ "program": "S15_logixlibs_Dev_Stacklight_Program_Dev_Stacklight_Main",
+ "version": "v1",
+ "module_order": [
+  "DevStacklightM"
+ ],
+ "rule_count": 38,
+ "rules": [
+  {
+   "id": "DevStacklightM0000P0",
+   "module": "DevStacklightM",
+   "title": "OUT Dvc.PCmd_Red @rung1",
+   "guard": "(I_DevStacklightM_CMP_GEQ_SysDevices_StatusCount_Fault_0)",
+   "reads": [
+    "I_DevStacklightM_CMP_GEQ_SysDevices_StatusCount_Fault_0"
+   ],
+   "writes": [
+    "M_DevStacklightM_Dvc_PCmd_Red:=1"
+   ],
+   "action": "M_DevStacklightM_Dvc_PCmd_Red := 1",
+   "note": "routine=Main; rung=1; source=OUT Dvc.PCmd_Red; arm=energise"
+  },
+  {
+   "id": "DevStacklightM0000N0",
+   "module": "DevStacklightM",
+   "title": "OUT Dvc.PCmd_Red @rung1",
+   "guard": "(!I_DevStacklightM_CMP_GEQ_SysDevices_StatusCount_Fault_0)",
+   "reads": [
+    "I_DevStacklightM_CMP_GEQ_SysDevices_StatusCount_Fault_0=0"
+   ],
+   "writes": [
+    "M_DevStacklightM_Dvc_PCmd_Red:=0"
+   ],
+   "action": "M_DevStacklightM_Dvc_PCmd_Red := 0",
+   "note": "routine=Main; rung=1; source=OUT Dvc.PCmd_Red; arm=de-energise"
+  },
+  {
+   "id": "DevStacklightM0001P0",
+   "module": "DevStacklightM",
+   "title": "OUT Dvc.PCmd_RedPulse @rung2",
+   "guard": "(I_DevStacklightM_AlwaysFalse)",
+   "reads": [
+    "I_DevStacklightM_AlwaysFalse"
+   ],
+   "writes": [
+    "M_DevStacklightM_Dvc_PCmd_RedPulse:=1"
+   ],
+   "action": "M_DevStacklightM_Dvc_PCmd_RedPulse := 1",
+   "note": "routine=Main; rung=2; source=OUT Dvc.PCmd_RedPulse; arm=energise"
+  },
+  {
+   "id": "DevStacklightM0001N0",
+   "module": "DevStacklightM",
+   "title": "OUT Dvc.PCmd_RedPulse @rung2",
+   "guard": "(!I_DevStacklightM_AlwaysFalse)",
+   "reads": [
+    "I_DevStacklightM_AlwaysFalse=0"
+   ],
+   "writes": [
+    "M_DevStacklightM_Dvc_PCmd_RedPulse:=0"
+   ],
+   "action": "M_DevStacklightM_Dvc_PCmd_RedPulse := 0",
+   "note": "routine=Main; rung=2; source=OUT Dvc.PCmd_RedPulse; arm=de-energise"
+  },
+  {
+   "id": "DevStacklightM0002P0",
+   "module": "DevStacklightM",
+   "title": "OUT Dvc.PCmd_Amber @rung3",
+   "guard": "(I_DevStacklightM_CMP_GEQ_SysDevices_StatusCount_Starting_0)",
+   "reads": [
+    "I_DevStacklightM_CMP_GEQ_SysDevices_StatusCount_Starting_0"
+   ],
+   "writes": [
+    "M_DevStacklightM_Dvc_PCmd_Amber:=1"
+   ],
+   "action": "M_DevStacklightM_Dvc_PCmd_Amber := 1",
+   "note": "routine=Main; rung=3; source=OUT Dvc.PCmd_Amber; arm=energise"
+  },
+  {
+   "id": "DevStacklightM0002N0",
+   "module": "DevStacklightM",
+   "title": "OUT Dvc.PCmd_Amber @rung3",
+   "guard": "(!I_DevStacklightM_CMP_GEQ_SysDevices_StatusCount_Starting_0)",
+   "reads": [
+    "I_DevStacklightM_CMP_GEQ_SysDevices_StatusCount_Starting_0=0"
+   ],
+   "writes": [
+    "M_DevStacklightM_Dvc_PCmd_Amber:=0"
+   ],
+   "action": "M_DevStacklightM_Dvc_PCmd_Amber := 0",
+   "note": "routine=Main; rung=3; source=OUT Dvc.PCmd_Amber; arm=de-energise"
+  },
+  {
+   "id": "DevStacklightM0003P0",
+   "module": "DevStacklightM",
+   "title": "OUT Dvc.PCmd_AmberPulse @rung4",
+   "guard": "(I_DevStacklightM_AlwaysFalse)",
+   "reads": [
+    "I_DevStacklightM_AlwaysFalse"
+   ],
+   "writes": [
+    "M_DevStacklightM_Dvc_PCmd_AmberPulse:=1"
+   ],
+   "action": "M_DevStacklightM_Dvc_PCmd_AmberPulse := 1",
+   "note": "routine=Main; rung=4; source=OUT Dvc.PCmd_AmberPulse; arm=energise"
+  },
+  {
+   "id": "DevStacklightM0003N0",
+   "module": "DevStacklightM",
+   "title": "OUT Dvc.PCmd_AmberPulse @rung4",
+   "guard": "(!I_DevStacklightM_AlwaysFalse)",
+   "reads": [
+    "I_DevStacklightM_AlwaysFalse=0"
+   ],
+   "writes": [
+    "M_DevStacklightM_Dvc_PCmd_AmberPulse:=0"
+   ],
+   "action": "M_DevStacklightM_Dvc_PCmd_AmberPulse := 0",
+   "note": "routine=Main; rung=4; source=OUT Dvc.PCmd_AmberPulse; arm=de-energise"
+  },
+  {
+   "id": "DevStacklightM0004P0",
+   "module": "DevStacklightM",
+   "title": "OUT Dvc.PCmd_Green @rung5",
+   "guard": "(I_DevStacklightM_CMP_GEQ_SysDevices_StatusCount_Active_0)",
+   "reads": [
+    "I_DevStacklightM_CMP_GEQ_SysDevices_StatusCount_Active_0"
+   ],
+   "writes": [
+    "M_DevStacklightM_Dvc_PCmd_Green:=1"
+   ],
+   "action": "M_DevStacklightM_Dvc_PCmd_Green := 1",
+   "note": "routine=Main; rung=5; source=OUT Dvc.PCmd_Green; arm=energise"
+  },
+  {
+   "id": "DevStacklightM0004N0",
+   "module": "DevStacklightM",
+   "title": "OUT Dvc.PCmd_Green @rung5",
+   "guard": "(!I_DevStacklightM_CMP_GEQ_SysDevices_StatusCount_Active_0)",
+   "reads": [
+    "I_DevStacklightM_CMP_GEQ_SysDevices_StatusCount_Active_0=0"
+   ],
+   "writes": [
+    "M_DevStacklightM_Dvc_PCmd_Green:=0"
+   ],
+   "action": "M_DevStacklightM_Dvc_PCmd_Green := 0",
+   "note": "routine=Main; rung=5; source=OUT Dvc.PCmd_Green; arm=de-energise"
+  },
+  {
+   "id": "DevStacklightM0005P0",
+   "module": "DevStacklightM",
+   "title": "OUT Dvc.PCmd_GreenPulse @rung6",
+   "guard": "(I_DevStacklightM_AlwaysFalse)",
+   "reads": [
+    "I_DevStacklightM_AlwaysFalse"
+   ],
+   "writes": [
+    "M_DevStacklightM_Dvc_PCmd_GreenPulse:=1"
+   ],
+   "action": "M_DevStacklightM_Dvc_PCmd_GreenPulse := 1",
+   "note": "routine=Main; rung=6; source=OUT Dvc.PCmd_GreenPulse; arm=energise"
+  },
+  {
+   "id": "DevStacklightM0005N0",
+   "module": "DevStacklightM",
+   "title": "OUT Dvc.PCmd_GreenPulse @rung6",
+   "guard": "(!I_DevStacklightM_AlwaysFalse)",
+   "reads": [
+    "I_DevStacklightM_AlwaysFalse=0"
+   ],
+   "writes": [
+    "M_DevStacklightM_Dvc_PCmd_GreenPulse:=0"
+   ],
+   "action": "M_DevStacklightM_Dvc_PCmd_GreenPulse := 0",
+   "note": "routine=Main; rung=6; source=OUT Dvc.PCmd_GreenPulse; arm=de-energise"
+  },
+  {
+   "id": "DevStacklightM0006P0",
+   "module": "DevStacklightM",
+   "title": "OUT Dvc.PCmd_Blue @rung7",
+   "guard": "(I_DevStacklightM_CMP_EQU_SysDevices_StatusCount_SafetyActive_0)",
+   "reads": [
+    "I_DevStacklightM_CMP_EQU_SysDevices_StatusCount_SafetyActive_0"
+   ],
+   "writes": [
+    "M_DevStacklightM_Dvc_PCmd_Blue:=1"
+   ],
+   "action": "M_DevStacklightM_Dvc_PCmd_Blue := 1",
+   "note": "routine=Main; rung=7; source=OUT Dvc.PCmd_Blue; arm=energise"
+  },
+  {
+   "id": "DevStacklightM0006N0",
+   "module": "DevStacklightM",
+   "title": "OUT Dvc.PCmd_Blue @rung7",
+   "guard": "(!I_DevStacklightM_CMP_EQU_SysDevices_StatusCount_SafetyActive_0)",
+   "reads": [
+    "I_DevStacklightM_CMP_EQU_SysDevices_StatusCount_SafetyActive_0=0"
+   ],
+   "writes": [
+    "M_DevStacklightM_Dvc_PCmd_Blue:=0"
+   ],
+   "action": "M_DevStacklightM_Dvc_PCmd_Blue := 0",
+   "note": "routine=Main; rung=7; source=OUT Dvc.PCmd_Blue; arm=de-energise"
+  },
+  {
+   "id": "DevStacklightM0007P0",
+   "module": "DevStacklightM",
+   "title": "OUT Dvc.PCmd_BluePulse @rung8",
+   "guard": "(I_DevStacklightM_AlwaysFalse)",
+   "reads": [
+    "I_DevStacklightM_AlwaysFalse"
+   ],
+   "writes": [
+    "M_DevStacklightM_Dvc_PCmd_BluePulse:=1"
+   ],
+   "action": "M_DevStacklightM_Dvc_PCmd_BluePulse := 1",
+   "note": "routine=Main; rung=8; source=OUT Dvc.PCmd_BluePulse; arm=energise"
+  },
+  {
+   "id": "DevStacklightM0007N0",
+   "module": "DevStacklightM",
+   "title": "OUT Dvc.PCmd_BluePulse @rung8",
+   "guard": "(!I_DevStacklightM_AlwaysFalse)",
+   "reads": [
+    "I_DevStacklightM_AlwaysFalse=0"
+   ],
+   "writes": [
+    "M_DevStacklightM_Dvc_PCmd_BluePulse:=0"
+   ],
+   "action": "M_DevStacklightM_Dvc_PCmd_BluePulse := 0",
+   "note": "routine=Main; rung=8; source=OUT Dvc.PCmd_BluePulse; arm=de-energise"
+  },
+  {
+   "id": "DevStacklightM0008P0",
+   "module": "DevStacklightM",
+   "title": "OUT Dvc.PCmd_White @rung9",
+   "guard": "(I_DevStacklightM_AlwaysFalse)",
+   "reads": [
+    "I_DevStacklightM_AlwaysFalse"
+   ],
+   "writes": [
+    "M_DevStacklightM_Dvc_PCmd_White:=1"
+   ],
+   "action": "M_DevStacklightM_Dvc_PCmd_White := 1",
+   "note": "routine=Main; rung=9; source=OUT Dvc.PCmd_White; arm=energise"
+  },
+  {
+   "id": "DevStacklightM0008N0",
+   "module": "DevStacklightM",
+   "title": "OUT Dvc.PCmd_White @rung9",
+   "guard": "(!I_DevStacklightM_AlwaysFalse)",
+   "reads": [
+    "I_DevStacklightM_AlwaysFalse=0"
+   ],
+   "writes": [
+    "M_DevStacklightM_Dvc_PCmd_White:=0"
+   ],
+   "action": "M_DevStacklightM_Dvc_PCmd_White := 0",
+   "note": "routine=Main; rung=9; source=OUT Dvc.PCmd_White; arm=de-energise"
+  },
+  {
+   "id": "DevStacklightM0009P0",
+   "module": "DevStacklightM",
+   "title": "OUT Dvc.PCmd_WhitePulse @rung10",
+   "guard": "(I_DevStacklightM_AlwaysFalse)",
+   "reads": [
+    "I_DevStacklightM_AlwaysFalse"
+   ],
+   "writes": [
+    "M_DevStacklightM_Dvc_PCmd_WhitePulse:=1"
+   ],
+   "action": "M_DevStacklightM_Dvc_PCmd_WhitePulse := 1",
+   "note": "routine=Main; rung=10; source=OUT Dvc.PCmd_WhitePulse; arm=energise"
+  },
+  {
+   "id": "DevStacklightM0009N0",
+   "module": "DevStacklightM",
+   "title": "OUT Dvc.PCmd_WhitePulse @rung10",
+   "guard": "(!I_DevStacklightM_AlwaysFalse)",
+   "reads": [
+    "I_DevStacklightM_AlwaysFalse=0"
+   ],
+   "writes": [
+    "M_DevStacklightM_Dvc_PCmd_WhitePulse:=0"
+   ],
+   "action": "M_DevStacklightM_Dvc_PCmd_WhitePulse := 0",
+   "note": "routine=Main; rung=10; source=OUT Dvc.PCmd_WhitePulse; arm=de-energise"
+  },
+  {
+   "id": "DevStacklightM0010P0",
+   "module": "DevStacklightM",
+   "title": "OUT Dvc.PCmd_Buzzer @rung11",
+   "guard": "(I_DevStacklightM_CMP_EQU_SysWallClock_LocalDateTime_Hour_6 & I_DevStacklightM_CMP_EQU_SysWallClock_LocalDateTime_Minute_0 & I_DevStacklightM_CMP_LIM_0_SysWallClock_LocalDateTime_Second_15)",
+   "reads": [
+    "I_DevStacklightM_CMP_EQU_SysWallClock_LocalDateTime_Hour_6",
+    "I_DevStacklightM_CMP_EQU_SysWallClock_LocalDateTime_Minute_0",
+    "I_DevStacklightM_CMP_LIM_0_SysWallClock_LocalDateTime_Second_15"
+   ],
+   "writes": [
+    "M_DevStacklightM_Dvc_PCmd_Buzzer:=1"
+   ],
+   "action": "M_DevStacklightM_Dvc_PCmd_Buzzer := 1",
+   "note": "routine=Main; rung=11; source=OUT Dvc.PCmd_Buzzer; arm=energise"
+  },
+  {
+   "id": "DevStacklightM0010N0",
+   "module": "DevStacklightM",
+   "title": "OUT Dvc.PCmd_Buzzer @rung11",
+   "guard": "(!I_DevStacklightM_CMP_EQU_SysWallClock_LocalDateTime_Hour_6)",
+   "reads": [
+    "I_DevStacklightM_CMP_EQU_SysWallClock_LocalDateTime_Hour_6=0"
+   ],
+   "writes": [
+    "M_DevStacklightM_Dvc_PCmd_Buzzer:=0"
+   ],
+   "action": "M_DevStacklightM_Dvc_PCmd_Buzzer := 0",
+   "note": "routine=Main; rung=11; source=OUT Dvc.PCmd_Buzzer; arm=de-energise"
+  },
+  {
+   "id": "DevStacklightM0010N1",
+   "module": "DevStacklightM",
+   "title": "OUT Dvc.PCmd_Buzzer @rung11",
+   "guard": "(I_DevStacklightM_CMP_EQU_SysWallClock_LocalDateTime_Hour_6 & !I_DevStacklightM_CMP_EQU_SysWallClock_LocalDateTime_Minute_0)",
+   "reads": [
+    "I_DevStacklightM_CMP_EQU_SysWallClock_LocalDateTime_Hour_6",
+    "I_DevStacklightM_CMP_EQU_SysWallClock_LocalDateTime_Minute_0=0"
+   ],
+   "writes": [
+    "M_DevStacklightM_Dvc_PCmd_Buzzer:=0"
+   ],
+   "action": "M_DevStacklightM_Dvc_PCmd_Buzzer := 0",
+   "note": "routine=Main; rung=11; source=OUT Dvc.PCmd_Buzzer; arm=de-energise"
+  },
+  {
+   "id": "DevStacklightM0010N2",
+   "module": "DevStacklightM",
+   "title": "OUT Dvc.PCmd_Buzzer @rung11",
+   "guard": "(I_DevStacklightM_CMP_EQU_SysWallClock_LocalDateTime_Hour_6 & I_DevStacklightM_CMP_EQU_SysWallClock_LocalDateTime_Minute_0 & !I_DevStacklightM_CMP_LIM_0_SysWallClock_LocalDateTime_Second_15)",
+   "reads": [
+    "I_DevStacklightM_CMP_EQU_SysWallClock_LocalDateTime_Hour_6",
+    "I_DevStacklightM_CMP_EQU_SysWallClock_LocalDateTime_Minute_0",
+    "I_DevStacklightM_CMP_LIM_0_SysWallClock_LocalDateTime_Second_15=0"
+   ],
+   "writes": [
+    "M_DevStacklightM_Dvc_PCmd_Buzzer:=0"
+   ],
+   "action": "M_DevStacklightM_Dvc_PCmd_Buzzer := 0",
+   "note": "routine=Main; rung=11; source=OUT Dvc.PCmd_Buzzer; arm=de-energise"
+  },
+  {
+   "id": "DevStacklightM0011P0",
+   "module": "DevStacklightM",
+   "title": "OUT Dvc.PCmd_BuzzerPulse @rung12",
+   "guard": "(I_DevStacklightM_AlwaysFalse)",
+   "reads": [
+    "I_DevStacklightM_AlwaysFalse"
+   ],
+   "writes": [
+    "M_DevStacklightM_Dvc_PCmd_BuzzerPulse:=1"
+   ],
+   "action": "M_DevStacklightM_Dvc_PCmd_BuzzerPulse := 1",
+   "note": "routine=Main; rung=12; source=OUT Dvc.PCmd_BuzzerPulse; arm=energise"
+  },
+  {
+   "id": "DevStacklightM0011N0",
+   "module": "DevStacklightM",
+   "title": "OUT Dvc.PCmd_BuzzerPulse @rung12",
+   "guard": "(!I_DevStacklightM_AlwaysFalse)",
+   "reads": [
+    "I_DevStacklightM_AlwaysFalse=0"
+   ],
+   "writes": [
+    "M_DevStacklightM_Dvc_PCmd_BuzzerPulse:=0"
+   ],
+   "action": "M_DevStacklightM_Dvc_PCmd_BuzzerPulse := 0",
+   "note": "routine=Main; rung=12; source=OUT Dvc.PCmd_BuzzerPulse; arm=de-energise"
+  },
+  {
+   "id": "DevStacklightM0012P0",
+   "module": "DevStacklightM",
+   "title": "OUT RedLED @rung14",
+   "guard": "(I_DevStacklightM_Dvc_Out_Red)",
+   "reads": [
+    "I_DevStacklightM_Dvc_Out_Red"
+   ],
+   "writes": [
+    "M_DevStacklightM_RedLED:=1"
+   ],
+   "action": "M_DevStacklightM_RedLED := 1",
+   "note": "routine=Main; rung=14; source=OUT RedLED; arm=energise"
+  },
+  {
+   "id": "DevStacklightM0012N0",
+   "module": "DevStacklightM",
+   "title": "OUT RedLED @rung14",
+   "guard": "(!I_DevStacklightM_Dvc_Out_Red)",
+   "reads": [
+    "I_DevStacklightM_Dvc_Out_Red=0"
+   ],
+   "writes": [
+    "M_DevStacklightM_RedLED:=0"
+   ],
+   "action": "M_DevStacklightM_RedLED := 0",
+   "note": "routine=Main; rung=14; source=OUT RedLED; arm=de-energise"
+  },
+  {
+   "id": "DevStacklightM0013P0",
+   "module": "DevStacklightM",
+   "title": "OUT AmberLED @rung15",
+   "guard": "(I_DevStacklightM_Dvc_Out_Amber)",
+   "reads": [
+    "I_DevStacklightM_Dvc_Out_Amber"
+   ],
+   "writes": [
+    "M_DevStacklightM_AmberLED:=1"
+   ],
+   "action": "M_DevStacklightM_AmberLED := 1",
+   "note": "routine=Main; rung=15; source=OUT AmberLED; arm=energise"
+  },
+  {
+   "id": "DevStacklightM0013N0",
+   "module": "DevStacklightM",
+   "title": "OUT AmberLED @rung15",
+   "guard": "(!I_DevStacklightM_Dvc_Out_Amber)",
+   "reads": [
+    "I_DevStacklightM_Dvc_Out_Amber=0"
+   ],
+   "writes": [
+    "M_DevStacklightM_AmberLED:=0"
+   ],
+   "action": "M_DevStacklightM_AmberLED := 0",
+   "note": "routine=Main; rung=15; source=OUT AmberLED; arm=de-energise"
+  },
+  {
+   "id": "DevStacklightM0014P0",
+   "module": "DevStacklightM",
+   "title": "OUT GreenLED @rung16",
+   "guard": "(I_DevStacklightM_Dvc_Out_Green)",
+   "reads": [
+    "I_DevStacklightM_Dvc_Out_Green"
+   ],
+   "writes": [
+    "M_DevStacklightM_GreenLED:=1"
+   ],
+   "action": "M_DevStacklightM_GreenLED := 1",
+   "note": "routine=Main; rung=16; source=OUT GreenLED; arm=energise"
+  },
+  {
+   "id": "DevStacklightM0014N0",
+   "module": "DevStacklightM",
+   "title": "OUT GreenLED @rung16",
+   "guard": "(!I_DevStacklightM_Dvc_Out_Green)",
+   "reads": [
+    "I_DevStacklightM_Dvc_Out_Green=0"
+   ],
+   "writes": [
+    "M_DevStacklightM_GreenLED:=0"
+   ],
+   "action": "M_DevStacklightM_GreenLED := 0",
+   "note": "routine=Main; rung=16; source=OUT GreenLED; arm=de-energise"
+  },
+  {
+   "id": "DevStacklightM0015P0",
+   "module": "DevStacklightM",
+   "title": "OUT BlueLED @rung17",
+   "guard": "(I_DevStacklightM_Dvc_Out_Blue)",
+   "reads": [
+    "I_DevStacklightM_Dvc_Out_Blue"
+   ],
+   "writes": [
+    "M_DevStacklightM_BlueLED:=1"
+   ],
+   "action": "M_DevStacklightM_BlueLED := 1",
+   "note": "routine=Main; rung=17; source=OUT BlueLED; arm=energise"
+  },
+  {
+   "id": "DevStacklightM0015N0",
+   "module": "DevStacklightM",
+   "title": "OUT BlueLED @rung17",
+   "guard": "(!I_DevStacklightM_Dvc_Out_Blue)",
+   "reads": [
+    "I_DevStacklightM_Dvc_Out_Blue=0"
+   ],
+   "writes": [
+    "M_DevStacklightM_BlueLED:=0"
+   ],
+   "action": "M_DevStacklightM_BlueLED := 0",
+   "note": "routine=Main; rung=17; source=OUT BlueLED; arm=de-energise"
+  },
+  {
+   "id": "DevStacklightM0016P0",
+   "module": "DevStacklightM",
+   "title": "OUT WhiteLED @rung18",
+   "guard": "(I_DevStacklightM_Dvc_Out_White)",
+   "reads": [
+    "I_DevStacklightM_Dvc_Out_White"
+   ],
+   "writes": [
+    "M_DevStacklightM_WhiteLED:=1"
+   ],
+   "action": "M_DevStacklightM_WhiteLED := 1",
+   "note": "routine=Main; rung=18; source=OUT WhiteLED; arm=energise"
+  },
+  {
+   "id": "DevStacklightM0016N0",
+   "module": "DevStacklightM",
+   "title": "OUT WhiteLED @rung18",
+   "guard": "(!I_DevStacklightM_Dvc_Out_White)",
+   "reads": [
+    "I_DevStacklightM_Dvc_Out_White=0"
+   ],
+   "writes": [
+    "M_DevStacklightM_WhiteLED:=0"
+   ],
+   "action": "M_DevStacklightM_WhiteLED := 0",
+   "note": "routine=Main; rung=18; source=OUT WhiteLED; arm=de-energise"
+  },
+  {
+   "id": "DevStacklightM0017P0",
+   "module": "DevStacklightM",
+   "title": "OUT Buzzer @rung19",
+   "guard": "(I_DevStacklightM_Dvc_Out_Buzzer)",
+   "reads": [
+    "I_DevStacklightM_Dvc_Out_Buzzer"
+   ],
+   "writes": [
+    "M_DevStacklightM_Buzzer:=1"
+   ],
+   "action": "M_DevStacklightM_Buzzer := 1",
+   "note": "routine=Main; rung=19; source=OUT Buzzer; arm=energise"
+  },
+  {
+   "id": "DevStacklightM0017N0",
+   "module": "DevStacklightM",
+   "title": "OUT Buzzer @rung19",
+   "guard": "(!I_DevStacklightM_Dvc_Out_Buzzer)",
+   "reads": [
+    "I_DevStacklightM_Dvc_Out_Buzzer=0"
+   ],
+   "writes": [
+    "M_DevStacklightM_Buzzer:=0"
+   ],
+   "action": "M_DevStacklightM_Buzzer := 0",
+   "note": "routine=Main; rung=19; source=OUT Buzzer; arm=de-energise"
+  }
+ ]
+}

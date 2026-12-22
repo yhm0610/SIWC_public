@@ -1,0 +1,66 @@
+{
+ "program": "s15a_g_guard_lock_g_guard_lock_no_rundown",
+ "version": "v1",
+ "variables": [
+  {
+   "name": "I_GGuardLockNoRu_DoorClosed",
+   "address": "DoorClosed:inputVars",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "GGuardLockNoRu",
+    "group": "inputVars"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_GGuardLockNoRu_OpenReq",
+   "address": "OpenReq:inputVars",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "GGuardLockNoRu",
+    "group": "inputVars"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_GGuardLockNoRu_RunCmd",
+   "address": "RunCmd:inputVars",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "GGuardLockNoRu",
+    "group": "inputVars"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_GGuardLockNoRu_Motor",
+   "address": "Motor:outputVars",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "GGuardLockNoRu",
+    "group": "outputVars"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_GGuardLockNoRu_Unlocked",
+   "address": "Unlocked:outputVars",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "GGuardLockNoRu",
+    "group": "outputVars"
+   },
+   "addressed": true
+  }
+ ],
+ "partition_policy": {
+  "external_definition": "declared in an interface section the environment drives/observes, or carrying an address, or standing for a function-block output or edge pulse",
+  "internal_definition": "program-local state written by this program",
+  "encoding_basis": "address_presence"
+ }
+}

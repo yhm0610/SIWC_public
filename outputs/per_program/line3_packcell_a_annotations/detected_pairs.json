@@ -1,0 +1,8884 @@
+[
+ {
+  "group": "S",
+  "rule_i": "G0005__MWI",
+  "rule_j": "RB0018__MWI",
+  "original_rule_i": "G0005",
+  "original_rule_j": "RB0018",
+  "value_kind": "same",
+  "variables": {
+   "M_G_FaultLatched": [
+    1,
+    1
+   ],
+   "M_RB_FaultLatched": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "S",
+  "rule_i": "G0005__MWI",
+  "rule_j": "RB0021__MWI",
+  "original_rule_i": "G0005",
+  "original_rule_j": "RB0021",
+  "value_kind": "same",
+  "variables": {
+   "M_G_FaultLatched": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "S",
+  "rule_i": "RB0018__MWI",
+  "rule_j": "RB0021__MWI",
+  "original_rule_i": "RB0018",
+  "original_rule_j": "RB0021",
+  "value_kind": "same",
+  "variables": {
+   "M_G_FaultLatched": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "G0002__MR2__MWI",
+  "rule_j": "G0007__MR2",
+  "original_rule_i": "G0002",
+  "original_rule_j": "G0007",
+  "value_kind": "opp",
+  "variables": {
+   "M_G_ManualStopLatched": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "G0002__MR2__MWI",
+  "rule_j": "G0009__MWI",
+  "original_rule_i": "G0002",
+  "original_rule_j": "G0009",
+  "value_kind": "opp",
+  "variables": {
+   "M_G_CycleActive": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "G0002__MR2__MWI",
+  "rule_j": "G0010__MR2",
+  "original_rule_i": "G0002",
+  "original_rule_j": "G0010",
+  "value_kind": "same",
+  "variables": {
+   "M_G_CycleActive": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "G0002__MR2__MWI",
+  "rule_j": "G0012__MR2__MWI",
+  "original_rule_i": "G0002",
+  "original_rule_j": "G0012",
+  "value_kind": "same",
+  "variables": {
+   "M_G_CycleActive": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "G0004__MR2__MWI",
+  "rule_j": "G0007__MR2",
+  "original_rule_i": "G0004",
+  "original_rule_j": "G0007",
+  "value_kind": "opp",
+  "variables": {
+   "M_G_FaultLatched": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "G0004__MR2__MWI",
+  "rule_j": "AS0011__MR2",
+  "original_rule_i": "AS0011",
+  "original_rule_j": "G0004",
+  "value_kind": "same",
+  "variables": {
+   "M_G_FaultLatched": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "G0004__MR2__MWI",
+  "rule_j": "TW10009__MR2",
+  "original_rule_i": "G0004",
+  "original_rule_j": "TW10009",
+  "value_kind": "same",
+  "variables": {
+   "M_G_FaultLatched": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "G0004__MR2__MWI",
+  "rule_j": "TW20009__MR2",
+  "original_rule_i": "G0004",
+  "original_rule_j": "TW20009",
+  "value_kind": "same",
+  "variables": {
+   "M_G_FaultLatched": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "G0006__MR2__MWI",
+  "rule_j": "G0007__MR2",
+  "original_rule_i": "G0006",
+  "original_rule_j": "G0007",
+  "value_kind": "opp",
+  "variables": {
+   "M_G_ResetInProgress": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "G0007__MR2",
+  "rule_j": "AS0011__MR2",
+  "original_rule_i": "AS0011",
+  "original_rule_j": "G0007",
+  "value_kind": "opp",
+  "variables": {
+   "M_G_FaultLatched": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "G0007__MR2",
+  "rule_j": "TW10009__MR2",
+  "original_rule_i": "G0007",
+  "original_rule_j": "TW10009",
+  "value_kind": "opp",
+  "variables": {
+   "M_G_FaultLatched": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "G0007__MR2",
+  "rule_j": "TW20009__MR2",
+  "original_rule_i": "G0007",
+  "original_rule_j": "TW20009",
+  "value_kind": "opp",
+  "variables": {
+   "M_G_FaultLatched": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "G0009__MWI",
+  "rule_j": "G0010__MR2",
+  "original_rule_i": "G0009",
+  "original_rule_j": "G0010",
+  "value_kind": "opp",
+  "variables": {
+   "M_G_CycleActive": [
+    0,
+    1
+   ],
+   "M_G_CycleComplete": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "G0009__MWI",
+  "rule_j": "G0012__MR2__MWI",
+  "original_rule_i": "G0009",
+  "original_rule_j": "G0012",
+  "value_kind": "opp",
+  "variables": {
+   "M_G_CycleActive": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "G0010__MR2",
+  "rule_j": "G0012__MR2__MWI",
+  "original_rule_i": "G0010",
+  "original_rule_j": "G0012",
+  "value_kind": "same",
+  "variables": {
+   "M_G_CycleActive": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "G0010__MR2",
+  "rule_j": "P0001",
+  "original_rule_i": "G0010",
+  "original_rule_j": "P0001",
+  "value_kind": "same",
+  "variables": {
+   "M_P_Phase_IDLE": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "G0010__MR2",
+  "rule_j": "P0002__MR2",
+  "original_rule_i": "G0010",
+  "original_rule_j": "P0002",
+  "value_kind": "opp",
+  "variables": {
+   "M_P_Phase_IDLE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "G0010__MR2",
+  "rule_j": "P0009",
+  "original_rule_i": "G0010",
+  "original_rule_j": "P0009",
+  "value_kind": "same",
+  "variables": {
+   "M_P_Phase_IDLE": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "G0012__MR2__MWI",
+  "rule_j": "P0012_OR1",
+  "original_rule_i": "G0012",
+  "original_rule_j": "P0012_OR1",
+  "value_kind": "same",
+  "variables": {
+   "M_P_PhaseHold": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "G0012__MR2__MWI",
+  "rule_j": "P0012_OR2",
+  "original_rule_i": "G0012",
+  "original_rule_j": "P0012_OR2",
+  "value_kind": "same",
+  "variables": {
+   "M_P_PhaseHold": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "G0012__MR2__MWI",
+  "rule_j": "P0013",
+  "original_rule_i": "G0012",
+  "original_rule_j": "P0013",
+  "value_kind": "opp",
+  "variables": {
+   "M_P_PhaseHold": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0001",
+  "rule_j": "P0002__MR2",
+  "original_rule_i": "P0001",
+  "original_rule_j": "P0002",
+  "value_kind": "opp",
+  "variables": {
+   "M_P_PhaseChangePulse": [
+    1,
+    1
+   ],
+   "M_P_Phase_IDLE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0001",
+  "rule_j": "P0004",
+  "original_rule_i": "P0001",
+  "original_rule_j": "P0004",
+  "value_kind": "same",
+  "variables": {
+   "M_P_PhaseChangePulse": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0001",
+  "rule_j": "P0006__MR2",
+  "original_rule_i": "P0001",
+  "original_rule_j": "P0006",
+  "value_kind": "same",
+  "variables": {
+   "M_P_PhaseChangePulse": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0001",
+  "rule_j": "P0007",
+  "original_rule_i": "P0001",
+  "original_rule_j": "P0007",
+  "value_kind": "same",
+  "variables": {
+   "M_P_PhaseChangePulse": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0001",
+  "rule_j": "P0009",
+  "original_rule_i": "P0001",
+  "original_rule_j": "P0009",
+  "value_kind": "same",
+  "variables": {
+   "M_P_PhaseChangePulse": [
+    1,
+    1
+   ],
+   "M_P_Phase_IDLE": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0001",
+  "rule_j": "P0014_OR1",
+  "original_rule_i": "P0001",
+  "original_rule_j": "P0014_OR1",
+  "value_kind": "same",
+  "variables": {
+   "M_P_AnyPhaseValid": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0001",
+  "rule_j": "P0014_OR2",
+  "original_rule_i": "P0001",
+  "original_rule_j": "P0014_OR2",
+  "value_kind": "same",
+  "variables": {
+   "M_P_AnyPhaseValid": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0001",
+  "rule_j": "P0014_OR3",
+  "original_rule_i": "P0001",
+  "original_rule_j": "P0014_OR3",
+  "value_kind": "same",
+  "variables": {
+   "M_P_AnyPhaseValid": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0001",
+  "rule_j": "P0014_OR4",
+  "original_rule_i": "P0001",
+  "original_rule_j": "P0014_OR4",
+  "value_kind": "same",
+  "variables": {
+   "M_P_AnyPhaseValid": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0001",
+  "rule_j": "P0014_OR5",
+  "original_rule_i": "P0001",
+  "original_rule_j": "P0014_OR5",
+  "value_kind": "same",
+  "variables": {
+   "M_P_AnyPhaseValid": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0001",
+  "rule_j": "P0014_OR6",
+  "original_rule_i": "P0001",
+  "original_rule_j": "P0014_OR6",
+  "value_kind": "same",
+  "variables": {
+   "M_P_AnyPhaseValid": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0001",
+  "rule_j": "P0014_OR7",
+  "original_rule_i": "P0001",
+  "original_rule_j": "P0014_OR7",
+  "value_kind": "same",
+  "variables": {
+   "M_P_AnyPhaseValid": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0002__MR2",
+  "rule_j": "P0003__MR2",
+  "original_rule_i": "P0002",
+  "original_rule_j": "P0003",
+  "value_kind": "opp",
+  "variables": {
+   "M_P_Phase_MOVE_TO_AS": [
+    1,
+    0
+   ],
+   "M_P_TransferPermit_AS": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0002__MR2",
+  "rule_j": "P0004",
+  "original_rule_i": "P0002",
+  "original_rule_j": "P0004",
+  "value_kind": "same",
+  "variables": {
+   "M_P_PhaseChangePulse": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0002__MR2",
+  "rule_j": "P0006__MR2",
+  "original_rule_i": "P0002",
+  "original_rule_j": "P0006",
+  "value_kind": "same",
+  "variables": {
+   "M_P_PhaseChangePulse": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0002__MR2",
+  "rule_j": "P0007",
+  "original_rule_i": "P0002",
+  "original_rule_j": "P0007",
+  "value_kind": "same",
+  "variables": {
+   "M_P_PhaseChangePulse": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0002__MR2",
+  "rule_j": "P0009",
+  "original_rule_i": "P0002",
+  "original_rule_j": "P0009",
+  "value_kind": "opp",
+  "variables": {
+   "M_P_PhaseChangePulse": [
+    1,
+    1
+   ],
+   "M_P_Phase_IDLE": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0002__MR2",
+  "rule_j": "AS0014__MR2__MWI",
+  "original_rule_i": "AS0014",
+  "original_rule_j": "P0002",
+  "value_kind": "same",
+  "variables": {
+   "M_P_TransferPermit_AS": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0003__MR2",
+  "rule_j": "P0004",
+  "original_rule_i": "P0003",
+  "original_rule_j": "P0004",
+  "value_kind": "opp",
+  "variables": {
+   "M_P_Phase_ASSEMBLY": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0003__MR2",
+  "rule_j": "P0005",
+  "original_rule_i": "P0003",
+  "original_rule_j": "P0005",
+  "value_kind": "opp",
+  "variables": {
+   "M_P_Phase_ASSEMBLY": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0003__MR2",
+  "rule_j": "AS0014__MR2__MWI",
+  "original_rule_i": "AS0014",
+  "original_rule_j": "P0003",
+  "value_kind": "same",
+  "variables": {
+   "M_P_TransferPermit_AS": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0003__MR2",
+  "rule_j": "CV0002__MR2__MWI",
+  "original_rule_i": "CV0002",
+  "original_rule_j": "P0003",
+  "value_kind": "same",
+  "variables": {
+   "M_CV_Latch_At_AS": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0003__MR2",
+  "rule_j": "CV0012",
+  "original_rule_i": "CV0012",
+  "original_rule_j": "P0003",
+  "value_kind": "opp",
+  "variables": {
+   "M_CV_Latch_At_AS": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0004",
+  "rule_j": "P0005",
+  "original_rule_i": "P0004",
+  "original_rule_j": "P0005",
+  "value_kind": "same",
+  "variables": {
+   "M_P_Phase_ASSEMBLY": [
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0004",
+  "rule_j": "P0006__MR2",
+  "original_rule_i": "P0004",
+  "original_rule_j": "P0006",
+  "value_kind": "opp",
+  "variables": {
+   "M_P_PhaseChangePulse": [
+    1,
+    1
+   ],
+   "M_P_Phase_MOVE_TO_VS": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0004",
+  "rule_j": "P0007",
+  "original_rule_i": "P0004",
+  "original_rule_j": "P0007",
+  "value_kind": "same",
+  "variables": {
+   "M_P_PhaseChangePulse": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0004",
+  "rule_j": "P0009",
+  "original_rule_i": "P0004",
+  "original_rule_j": "P0009",
+  "value_kind": "same",
+  "variables": {
+   "M_P_PhaseChangePulse": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0005",
+  "rule_j": "P0007",
+  "original_rule_i": "P0005",
+  "original_rule_j": "P0007",
+  "value_kind": "same",
+  "variables": {
+   "M_P_Phase_MOVE_TO_FN": [
+    1,
+    1
+   ],
+   "M_P_TransferPermit_FN": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0005",
+  "rule_j": "P0008__MR2",
+  "original_rule_i": "P0005",
+  "original_rule_j": "P0008",
+  "value_kind": "opp",
+  "variables": {
+   "M_P_Phase_MOVE_TO_FN": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0005",
+  "rule_j": "P0015",
+  "original_rule_i": "P0005",
+  "original_rule_j": "P0015",
+  "value_kind": "same",
+  "variables": {
+   "M_P_Overlap_AS_VS": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0006__MR2",
+  "rule_j": "P0007",
+  "original_rule_i": "P0006",
+  "original_rule_j": "P0007",
+  "value_kind": "opp",
+  "variables": {
+   "M_P_PhaseChangePulse": [
+    1,
+    1
+   ],
+   "M_P_Phase_VISION": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0006__MR2",
+  "rule_j": "P0009",
+  "original_rule_i": "P0006",
+  "original_rule_j": "P0009",
+  "value_kind": "same",
+  "variables": {
+   "M_P_PhaseChangePulse": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0006__MR2",
+  "rule_j": "CV0004__MR2__MWI",
+  "original_rule_i": "CV0004",
+  "original_rule_j": "P0006",
+  "value_kind": "same",
+  "variables": {
+   "M_CV_Latch_At_VS": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0006__MR2",
+  "rule_j": "CV0012",
+  "original_rule_i": "CV0012",
+  "original_rule_j": "P0006",
+  "value_kind": "opp",
+  "variables": {
+   "M_CV_Latch_At_VS": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0007",
+  "rule_j": "P0008__MR2",
+  "original_rule_i": "P0007",
+  "original_rule_j": "P0008",
+  "value_kind": "opp",
+  "variables": {
+   "M_P_Phase_MOVE_TO_FN": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0007",
+  "rule_j": "P0009",
+  "original_rule_i": "P0007",
+  "original_rule_j": "P0009",
+  "value_kind": "same",
+  "variables": {
+   "M_P_PhaseChangePulse": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0008__MR2",
+  "rule_j": "P0009",
+  "original_rule_i": "P0008",
+  "original_rule_j": "P0009",
+  "value_kind": "opp",
+  "variables": {
+   "M_P_Phase_FINAL": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0008__MR2",
+  "rule_j": "P0016",
+  "original_rule_i": "P0008",
+  "original_rule_j": "P0016",
+  "value_kind": "same",
+  "variables": {
+   "M_P_Overlap_VS_FN": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0008__MR2",
+  "rule_j": "CV0006__MR2__MWI",
+  "original_rule_i": "CV0006",
+  "original_rule_j": "P0008",
+  "value_kind": "same",
+  "variables": {
+   "M_CV_Latch_At_FN": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0008__MR2",
+  "rule_j": "CV0012",
+  "original_rule_i": "CV0012",
+  "original_rule_j": "P0008",
+  "value_kind": "opp",
+  "variables": {
+   "M_CV_Latch_At_FN": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0010",
+  "rule_j": "P0011",
+  "original_rule_i": "P0010",
+  "original_rule_j": "P0011",
+  "value_kind": "same",
+  "variables": {
+   "M_P_BypassToFN": [
+    1,
+    1
+   ],
+   "M_P_RouteToAST": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0010",
+  "rule_j": "P0012_OR1",
+  "original_rule_i": "P0010",
+  "original_rule_j": "P0012_OR1",
+  "value_kind": "same",
+  "variables": {
+   "M_P_TransitionWindow": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0010",
+  "rule_j": "P0012_OR2",
+  "original_rule_i": "P0010",
+  "original_rule_j": "P0012_OR2",
+  "value_kind": "same",
+  "variables": {
+   "M_P_TransitionWindow": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0010",
+  "rule_j": "VS0014",
+  "original_rule_i": "P0010",
+  "original_rule_j": "VS0014",
+  "value_kind": "same",
+  "variables": {
+   "M_P_TransitionWindow": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0010",
+  "rule_j": "AST0008__MR2",
+  "original_rule_i": "AST0008",
+  "original_rule_j": "P0010",
+  "value_kind": "same",
+  "variables": {
+   "M_P_BypassToFN": [
+    1,
+    1
+   ],
+   "M_P_RouteToAST": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0011",
+  "rule_j": "AST0008__MR2",
+  "original_rule_i": "AST0008",
+  "original_rule_j": "P0011",
+  "value_kind": "same",
+  "variables": {
+   "M_P_BypassToFN": [
+    1,
+    1
+   ],
+   "M_P_RouteToAST": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0012_OR1",
+  "rule_j": "P0012_OR2",
+  "original_rule_i": "P0012_OR1",
+  "original_rule_j": "P0012_OR2",
+  "value_kind": "same",
+  "variables": {
+   "M_P_PhaseHold": [
+    1,
+    1
+   ],
+   "M_P_TransitionWindow": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0012_OR1",
+  "rule_j": "VS0014",
+  "original_rule_i": "P0012_OR1",
+  "original_rule_j": "VS0014",
+  "value_kind": "same",
+  "variables": {
+   "M_P_TransitionWindow": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0012_OR2",
+  "rule_j": "P0013",
+  "original_rule_i": "P0012_OR2",
+  "original_rule_j": "P0013",
+  "value_kind": "opp",
+  "variables": {
+   "M_P_PhaseHold": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0012_OR2",
+  "rule_j": "VS0014",
+  "original_rule_i": "P0012_OR2",
+  "original_rule_j": "VS0014",
+  "value_kind": "same",
+  "variables": {
+   "M_P_TransitionWindow": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0014_OR1",
+  "rule_j": "P0014_OR2",
+  "original_rule_i": "P0014_OR1",
+  "original_rule_j": "P0014_OR2",
+  "value_kind": "same",
+  "variables": {
+   "M_P_AnyPhaseValid": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0014_OR1",
+  "rule_j": "P0014_OR3",
+  "original_rule_i": "P0014_OR1",
+  "original_rule_j": "P0014_OR3",
+  "value_kind": "same",
+  "variables": {
+   "M_P_AnyPhaseValid": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0014_OR1",
+  "rule_j": "P0014_OR4",
+  "original_rule_i": "P0014_OR1",
+  "original_rule_j": "P0014_OR4",
+  "value_kind": "same",
+  "variables": {
+   "M_P_AnyPhaseValid": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0014_OR1",
+  "rule_j": "P0014_OR5",
+  "original_rule_i": "P0014_OR1",
+  "original_rule_j": "P0014_OR5",
+  "value_kind": "same",
+  "variables": {
+   "M_P_AnyPhaseValid": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0014_OR1",
+  "rule_j": "P0014_OR6",
+  "original_rule_i": "P0014_OR1",
+  "original_rule_j": "P0014_OR6",
+  "value_kind": "same",
+  "variables": {
+   "M_P_AnyPhaseValid": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0014_OR1",
+  "rule_j": "P0014_OR7",
+  "original_rule_i": "P0014_OR1",
+  "original_rule_j": "P0014_OR7",
+  "value_kind": "same",
+  "variables": {
+   "M_P_AnyPhaseValid": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0014_OR2",
+  "rule_j": "P0014_OR3",
+  "original_rule_i": "P0014_OR2",
+  "original_rule_j": "P0014_OR3",
+  "value_kind": "same",
+  "variables": {
+   "M_P_AnyPhaseValid": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0014_OR2",
+  "rule_j": "P0014_OR4",
+  "original_rule_i": "P0014_OR2",
+  "original_rule_j": "P0014_OR4",
+  "value_kind": "same",
+  "variables": {
+   "M_P_AnyPhaseValid": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0014_OR2",
+  "rule_j": "P0014_OR5",
+  "original_rule_i": "P0014_OR2",
+  "original_rule_j": "P0014_OR5",
+  "value_kind": "same",
+  "variables": {
+   "M_P_AnyPhaseValid": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0014_OR2",
+  "rule_j": "P0014_OR6",
+  "original_rule_i": "P0014_OR2",
+  "original_rule_j": "P0014_OR6",
+  "value_kind": "same",
+  "variables": {
+   "M_P_AnyPhaseValid": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0014_OR2",
+  "rule_j": "P0014_OR7",
+  "original_rule_i": "P0014_OR2",
+  "original_rule_j": "P0014_OR7",
+  "value_kind": "same",
+  "variables": {
+   "M_P_AnyPhaseValid": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0014_OR3",
+  "rule_j": "P0014_OR4",
+  "original_rule_i": "P0014_OR3",
+  "original_rule_j": "P0014_OR4",
+  "value_kind": "same",
+  "variables": {
+   "M_P_AnyPhaseValid": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0014_OR3",
+  "rule_j": "P0014_OR5",
+  "original_rule_i": "P0014_OR3",
+  "original_rule_j": "P0014_OR5",
+  "value_kind": "same",
+  "variables": {
+   "M_P_AnyPhaseValid": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0014_OR3",
+  "rule_j": "P0014_OR6",
+  "original_rule_i": "P0014_OR3",
+  "original_rule_j": "P0014_OR6",
+  "value_kind": "same",
+  "variables": {
+   "M_P_AnyPhaseValid": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0014_OR3",
+  "rule_j": "P0014_OR7",
+  "original_rule_i": "P0014_OR3",
+  "original_rule_j": "P0014_OR7",
+  "value_kind": "same",
+  "variables": {
+   "M_P_AnyPhaseValid": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0014_OR4",
+  "rule_j": "P0014_OR5",
+  "original_rule_i": "P0014_OR4",
+  "original_rule_j": "P0014_OR5",
+  "value_kind": "same",
+  "variables": {
+   "M_P_AnyPhaseValid": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0014_OR4",
+  "rule_j": "P0014_OR6",
+  "original_rule_i": "P0014_OR4",
+  "original_rule_j": "P0014_OR6",
+  "value_kind": "same",
+  "variables": {
+   "M_P_AnyPhaseValid": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0014_OR4",
+  "rule_j": "P0014_OR7",
+  "original_rule_i": "P0014_OR4",
+  "original_rule_j": "P0014_OR7",
+  "value_kind": "same",
+  "variables": {
+   "M_P_AnyPhaseValid": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0014_OR5",
+  "rule_j": "P0014_OR6",
+  "original_rule_i": "P0014_OR5",
+  "original_rule_j": "P0014_OR6",
+  "value_kind": "same",
+  "variables": {
+   "M_P_AnyPhaseValid": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0014_OR5",
+  "rule_j": "P0014_OR7",
+  "original_rule_i": "P0014_OR5",
+  "original_rule_j": "P0014_OR7",
+  "value_kind": "same",
+  "variables": {
+   "M_P_AnyPhaseValid": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "P0014_OR6",
+  "rule_j": "P0014_OR7",
+  "original_rule_i": "P0014_OR6",
+  "original_rule_j": "P0014_OR7",
+  "value_kind": "same",
+  "variables": {
+   "M_P_AnyPhaseValid": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "AS0001__MR2",
+  "rule_j": "AS0002__MR2__MWI",
+  "original_rule_i": "AS0001",
+  "original_rule_j": "AS0002",
+  "value_kind": "same",
+  "variables": {
+   "M_AS_Seq_Ready": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "AS0001__MR2",
+  "rule_j": "AS0009",
+  "original_rule_i": "AS0001",
+  "original_rule_j": "AS0009",
+  "value_kind": "opp",
+  "variables": {
+   "M_AS_PartLocked": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "AS0001__MR2",
+  "rule_j": "AS0012",
+  "original_rule_i": "AS0001",
+  "original_rule_j": "AS0012",
+  "value_kind": "opp",
+  "variables": {
+   "M_AS_Seq_Ready": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "AS0002__MR2__MWI",
+  "rule_j": "AS0003__MR2__MWI",
+  "original_rule_i": "AS0002",
+  "original_rule_j": "AS0003",
+  "value_kind": "opp",
+  "variables": {
+   "M_AS_Seq_Clamp": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "AS0002__MR2__MWI",
+  "rule_j": "AS0012",
+  "original_rule_i": "AS0002",
+  "original_rule_j": "AS0012",
+  "value_kind": "opp",
+  "variables": {
+   "M_AS_Seq_Clamp": [
+    1,
+    0
+   ],
+   "M_AS_Seq_Ready": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "AS0003__MR2__MWI",
+  "rule_j": "AS0005__MR2__MWI",
+  "original_rule_i": "AS0003",
+  "original_rule_j": "AS0005",
+  "value_kind": "same",
+  "variables": {
+   "M_AS_Seq_RequestRobotPlace": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "AS0003__MR2__MWI",
+  "rule_j": "AS0006__MWI",
+  "original_rule_i": "AS0003",
+  "original_rule_j": "AS0006",
+  "value_kind": "same",
+  "variables": {
+   "M_AS_RequestService": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "AS0003__MR2__MWI",
+  "rule_j": "AS0010__MR2",
+  "original_rule_i": "AS0003",
+  "original_rule_j": "AS0010",
+  "value_kind": "same",
+  "variables": {
+   "M_AS_RequestService": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "AS0003__MR2__MWI",
+  "rule_j": "AS0012",
+  "original_rule_i": "AS0003",
+  "original_rule_j": "AS0012",
+  "value_kind": "opp",
+  "variables": {
+   "M_AS_RequestService": [
+    1,
+    0
+   ],
+   "M_AS_Seq_Clamp": [
+    0,
+    0
+   ],
+   "M_AS_Seq_RequestRobotPlace": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "AS0004",
+  "rule_j": "RB0012__MR2",
+  "original_rule_i": "AS0004",
+  "original_rule_j": "RB0012",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Req_AS_PLACE": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "AS0004",
+  "rule_j": "RB0020",
+  "original_rule_i": "AS0004",
+  "original_rule_j": "RB0020",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Req_AS_PLACE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "AS0005__MR2__MWI",
+  "rule_j": "AS0006__MWI",
+  "original_rule_i": "AS0005",
+  "original_rule_j": "AS0006",
+  "value_kind": "opp",
+  "variables": {
+   "M_AS_Seq_WaitRobotPlaceDone": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "AS0005__MR2__MWI",
+  "rule_j": "AS0012",
+  "original_rule_i": "AS0005",
+  "original_rule_j": "AS0012",
+  "value_kind": "opp",
+  "variables": {
+   "M_AS_Seq_RequestRobotPlace": [
+    1,
+    0
+   ],
+   "M_AS_Seq_WaitRobotPlaceDone": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "AS0006__MWI",
+  "rule_j": "AS0008__MR2__MWI",
+  "original_rule_i": "AS0006",
+  "original_rule_j": "AS0008",
+  "value_kind": "same",
+  "variables": {
+   "M_AS_Seq_Unclamp": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "AS0006__MWI",
+  "rule_j": "AS0010__MR2",
+  "original_rule_i": "AS0006",
+  "original_rule_j": "AS0010",
+  "value_kind": "same",
+  "variables": {
+   "M_AS_RequestService": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "AS0006__MWI",
+  "rule_j": "AS0012",
+  "original_rule_i": "AS0006",
+  "original_rule_j": "AS0012",
+  "value_kind": "opp",
+  "variables": {
+   "M_AS_RequestService": [
+    1,
+    0
+   ],
+   "M_AS_Seq_Unclamp": [
+    1,
+    0
+   ],
+   "M_AS_Seq_WaitRobotPlaceDone": [
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "AS0008__MR2__MWI",
+  "rule_j": "AS0009",
+  "original_rule_i": "AS0008",
+  "original_rule_j": "AS0009",
+  "value_kind": "opp",
+  "variables": {
+   "M_AS_DoneExport": [
+    1,
+    0
+   ],
+   "M_AS_Seq_Done": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "AS0008__MR2__MWI",
+  "rule_j": "AS0012",
+  "original_rule_i": "AS0008",
+  "original_rule_j": "AS0012",
+  "value_kind": "opp",
+  "variables": {
+   "M_AS_DoneExport": [
+    1,
+    0
+   ],
+   "M_AS_Seq_Done": [
+    1,
+    0
+   ],
+   "M_AS_Seq_Unclamp": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "AS0009",
+  "rule_j": "AS0012",
+  "original_rule_i": "AS0009",
+  "original_rule_j": "AS0012",
+  "value_kind": "same",
+  "variables": {
+   "M_AS_DoneExport": [
+    0,
+    0
+   ],
+   "M_AS_Seq_Done": [
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "AS0010__MR2",
+  "rule_j": "AS0012",
+  "original_rule_i": "AS0010",
+  "original_rule_j": "AS0012",
+  "value_kind": "opp",
+  "variables": {
+   "M_AS_RequestService": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "AS0011__MR2",
+  "rule_j": "TW10009__MR2",
+  "original_rule_i": "AS0011",
+  "original_rule_j": "TW10009",
+  "value_kind": "same",
+  "variables": {
+   "M_G_FaultLatched": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "AS0011__MR2",
+  "rule_j": "TW20009__MR2",
+  "original_rule_i": "AS0011",
+  "original_rule_j": "TW20009",
+  "value_kind": "same",
+  "variables": {
+   "M_G_FaultLatched": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "AS0014__MR2__MWI",
+  "rule_j": "CV0001__MWI",
+  "original_rule_i": "AS0014",
+  "original_rule_j": "CV0001",
+  "value_kind": "same",
+  "variables": {
+   "M_CV_Seg1_MoveCmd": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "AS0014__MR2__MWI",
+  "rule_j": "CV0002__MR2__MWI",
+  "original_rule_i": "AS0014",
+  "original_rule_j": "CV0002",
+  "value_kind": "same",
+  "variables": {
+   "M_CV_Seg1_MoveCmd": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "AS0014__MR2__MWI",
+  "rule_j": "CV0012",
+  "original_rule_i": "AS0014",
+  "original_rule_j": "CV0012",
+  "value_kind": "opp",
+  "variables": {
+   "M_CV_Seg1_MoveCmd": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "TW10001__MR2",
+  "rule_j": "TW10002__MR2__MWI",
+  "original_rule_i": "TW10001",
+  "original_rule_j": "TW10002",
+  "value_kind": "same",
+  "variables": {
+   "M_TW1_Seq_Ready": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "TW10001__MR2",
+  "rule_j": "TW10010",
+  "original_rule_i": "TW10001",
+  "original_rule_j": "TW10010",
+  "value_kind": "opp",
+  "variables": {
+   "M_TW1_Seq_Ready": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "TW10002__MR2__MWI",
+  "rule_j": "TW10003__MR2__MWI",
+  "original_rule_i": "TW10002",
+  "original_rule_j": "TW10003",
+  "value_kind": "opp",
+  "variables": {
+   "M_TW1_Seq_Extend": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "TW10002__MR2__MWI",
+  "rule_j": "TW10006__MWI",
+  "original_rule_i": "TW10002",
+  "original_rule_j": "TW10006",
+  "value_kind": "same",
+  "variables": {
+   "M_TW1_PusherCmd_L": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "TW10002__MR2__MWI",
+  "rule_j": "TW10010",
+  "original_rule_i": "TW10002",
+  "original_rule_j": "TW10010",
+  "value_kind": "opp",
+  "variables": {
+   "M_TW1_Seq_Extend": [
+    1,
+    0
+   ],
+   "M_TW1_Seq_Ready": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "TW10003__MR2__MWI",
+  "rule_j": "TW10005__MWI",
+  "original_rule_i": "TW10003",
+  "original_rule_j": "TW10005",
+  "value_kind": "opp",
+  "variables": {
+   "M_TW1_Seq_WaitRobot": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "TW10003__MR2__MWI",
+  "rule_j": "TW10010",
+  "original_rule_i": "TW10003",
+  "original_rule_j": "TW10010",
+  "value_kind": "opp",
+  "variables": {
+   "M_TW1_RequestService": [
+    1,
+    0
+   ],
+   "M_TW1_Seq_Extend": [
+    0,
+    0
+   ],
+   "M_TW1_Seq_WaitRobot": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "TW10004",
+  "rule_j": "RB0013__MR2",
+  "original_rule_i": "RB0013",
+  "original_rule_j": "TW10004",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Req_TW1_HANDLE": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "TW10004",
+  "rule_j": "RB0020",
+  "original_rule_i": "RB0020",
+  "original_rule_j": "TW10004",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Req_TW1_HANDLE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "TW10005__MWI",
+  "rule_j": "TW10006__MWI",
+  "original_rule_i": "TW10005",
+  "original_rule_j": "TW10006",
+  "value_kind": "opp",
+  "variables": {
+   "M_TW1_Seq_Retract": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "TW10005__MWI",
+  "rule_j": "TW10010",
+  "original_rule_i": "TW10005",
+  "original_rule_j": "TW10010",
+  "value_kind": "opp",
+  "variables": {
+   "M_TW1_Seq_Retract": [
+    1,
+    0
+   ],
+   "M_TW1_Seq_WaitRobot": [
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "TW10006__MWI",
+  "rule_j": "TW10008",
+  "original_rule_i": "TW10006",
+  "original_rule_j": "TW10008",
+  "value_kind": "opp",
+  "variables": {
+   "M_TW1_Seq_Done": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "TW10006__MWI",
+  "rule_j": "TW10010",
+  "original_rule_i": "TW10006",
+  "original_rule_j": "TW10010",
+  "value_kind": "opp",
+  "variables": {
+   "M_TW1_Seq_Done": [
+    1,
+    0
+   ],
+   "M_TW1_Seq_Retract": [
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "TW10007__MR2__MWI",
+  "rule_j": "TW10008",
+  "original_rule_i": "TW10007",
+  "original_rule_j": "TW10008",
+  "value_kind": "opp",
+  "variables": {
+   "M_TW1_DoneExport": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "TW10007__MR2__MWI",
+  "rule_j": "TW10010",
+  "original_rule_i": "TW10007",
+  "original_rule_j": "TW10010",
+  "value_kind": "opp",
+  "variables": {
+   "M_TW1_DoneExport": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "TW10008",
+  "rule_j": "TW10010",
+  "original_rule_i": "TW10008",
+  "original_rule_j": "TW10010",
+  "value_kind": "same",
+  "variables": {
+   "M_TW1_DoneExport": [
+    0,
+    0
+   ],
+   "M_TW1_Seq_Done": [
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "TW10009__MR2",
+  "rule_j": "TW20009__MR2",
+  "original_rule_i": "TW10009",
+  "original_rule_j": "TW20009",
+  "value_kind": "same",
+  "variables": {
+   "M_G_FaultLatched": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "TW20001__MR2",
+  "rule_j": "TW20002__MR2__MWI",
+  "original_rule_i": "TW20001",
+  "original_rule_j": "TW20002",
+  "value_kind": "same",
+  "variables": {
+   "M_TW2_Seq_Ready": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "TW20001__MR2",
+  "rule_j": "TW20010",
+  "original_rule_i": "TW20001",
+  "original_rule_j": "TW20010",
+  "value_kind": "opp",
+  "variables": {
+   "M_TW2_Seq_Ready": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "TW20002__MR2__MWI",
+  "rule_j": "TW20003__MR2__MWI",
+  "original_rule_i": "TW20002",
+  "original_rule_j": "TW20003",
+  "value_kind": "opp",
+  "variables": {
+   "M_TW2_Seq_Extend": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "TW20002__MR2__MWI",
+  "rule_j": "TW20006__MWI",
+  "original_rule_i": "TW20002",
+  "original_rule_j": "TW20006",
+  "value_kind": "same",
+  "variables": {
+   "M_TW2_PusherCmd_L": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "TW20002__MR2__MWI",
+  "rule_j": "TW20010",
+  "original_rule_i": "TW20002",
+  "original_rule_j": "TW20010",
+  "value_kind": "opp",
+  "variables": {
+   "M_TW2_Seq_Extend": [
+    1,
+    0
+   ],
+   "M_TW2_Seq_Ready": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "TW20003__MR2__MWI",
+  "rule_j": "TW20005__MWI",
+  "original_rule_i": "TW20003",
+  "original_rule_j": "TW20005",
+  "value_kind": "opp",
+  "variables": {
+   "M_TW2_Seq_WaitRobot": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "TW20003__MR2__MWI",
+  "rule_j": "TW20010",
+  "original_rule_i": "TW20003",
+  "original_rule_j": "TW20010",
+  "value_kind": "opp",
+  "variables": {
+   "M_TW2_RequestService": [
+    1,
+    0
+   ],
+   "M_TW2_Seq_Extend": [
+    0,
+    0
+   ],
+   "M_TW2_Seq_WaitRobot": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "TW20004",
+  "rule_j": "RB0014__MR2",
+  "original_rule_i": "RB0014",
+  "original_rule_j": "TW20004",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Req_TW2_HANDLE": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "TW20004",
+  "rule_j": "RB0020",
+  "original_rule_i": "RB0020",
+  "original_rule_j": "TW20004",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Req_TW2_HANDLE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "TW20005__MWI",
+  "rule_j": "TW20006__MWI",
+  "original_rule_i": "TW20005",
+  "original_rule_j": "TW20006",
+  "value_kind": "opp",
+  "variables": {
+   "M_TW2_Seq_Retract": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "TW20005__MWI",
+  "rule_j": "TW20010",
+  "original_rule_i": "TW20005",
+  "original_rule_j": "TW20010",
+  "value_kind": "opp",
+  "variables": {
+   "M_TW2_Seq_Retract": [
+    1,
+    0
+   ],
+   "M_TW2_Seq_WaitRobot": [
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "TW20006__MWI",
+  "rule_j": "TW20008",
+  "original_rule_i": "TW20006",
+  "original_rule_j": "TW20008",
+  "value_kind": "opp",
+  "variables": {
+   "M_TW2_Seq_Done": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "TW20006__MWI",
+  "rule_j": "TW20010",
+  "original_rule_i": "TW20006",
+  "original_rule_j": "TW20010",
+  "value_kind": "opp",
+  "variables": {
+   "M_TW2_Seq_Done": [
+    1,
+    0
+   ],
+   "M_TW2_Seq_Retract": [
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "TW20007__MR2__MWI",
+  "rule_j": "TW20008",
+  "original_rule_i": "TW20007",
+  "original_rule_j": "TW20008",
+  "value_kind": "opp",
+  "variables": {
+   "M_TW2_DoneExport": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "TW20007__MR2__MWI",
+  "rule_j": "TW20010",
+  "original_rule_i": "TW20007",
+  "original_rule_j": "TW20010",
+  "value_kind": "opp",
+  "variables": {
+   "M_TW2_DoneExport": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "TW20008",
+  "rule_j": "TW20010",
+  "original_rule_i": "TW20008",
+  "original_rule_j": "TW20010",
+  "value_kind": "same",
+  "variables": {
+   "M_TW2_DoneExport": [
+    0,
+    0
+   ],
+   "M_TW2_Seq_Done": [
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "VS0001__MR2__MWI",
+  "rule_j": "VS0002__MWI",
+  "original_rule_i": "VS0001",
+  "original_rule_j": "VS0002",
+  "value_kind": "same",
+  "variables": {
+   "M_VS_Seq_Ready": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "VS0001__MR2__MWI",
+  "rule_j": "VS0015",
+  "original_rule_i": "VS0001",
+  "original_rule_j": "VS0015",
+  "value_kind": "opp",
+  "variables": {
+   "M_VS_Seq_Ready": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "VS0002__MWI",
+  "rule_j": "VS0003__MR2__MWI",
+  "original_rule_i": "VS0002",
+  "original_rule_j": "VS0003",
+  "value_kind": "opp",
+  "variables": {
+   "M_VS_Seq_TriggerReq": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "VS0002__MWI",
+  "rule_j": "VS0015",
+  "original_rule_i": "VS0002",
+  "original_rule_j": "VS0015",
+  "value_kind": "opp",
+  "variables": {
+   "M_VS_Seq_Ready": [
+    1,
+    0
+   ],
+   "M_VS_Seq_TriggerReq": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "VS0003__MR2__MWI",
+  "rule_j": "VS0004__MR2",
+  "original_rule_i": "VS0003",
+  "original_rule_j": "VS0004",
+  "value_kind": "opp",
+  "variables": {
+   "M_VS_Seq_WaitAck": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "VS0003__MR2__MWI",
+  "rule_j": "VS0015",
+  "original_rule_i": "VS0003",
+  "original_rule_j": "VS0015",
+  "value_kind": "opp",
+  "variables": {
+   "M_VS_Seq_TriggerReq": [
+    0,
+    0
+   ],
+   "M_VS_Seq_WaitAck": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "VS0004__MR2",
+  "rule_j": "VS0005__MR2",
+  "original_rule_i": "VS0004",
+  "original_rule_j": "VS0005",
+  "value_kind": "opp",
+  "variables": {
+   "M_VS_Seq_WaitResult": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "VS0004__MR2",
+  "rule_j": "VS0015",
+  "original_rule_i": "VS0004",
+  "original_rule_j": "VS0015",
+  "value_kind": "opp",
+  "variables": {
+   "M_VS_Seq_WaitAck": [
+    0,
+    0
+   ],
+   "M_VS_Seq_WaitResult": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "VS0005__MR2",
+  "rule_j": "VS0012__MWI",
+  "original_rule_i": "VS0005",
+  "original_rule_j": "VS0012",
+  "value_kind": "opp",
+  "variables": {
+   "M_VS_Seq_Latch": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "VS0005__MR2",
+  "rule_j": "VS0013",
+  "original_rule_i": "VS0005",
+  "original_rule_j": "VS0013",
+  "value_kind": "opp",
+  "variables": {
+   "M_VS_LatchHold": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "VS0005__MR2",
+  "rule_j": "VS0015",
+  "original_rule_i": "VS0005",
+  "original_rule_j": "VS0015",
+  "value_kind": "opp",
+  "variables": {
+   "M_VS_LatchHold": [
+    1,
+    0
+   ],
+   "M_VS_Seq_Latch": [
+    1,
+    0
+   ],
+   "M_VS_Seq_WaitResult": [
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "VS0006__MR2",
+  "rule_j": "VS0007__MR2",
+  "original_rule_i": "VS0006",
+  "original_rule_j": "VS0007",
+  "value_kind": "same",
+  "variables": {
+   "M_VS_QualityCoarse_L": [
+    1,
+    1
+   ],
+   "M_VS_ResultLatched": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "VS0006__MR2",
+  "rule_j": "VS0008__MR2",
+  "original_rule_i": "VS0006",
+  "original_rule_j": "VS0008",
+  "value_kind": "same",
+  "variables": {
+   "M_VS_ResultLatched": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "VS0006__MR2",
+  "rule_j": "VS0009__MR2",
+  "original_rule_i": "VS0006",
+  "original_rule_j": "VS0009",
+  "value_kind": "same",
+  "variables": {
+   "M_VS_ResultLatched": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "VS0006__MR2",
+  "rule_j": "VS0010__MR2",
+  "original_rule_i": "VS0006",
+  "original_rule_j": "VS0010",
+  "value_kind": "same",
+  "variables": {
+   "M_VS_ResultLatched": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "VS0006__MR2",
+  "rule_j": "VS0011__MR2",
+  "original_rule_i": "VS0006",
+  "original_rule_j": "VS0011",
+  "value_kind": "same",
+  "variables": {
+   "M_VS_ResultLatched": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "VS0006__MR2",
+  "rule_j": "VS0015",
+  "original_rule_i": "VS0006",
+  "original_rule_j": "VS0015",
+  "value_kind": "opp",
+  "variables": {
+   "M_VS_QualityCoarse_L": [
+    1,
+    0
+   ],
+   "M_VS_ResultLatched": [
+    1,
+    0
+   ],
+   "M_VS_ResultOK_L": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "VS0006__MR2",
+  "rule_j": "FN0008",
+  "original_rule_i": "FN0008",
+  "original_rule_j": "VS0006",
+  "value_kind": "opp",
+  "variables": {
+   "M_VS_ResultLatched": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "VS0007__MR2",
+  "rule_j": "VS0008__MR2",
+  "original_rule_i": "VS0007",
+  "original_rule_j": "VS0008",
+  "value_kind": "same",
+  "variables": {
+   "M_VS_ResultLatched": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "VS0007__MR2",
+  "rule_j": "VS0009__MR2",
+  "original_rule_i": "VS0007",
+  "original_rule_j": "VS0009",
+  "value_kind": "same",
+  "variables": {
+   "M_VS_ResultLatched": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "VS0007__MR2",
+  "rule_j": "VS0010__MR2",
+  "original_rule_i": "VS0007",
+  "original_rule_j": "VS0010",
+  "value_kind": "same",
+  "variables": {
+   "M_VS_ResultLatched": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "VS0007__MR2",
+  "rule_j": "VS0011__MR2",
+  "original_rule_i": "VS0007",
+  "original_rule_j": "VS0011",
+  "value_kind": "same",
+  "variables": {
+   "M_VS_ResultLatched": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "VS0007__MR2",
+  "rule_j": "VS0015",
+  "original_rule_i": "VS0007",
+  "original_rule_j": "VS0015",
+  "value_kind": "opp",
+  "variables": {
+   "M_VS_QualityCoarse_L": [
+    1,
+    0
+   ],
+   "M_VS_ResultLatched": [
+    1,
+    0
+   ],
+   "M_VS_ResultNG_L": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "VS0007__MR2",
+  "rule_j": "FN0008",
+  "original_rule_i": "FN0008",
+  "original_rule_j": "VS0007",
+  "value_kind": "opp",
+  "variables": {
+   "M_VS_ResultLatched": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "VS0008__MR2",
+  "rule_j": "VS0009__MR2",
+  "original_rule_i": "VS0008",
+  "original_rule_j": "VS0009",
+  "value_kind": "same",
+  "variables": {
+   "M_VS_AnyType_L": [
+    1,
+    1
+   ],
+   "M_VS_ResultLatched": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "VS0008__MR2",
+  "rule_j": "VS0010__MR2",
+  "original_rule_i": "VS0008",
+  "original_rule_j": "VS0010",
+  "value_kind": "same",
+  "variables": {
+   "M_VS_AnyType_L": [
+    1,
+    1
+   ],
+   "M_VS_ResultLatched": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "VS0008__MR2",
+  "rule_j": "VS0011__MR2",
+  "original_rule_i": "VS0008",
+  "original_rule_j": "VS0011",
+  "value_kind": "same",
+  "variables": {
+   "M_VS_ResultLatched": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "VS0008__MR2",
+  "rule_j": "VS0015",
+  "original_rule_i": "VS0008",
+  "original_rule_j": "VS0015",
+  "value_kind": "opp",
+  "variables": {
+   "M_VS_AnyType_L": [
+    1,
+    0
+   ],
+   "M_VS_ResultLatched": [
+    1,
+    0
+   ],
+   "M_VS_TypeA_L": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "VS0008__MR2",
+  "rule_j": "FN0008",
+  "original_rule_i": "FN0008",
+  "original_rule_j": "VS0008",
+  "value_kind": "opp",
+  "variables": {
+   "M_VS_ResultLatched": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "VS0009__MR2",
+  "rule_j": "VS0010__MR2",
+  "original_rule_i": "VS0009",
+  "original_rule_j": "VS0010",
+  "value_kind": "same",
+  "variables": {
+   "M_VS_AnyType_L": [
+    1,
+    1
+   ],
+   "M_VS_ResultLatched": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "VS0009__MR2",
+  "rule_j": "VS0011__MR2",
+  "original_rule_i": "VS0009",
+  "original_rule_j": "VS0011",
+  "value_kind": "same",
+  "variables": {
+   "M_VS_ResultLatched": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "VS0009__MR2",
+  "rule_j": "VS0015",
+  "original_rule_i": "VS0009",
+  "original_rule_j": "VS0015",
+  "value_kind": "opp",
+  "variables": {
+   "M_VS_AnyType_L": [
+    1,
+    0
+   ],
+   "M_VS_ResultLatched": [
+    1,
+    0
+   ],
+   "M_VS_TypeB_L": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "VS0009__MR2",
+  "rule_j": "FN0008",
+  "original_rule_i": "FN0008",
+  "original_rule_j": "VS0009",
+  "value_kind": "opp",
+  "variables": {
+   "M_VS_ResultLatched": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "VS0010__MR2",
+  "rule_j": "VS0011__MR2",
+  "original_rule_i": "VS0010",
+  "original_rule_j": "VS0011",
+  "value_kind": "same",
+  "variables": {
+   "M_VS_ResultLatched": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "VS0010__MR2",
+  "rule_j": "VS0015",
+  "original_rule_i": "VS0010",
+  "original_rule_j": "VS0015",
+  "value_kind": "opp",
+  "variables": {
+   "M_VS_AnyType_L": [
+    1,
+    0
+   ],
+   "M_VS_ResultLatched": [
+    1,
+    0
+   ],
+   "M_VS_TypeC_L": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "VS0010__MR2",
+  "rule_j": "FN0008",
+  "original_rule_i": "FN0008",
+  "original_rule_j": "VS0010",
+  "value_kind": "opp",
+  "variables": {
+   "M_VS_ResultLatched": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "VS0011__MR2",
+  "rule_j": "VS0015",
+  "original_rule_i": "VS0011",
+  "original_rule_j": "VS0015",
+  "value_kind": "opp",
+  "variables": {
+   "M_VS_ResultLatched": [
+    1,
+    0
+   ],
+   "M_VS_TypeNONE_L": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "VS0011__MR2",
+  "rule_j": "FN0008",
+  "original_rule_i": "FN0008",
+  "original_rule_j": "VS0011",
+  "value_kind": "opp",
+  "variables": {
+   "M_VS_ResultLatched": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "VS0012__MWI",
+  "rule_j": "VS0013",
+  "original_rule_i": "VS0012",
+  "original_rule_j": "VS0013",
+  "value_kind": "opp",
+  "variables": {
+   "M_VS_Seq_Done": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "VS0012__MWI",
+  "rule_j": "VS0015",
+  "original_rule_i": "VS0012",
+  "original_rule_j": "VS0015",
+  "value_kind": "opp",
+  "variables": {
+   "M_VS_DONE": [
+    1,
+    0
+   ],
+   "M_VS_Seq_Done": [
+    1,
+    0
+   ],
+   "M_VS_Seq_Latch": [
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "VS0013",
+  "rule_j": "VS0015",
+  "original_rule_i": "VS0013",
+  "original_rule_j": "VS0015",
+  "value_kind": "opp",
+  "variables": {
+   "M_VS_LatchHold": [
+    0,
+    0
+   ],
+   "M_VS_ResultConsumed": [
+    1,
+    0
+   ],
+   "M_VS_Seq_Done": [
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "VS0013",
+  "rule_j": "FN0008",
+  "original_rule_i": "FN0008",
+  "original_rule_j": "VS0013",
+  "value_kind": "same",
+  "variables": {
+   "M_VS_ResultConsumed": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "VS0014",
+  "rule_j": "CV0007_OR1",
+  "original_rule_i": "CV0007_OR1",
+  "original_rule_j": "VS0014",
+  "value_kind": "same",
+  "variables": {
+   "M_CV_RoutingLatched": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "VS0014",
+  "rule_j": "CV0007_OR2",
+  "original_rule_i": "CV0007_OR2",
+  "original_rule_j": "VS0014",
+  "value_kind": "same",
+  "variables": {
+   "M_CV_RoutingLatched": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "VS0014",
+  "rule_j": "CV0008",
+  "original_rule_i": "CV0008",
+  "original_rule_j": "VS0014",
+  "value_kind": "same",
+  "variables": {
+   "M_CV_RoutingLatched": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "VS0014",
+  "rule_j": "CV0012",
+  "original_rule_i": "CV0012",
+  "original_rule_j": "VS0014",
+  "value_kind": "opp",
+  "variables": {
+   "M_CV_RoutingLatched": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "VS0015",
+  "rule_j": "FN0008",
+  "original_rule_i": "FN0008",
+  "original_rule_j": "VS0015",
+  "value_kind": "opp",
+  "variables": {
+   "M_VS_ResultConsumed": [
+    0,
+    1
+   ],
+   "M_VS_ResultLatched": [
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0002",
+  "rule_j": "RB0015__MR2",
+  "original_rule_i": "RB0002",
+  "original_rule_j": "RB0015",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Req_AST_STORE": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0002",
+  "rule_j": "RB0020",
+  "original_rule_i": "RB0002",
+  "original_rule_j": "RB0020",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Req_AST_STORE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0002",
+  "rule_j": "AST0002__MWI",
+  "original_rule_i": "AST0002",
+  "original_rule_j": "RB0002",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Req_AST_STORE": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0003__MR2",
+  "rule_j": "RB0016__MR2",
+  "original_rule_i": "RB0003",
+  "original_rule_j": "RB0016",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Req_AST_RETRIEVE": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0003__MR2",
+  "rule_j": "RB0020",
+  "original_rule_i": "RB0003",
+  "original_rule_j": "RB0020",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Req_AST_RETRIEVE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0003__MR2",
+  "rule_j": "AST0005__MWI",
+  "original_rule_i": "AST0005",
+  "original_rule_j": "RB0003",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Req_AST_RETRIEVE": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0004",
+  "rule_j": "RB0020",
+  "original_rule_i": "RB0004",
+  "original_rule_j": "RB0020",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Select_AS_PLACE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0005",
+  "rule_j": "RB0020",
+  "original_rule_i": "RB0005",
+  "original_rule_j": "RB0020",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Select_TW1_HANDLE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0006",
+  "rule_j": "RB0020",
+  "original_rule_i": "RB0006",
+  "original_rule_j": "RB0020",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Select_TW2_HANDLE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0007",
+  "rule_j": "RB0020",
+  "original_rule_i": "RB0007",
+  "original_rule_j": "RB0020",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Select_AST_STORE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0008",
+  "rule_j": "RB0020",
+  "original_rule_i": "RB0008",
+  "original_rule_j": "RB0020",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Select_AST_RETRIEVE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0009_OR1__MWI",
+  "rule_j": "RB0009_OR2__MWI",
+  "original_rule_i": "RB0009_OR1",
+  "original_rule_j": "RB0009_OR2",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Grant_AST_RETRIEVE": [
+    1,
+    1
+   ],
+   "M_RB_Grant_AST_STORE": [
+    1,
+    1
+   ],
+   "M_RB_Grant_AS_PLACE": [
+    1,
+    1
+   ],
+   "M_RB_Grant_TW1_HANDLE": [
+    1,
+    1
+   ],
+   "M_RB_Grant_TW2_HANDLE": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0009_OR1__MWI",
+  "rule_j": "RB0009_OR3__MWI",
+  "original_rule_i": "RB0009_OR1",
+  "original_rule_j": "RB0009_OR3",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Grant_AST_RETRIEVE": [
+    1,
+    1
+   ],
+   "M_RB_Grant_AST_STORE": [
+    1,
+    1
+   ],
+   "M_RB_Grant_AS_PLACE": [
+    1,
+    1
+   ],
+   "M_RB_Grant_TW1_HANDLE": [
+    1,
+    1
+   ],
+   "M_RB_Grant_TW2_HANDLE": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0009_OR1__MWI",
+  "rule_j": "RB0009_OR4__MWI",
+  "original_rule_i": "RB0009_OR1",
+  "original_rule_j": "RB0009_OR4",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Grant_AST_RETRIEVE": [
+    1,
+    1
+   ],
+   "M_RB_Grant_AST_STORE": [
+    1,
+    1
+   ],
+   "M_RB_Grant_AS_PLACE": [
+    1,
+    1
+   ],
+   "M_RB_Grant_TW1_HANDLE": [
+    1,
+    1
+   ],
+   "M_RB_Grant_TW2_HANDLE": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0009_OR1__MWI",
+  "rule_j": "RB0009_OR5__MWI",
+  "original_rule_i": "RB0009_OR1",
+  "original_rule_j": "RB0009_OR5",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Grant_AST_RETRIEVE": [
+    1,
+    1
+   ],
+   "M_RB_Grant_AST_STORE": [
+    1,
+    1
+   ],
+   "M_RB_Grant_AS_PLACE": [
+    1,
+    1
+   ],
+   "M_RB_Grant_TW1_HANDLE": [
+    1,
+    1
+   ],
+   "M_RB_Grant_TW2_HANDLE": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0009_OR1__MWI",
+  "rule_j": "RB0017_OR1__MWI",
+  "original_rule_i": "RB0009_OR1",
+  "original_rule_j": "RB0017_OR1",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Grant_AST_RETRIEVE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_AST_STORE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_AS_PLACE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_TW1_HANDLE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_TW2_HANDLE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0009_OR1__MWI",
+  "rule_j": "RB0017_OR2__MWI",
+  "original_rule_i": "RB0009_OR1",
+  "original_rule_j": "RB0017_OR2",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Grant_AST_RETRIEVE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_AST_STORE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_AS_PLACE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_TW1_HANDLE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_TW2_HANDLE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0009_OR1__MWI",
+  "rule_j": "RB0020",
+  "original_rule_i": "RB0009_OR1",
+  "original_rule_j": "RB0020",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Grant_AST_RETRIEVE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_AST_STORE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_AS_PLACE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_TW1_HANDLE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_TW2_HANDLE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0009_OR2__MWI",
+  "rule_j": "RB0009_OR3__MWI",
+  "original_rule_i": "RB0009_OR2",
+  "original_rule_j": "RB0009_OR3",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Grant_AST_RETRIEVE": [
+    1,
+    1
+   ],
+   "M_RB_Grant_AST_STORE": [
+    1,
+    1
+   ],
+   "M_RB_Grant_AS_PLACE": [
+    1,
+    1
+   ],
+   "M_RB_Grant_TW1_HANDLE": [
+    1,
+    1
+   ],
+   "M_RB_Grant_TW2_HANDLE": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0009_OR2__MWI",
+  "rule_j": "RB0009_OR4__MWI",
+  "original_rule_i": "RB0009_OR2",
+  "original_rule_j": "RB0009_OR4",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Grant_AST_RETRIEVE": [
+    1,
+    1
+   ],
+   "M_RB_Grant_AST_STORE": [
+    1,
+    1
+   ],
+   "M_RB_Grant_AS_PLACE": [
+    1,
+    1
+   ],
+   "M_RB_Grant_TW1_HANDLE": [
+    1,
+    1
+   ],
+   "M_RB_Grant_TW2_HANDLE": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0009_OR2__MWI",
+  "rule_j": "RB0009_OR5__MWI",
+  "original_rule_i": "RB0009_OR2",
+  "original_rule_j": "RB0009_OR5",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Grant_AST_RETRIEVE": [
+    1,
+    1
+   ],
+   "M_RB_Grant_AST_STORE": [
+    1,
+    1
+   ],
+   "M_RB_Grant_AS_PLACE": [
+    1,
+    1
+   ],
+   "M_RB_Grant_TW1_HANDLE": [
+    1,
+    1
+   ],
+   "M_RB_Grant_TW2_HANDLE": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0009_OR2__MWI",
+  "rule_j": "RB0017_OR1__MWI",
+  "original_rule_i": "RB0009_OR2",
+  "original_rule_j": "RB0017_OR1",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Grant_AST_RETRIEVE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_AST_STORE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_AS_PLACE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_TW1_HANDLE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_TW2_HANDLE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0009_OR2__MWI",
+  "rule_j": "RB0017_OR2__MWI",
+  "original_rule_i": "RB0009_OR2",
+  "original_rule_j": "RB0017_OR2",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Grant_AST_RETRIEVE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_AST_STORE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_AS_PLACE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_TW1_HANDLE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_TW2_HANDLE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0009_OR2__MWI",
+  "rule_j": "RB0020",
+  "original_rule_i": "RB0009_OR2",
+  "original_rule_j": "RB0020",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Grant_AST_RETRIEVE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_AST_STORE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_AS_PLACE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_TW1_HANDLE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_TW2_HANDLE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0009_OR3__MWI",
+  "rule_j": "RB0009_OR4__MWI",
+  "original_rule_i": "RB0009_OR3",
+  "original_rule_j": "RB0009_OR4",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Grant_AST_RETRIEVE": [
+    1,
+    1
+   ],
+   "M_RB_Grant_AST_STORE": [
+    1,
+    1
+   ],
+   "M_RB_Grant_AS_PLACE": [
+    1,
+    1
+   ],
+   "M_RB_Grant_TW1_HANDLE": [
+    1,
+    1
+   ],
+   "M_RB_Grant_TW2_HANDLE": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0009_OR3__MWI",
+  "rule_j": "RB0009_OR5__MWI",
+  "original_rule_i": "RB0009_OR3",
+  "original_rule_j": "RB0009_OR5",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Grant_AST_RETRIEVE": [
+    1,
+    1
+   ],
+   "M_RB_Grant_AST_STORE": [
+    1,
+    1
+   ],
+   "M_RB_Grant_AS_PLACE": [
+    1,
+    1
+   ],
+   "M_RB_Grant_TW1_HANDLE": [
+    1,
+    1
+   ],
+   "M_RB_Grant_TW2_HANDLE": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0009_OR3__MWI",
+  "rule_j": "RB0017_OR1__MWI",
+  "original_rule_i": "RB0009_OR3",
+  "original_rule_j": "RB0017_OR1",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Grant_AST_RETRIEVE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_AST_STORE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_AS_PLACE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_TW1_HANDLE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_TW2_HANDLE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0009_OR3__MWI",
+  "rule_j": "RB0017_OR2__MWI",
+  "original_rule_i": "RB0009_OR3",
+  "original_rule_j": "RB0017_OR2",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Grant_AST_RETRIEVE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_AST_STORE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_AS_PLACE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_TW1_HANDLE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_TW2_HANDLE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0009_OR3__MWI",
+  "rule_j": "RB0020",
+  "original_rule_i": "RB0009_OR3",
+  "original_rule_j": "RB0020",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Grant_AST_RETRIEVE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_AST_STORE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_AS_PLACE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_TW1_HANDLE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_TW2_HANDLE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0009_OR4__MWI",
+  "rule_j": "RB0009_OR5__MWI",
+  "original_rule_i": "RB0009_OR4",
+  "original_rule_j": "RB0009_OR5",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Grant_AST_RETRIEVE": [
+    1,
+    1
+   ],
+   "M_RB_Grant_AST_STORE": [
+    1,
+    1
+   ],
+   "M_RB_Grant_AS_PLACE": [
+    1,
+    1
+   ],
+   "M_RB_Grant_TW1_HANDLE": [
+    1,
+    1
+   ],
+   "M_RB_Grant_TW2_HANDLE": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0009_OR4__MWI",
+  "rule_j": "RB0017_OR1__MWI",
+  "original_rule_i": "RB0009_OR4",
+  "original_rule_j": "RB0017_OR1",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Grant_AST_RETRIEVE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_AST_STORE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_AS_PLACE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_TW1_HANDLE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_TW2_HANDLE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0009_OR4__MWI",
+  "rule_j": "RB0017_OR2__MWI",
+  "original_rule_i": "RB0009_OR4",
+  "original_rule_j": "RB0017_OR2",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Grant_AST_RETRIEVE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_AST_STORE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_AS_PLACE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_TW1_HANDLE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_TW2_HANDLE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0009_OR4__MWI",
+  "rule_j": "RB0020",
+  "original_rule_i": "RB0009_OR4",
+  "original_rule_j": "RB0020",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Grant_AST_RETRIEVE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_AST_STORE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_AS_PLACE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_TW1_HANDLE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_TW2_HANDLE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0009_OR5__MWI",
+  "rule_j": "RB0017_OR1__MWI",
+  "original_rule_i": "RB0009_OR5",
+  "original_rule_j": "RB0017_OR1",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Grant_AST_RETRIEVE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_AST_STORE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_AS_PLACE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_TW1_HANDLE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_TW2_HANDLE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0009_OR5__MWI",
+  "rule_j": "RB0017_OR2__MWI",
+  "original_rule_i": "RB0009_OR5",
+  "original_rule_j": "RB0017_OR2",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Grant_AST_RETRIEVE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_AST_STORE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_AS_PLACE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_TW1_HANDLE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_TW2_HANDLE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0009_OR5__MWI",
+  "rule_j": "RB0020",
+  "original_rule_i": "RB0009_OR5",
+  "original_rule_j": "RB0020",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Grant_AST_RETRIEVE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_AST_STORE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_AS_PLACE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_TW1_HANDLE": [
+    1,
+    0
+   ],
+   "M_RB_Grant_TW2_HANDLE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0010_OR1__MR2__MWI",
+  "rule_j": "RB0010_OR2__MR2__MWI",
+  "original_rule_i": "RB0010_OR1",
+  "original_rule_j": "RB0010_OR2",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ],
+   "M_RB_Job_AST_RETRIEVE": [
+    1,
+    1
+   ],
+   "M_RB_Job_AST_STORE": [
+    1,
+    1
+   ],
+   "M_RB_Job_AS_PLACE": [
+    1,
+    1
+   ],
+   "M_RB_Job_TW1_HANDLE": [
+    1,
+    1
+   ],
+   "M_RB_Job_TW2_HANDLE": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0010_OR1__MR2__MWI",
+  "rule_j": "RB0010_OR3__MR2__MWI",
+  "original_rule_i": "RB0010_OR1",
+  "original_rule_j": "RB0010_OR3",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ],
+   "M_RB_Job_AST_RETRIEVE": [
+    1,
+    1
+   ],
+   "M_RB_Job_AST_STORE": [
+    1,
+    1
+   ],
+   "M_RB_Job_AS_PLACE": [
+    1,
+    1
+   ],
+   "M_RB_Job_TW1_HANDLE": [
+    1,
+    1
+   ],
+   "M_RB_Job_TW2_HANDLE": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0010_OR1__MR2__MWI",
+  "rule_j": "RB0010_OR4__MR2__MWI",
+  "original_rule_i": "RB0010_OR1",
+  "original_rule_j": "RB0010_OR4",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ],
+   "M_RB_Job_AST_RETRIEVE": [
+    1,
+    1
+   ],
+   "M_RB_Job_AST_STORE": [
+    1,
+    1
+   ],
+   "M_RB_Job_AS_PLACE": [
+    1,
+    1
+   ],
+   "M_RB_Job_TW1_HANDLE": [
+    1,
+    1
+   ],
+   "M_RB_Job_TW2_HANDLE": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0010_OR1__MR2__MWI",
+  "rule_j": "RB0010_OR5__MR2__MWI",
+  "original_rule_i": "RB0010_OR1",
+  "original_rule_j": "RB0010_OR5",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ],
+   "M_RB_Job_AST_RETRIEVE": [
+    1,
+    1
+   ],
+   "M_RB_Job_AST_STORE": [
+    1,
+    1
+   ],
+   "M_RB_Job_AS_PLACE": [
+    1,
+    1
+   ],
+   "M_RB_Job_TW1_HANDLE": [
+    1,
+    1
+   ],
+   "M_RB_Job_TW2_HANDLE": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0010_OR1__MR2__MWI",
+  "rule_j": "RB0011__MR2__MWI",
+  "original_rule_i": "RB0010_OR1",
+  "original_rule_j": "RB0011",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0010_OR1__MR2__MWI",
+  "rule_j": "RB0012__MR2",
+  "original_rule_i": "RB0010_OR1",
+  "original_rule_j": "RB0012",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ],
+   "M_RB_Job_AS_PLACE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0010_OR1__MR2__MWI",
+  "rule_j": "RB0013__MR2",
+  "original_rule_i": "RB0010_OR1",
+  "original_rule_j": "RB0013",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ],
+   "M_RB_Job_TW1_HANDLE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0010_OR1__MR2__MWI",
+  "rule_j": "RB0014__MR2",
+  "original_rule_i": "RB0010_OR1",
+  "original_rule_j": "RB0014",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ],
+   "M_RB_Job_TW2_HANDLE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0010_OR1__MR2__MWI",
+  "rule_j": "RB0015__MR2",
+  "original_rule_i": "RB0010_OR1",
+  "original_rule_j": "RB0015",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ],
+   "M_RB_Job_AST_STORE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0010_OR1__MR2__MWI",
+  "rule_j": "RB0016__MR2",
+  "original_rule_i": "RB0010_OR1",
+  "original_rule_j": "RB0016",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ],
+   "M_RB_Job_AST_RETRIEVE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0010_OR1__MR2__MWI",
+  "rule_j": "RB0020",
+  "original_rule_i": "RB0010_OR1",
+  "original_rule_j": "RB0020",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    0
+   ],
+   "M_RB_Job_AST_RETRIEVE": [
+    1,
+    0
+   ],
+   "M_RB_Job_AST_STORE": [
+    1,
+    0
+   ],
+   "M_RB_Job_AS_PLACE": [
+    1,
+    0
+   ],
+   "M_RB_Job_TW1_HANDLE": [
+    1,
+    0
+   ],
+   "M_RB_Job_TW2_HANDLE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0010_OR2__MR2__MWI",
+  "rule_j": "RB0010_OR3__MR2__MWI",
+  "original_rule_i": "RB0010_OR2",
+  "original_rule_j": "RB0010_OR3",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ],
+   "M_RB_Job_AST_RETRIEVE": [
+    1,
+    1
+   ],
+   "M_RB_Job_AST_STORE": [
+    1,
+    1
+   ],
+   "M_RB_Job_AS_PLACE": [
+    1,
+    1
+   ],
+   "M_RB_Job_TW1_HANDLE": [
+    1,
+    1
+   ],
+   "M_RB_Job_TW2_HANDLE": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0010_OR2__MR2__MWI",
+  "rule_j": "RB0010_OR4__MR2__MWI",
+  "original_rule_i": "RB0010_OR2",
+  "original_rule_j": "RB0010_OR4",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ],
+   "M_RB_Job_AST_RETRIEVE": [
+    1,
+    1
+   ],
+   "M_RB_Job_AST_STORE": [
+    1,
+    1
+   ],
+   "M_RB_Job_AS_PLACE": [
+    1,
+    1
+   ],
+   "M_RB_Job_TW1_HANDLE": [
+    1,
+    1
+   ],
+   "M_RB_Job_TW2_HANDLE": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0010_OR2__MR2__MWI",
+  "rule_j": "RB0010_OR5__MR2__MWI",
+  "original_rule_i": "RB0010_OR2",
+  "original_rule_j": "RB0010_OR5",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ],
+   "M_RB_Job_AST_RETRIEVE": [
+    1,
+    1
+   ],
+   "M_RB_Job_AST_STORE": [
+    1,
+    1
+   ],
+   "M_RB_Job_AS_PLACE": [
+    1,
+    1
+   ],
+   "M_RB_Job_TW1_HANDLE": [
+    1,
+    1
+   ],
+   "M_RB_Job_TW2_HANDLE": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0010_OR2__MR2__MWI",
+  "rule_j": "RB0011__MR2__MWI",
+  "original_rule_i": "RB0010_OR2",
+  "original_rule_j": "RB0011",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0010_OR2__MR2__MWI",
+  "rule_j": "RB0012__MR2",
+  "original_rule_i": "RB0010_OR2",
+  "original_rule_j": "RB0012",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ],
+   "M_RB_Job_AS_PLACE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0010_OR2__MR2__MWI",
+  "rule_j": "RB0013__MR2",
+  "original_rule_i": "RB0010_OR2",
+  "original_rule_j": "RB0013",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ],
+   "M_RB_Job_TW1_HANDLE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0010_OR2__MR2__MWI",
+  "rule_j": "RB0014__MR2",
+  "original_rule_i": "RB0010_OR2",
+  "original_rule_j": "RB0014",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ],
+   "M_RB_Job_TW2_HANDLE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0010_OR2__MR2__MWI",
+  "rule_j": "RB0015__MR2",
+  "original_rule_i": "RB0010_OR2",
+  "original_rule_j": "RB0015",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ],
+   "M_RB_Job_AST_STORE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0010_OR2__MR2__MWI",
+  "rule_j": "RB0016__MR2",
+  "original_rule_i": "RB0010_OR2",
+  "original_rule_j": "RB0016",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ],
+   "M_RB_Job_AST_RETRIEVE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0010_OR2__MR2__MWI",
+  "rule_j": "RB0020",
+  "original_rule_i": "RB0010_OR2",
+  "original_rule_j": "RB0020",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    0
+   ],
+   "M_RB_Job_AST_RETRIEVE": [
+    1,
+    0
+   ],
+   "M_RB_Job_AST_STORE": [
+    1,
+    0
+   ],
+   "M_RB_Job_AS_PLACE": [
+    1,
+    0
+   ],
+   "M_RB_Job_TW1_HANDLE": [
+    1,
+    0
+   ],
+   "M_RB_Job_TW2_HANDLE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0010_OR3__MR2__MWI",
+  "rule_j": "RB0010_OR4__MR2__MWI",
+  "original_rule_i": "RB0010_OR3",
+  "original_rule_j": "RB0010_OR4",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ],
+   "M_RB_Job_AST_RETRIEVE": [
+    1,
+    1
+   ],
+   "M_RB_Job_AST_STORE": [
+    1,
+    1
+   ],
+   "M_RB_Job_AS_PLACE": [
+    1,
+    1
+   ],
+   "M_RB_Job_TW1_HANDLE": [
+    1,
+    1
+   ],
+   "M_RB_Job_TW2_HANDLE": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0010_OR3__MR2__MWI",
+  "rule_j": "RB0010_OR5__MR2__MWI",
+  "original_rule_i": "RB0010_OR3",
+  "original_rule_j": "RB0010_OR5",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ],
+   "M_RB_Job_AST_RETRIEVE": [
+    1,
+    1
+   ],
+   "M_RB_Job_AST_STORE": [
+    1,
+    1
+   ],
+   "M_RB_Job_AS_PLACE": [
+    1,
+    1
+   ],
+   "M_RB_Job_TW1_HANDLE": [
+    1,
+    1
+   ],
+   "M_RB_Job_TW2_HANDLE": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0010_OR3__MR2__MWI",
+  "rule_j": "RB0011__MR2__MWI",
+  "original_rule_i": "RB0010_OR3",
+  "original_rule_j": "RB0011",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0010_OR3__MR2__MWI",
+  "rule_j": "RB0012__MR2",
+  "original_rule_i": "RB0010_OR3",
+  "original_rule_j": "RB0012",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ],
+   "M_RB_Job_AS_PLACE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0010_OR3__MR2__MWI",
+  "rule_j": "RB0013__MR2",
+  "original_rule_i": "RB0010_OR3",
+  "original_rule_j": "RB0013",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ],
+   "M_RB_Job_TW1_HANDLE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0010_OR3__MR2__MWI",
+  "rule_j": "RB0014__MR2",
+  "original_rule_i": "RB0010_OR3",
+  "original_rule_j": "RB0014",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ],
+   "M_RB_Job_TW2_HANDLE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0010_OR3__MR2__MWI",
+  "rule_j": "RB0015__MR2",
+  "original_rule_i": "RB0010_OR3",
+  "original_rule_j": "RB0015",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ],
+   "M_RB_Job_AST_STORE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0010_OR3__MR2__MWI",
+  "rule_j": "RB0016__MR2",
+  "original_rule_i": "RB0010_OR3",
+  "original_rule_j": "RB0016",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ],
+   "M_RB_Job_AST_RETRIEVE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0010_OR3__MR2__MWI",
+  "rule_j": "RB0020",
+  "original_rule_i": "RB0010_OR3",
+  "original_rule_j": "RB0020",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    0
+   ],
+   "M_RB_Job_AST_RETRIEVE": [
+    1,
+    0
+   ],
+   "M_RB_Job_AST_STORE": [
+    1,
+    0
+   ],
+   "M_RB_Job_AS_PLACE": [
+    1,
+    0
+   ],
+   "M_RB_Job_TW1_HANDLE": [
+    1,
+    0
+   ],
+   "M_RB_Job_TW2_HANDLE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0010_OR4__MR2__MWI",
+  "rule_j": "RB0010_OR5__MR2__MWI",
+  "original_rule_i": "RB0010_OR4",
+  "original_rule_j": "RB0010_OR5",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ],
+   "M_RB_Job_AST_RETRIEVE": [
+    1,
+    1
+   ],
+   "M_RB_Job_AST_STORE": [
+    1,
+    1
+   ],
+   "M_RB_Job_AS_PLACE": [
+    1,
+    1
+   ],
+   "M_RB_Job_TW1_HANDLE": [
+    1,
+    1
+   ],
+   "M_RB_Job_TW2_HANDLE": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0010_OR4__MR2__MWI",
+  "rule_j": "RB0011__MR2__MWI",
+  "original_rule_i": "RB0010_OR4",
+  "original_rule_j": "RB0011",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0010_OR4__MR2__MWI",
+  "rule_j": "RB0012__MR2",
+  "original_rule_i": "RB0010_OR4",
+  "original_rule_j": "RB0012",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ],
+   "M_RB_Job_AS_PLACE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0010_OR4__MR2__MWI",
+  "rule_j": "RB0013__MR2",
+  "original_rule_i": "RB0010_OR4",
+  "original_rule_j": "RB0013",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ],
+   "M_RB_Job_TW1_HANDLE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0010_OR4__MR2__MWI",
+  "rule_j": "RB0014__MR2",
+  "original_rule_i": "RB0010_OR4",
+  "original_rule_j": "RB0014",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ],
+   "M_RB_Job_TW2_HANDLE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0010_OR4__MR2__MWI",
+  "rule_j": "RB0015__MR2",
+  "original_rule_i": "RB0010_OR4",
+  "original_rule_j": "RB0015",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ],
+   "M_RB_Job_AST_STORE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0010_OR4__MR2__MWI",
+  "rule_j": "RB0016__MR2",
+  "original_rule_i": "RB0010_OR4",
+  "original_rule_j": "RB0016",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ],
+   "M_RB_Job_AST_RETRIEVE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0010_OR4__MR2__MWI",
+  "rule_j": "RB0020",
+  "original_rule_i": "RB0010_OR4",
+  "original_rule_j": "RB0020",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    0
+   ],
+   "M_RB_Job_AST_RETRIEVE": [
+    1,
+    0
+   ],
+   "M_RB_Job_AST_STORE": [
+    1,
+    0
+   ],
+   "M_RB_Job_AS_PLACE": [
+    1,
+    0
+   ],
+   "M_RB_Job_TW1_HANDLE": [
+    1,
+    0
+   ],
+   "M_RB_Job_TW2_HANDLE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0010_OR5__MR2__MWI",
+  "rule_j": "RB0011__MR2__MWI",
+  "original_rule_i": "RB0010_OR5",
+  "original_rule_j": "RB0011",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0010_OR5__MR2__MWI",
+  "rule_j": "RB0012__MR2",
+  "original_rule_i": "RB0010_OR5",
+  "original_rule_j": "RB0012",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ],
+   "M_RB_Job_AS_PLACE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0010_OR5__MR2__MWI",
+  "rule_j": "RB0013__MR2",
+  "original_rule_i": "RB0010_OR5",
+  "original_rule_j": "RB0013",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ],
+   "M_RB_Job_TW1_HANDLE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0010_OR5__MR2__MWI",
+  "rule_j": "RB0014__MR2",
+  "original_rule_i": "RB0010_OR5",
+  "original_rule_j": "RB0014",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ],
+   "M_RB_Job_TW2_HANDLE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0010_OR5__MR2__MWI",
+  "rule_j": "RB0015__MR2",
+  "original_rule_i": "RB0010_OR5",
+  "original_rule_j": "RB0015",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ],
+   "M_RB_Job_AST_STORE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0010_OR5__MR2__MWI",
+  "rule_j": "RB0016__MR2",
+  "original_rule_i": "RB0010_OR5",
+  "original_rule_j": "RB0016",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ],
+   "M_RB_Job_AST_RETRIEVE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0010_OR5__MR2__MWI",
+  "rule_j": "RB0020",
+  "original_rule_i": "RB0010_OR5",
+  "original_rule_j": "RB0020",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    0
+   ],
+   "M_RB_Job_AST_RETRIEVE": [
+    1,
+    0
+   ],
+   "M_RB_Job_AST_STORE": [
+    1,
+    0
+   ],
+   "M_RB_Job_AS_PLACE": [
+    1,
+    0
+   ],
+   "M_RB_Job_TW1_HANDLE": [
+    1,
+    0
+   ],
+   "M_RB_Job_TW2_HANDLE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0011__MR2__MWI",
+  "rule_j": "RB0012__MR2",
+  "original_rule_i": "RB0011",
+  "original_rule_j": "RB0012",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0011__MR2__MWI",
+  "rule_j": "RB0013__MR2",
+  "original_rule_i": "RB0011",
+  "original_rule_j": "RB0013",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0011__MR2__MWI",
+  "rule_j": "RB0014__MR2",
+  "original_rule_i": "RB0011",
+  "original_rule_j": "RB0014",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0011__MR2__MWI",
+  "rule_j": "RB0015__MR2",
+  "original_rule_i": "RB0011",
+  "original_rule_j": "RB0015",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0011__MR2__MWI",
+  "rule_j": "RB0016__MR2",
+  "original_rule_i": "RB0011",
+  "original_rule_j": "RB0016",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0011__MR2__MWI",
+  "rule_j": "RB0020",
+  "original_rule_i": "RB0011",
+  "original_rule_j": "RB0020",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0012__MR2",
+  "rule_j": "RB0013__MR2",
+  "original_rule_i": "RB0012",
+  "original_rule_j": "RB0013",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0012__MR2",
+  "rule_j": "RB0014__MR2",
+  "original_rule_i": "RB0012",
+  "original_rule_j": "RB0014",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0012__MR2",
+  "rule_j": "RB0015__MR2",
+  "original_rule_i": "RB0012",
+  "original_rule_j": "RB0015",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0012__MR2",
+  "rule_j": "RB0016__MR2",
+  "original_rule_i": "RB0012",
+  "original_rule_j": "RB0016",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0012__MR2",
+  "rule_j": "RB0019",
+  "original_rule_i": "RB0012",
+  "original_rule_j": "RB0019",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Done_AS_PLACE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0012__MR2",
+  "rule_j": "RB0020",
+  "original_rule_i": "RB0012",
+  "original_rule_j": "RB0020",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    0
+   ],
+   "M_RB_Job_AS_PLACE": [
+    0,
+    0
+   ],
+   "M_RB_Req_AS_PLACE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0013__MR2",
+  "rule_j": "RB0014__MR2",
+  "original_rule_i": "RB0013",
+  "original_rule_j": "RB0014",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0013__MR2",
+  "rule_j": "RB0015__MR2",
+  "original_rule_i": "RB0013",
+  "original_rule_j": "RB0015",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0013__MR2",
+  "rule_j": "RB0016__MR2",
+  "original_rule_i": "RB0013",
+  "original_rule_j": "RB0016",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0013__MR2",
+  "rule_j": "RB0019",
+  "original_rule_i": "RB0013",
+  "original_rule_j": "RB0019",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Done_TW1_HANDLE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0013__MR2",
+  "rule_j": "RB0020",
+  "original_rule_i": "RB0013",
+  "original_rule_j": "RB0020",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    0
+   ],
+   "M_RB_Job_TW1_HANDLE": [
+    0,
+    0
+   ],
+   "M_RB_Req_TW1_HANDLE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0014__MR2",
+  "rule_j": "RB0015__MR2",
+  "original_rule_i": "RB0014",
+  "original_rule_j": "RB0015",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0014__MR2",
+  "rule_j": "RB0016__MR2",
+  "original_rule_i": "RB0014",
+  "original_rule_j": "RB0016",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0014__MR2",
+  "rule_j": "RB0019",
+  "original_rule_i": "RB0014",
+  "original_rule_j": "RB0019",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Done_TW2_HANDLE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0014__MR2",
+  "rule_j": "RB0020",
+  "original_rule_i": "RB0014",
+  "original_rule_j": "RB0020",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    0
+   ],
+   "M_RB_Job_TW2_HANDLE": [
+    0,
+    0
+   ],
+   "M_RB_Req_TW2_HANDLE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0015__MR2",
+  "rule_j": "RB0016__MR2",
+  "original_rule_i": "RB0015",
+  "original_rule_j": "RB0016",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0015__MR2",
+  "rule_j": "RB0020",
+  "original_rule_i": "RB0015",
+  "original_rule_j": "RB0020",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    0
+   ],
+   "M_RB_Job_AST_STORE": [
+    0,
+    0
+   ],
+   "M_RB_Req_AST_STORE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0015__MR2",
+  "rule_j": "AST0002__MWI",
+  "original_rule_i": "AST0002",
+  "original_rule_j": "RB0015",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Req_AST_STORE": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0016__MR2",
+  "rule_j": "RB0020",
+  "original_rule_i": "RB0016",
+  "original_rule_j": "RB0020",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Busy": [
+    1,
+    0
+   ],
+   "M_RB_Job_AST_RETRIEVE": [
+    0,
+    0
+   ],
+   "M_RB_Req_AST_RETRIEVE": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0016__MR2",
+  "rule_j": "AST0005__MWI",
+  "original_rule_i": "AST0005",
+  "original_rule_j": "RB0016",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Req_AST_RETRIEVE": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0017_OR1__MWI",
+  "rule_j": "RB0017_OR2__MWI",
+  "original_rule_i": "RB0017_OR1",
+  "original_rule_j": "RB0017_OR2",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Grant_AST_RETRIEVE": [
+    0,
+    0
+   ],
+   "M_RB_Grant_AST_STORE": [
+    0,
+    0
+   ],
+   "M_RB_Grant_AS_PLACE": [
+    0,
+    0
+   ],
+   "M_RB_Grant_TW1_HANDLE": [
+    0,
+    0
+   ],
+   "M_RB_Grant_TW2_HANDLE": [
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0017_OR1__MWI",
+  "rule_j": "RB0020",
+  "original_rule_i": "RB0017_OR1",
+  "original_rule_j": "RB0020",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Grant_AST_RETRIEVE": [
+    0,
+    0
+   ],
+   "M_RB_Grant_AST_STORE": [
+    0,
+    0
+   ],
+   "M_RB_Grant_AS_PLACE": [
+    0,
+    0
+   ],
+   "M_RB_Grant_TW1_HANDLE": [
+    0,
+    0
+   ],
+   "M_RB_Grant_TW2_HANDLE": [
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0017_OR2__MWI",
+  "rule_j": "RB0020",
+  "original_rule_i": "RB0017_OR2",
+  "original_rule_j": "RB0020",
+  "value_kind": "same",
+  "variables": {
+   "M_RB_Grant_AST_RETRIEVE": [
+    0,
+    0
+   ],
+   "M_RB_Grant_AST_STORE": [
+    0,
+    0
+   ],
+   "M_RB_Grant_AS_PLACE": [
+    0,
+    0
+   ],
+   "M_RB_Grant_TW1_HANDLE": [
+    0,
+    0
+   ],
+   "M_RB_Grant_TW2_HANDLE": [
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0020",
+  "rule_j": "AST0002__MWI",
+  "original_rule_i": "AST0002",
+  "original_rule_j": "RB0020",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Req_AST_STORE": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "RB0020",
+  "rule_j": "AST0005__MWI",
+  "original_rule_i": "AST0005",
+  "original_rule_j": "RB0020",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Req_AST_RETRIEVE": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "CV0001__MWI",
+  "rule_j": "CV0002__MR2__MWI",
+  "original_rule_i": "CV0001",
+  "original_rule_j": "CV0002",
+  "value_kind": "same",
+  "variables": {
+   "M_CV_Seg1_MoveCmd": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "CV0001__MWI",
+  "rule_j": "CV0012",
+  "original_rule_i": "CV0001",
+  "original_rule_j": "CV0012",
+  "value_kind": "opp",
+  "variables": {
+   "M_CV_Seg1_MoveCmd": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "CV0002__MR2__MWI",
+  "rule_j": "CV0012",
+  "original_rule_i": "CV0002",
+  "original_rule_j": "CV0012",
+  "value_kind": "opp",
+  "variables": {
+   "M_CV_Latch_At_AS": [
+    1,
+    0
+   ],
+   "M_CV_Seg1_MoveCmd": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "CV0003__MWI",
+  "rule_j": "CV0004__MR2__MWI",
+  "original_rule_i": "CV0003",
+  "original_rule_j": "CV0004",
+  "value_kind": "same",
+  "variables": {
+   "M_CV_Seg2_MoveCmd": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "CV0003__MWI",
+  "rule_j": "CV0012",
+  "original_rule_i": "CV0003",
+  "original_rule_j": "CV0012",
+  "value_kind": "opp",
+  "variables": {
+   "M_CV_Seg2_MoveCmd": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "CV0004__MR2__MWI",
+  "rule_j": "CV0012",
+  "original_rule_i": "CV0004",
+  "original_rule_j": "CV0012",
+  "value_kind": "opp",
+  "variables": {
+   "M_CV_Latch_At_VS": [
+    1,
+    0
+   ],
+   "M_CV_Seg2_MoveCmd": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "CV0005__MWI",
+  "rule_j": "CV0006__MR2__MWI",
+  "original_rule_i": "CV0005",
+  "original_rule_j": "CV0006",
+  "value_kind": "same",
+  "variables": {
+   "M_CV_Seg3_MoveCmd": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "CV0005__MWI",
+  "rule_j": "CV0012",
+  "original_rule_i": "CV0005",
+  "original_rule_j": "CV0012",
+  "value_kind": "opp",
+  "variables": {
+   "M_CV_Seg3_MoveCmd": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "CV0006__MR2__MWI",
+  "rule_j": "CV0012",
+  "original_rule_i": "CV0006",
+  "original_rule_j": "CV0012",
+  "value_kind": "opp",
+  "variables": {
+   "M_CV_Latch_At_FN": [
+    1,
+    0
+   ],
+   "M_CV_Seg3_MoveCmd": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "CV0007_OR1",
+  "rule_j": "CV0007_OR2",
+  "original_rule_i": "CV0007_OR1",
+  "original_rule_j": "CV0007_OR2",
+  "value_kind": "same",
+  "variables": {
+   "M_CV_RouteToAccept": [
+    1,
+    1
+   ],
+   "M_CV_RoutingLatched": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "CV0007_OR1",
+  "rule_j": "CV0008",
+  "original_rule_i": "CV0007_OR1",
+  "original_rule_j": "CV0008",
+  "value_kind": "same",
+  "variables": {
+   "M_CV_RoutingLatched": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "CV0007_OR1",
+  "rule_j": "CV0012",
+  "original_rule_i": "CV0007_OR1",
+  "original_rule_j": "CV0012",
+  "value_kind": "opp",
+  "variables": {
+   "M_CV_RouteToAccept": [
+    1,
+    0
+   ],
+   "M_CV_RoutingLatched": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "CV0007_OR1",
+  "rule_j": "AST0007",
+  "original_rule_i": "AST0007",
+  "original_rule_j": "CV0007_OR1",
+  "value_kind": "same",
+  "variables": {
+   "M_CV_RouteToAccept": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "CV0007_OR2",
+  "rule_j": "CV0008",
+  "original_rule_i": "CV0007_OR2",
+  "original_rule_j": "CV0008",
+  "value_kind": "same",
+  "variables": {
+   "M_CV_RoutingLatched": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "CV0007_OR2",
+  "rule_j": "CV0012",
+  "original_rule_i": "CV0007_OR2",
+  "original_rule_j": "CV0012",
+  "value_kind": "opp",
+  "variables": {
+   "M_CV_RouteToAccept": [
+    1,
+    0
+   ],
+   "M_CV_RoutingLatched": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "CV0007_OR2",
+  "rule_j": "AST0007",
+  "original_rule_i": "AST0007",
+  "original_rule_j": "CV0007_OR2",
+  "value_kind": "same",
+  "variables": {
+   "M_CV_RouteToAccept": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "CV0008",
+  "rule_j": "CV0012",
+  "original_rule_i": "CV0008",
+  "original_rule_j": "CV0012",
+  "value_kind": "opp",
+  "variables": {
+   "M_CV_RouteToReject": [
+    1,
+    0
+   ],
+   "M_CV_RoutingLatched": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "CV0009__MWI",
+  "rule_j": "CV0012",
+  "original_rule_i": "CV0009",
+  "original_rule_j": "CV0012",
+  "value_kind": "opp",
+  "variables": {
+   "M_CV_DivertActive": [
+    1,
+    0
+   ],
+   "M_CV_RouteToAST": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "CV0011_OR1__MWI",
+  "rule_j": "CV0011_OR2__MWI",
+  "original_rule_i": "CV0011_OR1",
+  "original_rule_j": "CV0011_OR2",
+  "value_kind": "same",
+  "variables": {
+   "M_CV_MovePermit": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "CV0011_OR1__MWI",
+  "rule_j": "CV0011_OR3__MWI",
+  "original_rule_i": "CV0011_OR1",
+  "original_rule_j": "CV0011_OR3",
+  "value_kind": "same",
+  "variables": {
+   "M_CV_MovePermit": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "CV0011_OR2__MWI",
+  "rule_j": "CV0011_OR3__MWI",
+  "original_rule_i": "CV0011_OR2",
+  "original_rule_j": "CV0011_OR3",
+  "value_kind": "same",
+  "variables": {
+   "M_CV_MovePermit": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "CV0012",
+  "rule_j": "AST0007",
+  "original_rule_i": "AST0007",
+  "original_rule_j": "CV0012",
+  "value_kind": "opp",
+  "variables": {
+   "M_CV_RouteToAccept": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "FN0001",
+  "rule_j": "FN0009",
+  "original_rule_i": "FN0001",
+  "original_rule_j": "FN0009",
+  "value_kind": "same",
+  "variables": {
+   "M_FN_Seq_Ready": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "FN0001",
+  "rule_j": "FN0011",
+  "original_rule_i": "FN0001",
+  "original_rule_j": "FN0011",
+  "value_kind": "opp",
+  "variables": {
+   "M_FN_Seq_Ready": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "FN0002__MWI",
+  "rule_j": "FN0003__MR2__MWI",
+  "original_rule_i": "FN0002",
+  "original_rule_j": "FN0003",
+  "value_kind": "same",
+  "variables": {
+   "M_FN_Seq_Classify": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "FN0002__MWI",
+  "rule_j": "FN0004__MWI",
+  "original_rule_i": "FN0002",
+  "original_rule_j": "FN0004",
+  "value_kind": "same",
+  "variables": {
+   "M_FN_Seq_Classify": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "FN0002__MWI",
+  "rule_j": "FN0009",
+  "original_rule_i": "FN0002",
+  "original_rule_j": "FN0009",
+  "value_kind": "opp",
+  "variables": {
+   "M_FN_AcceptReq": [
+    1,
+    0
+   ],
+   "M_FN_Seq_Classify": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "FN0002__MWI",
+  "rule_j": "FN0011",
+  "original_rule_i": "FN0002",
+  "original_rule_j": "FN0011",
+  "value_kind": "opp",
+  "variables": {
+   "M_FN_AcceptReq": [
+    1,
+    0
+   ],
+   "M_FN_Seq_Classify": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "FN0003__MR2__MWI",
+  "rule_j": "FN0004__MWI",
+  "original_rule_i": "FN0003",
+  "original_rule_j": "FN0004",
+  "value_kind": "same",
+  "variables": {
+   "M_FN_Seq_Classify": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "FN0003__MR2__MWI",
+  "rule_j": "FN0009",
+  "original_rule_i": "FN0003",
+  "original_rule_j": "FN0009",
+  "value_kind": "opp",
+  "variables": {
+   "M_FN_RejectReq": [
+    1,
+    0
+   ],
+   "M_FN_Seq_Classify": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "FN0003__MR2__MWI",
+  "rule_j": "FN0011",
+  "original_rule_i": "FN0003",
+  "original_rule_j": "FN0011",
+  "value_kind": "opp",
+  "variables": {
+   "M_FN_RejectReq": [
+    1,
+    0
+   ],
+   "M_FN_Seq_Classify": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "FN0004__MWI",
+  "rule_j": "FN0009",
+  "original_rule_i": "FN0004",
+  "original_rule_j": "FN0009",
+  "value_kind": "opp",
+  "variables": {
+   "M_FN_Seq_Classify": [
+    1,
+    0
+   ],
+   "M_FN_ToASTReq": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "FN0004__MWI",
+  "rule_j": "FN0011",
+  "original_rule_i": "FN0004",
+  "original_rule_j": "FN0011",
+  "value_kind": "opp",
+  "variables": {
+   "M_FN_Seq_Classify": [
+    1,
+    0
+   ],
+   "M_FN_ToASTReq": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "FN0005__MR2__MWI",
+  "rule_j": "FN0006__MR2__MWI",
+  "original_rule_i": "FN0005",
+  "original_rule_j": "FN0006",
+  "value_kind": "opp",
+  "variables": {
+   "M_FN_Seq_Discharge": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "FN0005__MR2__MWI",
+  "rule_j": "FN0011",
+  "original_rule_i": "FN0005",
+  "original_rule_j": "FN0011",
+  "value_kind": "opp",
+  "variables": {
+   "M_FN_DischargeReq": [
+    1,
+    0
+   ],
+   "M_FN_Seq_Discharge": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "FN0005__MR2__MWI",
+  "rule_j": "AST0007",
+  "original_rule_i": "AST0007",
+  "original_rule_j": "FN0005",
+  "value_kind": "same",
+  "variables": {
+   "M_FN_DischargeReq": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "FN0006__MR2__MWI",
+  "rule_j": "FN0007",
+  "original_rule_i": "FN0006",
+  "original_rule_j": "FN0007",
+  "value_kind": "same",
+  "variables": {
+   "M_FN_Seq_Done": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "FN0006__MR2__MWI",
+  "rule_j": "FN0011",
+  "original_rule_i": "FN0006",
+  "original_rule_j": "FN0011",
+  "value_kind": "opp",
+  "variables": {
+   "M_FN_DischargeDone": [
+    1,
+    0
+   ],
+   "M_FN_Seq_Discharge": [
+    0,
+    0
+   ],
+   "M_FN_Seq_Done": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "FN0007",
+  "rule_j": "FN0011",
+  "original_rule_i": "FN0007",
+  "original_rule_j": "FN0011",
+  "value_kind": "opp",
+  "variables": {
+   "M_FN_FinalDoneExport": [
+    1,
+    0
+   ],
+   "M_FN_Seq_Done": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "FN0009",
+  "rule_j": "FN0011",
+  "original_rule_i": "FN0009",
+  "original_rule_j": "FN0011",
+  "value_kind": "opp",
+  "variables": {
+   "M_FN_AcceptReq": [
+    0,
+    0
+   ],
+   "M_FN_RejectReq": [
+    0,
+    0
+   ],
+   "M_FN_Seq_Classify": [
+    0,
+    0
+   ],
+   "M_FN_Seq_Ready": [
+    1,
+    0
+   ],
+   "M_FN_ToASTReq": [
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "FN0011",
+  "rule_j": "AST0007",
+  "original_rule_i": "AST0007",
+  "original_rule_j": "FN0011",
+  "value_kind": "opp",
+  "variables": {
+   "M_FN_DischargeReq": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "AST0001",
+  "rule_j": "AST0006__MWI",
+  "original_rule_i": "AST0001",
+  "original_rule_j": "AST0006",
+  "value_kind": "same",
+  "variables": {
+   "M_AST_Seq_Ready": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "AST0001",
+  "rule_j": "AST0010",
+  "original_rule_i": "AST0001",
+  "original_rule_j": "AST0010",
+  "value_kind": "opp",
+  "variables": {
+   "M_AST_Seq_Ready": [
+    1,
+    0
+   ],
+   "M_AST_StoreReq": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "AST0002__MWI",
+  "rule_j": "AST0003__MWI",
+  "original_rule_i": "AST0002",
+  "original_rule_j": "AST0003",
+  "value_kind": "opp",
+  "variables": {
+   "M_AST_Seq_Store": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "AST0002__MWI",
+  "rule_j": "AST0010",
+  "original_rule_i": "AST0002",
+  "original_rule_j": "AST0010",
+  "value_kind": "opp",
+  "variables": {
+   "M_AST_Seq_Store": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "AST0003__MWI",
+  "rule_j": "AST0010",
+  "original_rule_i": "AST0003",
+  "original_rule_j": "AST0010",
+  "value_kind": "opp",
+  "variables": {
+   "M_AST_Seq_Block": [
+    1,
+    0
+   ],
+   "M_AST_Seq_Store": [
+    0,
+    0
+   ],
+   "M_AST_StoreDone": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "AST0004__MR2",
+  "rule_j": "AST0006__MWI",
+  "original_rule_i": "AST0004",
+  "original_rule_j": "AST0006",
+  "value_kind": "opp",
+  "variables": {
+   "M_AST_Seq_Retrieve": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "AST0004__MR2",
+  "rule_j": "AST0010",
+  "original_rule_i": "AST0004",
+  "original_rule_j": "AST0010",
+  "value_kind": "opp",
+  "variables": {
+   "M_AST_RetrieveReq": [
+    1,
+    0
+   ],
+   "M_AST_Seq_Retrieve": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "AST0006__MWI",
+  "rule_j": "AST0007",
+  "original_rule_i": "AST0006",
+  "original_rule_j": "AST0007",
+  "value_kind": "same",
+  "variables": {
+   "M_AST_RetrieveDone": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "AST0006__MWI",
+  "rule_j": "AST0010",
+  "original_rule_i": "AST0006",
+  "original_rule_j": "AST0010",
+  "value_kind": "opp",
+  "variables": {
+   "M_AST_RetrieveDone": [
+    1,
+    0
+   ],
+   "M_AST_Seq_Ready": [
+    1,
+    0
+   ],
+   "M_AST_Seq_Retrieve": [
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "AST0007",
+  "rule_j": "AST0010",
+  "original_rule_i": "AST0007",
+  "original_rule_j": "AST0010",
+  "value_kind": "opp",
+  "variables": {
+   "M_AST_RetrieveDone": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "G0001__MWE__EE2",
+  "rule_j": "G0002__MR2__MWE",
+  "original_rule_i": "G0001",
+  "original_rule_j": "G0002",
+  "value_kind": "opp",
+  "variables": {
+   "O_SYS_RunLamp": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "G0001__MWE__EE2",
+  "rule_j": "G0009__MWE",
+  "original_rule_i": "G0001",
+  "original_rule_j": "G0009",
+  "value_kind": "same",
+  "variables": {
+   "O_SYS_RunLamp": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "G0001__MWE__EE2",
+  "rule_j": "G0012__MR2__MWE",
+  "original_rule_i": "G0001",
+  "original_rule_j": "G0012",
+  "value_kind": "same",
+  "variables": {
+   "O_SYS_StackGreen": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "G0002__MR2__MWE",
+  "rule_j": "G0009__MWE",
+  "original_rule_i": "G0002",
+  "original_rule_j": "G0009",
+  "value_kind": "opp",
+  "variables": {
+   "O_SYS_RunLamp": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "G0004__MR2__MWE",
+  "rule_j": "G0005__MWE__EE2",
+  "original_rule_i": "G0004",
+  "original_rule_j": "G0005",
+  "value_kind": "same",
+  "variables": {
+   "O_SYS_FaultLamp": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "G0004__MR2__MWE",
+  "rule_j": "G0008",
+  "original_rule_i": "G0004",
+  "original_rule_j": "G0008",
+  "value_kind": "opp",
+  "variables": {
+   "O_SYS_FaultLamp": [
+    1,
+    0
+   ],
+   "O_SYS_StackRed": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "G0004__MR2__MWE",
+  "rule_j": "G0011__MWE",
+  "original_rule_i": "G0004",
+  "original_rule_j": "G0011",
+  "value_kind": "same",
+  "variables": {
+   "O_SYS_StackRed": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "G0005__MWE__EE2",
+  "rule_j": "G0008",
+  "original_rule_i": "G0005",
+  "original_rule_j": "G0008",
+  "value_kind": "opp",
+  "variables": {
+   "O_SYS_FaultLamp": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "G0006__MR2__MWE",
+  "rule_j": "RB0018__MWE__EE2",
+  "original_rule_i": "G0006",
+  "original_rule_j": "RB0018",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_Reset": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "AS0002__MR2__MWE",
+  "rule_j": "AS0003__MR2__MWE",
+  "original_rule_i": "AS0002",
+  "original_rule_j": "AS0003",
+  "value_kind": "same",
+  "variables": {
+   "O_AS_ClampExtend": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "AS0002__MR2__MWE",
+  "rule_j": "AS0013",
+  "original_rule_i": "AS0002",
+  "original_rule_j": "AS0013",
+  "value_kind": "same",
+  "variables": {
+   "O_AS_ClampExtend": [
+    1,
+    1
+   ],
+   "O_CV_StopGate_AS": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "AS0002__MR2__MWE",
+  "rule_j": "AS0014__MR2__MWE",
+  "original_rule_i": "AS0002",
+  "original_rule_j": "AS0014",
+  "value_kind": "opp",
+  "variables": {
+   "O_CV_StopGate_AS": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "AS0002__MR2__MWE",
+  "rule_j": "CV0002__MR2__MWE",
+  "original_rule_i": "AS0002",
+  "original_rule_j": "CV0002",
+  "value_kind": "same",
+  "variables": {
+   "O_CV_StopGate_AS": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "AS0002__MR2__MWE",
+  "rule_j": "CV0013__MR2",
+  "original_rule_i": "AS0002",
+  "original_rule_j": "CV0013",
+  "value_kind": "same",
+  "variables": {
+   "O_CV_StopGate_AS": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "AS0003__MR2__MWE",
+  "rule_j": "AS0013",
+  "original_rule_i": "AS0003",
+  "original_rule_j": "AS0013",
+  "value_kind": "same",
+  "variables": {
+   "O_AS_ClampExtend": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "AS0005__MR2__MWE",
+  "rule_j": "AS0006__MWE",
+  "original_rule_i": "AS0005",
+  "original_rule_j": "AS0006",
+  "value_kind": "same",
+  "variables": {
+   "O_AS_PlaceEnable": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "AS0005__MR2__MWE",
+  "rule_j": "TW10005__MWE",
+  "original_rule_i": "AS0005",
+  "original_rule_j": "TW10005",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "AS0005__MR2__MWE",
+  "rule_j": "TW20005__MWE",
+  "original_rule_i": "AS0005",
+  "original_rule_j": "TW20005",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "AS0005__MR2__MWE",
+  "rule_j": "RB0010_OR1__MR2__MWE",
+  "original_rule_i": "AS0005",
+  "original_rule_j": "RB0010_OR1",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "AS0005__MR2__MWE",
+  "rule_j": "RB0010_OR2__MR2__MWE",
+  "original_rule_i": "AS0005",
+  "original_rule_j": "RB0010_OR2",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "AS0005__MR2__MWE",
+  "rule_j": "RB0010_OR3__MR2__MWE",
+  "original_rule_i": "AS0005",
+  "original_rule_j": "RB0010_OR3",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "AS0005__MR2__MWE",
+  "rule_j": "RB0010_OR4__MR2__MWE",
+  "original_rule_i": "AS0005",
+  "original_rule_j": "RB0010_OR4",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "AS0005__MR2__MWE",
+  "rule_j": "RB0010_OR5__MR2__MWE",
+  "original_rule_i": "AS0005",
+  "original_rule_j": "RB0010_OR5",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "AS0005__MR2__MWE",
+  "rule_j": "RB0011__MR2__MWE",
+  "original_rule_i": "AS0005",
+  "original_rule_j": "RB0011",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "AS0005__MR2__MWE",
+  "rule_j": "RB0017_OR1__MWE",
+  "original_rule_i": "AS0005",
+  "original_rule_j": "RB0017_OR1",
+  "value_kind": "opp",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "AS0005__MR2__MWE",
+  "rule_j": "RB0017_OR2__MWE",
+  "original_rule_i": "AS0005",
+  "original_rule_j": "RB0017_OR2",
+  "value_kind": "opp",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "AS0005__MR2__MWE",
+  "rule_j": "RB0021__MWE__EE2",
+  "original_rule_i": "AS0005",
+  "original_rule_j": "RB0021",
+  "value_kind": "opp",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "AS0007__MR2__MWE",
+  "rule_j": "AS0008__MR2__MWE",
+  "original_rule_i": "AS0007",
+  "original_rule_j": "AS0008",
+  "value_kind": "same",
+  "variables": {
+   "O_AS_ClampRetract": [
+    1,
+    1
+   ],
+   "O_AS_Unclamp": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "AS0013",
+  "rule_j": "AS0014__MR2__MWE",
+  "original_rule_i": "AS0013",
+  "original_rule_j": "AS0014",
+  "value_kind": "opp",
+  "variables": {
+   "O_CV_StopGate_AS": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "AS0013",
+  "rule_j": "CV0002__MR2__MWE",
+  "original_rule_i": "AS0013",
+  "original_rule_j": "CV0002",
+  "value_kind": "same",
+  "variables": {
+   "O_CV_StopGate_AS": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "AS0013",
+  "rule_j": "CV0013__MR2",
+  "original_rule_i": "AS0013",
+  "original_rule_j": "CV0013",
+  "value_kind": "same",
+  "variables": {
+   "O_CV_StopGate_AS": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "AS0014__MR2__MWE",
+  "rule_j": "CV0002__MR2__MWE",
+  "original_rule_i": "AS0014",
+  "original_rule_j": "CV0002",
+  "value_kind": "opp",
+  "variables": {
+   "O_CV_StopGate_AS": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "AS0014__MR2__MWE",
+  "rule_j": "CV0013__MR2",
+  "original_rule_i": "AS0014",
+  "original_rule_j": "CV0013",
+  "value_kind": "opp",
+  "variables": {
+   "O_CV_StopGate_AS": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "TW10003__MR2__MWE",
+  "rule_j": "TW10005__MWE",
+  "original_rule_i": "TW10003",
+  "original_rule_j": "TW10005",
+  "value_kind": "same",
+  "variables": {
+   "O_TW1_FeederEnable": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "TW10005__MWE",
+  "rule_j": "TW20005__MWE",
+  "original_rule_i": "TW10005",
+  "original_rule_j": "TW20005",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "TW10005__MWE",
+  "rule_j": "RB0010_OR1__MR2__MWE",
+  "original_rule_i": "RB0010_OR1",
+  "original_rule_j": "TW10005",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "TW10005__MWE",
+  "rule_j": "RB0010_OR2__MR2__MWE",
+  "original_rule_i": "RB0010_OR2",
+  "original_rule_j": "TW10005",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "TW10005__MWE",
+  "rule_j": "RB0010_OR3__MR2__MWE",
+  "original_rule_i": "RB0010_OR3",
+  "original_rule_j": "TW10005",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "TW10005__MWE",
+  "rule_j": "RB0010_OR4__MR2__MWE",
+  "original_rule_i": "RB0010_OR4",
+  "original_rule_j": "TW10005",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "TW10005__MWE",
+  "rule_j": "RB0010_OR5__MR2__MWE",
+  "original_rule_i": "RB0010_OR5",
+  "original_rule_j": "TW10005",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "TW10005__MWE",
+  "rule_j": "RB0011__MR2__MWE",
+  "original_rule_i": "RB0011",
+  "original_rule_j": "TW10005",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "TW10005__MWE",
+  "rule_j": "RB0017_OR1__MWE",
+  "original_rule_i": "RB0017_OR1",
+  "original_rule_j": "TW10005",
+  "value_kind": "opp",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "TW10005__MWE",
+  "rule_j": "RB0017_OR2__MWE",
+  "original_rule_i": "RB0017_OR2",
+  "original_rule_j": "TW10005",
+  "value_kind": "opp",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "TW10005__MWE",
+  "rule_j": "RB0021__MWE__EE2",
+  "original_rule_i": "RB0021",
+  "original_rule_j": "TW10005",
+  "value_kind": "opp",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "TW10006__MWE",
+  "rule_j": "TW10007__MR2__MWE",
+  "original_rule_i": "TW10006",
+  "original_rule_j": "TW10007",
+  "value_kind": "same",
+  "variables": {
+   "O_TW1_PusherRetract": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "TW20003__MR2__MWE",
+  "rule_j": "TW20005__MWE",
+  "original_rule_i": "TW20003",
+  "original_rule_j": "TW20005",
+  "value_kind": "same",
+  "variables": {
+   "O_TW2_FeederEnable": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "TW20005__MWE",
+  "rule_j": "RB0010_OR1__MR2__MWE",
+  "original_rule_i": "RB0010_OR1",
+  "original_rule_j": "TW20005",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "TW20005__MWE",
+  "rule_j": "RB0010_OR2__MR2__MWE",
+  "original_rule_i": "RB0010_OR2",
+  "original_rule_j": "TW20005",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "TW20005__MWE",
+  "rule_j": "RB0010_OR3__MR2__MWE",
+  "original_rule_i": "RB0010_OR3",
+  "original_rule_j": "TW20005",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "TW20005__MWE",
+  "rule_j": "RB0010_OR4__MR2__MWE",
+  "original_rule_i": "RB0010_OR4",
+  "original_rule_j": "TW20005",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "TW20005__MWE",
+  "rule_j": "RB0010_OR5__MR2__MWE",
+  "original_rule_i": "RB0010_OR5",
+  "original_rule_j": "TW20005",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "TW20005__MWE",
+  "rule_j": "RB0011__MR2__MWE",
+  "original_rule_i": "RB0011",
+  "original_rule_j": "TW20005",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "TW20005__MWE",
+  "rule_j": "RB0017_OR1__MWE",
+  "original_rule_i": "RB0017_OR1",
+  "original_rule_j": "TW20005",
+  "value_kind": "opp",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "TW20005__MWE",
+  "rule_j": "RB0017_OR2__MWE",
+  "original_rule_i": "RB0017_OR2",
+  "original_rule_j": "TW20005",
+  "value_kind": "opp",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "TW20005__MWE",
+  "rule_j": "RB0021__MWE__EE2",
+  "original_rule_i": "RB0021",
+  "original_rule_j": "TW20005",
+  "value_kind": "opp",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "TW20006__MWE",
+  "rule_j": "TW20007__MR2__MWE",
+  "original_rule_i": "TW20006",
+  "original_rule_j": "TW20007",
+  "value_kind": "same",
+  "variables": {
+   "O_TW2_PusherRetract": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "VS0001__MR2__MWE",
+  "rule_j": "VS0012__MWE",
+  "original_rule_i": "VS0001",
+  "original_rule_j": "VS0012",
+  "value_kind": "same",
+  "variables": {
+   "O_VS_LightOn": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "VS0002__MWE",
+  "rule_j": "VS0003__MR2__MWE",
+  "original_rule_i": "VS0002",
+  "original_rule_j": "VS0003",
+  "value_kind": "same",
+  "variables": {
+   "O_VS_Trigger": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "RB0009_OR1__MWE",
+  "rule_j": "RB0009_OR2__MWE",
+  "original_rule_i": "RB0009_OR1",
+  "original_rule_j": "RB0009_OR2",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_SelectCode0": [
+    1,
+    1
+   ],
+   "O_RB_SelectCode1": [
+    1,
+    1
+   ],
+   "O_RB_SelectCode2": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "RB0009_OR1__MWE",
+  "rule_j": "RB0009_OR3__MWE",
+  "original_rule_i": "RB0009_OR1",
+  "original_rule_j": "RB0009_OR3",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_SelectCode0": [
+    1,
+    1
+   ],
+   "O_RB_SelectCode1": [
+    1,
+    1
+   ],
+   "O_RB_SelectCode2": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "RB0009_OR1__MWE",
+  "rule_j": "RB0009_OR4__MWE",
+  "original_rule_i": "RB0009_OR1",
+  "original_rule_j": "RB0009_OR4",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_SelectCode0": [
+    1,
+    1
+   ],
+   "O_RB_SelectCode1": [
+    1,
+    1
+   ],
+   "O_RB_SelectCode2": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "RB0009_OR1__MWE",
+  "rule_j": "RB0009_OR5__MWE",
+  "original_rule_i": "RB0009_OR1",
+  "original_rule_j": "RB0009_OR5",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_SelectCode0": [
+    1,
+    1
+   ],
+   "O_RB_SelectCode1": [
+    1,
+    1
+   ],
+   "O_RB_SelectCode2": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "RB0009_OR2__MWE",
+  "rule_j": "RB0009_OR3__MWE",
+  "original_rule_i": "RB0009_OR2",
+  "original_rule_j": "RB0009_OR3",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_SelectCode0": [
+    1,
+    1
+   ],
+   "O_RB_SelectCode1": [
+    1,
+    1
+   ],
+   "O_RB_SelectCode2": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "RB0009_OR2__MWE",
+  "rule_j": "RB0009_OR4__MWE",
+  "original_rule_i": "RB0009_OR2",
+  "original_rule_j": "RB0009_OR4",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_SelectCode0": [
+    1,
+    1
+   ],
+   "O_RB_SelectCode1": [
+    1,
+    1
+   ],
+   "O_RB_SelectCode2": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "RB0009_OR2__MWE",
+  "rule_j": "RB0009_OR5__MWE",
+  "original_rule_i": "RB0009_OR2",
+  "original_rule_j": "RB0009_OR5",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_SelectCode0": [
+    1,
+    1
+   ],
+   "O_RB_SelectCode1": [
+    1,
+    1
+   ],
+   "O_RB_SelectCode2": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "RB0009_OR3__MWE",
+  "rule_j": "RB0009_OR4__MWE",
+  "original_rule_i": "RB0009_OR3",
+  "original_rule_j": "RB0009_OR4",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_SelectCode0": [
+    1,
+    1
+   ],
+   "O_RB_SelectCode1": [
+    1,
+    1
+   ],
+   "O_RB_SelectCode2": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "RB0009_OR3__MWE",
+  "rule_j": "RB0009_OR5__MWE",
+  "original_rule_i": "RB0009_OR3",
+  "original_rule_j": "RB0009_OR5",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_SelectCode0": [
+    1,
+    1
+   ],
+   "O_RB_SelectCode1": [
+    1,
+    1
+   ],
+   "O_RB_SelectCode2": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "RB0009_OR4__MWE",
+  "rule_j": "RB0009_OR5__MWE",
+  "original_rule_i": "RB0009_OR4",
+  "original_rule_j": "RB0009_OR5",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_SelectCode0": [
+    1,
+    1
+   ],
+   "O_RB_SelectCode1": [
+    1,
+    1
+   ],
+   "O_RB_SelectCode2": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "RB0010_OR1__MR2__MWE",
+  "rule_j": "RB0010_OR2__MR2__MWE",
+  "original_rule_i": "RB0010_OR1",
+  "original_rule_j": "RB0010_OR2",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "RB0010_OR1__MR2__MWE",
+  "rule_j": "RB0010_OR3__MR2__MWE",
+  "original_rule_i": "RB0010_OR1",
+  "original_rule_j": "RB0010_OR3",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "RB0010_OR1__MR2__MWE",
+  "rule_j": "RB0010_OR4__MR2__MWE",
+  "original_rule_i": "RB0010_OR1",
+  "original_rule_j": "RB0010_OR4",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "RB0010_OR1__MR2__MWE",
+  "rule_j": "RB0010_OR5__MR2__MWE",
+  "original_rule_i": "RB0010_OR1",
+  "original_rule_j": "RB0010_OR5",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "RB0010_OR1__MR2__MWE",
+  "rule_j": "RB0011__MR2__MWE",
+  "original_rule_i": "RB0010_OR1",
+  "original_rule_j": "RB0011",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "RB0010_OR1__MR2__MWE",
+  "rule_j": "RB0017_OR1__MWE",
+  "original_rule_i": "RB0010_OR1",
+  "original_rule_j": "RB0017_OR1",
+  "value_kind": "opp",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "RB0010_OR1__MR2__MWE",
+  "rule_j": "RB0017_OR2__MWE",
+  "original_rule_i": "RB0010_OR1",
+  "original_rule_j": "RB0017_OR2",
+  "value_kind": "opp",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "RB0010_OR1__MR2__MWE",
+  "rule_j": "RB0021__MWE__EE2",
+  "original_rule_i": "RB0010_OR1",
+  "original_rule_j": "RB0021",
+  "value_kind": "opp",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "RB0010_OR2__MR2__MWE",
+  "rule_j": "RB0010_OR3__MR2__MWE",
+  "original_rule_i": "RB0010_OR2",
+  "original_rule_j": "RB0010_OR3",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "RB0010_OR2__MR2__MWE",
+  "rule_j": "RB0010_OR4__MR2__MWE",
+  "original_rule_i": "RB0010_OR2",
+  "original_rule_j": "RB0010_OR4",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "RB0010_OR2__MR2__MWE",
+  "rule_j": "RB0010_OR5__MR2__MWE",
+  "original_rule_i": "RB0010_OR2",
+  "original_rule_j": "RB0010_OR5",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "RB0010_OR2__MR2__MWE",
+  "rule_j": "RB0011__MR2__MWE",
+  "original_rule_i": "RB0010_OR2",
+  "original_rule_j": "RB0011",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "RB0010_OR2__MR2__MWE",
+  "rule_j": "RB0017_OR1__MWE",
+  "original_rule_i": "RB0010_OR2",
+  "original_rule_j": "RB0017_OR1",
+  "value_kind": "opp",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "RB0010_OR2__MR2__MWE",
+  "rule_j": "RB0017_OR2__MWE",
+  "original_rule_i": "RB0010_OR2",
+  "original_rule_j": "RB0017_OR2",
+  "value_kind": "opp",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "RB0010_OR2__MR2__MWE",
+  "rule_j": "RB0021__MWE__EE2",
+  "original_rule_i": "RB0010_OR2",
+  "original_rule_j": "RB0021",
+  "value_kind": "opp",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "RB0010_OR3__MR2__MWE",
+  "rule_j": "RB0010_OR4__MR2__MWE",
+  "original_rule_i": "RB0010_OR3",
+  "original_rule_j": "RB0010_OR4",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "RB0010_OR3__MR2__MWE",
+  "rule_j": "RB0010_OR5__MR2__MWE",
+  "original_rule_i": "RB0010_OR3",
+  "original_rule_j": "RB0010_OR5",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "RB0010_OR3__MR2__MWE",
+  "rule_j": "RB0011__MR2__MWE",
+  "original_rule_i": "RB0010_OR3",
+  "original_rule_j": "RB0011",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "RB0010_OR3__MR2__MWE",
+  "rule_j": "RB0017_OR1__MWE",
+  "original_rule_i": "RB0010_OR3",
+  "original_rule_j": "RB0017_OR1",
+  "value_kind": "opp",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "RB0010_OR3__MR2__MWE",
+  "rule_j": "RB0017_OR2__MWE",
+  "original_rule_i": "RB0010_OR3",
+  "original_rule_j": "RB0017_OR2",
+  "value_kind": "opp",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "RB0010_OR3__MR2__MWE",
+  "rule_j": "RB0021__MWE__EE2",
+  "original_rule_i": "RB0010_OR3",
+  "original_rule_j": "RB0021",
+  "value_kind": "opp",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "RB0010_OR4__MR2__MWE",
+  "rule_j": "RB0010_OR5__MR2__MWE",
+  "original_rule_i": "RB0010_OR4",
+  "original_rule_j": "RB0010_OR5",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "RB0010_OR4__MR2__MWE",
+  "rule_j": "RB0011__MR2__MWE",
+  "original_rule_i": "RB0010_OR4",
+  "original_rule_j": "RB0011",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "RB0010_OR4__MR2__MWE",
+  "rule_j": "RB0017_OR1__MWE",
+  "original_rule_i": "RB0010_OR4",
+  "original_rule_j": "RB0017_OR1",
+  "value_kind": "opp",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "RB0010_OR4__MR2__MWE",
+  "rule_j": "RB0017_OR2__MWE",
+  "original_rule_i": "RB0010_OR4",
+  "original_rule_j": "RB0017_OR2",
+  "value_kind": "opp",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "RB0010_OR4__MR2__MWE",
+  "rule_j": "RB0021__MWE__EE2",
+  "original_rule_i": "RB0010_OR4",
+  "original_rule_j": "RB0021",
+  "value_kind": "opp",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "RB0010_OR5__MR2__MWE",
+  "rule_j": "RB0011__MR2__MWE",
+  "original_rule_i": "RB0010_OR5",
+  "original_rule_j": "RB0011",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "RB0010_OR5__MR2__MWE",
+  "rule_j": "RB0017_OR1__MWE",
+  "original_rule_i": "RB0010_OR5",
+  "original_rule_j": "RB0017_OR1",
+  "value_kind": "opp",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "RB0010_OR5__MR2__MWE",
+  "rule_j": "RB0017_OR2__MWE",
+  "original_rule_i": "RB0010_OR5",
+  "original_rule_j": "RB0017_OR2",
+  "value_kind": "opp",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "RB0010_OR5__MR2__MWE",
+  "rule_j": "RB0021__MWE__EE2",
+  "original_rule_i": "RB0010_OR5",
+  "original_rule_j": "RB0021",
+  "value_kind": "opp",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "RB0011__MR2__MWE",
+  "rule_j": "RB0017_OR1__MWE",
+  "original_rule_i": "RB0011",
+  "original_rule_j": "RB0017_OR1",
+  "value_kind": "opp",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "RB0011__MR2__MWE",
+  "rule_j": "RB0017_OR2__MWE",
+  "original_rule_i": "RB0011",
+  "original_rule_j": "RB0017_OR2",
+  "value_kind": "opp",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "RB0011__MR2__MWE",
+  "rule_j": "RB0021__MWE__EE2",
+  "original_rule_i": "RB0011",
+  "original_rule_j": "RB0021",
+  "value_kind": "opp",
+  "variables": {
+   "O_RB_StartCycle": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "RB0017_OR1__MWE",
+  "rule_j": "RB0017_OR2__MWE",
+  "original_rule_i": "RB0017_OR1",
+  "original_rule_j": "RB0017_OR2",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_StartCycle": [
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "RB0017_OR1__MWE",
+  "rule_j": "RB0021__MWE__EE2",
+  "original_rule_i": "RB0017_OR1",
+  "original_rule_j": "RB0021",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_StartCycle": [
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "RB0017_OR2__MWE",
+  "rule_j": "RB0021__MWE__EE2",
+  "original_rule_i": "RB0017_OR2",
+  "original_rule_j": "RB0021",
+  "value_kind": "same",
+  "variables": {
+   "O_RB_StartCycle": [
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "CV0001__MWE",
+  "rule_j": "CV0011_OR1__MWE",
+  "original_rule_i": "CV0001",
+  "original_rule_j": "CV0011_OR1",
+  "value_kind": "opp",
+  "variables": {
+   "O_CV_Seg1_Run": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "CV0001__MWE",
+  "rule_j": "CV0011_OR2__MWE",
+  "original_rule_i": "CV0001",
+  "original_rule_j": "CV0011_OR2",
+  "value_kind": "opp",
+  "variables": {
+   "O_CV_Seg1_Run": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "CV0001__MWE",
+  "rule_j": "CV0011_OR3__MWE",
+  "original_rule_i": "CV0001",
+  "original_rule_j": "CV0011_OR3",
+  "value_kind": "opp",
+  "variables": {
+   "O_CV_Seg1_Run": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "CV0001__MWE",
+  "rule_j": "CV0013__MR2",
+  "original_rule_i": "CV0001",
+  "original_rule_j": "CV0013",
+  "value_kind": "same",
+  "variables": {
+   "O_CV_Seg1_Run": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "CV0002__MR2__MWE",
+  "rule_j": "CV0013__MR2",
+  "original_rule_i": "CV0002",
+  "original_rule_j": "CV0013",
+  "value_kind": "same",
+  "variables": {
+   "O_CV_StopGate_AS": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "CV0003__MWE",
+  "rule_j": "CV0011_OR1__MWE",
+  "original_rule_i": "CV0003",
+  "original_rule_j": "CV0011_OR1",
+  "value_kind": "opp",
+  "variables": {
+   "O_CV_Seg2_Run": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "CV0003__MWE",
+  "rule_j": "CV0011_OR2__MWE",
+  "original_rule_i": "CV0003",
+  "original_rule_j": "CV0011_OR2",
+  "value_kind": "opp",
+  "variables": {
+   "O_CV_Seg2_Run": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "CV0003__MWE",
+  "rule_j": "CV0011_OR3__MWE",
+  "original_rule_i": "CV0003",
+  "original_rule_j": "CV0011_OR3",
+  "value_kind": "opp",
+  "variables": {
+   "O_CV_Seg2_Run": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "CV0005__MWE",
+  "rule_j": "CV0011_OR1__MWE",
+  "original_rule_i": "CV0005",
+  "original_rule_j": "CV0011_OR1",
+  "value_kind": "opp",
+  "variables": {
+   "O_CV_Seg3_Run": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "CV0005__MWE",
+  "rule_j": "CV0011_OR2__MWE",
+  "original_rule_i": "CV0005",
+  "original_rule_j": "CV0011_OR2",
+  "value_kind": "opp",
+  "variables": {
+   "O_CV_Seg3_Run": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "CV0005__MWE",
+  "rule_j": "CV0011_OR3__MWE",
+  "original_rule_i": "CV0005",
+  "original_rule_j": "CV0011_OR3",
+  "value_kind": "opp",
+  "variables": {
+   "O_CV_Seg3_Run": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "CV0005__MWE",
+  "rule_j": "CV0014__MR2",
+  "original_rule_i": "CV0005",
+  "original_rule_j": "CV0014",
+  "value_kind": "same",
+  "variables": {
+   "O_CV_Seg3_Run": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "CV0006__MR2__MWE",
+  "rule_j": "CV0010",
+  "original_rule_i": "CV0006",
+  "original_rule_j": "CV0010",
+  "value_kind": "same",
+  "variables": {
+   "O_CV_StopGate_FN": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "CV0006__MR2__MWE",
+  "rule_j": "CV0014__MR2",
+  "original_rule_i": "CV0006",
+  "original_rule_j": "CV0014",
+  "value_kind": "same",
+  "variables": {
+   "O_CV_StopGate_FN": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "CV0006__MR2__MWE",
+  "rule_j": "FN0005__MR2__MWE",
+  "original_rule_i": "CV0006",
+  "original_rule_j": "FN0005",
+  "value_kind": "same",
+  "variables": {
+   "O_CV_StopGate_FN": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "CV0009__MWE",
+  "rule_j": "CV0010",
+  "original_rule_i": "CV0009",
+  "original_rule_j": "CV0010",
+  "value_kind": "same",
+  "variables": {
+   "O_CV_DivertToAST": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "CV0010",
+  "rule_j": "CV0014__MR2",
+  "original_rule_i": "CV0010",
+  "original_rule_j": "CV0014",
+  "value_kind": "same",
+  "variables": {
+   "O_CV_StopGate_FN": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "CV0010",
+  "rule_j": "FN0005__MR2__MWE",
+  "original_rule_i": "CV0010",
+  "original_rule_j": "FN0005",
+  "value_kind": "same",
+  "variables": {
+   "O_CV_StopGate_FN": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "CV0011_OR1__MWE",
+  "rule_j": "CV0011_OR2__MWE",
+  "original_rule_i": "CV0011_OR1",
+  "original_rule_j": "CV0011_OR2",
+  "value_kind": "same",
+  "variables": {
+   "O_CV_Seg1_Run": [
+    0,
+    0
+   ],
+   "O_CV_Seg2_Run": [
+    0,
+    0
+   ],
+   "O_CV_Seg3_Run": [
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "CV0011_OR1__MWE",
+  "rule_j": "CV0011_OR3__MWE",
+  "original_rule_i": "CV0011_OR1",
+  "original_rule_j": "CV0011_OR3",
+  "value_kind": "same",
+  "variables": {
+   "O_CV_Seg1_Run": [
+    0,
+    0
+   ],
+   "O_CV_Seg2_Run": [
+    0,
+    0
+   ],
+   "O_CV_Seg3_Run": [
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "CV0011_OR1__MWE",
+  "rule_j": "CV0013__MR2",
+  "original_rule_i": "CV0011_OR1",
+  "original_rule_j": "CV0013",
+  "value_kind": "opp",
+  "variables": {
+   "O_CV_Seg1_Run": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "CV0011_OR1__MWE",
+  "rule_j": "CV0014__MR2",
+  "original_rule_i": "CV0011_OR1",
+  "original_rule_j": "CV0014",
+  "value_kind": "opp",
+  "variables": {
+   "O_CV_Seg3_Run": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "CV0011_OR2__MWE",
+  "rule_j": "CV0011_OR3__MWE",
+  "original_rule_i": "CV0011_OR2",
+  "original_rule_j": "CV0011_OR3",
+  "value_kind": "same",
+  "variables": {
+   "O_CV_Seg1_Run": [
+    0,
+    0
+   ],
+   "O_CV_Seg2_Run": [
+    0,
+    0
+   ],
+   "O_CV_Seg3_Run": [
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "CV0011_OR2__MWE",
+  "rule_j": "CV0013__MR2",
+  "original_rule_i": "CV0011_OR2",
+  "original_rule_j": "CV0013",
+  "value_kind": "opp",
+  "variables": {
+   "O_CV_Seg1_Run": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "CV0011_OR2__MWE",
+  "rule_j": "CV0014__MR2",
+  "original_rule_i": "CV0011_OR2",
+  "original_rule_j": "CV0014",
+  "value_kind": "opp",
+  "variables": {
+   "O_CV_Seg3_Run": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "CV0011_OR3__MWE",
+  "rule_j": "CV0013__MR2",
+  "original_rule_i": "CV0011_OR3",
+  "original_rule_j": "CV0013",
+  "value_kind": "opp",
+  "variables": {
+   "O_CV_Seg1_Run": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "CV0011_OR3__MWE",
+  "rule_j": "CV0014__MR2",
+  "original_rule_i": "CV0011_OR3",
+  "original_rule_j": "CV0014",
+  "value_kind": "opp",
+  "variables": {
+   "O_CV_Seg3_Run": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "CV0014__MR2",
+  "rule_j": "FN0005__MR2__MWE",
+  "original_rule_i": "CV0014",
+  "original_rule_j": "FN0005",
+  "value_kind": "same",
+  "variables": {
+   "O_CV_StopGate_FN": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "FN0002__MWE",
+  "rule_j": "FN0010",
+  "original_rule_i": "FN0002",
+  "original_rule_j": "FN0010",
+  "value_kind": "same",
+  "variables": {
+   "O_FN_AcceptGate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "FN0003__MR2__MWE",
+  "rule_j": "FN0004__MWE",
+  "original_rule_i": "FN0003",
+  "original_rule_j": "FN0004",
+  "value_kind": "same",
+  "variables": {
+   "O_FN_RejectGate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "FN0003__MR2__MWE",
+  "rule_j": "FN0010",
+  "original_rule_i": "FN0003",
+  "original_rule_j": "FN0010",
+  "value_kind": "same",
+  "variables": {
+   "O_FN_RejectGate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "FN0004__MWE",
+  "rule_j": "FN0010",
+  "original_rule_i": "FN0004",
+  "original_rule_j": "FN0010",
+  "value_kind": "same",
+  "variables": {
+   "O_FN_RejectGate": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "FN0005__MR2__MWE",
+  "rule_j": "FN0006__MR2__MWE",
+  "original_rule_i": "FN0005",
+  "original_rule_j": "FN0006",
+  "value_kind": "same",
+  "variables": {
+   "O_FN_DischargeRun": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "AST0002__MWE",
+  "rule_j": "AST0003__MWE",
+  "original_rule_i": "AST0002",
+  "original_rule_j": "AST0003",
+  "value_kind": "opp",
+  "variables": {
+   "O_AST_StoreCmd": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "AST0002__MWE",
+  "rule_j": "AST0009",
+  "original_rule_i": "AST0002",
+  "original_rule_j": "AST0009",
+  "value_kind": "same",
+  "variables": {
+   "O_AST_StoreCmd": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "AST0003__MWE",
+  "rule_j": "AST0009",
+  "original_rule_i": "AST0003",
+  "original_rule_j": "AST0009",
+  "value_kind": "opp",
+  "variables": {
+   "O_AST_StoreCmd": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "AST0005__MWE",
+  "rule_j": "AST0006__MWE",
+  "original_rule_i": "AST0005",
+  "original_rule_j": "AST0006",
+  "value_kind": "opp",
+  "variables": {
+   "O_AST_RetrieveCmd": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "AST0005__MWE",
+  "rule_j": "AST0009",
+  "original_rule_i": "AST0005",
+  "original_rule_j": "AST0009",
+  "value_kind": "same",
+  "variables": {
+   "O_AST_RetrieveCmd": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "AST0006__MWE",
+  "rule_j": "AST0009",
+  "original_rule_i": "AST0006",
+  "original_rule_j": "AST0009",
+  "value_kind": "opp",
+  "variables": {
+   "O_AST_RetrieveCmd": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "group": "X",
+  "rule_i": "G0001__MWI",
+  "rule_j": "G0002__MR2__MWI",
+  "original_rule_i": "G0001",
+  "original_rule_j": "G0002",
+  "value_kind": "opp",
+  "variables": {
+   "M_G_CycleActive": [
+    1,
+    1
+   ],
+   "M_G_PLC_Run": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "X",
+  "rule_i": "G0001__MWI",
+  "rule_j": "G0009__MWI",
+  "original_rule_i": "G0001",
+  "original_rule_j": "G0009",
+  "value_kind": "opp",
+  "variables": {
+   "M_G_CycleActive": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "X",
+  "rule_i": "G0001__MWI",
+  "rule_j": "G0010__MR2",
+  "original_rule_i": "G0001",
+  "original_rule_j": "G0010",
+  "value_kind": "same",
+  "variables": {
+   "M_G_CycleActive": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "X",
+  "rule_i": "G0001__MWI",
+  "rule_j": "G0012__MR2__MWI",
+  "original_rule_i": "G0001",
+  "original_rule_j": "G0012",
+  "value_kind": "same",
+  "variables": {
+   "M_G_CycleActive": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "X",
+  "rule_i": "G0005__MWI",
+  "rule_j": "G0004__MR2__MWI",
+  "original_rule_i": "G0004",
+  "original_rule_j": "G0005",
+  "value_kind": "same",
+  "variables": {
+   "M_G_FaultLatched": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "X",
+  "rule_i": "G0005__MWI",
+  "rule_j": "G0007__MR2",
+  "original_rule_i": "G0005",
+  "original_rule_j": "G0007",
+  "value_kind": "opp",
+  "variables": {
+   "M_G_FaultLatched": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "X",
+  "rule_i": "G0005__MWI",
+  "rule_j": "AS0011__MR2",
+  "original_rule_i": "AS0011",
+  "original_rule_j": "G0005",
+  "value_kind": "same",
+  "variables": {
+   "M_G_FaultLatched": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "X",
+  "rule_i": "G0005__MWI",
+  "rule_j": "TW10009__MR2",
+  "original_rule_i": "G0005",
+  "original_rule_j": "TW10009",
+  "value_kind": "same",
+  "variables": {
+   "M_G_FaultLatched": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "X",
+  "rule_i": "G0005__MWI",
+  "rule_j": "TW20009__MR2",
+  "original_rule_i": "G0005",
+  "original_rule_j": "TW20009",
+  "value_kind": "same",
+  "variables": {
+   "M_G_FaultLatched": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "X",
+  "rule_i": "RB0018__MWI",
+  "rule_j": "G0004__MR2__MWI",
+  "original_rule_i": "G0004",
+  "original_rule_j": "RB0018",
+  "value_kind": "same",
+  "variables": {
+   "M_G_FaultLatched": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "X",
+  "rule_i": "RB0018__MWI",
+  "rule_j": "G0007__MR2",
+  "original_rule_i": "G0007",
+  "original_rule_j": "RB0018",
+  "value_kind": "opp",
+  "variables": {
+   "M_G_FaultLatched": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "X",
+  "rule_i": "RB0018__MWI",
+  "rule_j": "AS0011__MR2",
+  "original_rule_i": "AS0011",
+  "original_rule_j": "RB0018",
+  "value_kind": "same",
+  "variables": {
+   "M_G_FaultLatched": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "X",
+  "rule_i": "RB0018__MWI",
+  "rule_j": "TW10009__MR2",
+  "original_rule_i": "RB0018",
+  "original_rule_j": "TW10009",
+  "value_kind": "same",
+  "variables": {
+   "M_G_FaultLatched": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "X",
+  "rule_i": "RB0018__MWI",
+  "rule_j": "TW20009__MR2",
+  "original_rule_i": "RB0018",
+  "original_rule_j": "TW20009",
+  "value_kind": "same",
+  "variables": {
+   "M_G_FaultLatched": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "X",
+  "rule_i": "RB0021__MWI",
+  "rule_j": "G0004__MR2__MWI",
+  "original_rule_i": "G0004",
+  "original_rule_j": "RB0021",
+  "value_kind": "same",
+  "variables": {
+   "M_G_FaultLatched": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "X",
+  "rule_i": "RB0021__MWI",
+  "rule_j": "G0007__MR2",
+  "original_rule_i": "G0007",
+  "original_rule_j": "RB0021",
+  "value_kind": "opp",
+  "variables": {
+   "M_G_FaultLatched": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "X",
+  "rule_i": "RB0021__MWI",
+  "rule_j": "AS0011__MR2",
+  "original_rule_i": "AS0011",
+  "original_rule_j": "RB0021",
+  "value_kind": "same",
+  "variables": {
+   "M_G_FaultLatched": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "X",
+  "rule_i": "RB0021__MWI",
+  "rule_j": "TW10009__MR2",
+  "original_rule_i": "RB0021",
+  "original_rule_j": "TW10009",
+  "value_kind": "same",
+  "variables": {
+   "M_G_FaultLatched": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "X",
+  "rule_i": "RB0021__MWI",
+  "rule_j": "TW20009__MR2",
+  "original_rule_i": "RB0021",
+  "original_rule_j": "TW20009",
+  "value_kind": "same",
+  "variables": {
+   "M_G_FaultLatched": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "X",
+  "rule_i": "RB0021__MWI",
+  "rule_j": "RB0010_OR1__MR2__MWI",
+  "original_rule_i": "RB0010_OR1",
+  "original_rule_j": "RB0021",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Busy": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "group": "X",
+  "rule_i": "RB0021__MWI",
+  "rule_j": "RB0010_OR2__MR2__MWI",
+  "original_rule_i": "RB0010_OR2",
+  "original_rule_j": "RB0021",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Busy": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "group": "X",
+  "rule_i": "RB0021__MWI",
+  "rule_j": "RB0010_OR3__MR2__MWI",
+  "original_rule_i": "RB0010_OR3",
+  "original_rule_j": "RB0021",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Busy": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "group": "X",
+  "rule_i": "RB0021__MWI",
+  "rule_j": "RB0010_OR4__MR2__MWI",
+  "original_rule_i": "RB0010_OR4",
+  "original_rule_j": "RB0021",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Busy": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "group": "X",
+  "rule_i": "RB0021__MWI",
+  "rule_j": "RB0010_OR5__MR2__MWI",
+  "original_rule_i": "RB0010_OR5",
+  "original_rule_j": "RB0021",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Busy": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "group": "X",
+  "rule_i": "RB0021__MWI",
+  "rule_j": "RB0011__MR2__MWI",
+  "original_rule_i": "RB0011",
+  "original_rule_j": "RB0021",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Busy": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "group": "X",
+  "rule_i": "RB0021__MWI",
+  "rule_j": "RB0012__MR2",
+  "original_rule_i": "RB0012",
+  "original_rule_j": "RB0021",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Busy": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "group": "X",
+  "rule_i": "RB0021__MWI",
+  "rule_j": "RB0013__MR2",
+  "original_rule_i": "RB0013",
+  "original_rule_j": "RB0021",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Busy": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "group": "X",
+  "rule_i": "RB0021__MWI",
+  "rule_j": "RB0014__MR2",
+  "original_rule_i": "RB0014",
+  "original_rule_j": "RB0021",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Busy": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "group": "X",
+  "rule_i": "RB0021__MWI",
+  "rule_j": "RB0015__MR2",
+  "original_rule_i": "RB0015",
+  "original_rule_j": "RB0021",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Busy": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "group": "X",
+  "rule_i": "RB0021__MWI",
+  "rule_j": "RB0016__MR2",
+  "original_rule_i": "RB0016",
+  "original_rule_j": "RB0021",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Busy": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "group": "X",
+  "rule_i": "RB0021__MWI",
+  "rule_j": "RB0020",
+  "original_rule_i": "RB0020",
+  "original_rule_j": "RB0021",
+  "value_kind": "opp",
+  "variables": {
+   "M_RB_Busy": [
+    0,
+    0
+   ],
+   "M_RB_SafetyStopReq": [
+    1,
+    0
+   ]
+  }
+ }
+]

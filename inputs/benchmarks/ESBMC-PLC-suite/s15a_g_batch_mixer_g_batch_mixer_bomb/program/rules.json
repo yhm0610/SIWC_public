@@ -1,0 +1,134 @@
+{
+ "program": "s15a_g_batch_mixer_g_batch_mixer_bomb",
+ "version": "v1",
+ "module_order": [
+  "GBatchMixerBom"
+ ],
+ "rule_count": 8,
+ "rules": [
+  {
+   "id": "GBatchMixerBom0001P0",
+   "module": "GBatchMixerBom",
+   "title": "OUT mixer @rung1",
+   "guard": "(I_GBatchMixerBom_enable & !I_GBatchMixerBom_lid_open & I_GBatchMixerBom_mix_cmd)",
+   "reads": [
+    "I_GBatchMixerBom_enable",
+    "I_GBatchMixerBom_lid_open=0",
+    "I_GBatchMixerBom_mix_cmd"
+   ],
+   "writes": [
+    "O_GBatchMixerBom_mixer:=1"
+   ],
+   "action": "O_GBatchMixerBom_mixer := 1",
+   "note": "source=OUT mixer; arm=energise"
+  },
+  {
+   "id": "GBatchMixerBom0001P1",
+   "module": "GBatchMixerBom",
+   "title": "OUT mixer @rung1",
+   "guard": "(I_GBatchMixerBom_enable & I_GBatchMixerBom_lid_open & I_GBatchMixerBom_maint & I_GBatchMixerBom_mix_cmd)",
+   "reads": [
+    "I_GBatchMixerBom_enable",
+    "I_GBatchMixerBom_lid_open",
+    "I_GBatchMixerBom_maint",
+    "I_GBatchMixerBom_mix_cmd"
+   ],
+   "writes": [
+    "O_GBatchMixerBom_mixer:=1"
+   ],
+   "action": "O_GBatchMixerBom_mixer := 1",
+   "note": "source=OUT mixer; arm=energise"
+  },
+  {
+   "id": "GBatchMixerBom0001N0",
+   "module": "GBatchMixerBom",
+   "title": "OUT mixer @rung1",
+   "guard": "(!I_GBatchMixerBom_enable)",
+   "reads": [
+    "I_GBatchMixerBom_enable=0"
+   ],
+   "writes": [
+    "O_GBatchMixerBom_mixer:=0"
+   ],
+   "action": "O_GBatchMixerBom_mixer := 0",
+   "note": "source=OUT mixer; arm=de-energise"
+  },
+  {
+   "id": "GBatchMixerBom0001N1",
+   "module": "GBatchMixerBom",
+   "title": "OUT mixer @rung1",
+   "guard": "(I_GBatchMixerBom_enable & I_GBatchMixerBom_lid_open & !I_GBatchMixerBom_maint)",
+   "reads": [
+    "I_GBatchMixerBom_enable",
+    "I_GBatchMixerBom_lid_open",
+    "I_GBatchMixerBom_maint=0"
+   ],
+   "writes": [
+    "O_GBatchMixerBom_mixer:=0"
+   ],
+   "action": "O_GBatchMixerBom_mixer := 0",
+   "note": "source=OUT mixer; arm=de-energise"
+  },
+  {
+   "id": "GBatchMixerBom0001N2",
+   "module": "GBatchMixerBom",
+   "title": "OUT mixer @rung1",
+   "guard": "(I_GBatchMixerBom_enable & !I_GBatchMixerBom_lid_open & !I_GBatchMixerBom_mix_cmd)",
+   "reads": [
+    "I_GBatchMixerBom_enable",
+    "I_GBatchMixerBom_lid_open=0",
+    "I_GBatchMixerBom_mix_cmd=0"
+   ],
+   "writes": [
+    "O_GBatchMixerBom_mixer:=0"
+   ],
+   "action": "O_GBatchMixerBom_mixer := 0",
+   "note": "source=OUT mixer; arm=de-energise"
+  },
+  {
+   "id": "GBatchMixerBom0001N3",
+   "module": "GBatchMixerBom",
+   "title": "OUT mixer @rung1",
+   "guard": "(I_GBatchMixerBom_enable & I_GBatchMixerBom_lid_open & I_GBatchMixerBom_maint & !I_GBatchMixerBom_mix_cmd)",
+   "reads": [
+    "I_GBatchMixerBom_enable",
+    "I_GBatchMixerBom_lid_open",
+    "I_GBatchMixerBom_maint",
+    "I_GBatchMixerBom_mix_cmd=0"
+   ],
+   "writes": [
+    "O_GBatchMixerBom_mixer:=0"
+   ],
+   "action": "O_GBatchMixerBom_mixer := 0",
+   "note": "source=OUT mixer; arm=de-energise"
+  },
+  {
+   "id": "GBatchMixerBom0002P0",
+   "module": "GBatchMixerBom",
+   "title": "OUT alarm @rung2",
+   "guard": "(I_GBatchMixerBom_lid_open)",
+   "reads": [
+    "I_GBatchMixerBom_lid_open"
+   ],
+   "writes": [
+    "O_GBatchMixerBom_alarm:=1"
+   ],
+   "action": "O_GBatchMixerBom_alarm := 1",
+   "note": "source=OUT alarm; arm=energise"
+  },
+  {
+   "id": "GBatchMixerBom0002N0",
+   "module": "GBatchMixerBom",
+   "title": "OUT alarm @rung2",
+   "guard": "(!I_GBatchMixerBom_lid_open)",
+   "reads": [
+    "I_GBatchMixerBom_lid_open=0"
+   ],
+   "writes": [
+    "O_GBatchMixerBom_alarm:=0"
+   ],
+   "action": "O_GBatchMixerBom_alarm := 0",
+   "note": "source=OUT alarm; arm=de-energise"
+  }
+ ]
+}

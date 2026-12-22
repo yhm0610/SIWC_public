@@ -1,0 +1,105 @@
+MODULE main
+VAR
+  in_0 : boolean; -- I_MainprogramMai_CMP_CMP_ATN__Test_1_0
+  in_1 : boolean; -- I_MainprogramMai_CMP_GRT_SimpleInt_100
+  in_2 : boolean; -- I_MainprogramMai_CMP_GRT_SimpleInt_400
+  in_3 : boolean; -- I_MainprogramMai_FlexIO_3_I_Pt01_Data
+  in_4 : boolean; -- I_MainprogramMai_MultiDimensionalArray_1_3_3
+  q_v5 : boolean; -- M_MainprogramMai_AsciiTag
+  q_v6 : boolean; -- M_MainprogramMai_BufferTag
+  q_v7 : boolean; -- M_MainprogramMai_SimpleArray_4_0
+  q_v8 : boolean; -- M_MainprogramMai_SimpleBool
+  q_v9 : boolean; -- M_MainprogramMai_SimpleBool_PRE
+  q_v10 : boolean; -- M_MainprogramMai_SimpleSint
+  q_v11 : boolean; -- M_MainprogramMai_TestComplexTag_SimpleMember_BoolMember
+  p_v5 : boolean; -- M_MainprogramMai_AsciiTag
+  p_v6 : boolean; -- M_MainprogramMai_BufferTag
+  p_v7 : boolean; -- M_MainprogramMai_SimpleArray_4_0
+  p_v8 : boolean; -- M_MainprogramMai_SimpleBool
+  p_v9 : boolean; -- M_MainprogramMai_SimpleBool_PRE
+  p_v10 : boolean; -- M_MainprogramMai_SimpleSint
+  p_v11 : boolean; -- M_MainprogramMai_TestComplexTag_SimpleMember_BoolMember
+  p_v12 : boolean; -- M_PRIO_F1_MainprogramMai0001P0_1
+  p_v13 : boolean; -- M_PRIO_F0_MainprogramMai0001P0_1
+  p_v14 : boolean; -- M_PRIO_P_MainprogramMai0001N0_MainprogramMai0001P0
+  p_v15 : boolean; -- M_PRIO_F0_MainprogramMai0001N0_1
+  p_v16 : boolean; -- M_PRIO_F0_MainprogramMai0007P0_1
+DEFINE
+  q_g0 := TRUE; -- MainprogramMai0000P0
+  q_x0_10 := q_g0 | q_v10;
+  q_g1 := q_v8; -- MainprogramMai0001S0
+  q_x1_9 := q_g1 | q_v9;
+  q_g2 := !q_v8; -- MainprogramMai0001S1
+  q_x2_9 := !q_g2 & q_x1_9;
+  q_g3 := q_v8; -- MainprogramMai0001P0
+  q_x3_8 := q_g3 | q_v8;
+  q_g4 := !q_x3_8; -- MainprogramMai0001N0
+  q_x4_8 := !q_g4 & q_x3_8;
+  q_g5 := q_x2_9; -- MainprogramMai0002P0
+  q_x5_8 := !q_g5 & q_x4_8;
+  q_g6 := TRUE; -- MainprogramMai0003P0
+  q_x6_11 := q_g6 | q_v11;
+  q_g7 := TRUE; -- MainprogramMai0004P0
+  q_x7_5 := q_g7 | q_v5;
+  q_g8 := in_3; -- MainprogramMai0005P0
+  q_x8_6 := q_g8 | q_v6;
+  q_g9 := !in_3; -- MainprogramMai0005N0
+  q_x9_6 := !q_g9 & q_x8_6;
+  q_g10 := in_1; -- MainprogramMai0006P0
+  q_x10_7 := q_g10 | q_v7;
+  q_g11 := !in_1; -- MainprogramMai0006N0
+  q_x11_7 := !q_g11 & q_x10_7;
+  q_g12 := in_0 & in_2 & !in_4; -- MainprogramMai0007P0
+  q_x12_11 := !q_g12 & q_x6_11;
+  p_g0 := TRUE; -- MainprogramMai0000P0
+  p_x0_10 := p_g0 | p_v10;
+  p_g1 := p_v8; -- MainprogramMai0001S0
+  p_x1_9 := p_g1 | p_v9;
+  p_g2 := !p_v8; -- MainprogramMai0001S1
+  p_x2_9 := !p_g2 & p_x1_9;
+  p_g3 := p_v8; -- PRIO_F1__MainprogramMai0001P0__1
+  p_g4 := p_v8; -- PRIO_F0__MainprogramMai0001P0__1
+  p_g5 := p_g3 & p_g4; -- PRIO_P__MainprogramMai0001N0__MainprogramMai0001P0__MainprogramMai0002P0__8
+  p_g6 := !p_v8 & !p_g5; -- PRIO_F0__MainprogramMai0001N0__1
+  p_g7 := p_g6 & !p_v8 & !p_g5; -- MainprogramMai0001N0
+  p_x7_8 := !p_g7 & p_v8;
+  p_g8 := p_x2_9; -- MainprogramMai0002P0
+  p_x8_8 := !p_g8 & p_x7_8;
+  p_g9 := p_g3 & p_g4 & !p_x2_9 & !p_g6; -- MainprogramMai0001P0__PRV1_1
+  p_x9_8 := p_g9 | p_x8_8;
+  p_g10 := TRUE; -- MainprogramMai0004P0
+  p_x10_5 := p_g10 | p_v5;
+  p_g11 := in_3; -- MainprogramMai0005P0
+  p_x11_6 := p_g11 | p_v6;
+  p_g12 := !in_3; -- MainprogramMai0005N0
+  p_x12_6 := !p_g12 & p_x11_6;
+  p_g13 := in_1; -- MainprogramMai0006P0
+  p_x13_7 := p_g13 | p_v7;
+  p_g14 := !in_1; -- MainprogramMai0006N0
+  p_x14_7 := !p_g14 & p_x13_7;
+  p_g15 := in_0 & in_2 & !in_4; -- PRIO_F0__MainprogramMai0007P0__1
+  p_g16 := in_0 & in_2 & p_g15 & !in_4; -- MainprogramMai0007P0
+  p_x16_11 := !p_g16 & p_v11;
+  p_g17 := !p_g15; -- MainprogramMai0003P0__PRV1_1
+  p_x17_11 := p_g17 | p_x16_11;
+ASSIGN
+  next(q_v5) := q_x7_5;
+  next(q_v6) := q_x9_6;
+  next(q_v7) := q_x11_7;
+  next(q_v8) := q_x5_8;
+  next(q_v9) := q_x2_9;
+  next(q_v10) := q_x0_10;
+  next(q_v11) := q_x12_11;
+  next(p_v5) := p_x10_5;
+  next(p_v6) := p_x12_6;
+  next(p_v7) := p_x14_7;
+  next(p_v8) := p_x9_8;
+  next(p_v9) := p_x2_9;
+  next(p_v10) := p_x0_10;
+  next(p_v11) := p_x17_11;
+  next(p_v12) := p_g3;
+  next(p_v13) := p_g4;
+  next(p_v14) := p_g5;
+  next(p_v15) := p_g6;
+  next(p_v16) := p_g15;
+INVARSPEC NAME IND := ((q_v5 <-> p_v5) & (q_v6 <-> p_v6) & (q_v7 <-> p_v7) & (q_v8 <-> p_v8) & (q_v9 <-> p_v9) & (q_v10 <-> p_v10) & (q_v11 <-> p_v11)) -> ((q_x7_5 <-> p_x10_5) & (q_x9_6 <-> p_x12_6) & (q_x11_7 <-> p_x14_7) & (q_x5_8 <-> p_x9_8) & (q_x2_9 <-> p_x2_9) & (q_x0_10 <-> p_x0_10) & (q_x12_11 <-> p_x17_11))

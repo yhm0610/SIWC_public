@@ -1,0 +1,30 @@
+[
+ {
+  "group": "T",
+  "rule_i": "Program00002P0__MR2",
+  "rule_j": "Program00002P3__MR2",
+  "original_rule_i": "Program00002P0",
+  "original_rule_j": "Program00002P3",
+  "value_kind": "same",
+  "variables": {
+   "M_Program0_St1": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "Program00002N0__MR2",
+  "rule_j": "Program00002N2__MR2",
+  "original_rule_i": "Program00002N0",
+  "original_rule_j": "Program00002N2",
+  "value_kind": "same",
+  "variables": {
+   "M_Program0_St1": [
+    0,
+    0
+   ]
+  }
+ }
+]

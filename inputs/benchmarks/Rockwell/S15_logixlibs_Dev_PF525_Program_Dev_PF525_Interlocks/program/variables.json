@@ -1,0 +1,550 @@
+{
+ "program": "S15_logixlibs_Dev_PF525_Program_Dev_PF525_Interlocks",
+ "version": "v1",
+ "variables": [
+  {
+   "name": "I_DevPf525Interl_AlwaysFalse",
+   "address": "AlwaysFalse:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "DevPf525Interl",
+    "group": "read_only"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_DevPf525Interl_Dvc_DI_Breaker_Sts",
+   "address": "Dvc_DI_Breaker.Sts:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "DevPf525Interl",
+    "group": "read_only"
+   },
+   "addressed": true,
+   "note": "declared Dvc_DiscreteIn, modelled as a boolean flag"
+  },
+  {
+   "name": "I_DevPf525Interl_Dvc_DI_Disconnect_Sts",
+   "address": "Dvc_DI_Disconnect.Sts:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "DevPf525Interl",
+    "group": "read_only"
+   },
+   "addressed": true,
+   "note": "declared Dvc_DiscreteIn, modelled as a boolean flag"
+  },
+  {
+   "name": "I_DevPf525Interl_Dvc_Sts_Bypass",
+   "address": "Dvc.Sts_Bypass:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "DevPf525Interl",
+    "group": "read_only"
+   },
+   "addressed": true,
+   "note": "declared Dvc_PF525, modelled as a boolean flag"
+  },
+  {
+   "name": "I_DevPf525Interl_Dvc_Sts_Connected",
+   "address": "Dvc.Sts_Connected:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "DevPf525Interl",
+    "group": "read_only"
+   },
+   "addressed": true,
+   "note": "declared Dvc_PF525, modelled as a boolean flag"
+  },
+  {
+   "name": "I_DevPf525Interl_Dvc_Sts_DigIn1",
+   "address": "Dvc.Sts_DigIn1:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "DevPf525Interl",
+    "group": "read_only"
+   },
+   "addressed": true,
+   "note": "declared Dvc_PF525, modelled as a boolean flag"
+  },
+  {
+   "name": "I_DevPf525Interl_Dvc_Sts_Fault",
+   "address": "Dvc.Sts_Fault:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "DevPf525Interl",
+    "group": "read_only"
+   },
+   "addressed": true,
+   "note": "declared Dvc_PF525, modelled as a boolean flag"
+  },
+  {
+   "name": "I_DevPf525Interl_Dvc_Sts_SafetyActive",
+   "address": "Dvc.Sts_SafetyActive:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "DevPf525Interl",
+    "group": "read_only"
+   },
+   "addressed": true,
+   "note": "declared Dvc_PF525, modelled as a boolean flag"
+  },
+  {
+   "name": "I_DevPf525Interl_Interlocks_Sts_NBOK",
+   "address": "Interlocks.Sts_NBOK:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "DevPf525Interl",
+    "group": "read_only"
+   },
+   "addressed": true,
+   "note": "declared Op_Interlock, modelled as a boolean flag"
+  },
+  {
+   "name": "I_DevPf525Interl_Interlocks_Sts_OK",
+   "address": "Interlocks.Sts_OK:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "DevPf525Interl",
+    "group": "read_only"
+   },
+   "addressed": true,
+   "note": "declared Op_Interlock, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Interl_Dvc_Inp_IntlkOK",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Interl",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Dvc_PF525, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Interl_Dvc_Inp_NBIntlkOK",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Interl",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Dvc_PF525, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Interl_Interlocks_Inp_0",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Interl",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Interlock, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Interl_Interlocks_Inp_1",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Interl",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Interlock, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Interl_Interlocks_Inp_10",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Interl",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Interlock, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Interl_Interlocks_Inp_11",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Interl",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Interlock, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Interl_Interlocks_Inp_12",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Interl",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Interlock, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Interl_Interlocks_Inp_13",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Interl",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Interlock, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Interl_Interlocks_Inp_14",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Interl",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Interlock, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Interl_Interlocks_Inp_15",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Interl",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Interlock, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Interl_Interlocks_Inp_16",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Interl",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Interlock, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Interl_Interlocks_Inp_17",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Interl",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Interlock, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Interl_Interlocks_Inp_18",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Interl",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Interlock, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Interl_Interlocks_Inp_19",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Interl",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Interlock, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Interl_Interlocks_Inp_2",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Interl",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Interlock, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Interl_Interlocks_Inp_20",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Interl",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Interlock, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Interl_Interlocks_Inp_21",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Interl",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Interlock, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Interl_Interlocks_Inp_22",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Interl",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Interlock, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Interl_Interlocks_Inp_23",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Interl",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Interlock, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Interl_Interlocks_Inp_24",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Interl",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Interlock, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Interl_Interlocks_Inp_25",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Interl",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Interlock, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Interl_Interlocks_Inp_26",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Interl",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Interlock, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Interl_Interlocks_Inp_27",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Interl",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Interlock, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Interl_Interlocks_Inp_28",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Interl",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Interlock, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Interl_Interlocks_Inp_29",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Interl",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Interlock, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Interl_Interlocks_Inp_3",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Interl",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Interlock, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Interl_Interlocks_Inp_30",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Interl",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Interlock, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Interl_Interlocks_Inp_31",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Interl",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Interlock, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Interl_Interlocks_Inp_4",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Interl",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Interlock, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Interl_Interlocks_Inp_5",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Interl",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Interlock, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Interl_Interlocks_Inp_6",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Interl",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Interlock, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Interl_Interlocks_Inp_7",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Interl",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Interlock, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Interl_Interlocks_Inp_8",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Interl",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Interlock, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Interl_Interlocks_Inp_9",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Interl",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Interlock, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Interl_Interlocks_Inp_Bypass",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Interl",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Interlock, modelled as a boolean flag"
+  }
+ ],
+ "partition_policy": {
+  "external_definition": "read but never written by this routine, or standing for a one-shot pulse, comparison result or timer/counter output",
+  "internal_definition": "written by this routine",
+  "encoding_basis": "address_presence"
+ }
+}

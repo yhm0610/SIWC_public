@@ -1,0 +1,2497 @@
+{
+ "program": "line3_packcell_a",
+ "version": "final",
+ "variables": [
+  {
+   "name": "I_AST_BufferFull",
+   "address": "I3.0",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "AST_STORAGE",
+    "group": "buffer"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_AST_BufferOccupied",
+   "address": "I2.15",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "AST_STORAGE",
+    "group": "buffer"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_AST_RetrieveRequest",
+   "address": "I3.1",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "AST_STORAGE",
+    "group": "request"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_AS_ClampExtended",
+   "address": "I1.2",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "ASSEMBLY",
+    "group": "feedback"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_AS_ClampRetracted",
+   "address": "I1.3",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "ASSEMBLY",
+    "group": "feedback"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_AS_PlaceReady",
+   "address": "I1.4",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "ASSEMBLY",
+    "group": "handshake"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_AS_PressureOK",
+   "address": "I1.6",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "ASSEMBLY",
+    "group": "safety"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_AS_UnclampReady",
+   "address": "I1.5",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "ASSEMBLY",
+    "group": "handshake"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_CV_AS_Clear",
+   "address": "I0.15",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "CONVEYOR_ROUTING",
+    "group": "clear"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_CV_FN_Clear",
+   "address": "I1.1",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "CONVEYOR_ROUTING",
+    "group": "clear"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_CV_InfeedPresent",
+   "address": "I0.8",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "CONVEYOR_ROUTING",
+    "group": "position"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_CV_Pallet_At_AS",
+   "address": "I0.12",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "CONVEYOR_ROUTING",
+    "group": "position"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_CV_Pallet_At_FN",
+   "address": "I0.14",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "CONVEYOR_ROUTING",
+    "group": "position"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_CV_Pallet_At_VS",
+   "address": "I0.13",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "CONVEYOR_ROUTING",
+    "group": "position"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_CV_Seg1_Occ",
+   "address": "I0.9",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "CONVEYOR_ROUTING",
+    "group": "segment"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_CV_Seg2_Occ",
+   "address": "I0.10",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "CONVEYOR_ROUTING",
+    "group": "segment"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_CV_Seg3_Occ",
+   "address": "I0.11",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "CONVEYOR_ROUTING",
+    "group": "segment"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_CV_VS_Clear",
+   "address": "I1.0",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "CONVEYOR_ROUTING",
+    "group": "clear"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_FN_DischargeClear",
+   "address": "I2.13",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "FINAL_HANDLING",
+    "group": "clear"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_FN_RejectBinNotFull",
+   "address": "I2.14",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "FINAL_HANDLING",
+    "group": "safety"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_RB_AtHome",
+   "address": "I2.9",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "ROBOT_ARBITER",
+    "group": "feedback"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_RB_BusyFb",
+   "address": "I2.8",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "ROBOT_ARBITER",
+    "group": "feedback"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_RB_Fault",
+   "address": "I2.12",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "ROBOT_ARBITER",
+    "group": "fault"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_RB_GripOK",
+   "address": "I2.10",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "ROBOT_ARBITER",
+    "group": "quality"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_RB_JobDonePulse",
+   "address": "I2.11",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "ROBOT_ARBITER",
+    "group": "handshake"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_RB_Ready",
+   "address": "I2.7",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "ROBOT_ARBITER",
+    "group": "station"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_RB_WorkerInCell",
+   "address": "I2.6",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "ROBOT_ARBITER",
+    "group": "safety"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_SYS_AirOK",
+   "address": "I0.4",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "GLOBAL",
+    "group": "safety"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_SYS_AutoMode",
+   "address": "I0.6",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "GLOBAL",
+    "group": "mode"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_SYS_EStopOK",
+   "address": "I0.3",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "GLOBAL",
+    "group": "safety"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_SYS_GuardDoorClosed",
+   "address": "I0.5",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "GLOBAL",
+    "group": "safety"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_SYS_MaintMode",
+   "address": "I0.7",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "GLOBAL",
+    "group": "mode"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_SYS_ResetPB",
+   "address": "I0.2",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "GLOBAL",
+    "group": "operator"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_SYS_StartPB",
+   "address": "I0.0",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "GLOBAL",
+    "group": "operator"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_SYS_StopPB",
+   "address": "I0.1",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "GLOBAL",
+    "group": "operator"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_TW1_PartPresent",
+   "address": "I1.9",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "CAP_TOWER_1",
+    "group": "part"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_TW1_PusherExtended",
+   "address": "I1.7",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "CAP_TOWER_1",
+    "group": "feedback"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_TW1_PusherRetracted",
+   "address": "I1.8",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "CAP_TOWER_1",
+    "group": "feedback"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_TW1_Ready",
+   "address": "I1.10",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "CAP_TOWER_1",
+    "group": "station"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_TW2_PartPresent",
+   "address": "I1.13",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "CAP_TOWER_2",
+    "group": "part"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_TW2_PusherExtended",
+   "address": "I1.11",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "CAP_TOWER_2",
+    "group": "feedback"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_TW2_PusherRetracted",
+   "address": "I1.12",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "CAP_TOWER_2",
+    "group": "feedback"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_TW2_Ready",
+   "address": "I1.14",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "CAP_TOWER_2",
+    "group": "station"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_VS_CameraReady",
+   "address": "I2.6",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "VISION",
+    "group": "station"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_VS_ResultNG",
+   "address": "I2.2",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "VISION",
+    "group": "result_quality"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_VS_ResultOK",
+   "address": "I2.1",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "VISION",
+    "group": "result_quality"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_VS_ResultValid",
+   "address": "I2.0",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "VISION",
+    "group": "result"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_VS_TriggerAck",
+   "address": "I1.15",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "VISION",
+    "group": "handshake"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_VS_TypeA",
+   "address": "I2.3",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "VISION",
+    "group": "result_type"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_VS_TypeB",
+   "address": "I2.4",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "VISION",
+    "group": "result_type"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_VS_TypeC",
+   "address": "I2.5",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "VISION",
+    "group": "result_type"
+   },
+   "addressed": true
+  },
+  {
+   "name": "M_AST_RetrieveDone",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "AST_STORAGE",
+    "group": "done"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_AST_RetrieveReq",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "AST_STORAGE",
+    "group": "request"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_AST_Seq_Block",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "AST_STORAGE",
+    "group": "one_hot"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_AST_Seq_Ready",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "AST_STORAGE",
+    "group": "one_hot"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_AST_Seq_Retrieve",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "AST_STORAGE",
+    "group": "one_hot"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_AST_Seq_Store",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "AST_STORAGE",
+    "group": "one_hot"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_AST_StoreDone",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "AST_STORAGE",
+    "group": "done"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_AST_StoreReq",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "AST_STORAGE",
+    "group": "request"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_AS_ClampCmd_L",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "ASSEMBLY",
+    "group": "command_latch"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_AS_DoneExport",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "ASSEMBLY",
+    "group": "handoff"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_AS_FaultLocal",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "ASSEMBLY",
+    "group": "fault"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_AS_PartLocked",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "ASSEMBLY",
+    "group": "quality"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_AS_PlaceCmd_L",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "ASSEMBLY",
+    "group": "command_latch"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_AS_RequestService",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "ASSEMBLY",
+    "group": "robot"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_AS_RetryNeeded",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "ASSEMBLY",
+    "group": "retry"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_AS_Seq_Clamp",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "ASSEMBLY",
+    "group": "one_hot"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_AS_Seq_Done",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "ASSEMBLY",
+    "group": "one_hot"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_AS_Seq_Ready",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "ASSEMBLY",
+    "group": "one_hot"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_AS_Seq_RequestRobotPlace",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "ASSEMBLY",
+    "group": "one_hot"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_AS_Seq_Unclamp",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "ASSEMBLY",
+    "group": "one_hot"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_AS_Seq_WaitRobotPlaceDone",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "ASSEMBLY",
+    "group": "one_hot"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_AS_UnclampCmd_L",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "ASSEMBLY",
+    "group": "command_latch"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_CV_DivertActive",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "CONVEYOR_ROUTING",
+    "group": "route"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_CV_Latch_At_AS",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "CONVEYOR_ROUTING",
+    "group": "position_latch"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_CV_Latch_At_FN",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "CONVEYOR_ROUTING",
+    "group": "position_latch"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_CV_Latch_At_VS",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "CONVEYOR_ROUTING",
+    "group": "position_latch"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_CV_MovePermit",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "CONVEYOR_ROUTING",
+    "group": "interlock"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_CV_RouteToAST",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "CONVEYOR_ROUTING",
+    "group": "route"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_CV_RouteToAccept",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "CONVEYOR_ROUTING",
+    "group": "route"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_CV_RouteToReject",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "CONVEYOR_ROUTING",
+    "group": "route"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_CV_RoutingLatched",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "CONVEYOR_ROUTING",
+    "group": "route"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_CV_Seg1_MoveCmd",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "CONVEYOR_ROUTING",
+    "group": "move_cmd"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_CV_Seg2_MoveCmd",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "CONVEYOR_ROUTING",
+    "group": "move_cmd"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_CV_Seg3_MoveCmd",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "CONVEYOR_ROUTING",
+    "group": "move_cmd"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_FN_AcceptReq",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "FINAL_HANDLING",
+    "group": "route"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_FN_DischargeDone",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "FINAL_HANDLING",
+    "group": "discharge"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_FN_DischargeReq",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "FINAL_HANDLING",
+    "group": "discharge"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_FN_FinalDoneExport",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "FINAL_HANDLING",
+    "group": "handoff"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_FN_RejectReq",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "FINAL_HANDLING",
+    "group": "route"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_FN_Seq_Classify",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "FINAL_HANDLING",
+    "group": "one_hot"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_FN_Seq_Discharge",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "FINAL_HANDLING",
+    "group": "one_hot"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_FN_Seq_Done",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "FINAL_HANDLING",
+    "group": "one_hot"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_FN_Seq_Ready",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "FINAL_HANDLING",
+    "group": "one_hot"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_FN_ToASTReq",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "FINAL_HANDLING",
+    "group": "route"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_G_CycleActive",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "GLOBAL",
+    "group": "cycle"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_G_CycleComplete",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "GLOBAL",
+    "group": "cycle"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_G_EStopDropLatched",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "GLOBAL",
+    "group": "fault"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_G_FaultAckReq",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "GLOBAL",
+    "group": "fault"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_G_FaultLatched",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "GLOBAL",
+    "group": "fault"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_G_InterlockOK",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "GLOBAL",
+    "group": "safety"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_G_ManualStopLatched",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "GLOBAL",
+    "group": "operator"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_G_PLC_Run",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "GLOBAL",
+    "group": "run"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_G_ResetDone",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "GLOBAL",
+    "group": "reset"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_G_ResetInProgress",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "GLOBAL",
+    "group": "reset"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_G_ResetRequest",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "GLOBAL",
+    "group": "reset"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_G_SafeToRun",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "GLOBAL",
+    "group": "safety"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_P_AnyPhaseValid",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "PHASE",
+    "group": "health"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_P_BypassToFN",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "PHASE",
+    "group": "bypass"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_P_Overlap_AS_VS",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "PHASE",
+    "group": "overlap"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_P_Overlap_VS_FN",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "PHASE",
+    "group": "overlap"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_P_PhaseChangePulse",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "PHASE",
+    "group": "transition"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_P_PhaseHold",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "PHASE",
+    "group": "hold"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_P_Phase_ASSEMBLY",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "PHASE",
+    "group": "one_hot"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_P_Phase_FINAL",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "PHASE",
+    "group": "one_hot"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_P_Phase_IDLE",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "PHASE",
+    "group": "one_hot"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_P_Phase_MOVE_TO_AS",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "PHASE",
+    "group": "one_hot"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_P_Phase_MOVE_TO_FN",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "PHASE",
+    "group": "one_hot"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_P_Phase_MOVE_TO_VS",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "PHASE",
+    "group": "one_hot"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_P_Phase_VISION",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "PHASE",
+    "group": "one_hot"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_P_RouteToAST",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "PHASE",
+    "group": "routing"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_P_TransferPermit_AS",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "PHASE",
+    "group": "transfer"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_P_TransferPermit_FN",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "PHASE",
+    "group": "transfer"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_P_TransferPermit_VS",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "PHASE",
+    "group": "transfer"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_P_TransitionWindow",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "PHASE",
+    "group": "transition"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_RB_Busy",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "ROBOT_ARBITER",
+    "group": "busy"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_RB_Done_AST_RETRIEVE",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "ROBOT_ARBITER",
+    "group": "done"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_RB_Done_AST_STORE",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "ROBOT_ARBITER",
+    "group": "done"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_RB_Done_AS_PLACE",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "ROBOT_ARBITER",
+    "group": "done"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_RB_Done_TW1_HANDLE",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "ROBOT_ARBITER",
+    "group": "done"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_RB_Done_TW2_HANDLE",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "ROBOT_ARBITER",
+    "group": "done"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_RB_FaultLatched",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "ROBOT_ARBITER",
+    "group": "fault"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_RB_SafetyStopReq",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "ROBOT_ARBITER",
+    "group": "safety"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_RB_GrantAny",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "ROBOT_ARBITER",
+    "group": "grant"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_RB_Grant_AST_RETRIEVE",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "ROBOT_ARBITER",
+    "group": "grant"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_RB_Grant_AST_STORE",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "ROBOT_ARBITER",
+    "group": "grant"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_RB_Grant_AS_PLACE",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "ROBOT_ARBITER",
+    "group": "grant"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_RB_Grant_TW1_HANDLE",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "ROBOT_ARBITER",
+    "group": "grant"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_RB_Grant_TW2_HANDLE",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "ROBOT_ARBITER",
+    "group": "grant"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_RB_Job_AST_RETRIEVE",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "ROBOT_ARBITER",
+    "group": "active_job"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_RB_Job_AST_STORE",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "ROBOT_ARBITER",
+    "group": "active_job"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_RB_Job_AS_PLACE",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "ROBOT_ARBITER",
+    "group": "active_job"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_RB_Job_TW1_HANDLE",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "ROBOT_ARBITER",
+    "group": "active_job"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_RB_Job_TW2_HANDLE",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "ROBOT_ARBITER",
+    "group": "active_job"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_RB_Req_AST_RETRIEVE",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "ROBOT_ARBITER",
+    "group": "request"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_RB_Req_AST_STORE",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "ROBOT_ARBITER",
+    "group": "request"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_RB_Req_AS_PLACE",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "ROBOT_ARBITER",
+    "group": "request"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_RB_Req_TW1_HANDLE",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "ROBOT_ARBITER",
+    "group": "request"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_RB_Req_TW2_HANDLE",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "ROBOT_ARBITER",
+    "group": "request"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_RB_Select_AST_RETRIEVE",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "ROBOT_ARBITER",
+    "group": "select"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_RB_Select_AST_STORE",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "ROBOT_ARBITER",
+    "group": "select"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_RB_Select_AS_PLACE",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "ROBOT_ARBITER",
+    "group": "select"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_RB_Select_TW1_HANDLE",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "ROBOT_ARBITER",
+    "group": "select"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_RB_Select_TW2_HANDLE",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "ROBOT_ARBITER",
+    "group": "select"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_TW1_DoneExport",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "CAP_TOWER_1",
+    "group": "handoff"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_TW1_FaultLocal",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "CAP_TOWER_1",
+    "group": "fault"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_TW1_PartConfirmed",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "CAP_TOWER_1",
+    "group": "quality"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_TW1_PusherCmd_L",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "CAP_TOWER_1",
+    "group": "command_latch"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_TW1_RequestService",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "CAP_TOWER_1",
+    "group": "robot"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_TW1_Seq_Done",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "CAP_TOWER_1",
+    "group": "one_hot"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_TW1_Seq_Extend",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "CAP_TOWER_1",
+    "group": "one_hot"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_TW1_Seq_Ready",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "CAP_TOWER_1",
+    "group": "one_hot"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_TW1_Seq_Retract",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "CAP_TOWER_1",
+    "group": "one_hot"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_TW1_Seq_WaitRobot",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "CAP_TOWER_1",
+    "group": "one_hot"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_TW2_DoneExport",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "CAP_TOWER_2",
+    "group": "handoff"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_TW2_FaultLocal",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "CAP_TOWER_2",
+    "group": "fault"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_TW2_PartConfirmed",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "CAP_TOWER_2",
+    "group": "quality"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_TW2_PusherCmd_L",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "CAP_TOWER_2",
+    "group": "command_latch"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_TW2_RequestService",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "CAP_TOWER_2",
+    "group": "robot"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_TW2_Seq_Done",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "CAP_TOWER_2",
+    "group": "one_hot"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_TW2_Seq_Extend",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "CAP_TOWER_2",
+    "group": "one_hot"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_TW2_Seq_Ready",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "CAP_TOWER_2",
+    "group": "one_hot"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_TW2_Seq_Retract",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "CAP_TOWER_2",
+    "group": "one_hot"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_TW2_Seq_WaitRobot",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "CAP_TOWER_2",
+    "group": "one_hot"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_VS_AnyType_L",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "VISION",
+    "group": "coarse"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_VS_DONE",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "VISION",
+    "group": "handoff"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_VS_LatchHold",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "VISION",
+    "group": "latched"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_VS_QualityCoarse_L",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "VISION",
+    "group": "coarse"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_VS_ResultConsumed",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "VISION",
+    "group": "latched"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_VS_ResultLatched",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "VISION",
+    "group": "latched"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_VS_ResultNG_L",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "VISION",
+    "group": "quality"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_VS_ResultOK_L",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "VISION",
+    "group": "quality"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_VS_Seq_Done",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "VISION",
+    "group": "one_hot"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_VS_Seq_Latch",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "VISION",
+    "group": "one_hot"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_VS_Seq_Ready",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "VISION",
+    "group": "one_hot"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_VS_Seq_TriggerReq",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "VISION",
+    "group": "one_hot"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_VS_Seq_WaitAck",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "VISION",
+    "group": "one_hot"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_VS_Seq_WaitResult",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "VISION",
+    "group": "one_hot"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_VS_TypeA_L",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "VISION",
+    "group": "type"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_VS_TypeB_L",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "VISION",
+    "group": "type"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_VS_TypeC_L",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "VISION",
+    "group": "type"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_VS_TypeNONE_L",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "VISION",
+    "group": "type"
+   },
+   "addressed": false
+  },
+  {
+   "name": "O_AST_RetrieveCmd",
+   "address": "Q2.1",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "AST_STORAGE",
+    "group": "command"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_AST_StoreCmd",
+   "address": "Q2.0",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "AST_STORAGE",
+    "group": "command"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_AS_ClampExtend",
+   "address": "Q0.12",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "ASSEMBLY",
+    "group": "actuator"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_AS_ClampRetract",
+   "address": "Q0.13",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "ASSEMBLY",
+    "group": "actuator"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_AS_PlaceEnable",
+   "address": "Q0.14",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "ASSEMBLY",
+    "group": "actuator"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_AS_Unclamp",
+   "address": "Q0.15",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "ASSEMBLY",
+    "group": "actuator"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_CV_DivertToAST",
+   "address": "Q0.8",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "CONVEYOR_ROUTING",
+    "group": "routing"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_CV_Seg1_Run",
+   "address": "Q0.5",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "CONVEYOR_ROUTING",
+    "group": "motor"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_CV_Seg2_Run",
+   "address": "Q0.6",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "CONVEYOR_ROUTING",
+    "group": "motor"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_CV_Seg3_Run",
+   "address": "Q0.7",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "CONVEYOR_ROUTING",
+    "group": "motor"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_CV_StopGate_AS",
+   "address": "Q0.9",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "CONVEYOR_ROUTING",
+    "group": "gate"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_CV_StopGate_FN",
+   "address": "Q0.11",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "CONVEYOR_ROUTING",
+    "group": "gate"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_CV_StopGate_VS",
+   "address": "Q0.10",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "CONVEYOR_ROUTING",
+    "group": "gate"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_FN_AcceptGate",
+   "address": "Q1.13",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "FINAL_HANDLING",
+    "group": "routing"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_FN_DischargeRun",
+   "address": "Q1.15",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "FINAL_HANDLING",
+    "group": "motor"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_FN_RejectGate",
+   "address": "Q1.14",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "FINAL_HANDLING",
+    "group": "routing"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_RB_Reset",
+   "address": "Q1.12",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "ROBOT_ARBITER",
+    "group": "command"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_RB_SelectCode0",
+   "address": "Q1.9",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "ROBOT_ARBITER",
+    "group": "job_code"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_RB_SelectCode1",
+   "address": "Q1.10",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "ROBOT_ARBITER",
+    "group": "job_code"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_RB_SelectCode2",
+   "address": "Q1.11",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "ROBOT_ARBITER",
+    "group": "job_code"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_RB_StartCycle",
+   "address": "Q1.8",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "ROBOT_ARBITER",
+    "group": "command"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_SYS_FaultLamp",
+   "address": "Q0.1",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "GLOBAL",
+    "group": "indicator"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_SYS_ResetPulse",
+   "address": "Q0.2",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "GLOBAL",
+    "group": "command"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_SYS_RunLamp",
+   "address": "Q0.0",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "GLOBAL",
+    "group": "indicator"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_SYS_StackGreen",
+   "address": "Q0.3",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "GLOBAL",
+    "group": "indicator"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_SYS_StackRed",
+   "address": "Q0.4",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "GLOBAL",
+    "group": "indicator"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_TW1_FeederEnable",
+   "address": "Q1.2",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "CAP_TOWER_1",
+    "group": "actuator"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_TW1_PusherExtend",
+   "address": "Q1.0",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "CAP_TOWER_1",
+    "group": "actuator"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_TW1_PusherRetract",
+   "address": "Q1.1",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "CAP_TOWER_1",
+    "group": "actuator"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_TW2_FeederEnable",
+   "address": "Q1.5",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "CAP_TOWER_2",
+    "group": "actuator"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_TW2_PusherExtend",
+   "address": "Q1.3",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "CAP_TOWER_2",
+    "group": "actuator"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_TW2_PusherRetract",
+   "address": "Q1.4",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "CAP_TOWER_2",
+    "group": "actuator"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_VS_LightOn",
+   "address": "Q1.7",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "VISION",
+    "group": "illumination"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_VS_Trigger",
+   "address": "Q1.6",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "VISION",
+    "group": "command"
+   },
+   "addressed": true
+  }
+ ],
+ "partition_policy": {
+  "external_definition": "address is not null (physical I/O)",
+  "internal_definition": "address is null (internal memory bit)",
+  "encoding_basis": "address_presence"
+ }
+}

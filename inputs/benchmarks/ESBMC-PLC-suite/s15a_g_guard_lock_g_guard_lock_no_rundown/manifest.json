@@ -1,0 +1,5 @@
+{
+ "program_label": "s15a_g_guard_lock_g_guard_lock_no_rundown",
+ "variable_registry": "program/variables.json",
+ "rules_file": "program/rules.json"
+}

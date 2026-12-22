@@ -1,0 +1,38 @@
+{
+ "program": "response_direct_respsafe",
+ "version": "v1",
+ "module_order": [
+  "Respsafe"
+ ],
+ "rule_count": 2,
+ "rules": [
+  {
+   "id": "Respsafe0001P0",
+   "module": "Respsafe",
+   "title": "OUT Out @rung1",
+   "guard": "(I_Respsafe_Start)",
+   "reads": [
+    "I_Respsafe_Start"
+   ],
+   "writes": [
+    "O_Respsafe_Out:=1"
+   ],
+   "action": "O_Respsafe_Out := 1",
+   "note": "source=OUT Out; arm=energise"
+  },
+  {
+   "id": "Respsafe0001N0",
+   "module": "Respsafe",
+   "title": "OUT Out @rung1",
+   "guard": "(!I_Respsafe_Start)",
+   "reads": [
+    "I_Respsafe_Start=0"
+   ],
+   "writes": [
+    "O_Respsafe_Out:=0"
+   ],
+   "action": "O_Respsafe_Out := 0",
+   "note": "source=OUT Out; arm=de-energise"
+  }
+ ]
+}

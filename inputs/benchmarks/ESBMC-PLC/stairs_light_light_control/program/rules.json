@@ -1,0 +1,116 @@
+{
+ "program": "stairs_light_light_control",
+ "version": "v1",
+ "module_order": [
+  "LightControl"
+ ],
+ "rule_count": 7,
+ "rules": [
+  {
+   "id": "LightControl0001P0",
+   "module": "LightControl",
+   "title": "SET lights_buttons_state @rung1",
+   "guard": "(I_LightControl_control_button_down_RISE & !M_LightControl_lights_buttons_state)",
+   "reads": [
+    "I_LightControl_control_button_down_RISE",
+    "M_LightControl_lights_buttons_state=0"
+   ],
+   "writes": [
+    "M_LightControl_lights_buttons_state:=1"
+   ],
+   "action": "M_LightControl_lights_buttons_state := 1",
+   "note": "source=SET lights_buttons_state; arm=energise"
+  },
+  {
+   "id": "LightControl0001P1",
+   "module": "LightControl",
+   "title": "SET lights_buttons_state @rung1",
+   "guard": "(!I_LightControl_control_button_down_RISE & I_LightControl_control_button_up_RISE & !M_LightControl_lights_buttons_state)",
+   "reads": [
+    "I_LightControl_control_button_down_RISE=0",
+    "I_LightControl_control_button_up_RISE",
+    "M_LightControl_lights_buttons_state=0"
+   ],
+   "writes": [
+    "M_LightControl_lights_buttons_state:=1"
+   ],
+   "action": "M_LightControl_lights_buttons_state := 1",
+   "note": "source=SET lights_buttons_state; arm=energise"
+  },
+  {
+   "id": "LightControl0002P0",
+   "module": "LightControl",
+   "title": "RST lights_buttons_state @rung2",
+   "guard": "(I_LightControl_control_button_down_RISE & M_LightControl_lights_buttons_state)",
+   "reads": [
+    "I_LightControl_control_button_down_RISE",
+    "M_LightControl_lights_buttons_state"
+   ],
+   "writes": [
+    "M_LightControl_lights_buttons_state:=0"
+   ],
+   "action": "M_LightControl_lights_buttons_state := 0",
+   "note": "source=RST lights_buttons_state; arm=de-energise"
+  },
+  {
+   "id": "LightControl0002P1",
+   "module": "LightControl",
+   "title": "RST lights_buttons_state @rung2",
+   "guard": "(!I_LightControl_control_button_down_RISE & I_LightControl_control_button_up_RISE & M_LightControl_lights_buttons_state)",
+   "reads": [
+    "I_LightControl_control_button_down_RISE=0",
+    "I_LightControl_control_button_up_RISE",
+    "M_LightControl_lights_buttons_state"
+   ],
+   "writes": [
+    "M_LightControl_lights_buttons_state:=0"
+   ],
+   "action": "M_LightControl_lights_buttons_state := 0",
+   "note": "source=RST lights_buttons_state; arm=de-energise"
+  },
+  {
+   "id": "LightControl0003P0",
+   "module": "LightControl",
+   "title": "OUT stairs_light @rung3",
+   "guard": "(I_LightControl_TOF0_Q)",
+   "reads": [
+    "I_LightControl_TOF0_Q"
+   ],
+   "writes": [
+    "O_LightControl_stairs_light:=1"
+   ],
+   "action": "O_LightControl_stairs_light := 1",
+   "note": "source=OUT stairs_light; arm=energise"
+  },
+  {
+   "id": "LightControl0003P1",
+   "module": "LightControl",
+   "title": "OUT stairs_light @rung3",
+   "guard": "(!I_LightControl_TOF0_Q & M_LightControl_lights_buttons_state)",
+   "reads": [
+    "I_LightControl_TOF0_Q=0",
+    "M_LightControl_lights_buttons_state"
+   ],
+   "writes": [
+    "O_LightControl_stairs_light:=1"
+   ],
+   "action": "O_LightControl_stairs_light := 1",
+   "note": "source=OUT stairs_light; arm=energise"
+  },
+  {
+   "id": "LightControl0003N0",
+   "module": "LightControl",
+   "title": "OUT stairs_light @rung3",
+   "guard": "(!I_LightControl_TOF0_Q & !M_LightControl_lights_buttons_state)",
+   "reads": [
+    "I_LightControl_TOF0_Q=0",
+    "M_LightControl_lights_buttons_state=0"
+   ],
+   "writes": [
+    "O_LightControl_stairs_light:=0"
+   ],
+   "action": "O_LightControl_stairs_light := 0",
+   "note": "source=OUT stairs_light; arm=de-energise"
+  }
+ ]
+}

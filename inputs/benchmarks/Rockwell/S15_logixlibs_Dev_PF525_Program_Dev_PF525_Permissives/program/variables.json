@@ -1,0 +1,490 @@
+{
+ "program": "S15_logixlibs_Dev_PF525_Program_Dev_PF525_Permissives",
+ "version": "v1",
+ "variables": [
+  {
+   "name": "I_DevPf525Permis_AlwaysFalse",
+   "address": "AlwaysFalse:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "DevPf525Permis",
+    "group": "read_only"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_DevPf525Permis_Dvc_Sts_Bypass",
+   "address": "Dvc.Sts_Bypass:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "DevPf525Permis",
+    "group": "read_only"
+   },
+   "addressed": true,
+   "note": "declared Dvc_PF525, modelled as a boolean flag"
+  },
+  {
+   "name": "I_DevPf525Permis_Interlocks_Sts_OK",
+   "address": "Interlocks.Sts_OK:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "DevPf525Permis",
+    "group": "read_only"
+   },
+   "addressed": true,
+   "note": "declared Op_Interlock, modelled as a boolean flag"
+  },
+  {
+   "name": "I_DevPf525Permis_Permissives_Sts_NBOK",
+   "address": "Permissives.Sts_NBOK:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "DevPf525Permis",
+    "group": "read_only"
+   },
+   "addressed": true,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "I_DevPf525Permis_Permissives_Sts_OK",
+   "address": "Permissives.Sts_OK:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "DevPf525Permis",
+    "group": "read_only"
+   },
+   "addressed": true,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Permis_Dvc_Inp_NBPermOK",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Permis",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Dvc_PF525, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Permis_Dvc_Inp_PermOK",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Permis",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Dvc_PF525, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Permis_Permissives_Inp_0",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Permis",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Permis_Permissives_Inp_1",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Permis",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Permis_Permissives_Inp_10",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Permis",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Permis_Permissives_Inp_11",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Permis",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Permis_Permissives_Inp_12",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Permis",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Permis_Permissives_Inp_13",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Permis",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Permis_Permissives_Inp_14",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Permis",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Permis_Permissives_Inp_15",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Permis",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Permis_Permissives_Inp_16",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Permis",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Permis_Permissives_Inp_17",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Permis",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Permis_Permissives_Inp_18",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Permis",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Permis_Permissives_Inp_19",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Permis",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Permis_Permissives_Inp_2",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Permis",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Permis_Permissives_Inp_20",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Permis",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Permis_Permissives_Inp_21",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Permis",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Permis_Permissives_Inp_22",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Permis",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Permis_Permissives_Inp_23",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Permis",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Permis_Permissives_Inp_24",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Permis",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Permis_Permissives_Inp_25",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Permis",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Permis_Permissives_Inp_26",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Permis",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Permis_Permissives_Inp_27",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Permis",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Permis_Permissives_Inp_28",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Permis",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Permis_Permissives_Inp_29",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Permis",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Permis_Permissives_Inp_3",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Permis",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Permis_Permissives_Inp_30",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Permis",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Permis_Permissives_Inp_31",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Permis",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Permis_Permissives_Inp_4",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Permis",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Permis_Permissives_Inp_5",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Permis",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Permis_Permissives_Inp_6",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Permis",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Permis_Permissives_Inp_7",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Permis",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Permis_Permissives_Inp_8",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Permis",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Permis_Permissives_Inp_9",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Permis",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevPf525Permis_Permissives_Inp_Bypass",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Permis",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Op_Permissive, modelled as a boolean flag"
+  }
+ ],
+ "partition_policy": {
+  "external_definition": "read but never written by this routine, or standing for a one-shot pulse, comparison result or timer/counter output",
+  "internal_definition": "written by this routine",
+  "encoding_basis": "address_presence"
+ }
+}

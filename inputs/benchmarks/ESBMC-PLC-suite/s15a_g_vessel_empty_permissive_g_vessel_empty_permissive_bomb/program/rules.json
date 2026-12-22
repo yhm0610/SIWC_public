@@ -1,0 +1,166 @@
+{
+ "program": "s15a_g_vessel_empty_permissive_g_vessel_empty_permissive_bomb",
+ "version": "v1",
+ "module_order": [
+  "GVesselEmptyPe"
+ ],
+ "rule_count": 10,
+ "rules": [
+  {
+   "id": "GVesselEmptyPe0001P0",
+   "module": "GVesselEmptyPe",
+   "title": "OUT feed_valve @rung1",
+   "guard": "(!I_GVesselEmptyPe_discharge_cmd & I_GVesselEmptyPe_feed_cmd & I_GVesselEmptyPe_vessel_empty)",
+   "reads": [
+    "I_GVesselEmptyPe_discharge_cmd=0",
+    "I_GVesselEmptyPe_feed_cmd",
+    "I_GVesselEmptyPe_vessel_empty"
+   ],
+   "writes": [
+    "O_GVesselEmptyPe_feed_valve:=1"
+   ],
+   "action": "O_GVesselEmptyPe_feed_valve := 1",
+   "note": "source=OUT feed_valve; arm=energise"
+  },
+  {
+   "id": "GVesselEmptyPe0001P1",
+   "module": "GVesselEmptyPe",
+   "title": "OUT feed_valve @rung1",
+   "guard": "(I_GVesselEmptyPe_discharge_cmd & I_GVesselEmptyPe_feed_cmd & I_GVesselEmptyPe_maint)",
+   "reads": [
+    "I_GVesselEmptyPe_discharge_cmd",
+    "I_GVesselEmptyPe_feed_cmd",
+    "I_GVesselEmptyPe_maint"
+   ],
+   "writes": [
+    "O_GVesselEmptyPe_feed_valve:=1"
+   ],
+   "action": "O_GVesselEmptyPe_feed_valve := 1",
+   "note": "source=OUT feed_valve; arm=energise"
+  },
+  {
+   "id": "GVesselEmptyPe0001P2",
+   "module": "GVesselEmptyPe",
+   "title": "OUT feed_valve @rung1",
+   "guard": "(!I_GVesselEmptyPe_discharge_cmd & I_GVesselEmptyPe_feed_cmd & I_GVesselEmptyPe_maint & !I_GVesselEmptyPe_vessel_empty)",
+   "reads": [
+    "I_GVesselEmptyPe_discharge_cmd=0",
+    "I_GVesselEmptyPe_feed_cmd",
+    "I_GVesselEmptyPe_maint",
+    "I_GVesselEmptyPe_vessel_empty=0"
+   ],
+   "writes": [
+    "O_GVesselEmptyPe_feed_valve:=1"
+   ],
+   "action": "O_GVesselEmptyPe_feed_valve := 1",
+   "note": "source=OUT feed_valve; arm=energise"
+  },
+  {
+   "id": "GVesselEmptyPe0001N0",
+   "module": "GVesselEmptyPe",
+   "title": "OUT feed_valve @rung1",
+   "guard": "(I_GVesselEmptyPe_discharge_cmd & !I_GVesselEmptyPe_maint)",
+   "reads": [
+    "I_GVesselEmptyPe_discharge_cmd",
+    "I_GVesselEmptyPe_maint=0"
+   ],
+   "writes": [
+    "O_GVesselEmptyPe_feed_valve:=0"
+   ],
+   "action": "O_GVesselEmptyPe_feed_valve := 0",
+   "note": "source=OUT feed_valve; arm=de-energise"
+  },
+  {
+   "id": "GVesselEmptyPe0001N1",
+   "module": "GVesselEmptyPe",
+   "title": "OUT feed_valve @rung1",
+   "guard": "(!I_GVesselEmptyPe_discharge_cmd & !I_GVesselEmptyPe_feed_cmd)",
+   "reads": [
+    "I_GVesselEmptyPe_discharge_cmd=0",
+    "I_GVesselEmptyPe_feed_cmd=0"
+   ],
+   "writes": [
+    "O_GVesselEmptyPe_feed_valve:=0"
+   ],
+   "action": "O_GVesselEmptyPe_feed_valve := 0",
+   "note": "source=OUT feed_valve; arm=de-energise"
+  },
+  {
+   "id": "GVesselEmptyPe0001N2",
+   "module": "GVesselEmptyPe",
+   "title": "OUT feed_valve @rung1",
+   "guard": "(I_GVesselEmptyPe_discharge_cmd & !I_GVesselEmptyPe_feed_cmd & I_GVesselEmptyPe_maint)",
+   "reads": [
+    "I_GVesselEmptyPe_discharge_cmd",
+    "I_GVesselEmptyPe_feed_cmd=0",
+    "I_GVesselEmptyPe_maint"
+   ],
+   "writes": [
+    "O_GVesselEmptyPe_feed_valve:=0"
+   ],
+   "action": "O_GVesselEmptyPe_feed_valve := 0",
+   "note": "source=OUT feed_valve; arm=de-energise"
+  },
+  {
+   "id": "GVesselEmptyPe0001N3",
+   "module": "GVesselEmptyPe",
+   "title": "OUT feed_valve @rung1",
+   "guard": "(!I_GVesselEmptyPe_discharge_cmd & I_GVesselEmptyPe_feed_cmd & !I_GVesselEmptyPe_maint & !I_GVesselEmptyPe_vessel_empty)",
+   "reads": [
+    "I_GVesselEmptyPe_discharge_cmd=0",
+    "I_GVesselEmptyPe_feed_cmd",
+    "I_GVesselEmptyPe_maint=0",
+    "I_GVesselEmptyPe_vessel_empty=0"
+   ],
+   "writes": [
+    "O_GVesselEmptyPe_feed_valve:=0"
+   ],
+   "action": "O_GVesselEmptyPe_feed_valve := 0",
+   "note": "source=OUT feed_valve; arm=de-energise"
+  },
+  {
+   "id": "GVesselEmptyPe0002P0",
+   "module": "GVesselEmptyPe",
+   "title": "OUT discharge_valve @rung2",
+   "guard": "(I_GVesselEmptyPe_discharge_cmd & !I_GVesselEmptyPe_vessel_empty)",
+   "reads": [
+    "I_GVesselEmptyPe_discharge_cmd",
+    "I_GVesselEmptyPe_vessel_empty=0"
+   ],
+   "writes": [
+    "O_GVesselEmptyPe_discharge_valve:=1"
+   ],
+   "action": "O_GVesselEmptyPe_discharge_valve := 1",
+   "note": "source=OUT discharge_valve; arm=energise"
+  },
+  {
+   "id": "GVesselEmptyPe0002N0",
+   "module": "GVesselEmptyPe",
+   "title": "OUT discharge_valve @rung2",
+   "guard": "(!I_GVesselEmptyPe_discharge_cmd)",
+   "reads": [
+    "I_GVesselEmptyPe_discharge_cmd=0"
+   ],
+   "writes": [
+    "O_GVesselEmptyPe_discharge_valve:=0"
+   ],
+   "action": "O_GVesselEmptyPe_discharge_valve := 0",
+   "note": "source=OUT discharge_valve; arm=de-energise"
+  },
+  {
+   "id": "GVesselEmptyPe0002N1",
+   "module": "GVesselEmptyPe",
+   "title": "OUT discharge_valve @rung2",
+   "guard": "(I_GVesselEmptyPe_discharge_cmd & I_GVesselEmptyPe_vessel_empty)",
+   "reads": [
+    "I_GVesselEmptyPe_discharge_cmd",
+    "I_GVesselEmptyPe_vessel_empty"
+   ],
+   "writes": [
+    "O_GVesselEmptyPe_discharge_valve:=0"
+   ],
+   "action": "O_GVesselEmptyPe_discharge_valve := 0",
+   "note": "source=OUT discharge_valve; arm=de-energise"
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "program": "s15a_g_star_delta_g_star_delta_no_deadtime",
+ "version": "v1",
+ "module_order": [
+  "GStarDeltaNoDe"
+ ],
+ "rule_count": 6,
+ "rules": [
+  {
+   "id": "GStarDeltaNoDe0001P0",
+   "module": "GStarDeltaNoDe",
+   "title": "OUT Star @rung1",
+   "guard": "(I_GStarDeltaNoDe_Call & !I_GStarDeltaNoDe_StarDone)",
+   "reads": [
+    "I_GStarDeltaNoDe_Call",
+    "I_GStarDeltaNoDe_StarDone=0"
+   ],
+   "writes": [
+    "O_GStarDeltaNoDe_Star:=1"
+   ],
+   "action": "O_GStarDeltaNoDe_Star := 1",
+   "note": "source=OUT Star; arm=energise"
+  },
+  {
+   "id": "GStarDeltaNoDe0001N0",
+   "module": "GStarDeltaNoDe",
+   "title": "OUT Star @rung1",
+   "guard": "(!I_GStarDeltaNoDe_Call)",
+   "reads": [
+    "I_GStarDeltaNoDe_Call=0"
+   ],
+   "writes": [
+    "O_GStarDeltaNoDe_Star:=0"
+   ],
+   "action": "O_GStarDeltaNoDe_Star := 0",
+   "note": "source=OUT Star; arm=de-energise"
+  },
+  {
+   "id": "GStarDeltaNoDe0001N1",
+   "module": "GStarDeltaNoDe",
+   "title": "OUT Star @rung1",
+   "guard": "(I_GStarDeltaNoDe_Call & I_GStarDeltaNoDe_StarDone)",
+   "reads": [
+    "I_GStarDeltaNoDe_Call",
+    "I_GStarDeltaNoDe_StarDone"
+   ],
+   "writes": [
+    "O_GStarDeltaNoDe_Star:=0"
+   ],
+   "action": "O_GStarDeltaNoDe_Star := 0",
+   "note": "source=OUT Star; arm=de-energise"
+  },
+  {
+   "id": "GStarDeltaNoDe0002P0",
+   "module": "GStarDeltaNoDe",
+   "title": "OUT Delta @rung2",
+   "guard": "(I_GStarDeltaNoDe_Call & I_GStarDeltaNoDe_StarDone)",
+   "reads": [
+    "I_GStarDeltaNoDe_Call",
+    "I_GStarDeltaNoDe_StarDone"
+   ],
+   "writes": [
+    "O_GStarDeltaNoDe_Delta:=1"
+   ],
+   "action": "O_GStarDeltaNoDe_Delta := 1",
+   "note": "source=OUT Delta; arm=energise"
+  },
+  {
+   "id": "GStarDeltaNoDe0002N0",
+   "module": "GStarDeltaNoDe",
+   "title": "OUT Delta @rung2",
+   "guard": "(!I_GStarDeltaNoDe_Call)",
+   "reads": [
+    "I_GStarDeltaNoDe_Call=0"
+   ],
+   "writes": [
+    "O_GStarDeltaNoDe_Delta:=0"
+   ],
+   "action": "O_GStarDeltaNoDe_Delta := 0",
+   "note": "source=OUT Delta; arm=de-energise"
+  },
+  {
+   "id": "GStarDeltaNoDe0002N1",
+   "module": "GStarDeltaNoDe",
+   "title": "OUT Delta @rung2",
+   "guard": "(I_GStarDeltaNoDe_Call & !I_GStarDeltaNoDe_StarDone)",
+   "reads": [
+    "I_GStarDeltaNoDe_Call",
+    "I_GStarDeltaNoDe_StarDone=0"
+   ],
+   "writes": [
+    "O_GStarDeltaNoDe_Delta:=0"
+   ],
+   "action": "O_GStarDeltaNoDe_Delta := 0",
+   "note": "source=OUT Delta; arm=de-energise"
+  }
+ ]
+}

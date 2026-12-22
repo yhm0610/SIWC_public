@@ -1,0 +1,1448 @@
+{
+ "program": "s15b_ind_roaster_s7_program0",
+ "annotations": false,
+ "configuration": {
+  "coupling": "sequential",
+  "scope": "full",
+  "method": "priority",
+  "placement": "virtual"
+ },
+ "compacted": true,
+ "semantics": "D1-D6: one pass in list order, rules hold their value when the guard is false",
+ "variables": [
+  {
+   "name": "I_Program0_RUN_BUTTON_FALL",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_Program0_RUN_BUTTON_RISE",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_Program0_STOP_BUTTON",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_Program0_TON0_Q",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_Program0_cooling_BUTTON_FALL",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_Program0_cooling_BUTTON_RISE",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_Program0_heat_BUTTON_FALL",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_Program0_heat_BUTTON_RISE",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "M_Program0_RUN_STATUS",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_Program0_cool_run",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_Program0_heat_run",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_Program0_stop_status",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_Program0_sys_run",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "O_Program0_cooling_out",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "O_Program0_heat_out",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "O_Program0_system_out",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "M_PRIO_F1_Program00003P0__MR2_1",
+   "class": "internal",
+   "auxiliary": "fired1"
+  },
+  {
+   "name": "M_PRIO_F0_Program00003P0__MR2_1",
+   "class": "internal",
+   "auxiliary": "fired0"
+  },
+  {
+   "name": "M_PRIO_F0_Program00003N1__MR2_1",
+   "class": "internal",
+   "auxiliary": "fired0"
+  },
+  {
+   "name": "M_PRIO_F0_Program00003N2__MR2_1",
+   "class": "internal",
+   "auxiliary": "fired0"
+  },
+  {
+   "name": "M_PRIO_P_Program00004P0__MR2_Program00003P0__MR2",
+   "class": "internal",
+   "auxiliary": "select"
+  },
+  {
+   "name": "M_PRIO_F1_Program00006P0__MR2_1",
+   "class": "internal",
+   "auxiliary": "fired1"
+  },
+  {
+   "name": "M_PRIO_F0_Program00006P0__MR2_1",
+   "class": "internal",
+   "auxiliary": "fired0"
+  },
+  {
+   "name": "M_PRIO_F0_Program00006N2__MR2_1",
+   "class": "internal",
+   "auxiliary": "fired0"
+  },
+  {
+   "name": "M_PRIO_F0_Program00006N3__MR2_1",
+   "class": "internal",
+   "auxiliary": "fired0"
+  },
+  {
+   "name": "M_PRIO_P_Program00007P0__MR2_Program00006P0__MR2",
+   "class": "internal",
+   "auxiliary": "select"
+  },
+  {
+   "name": "M_PRIO_F1_Program00009P0__MR2_1",
+   "class": "internal",
+   "auxiliary": "fired1"
+  },
+  {
+   "name": "M_PRIO_F0_Program00009P0__MR2_1",
+   "class": "internal",
+   "auxiliary": "fired0"
+  },
+  {
+   "name": "M_PRIO_F0_Program00009N2__MR2_1",
+   "class": "internal",
+   "auxiliary": "fired0"
+  },
+  {
+   "name": "M_PRIO_F0_Program00009N3__MR2_1",
+   "class": "internal",
+   "auxiliary": "fired0"
+  },
+  {
+   "name": "M_PRIO_P_Program00010P0__MR2_Program00009P0__MR2",
+   "class": "internal",
+   "auxiliary": "select"
+  }
+ ],
+ "rules": [
+  {
+   "rule_id": "Program00001P0",
+   "original_rule_id": "Program00001P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    0,
+    0,
+    0
+   ],
+   "reads": {
+    "I_Program0_STOP_BUTTON": 1
+   },
+   "writes": {
+    "M_Program0_stop_status": 1
+   }
+  },
+  {
+   "rule_id": "Program00001N0",
+   "original_rule_id": "Program00001N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    1,
+    0,
+    1
+   ],
+   "reads": {
+    "I_Program0_STOP_BUTTON": 0
+   },
+   "writes": {
+    "M_Program0_stop_status": 0
+   }
+  },
+  {
+   "rule_id": "Program00002P0__EE2",
+   "original_rule_id": "Program00002P0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    2,
+    0,
+    2
+   ],
+   "reads": {
+    "I_Program0_TON0_Q": 1
+   },
+   "writes": {
+    "O_Program0_system_out": 1
+   }
+  },
+  {
+   "rule_id": "Program00002N0__EE2",
+   "original_rule_id": "Program00002N0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    3,
+    0,
+    3
+   ],
+   "reads": {
+    "I_Program0_TON0_Q": 0
+   },
+   "writes": {
+    "O_Program0_system_out": 0
+   }
+  },
+  {
+   "rule_id": "PRIO_F1__Program00003P0__MR2__1",
+   "original_rule_id": "Program00003P0",
+   "role": "T",
+   "scan_kind": "T",
+   "order_key": [
+    4,
+    0,
+    4
+   ],
+   "reads": {
+    "I_Program0_RUN_BUTTON_RISE": 1,
+    "M_Program0_RUN_STATUS": 1,
+    "M_Program0_stop_status": 0
+   },
+   "writes": {
+    "M_PRIO_F1_Program00003P0__MR2_1": 1
+   }
+  },
+  {
+   "rule_id": "PRIO_F0__Program00003P0__MR2__1",
+   "original_rule_id": "Program00003P0",
+   "role": "T",
+   "scan_kind": "T",
+   "order_key": [
+    5,
+    0,
+    5
+   ],
+   "reads": {
+    "I_Program0_RUN_BUTTON_RISE": 1,
+    "M_Program0_RUN_STATUS": 1,
+    "M_Program0_stop_status": 0
+   },
+   "writes": {
+    "M_PRIO_F0_Program00003P0__MR2_1": 1
+   }
+  },
+  {
+   "rule_id": "Program00003N0",
+   "original_rule_id": "Program00003N0",
+   "role": "S",
+   "scan_kind": "S",
+   "order_key": [
+    6,
+    0,
+    6
+   ],
+   "reads": {
+    "I_Program0_RUN_BUTTON_RISE": 0
+   },
+   "writes": {
+    "M_Program0_sys_run": 0
+   }
+  },
+  {
+   "rule_id": "PRIO_F0__Program00003N1__MR2__1",
+   "original_rule_id": "Program00003N1",
+   "role": "T",
+   "scan_kind": "T",
+   "order_key": [
+    7,
+    0,
+    7
+   ],
+   "reads": {
+    "I_Program0_RUN_BUTTON_RISE": 1,
+    "M_Program0_RUN_STATUS": 0
+   },
+   "writes": {
+    "M_PRIO_F0_Program00003N1__MR2_1": 1
+   }
+  },
+  {
+   "rule_id": "Program00003N1__MR2",
+   "original_rule_id": "Program00003N1",
+   "role": "T",
+   "scan_kind": "T",
+   "order_key": [
+    8,
+    0,
+    8
+   ],
+   "reads": {
+    "I_Program0_RUN_BUTTON_RISE": 1,
+    "M_Program0_RUN_STATUS": 0,
+    "M_PRIO_F0_Program00003N1__MR2_1": 1
+   },
+   "writes": {
+    "M_Program0_sys_run": 0
+   }
+  },
+  {
+   "rule_id": "PRIO_F0__Program00003N2__MR2__1",
+   "original_rule_id": "Program00003N2",
+   "role": "T",
+   "scan_kind": "T",
+   "order_key": [
+    9,
+    0,
+    9
+   ],
+   "reads": {
+    "I_Program0_RUN_BUTTON_RISE": 1,
+    "M_Program0_RUN_STATUS": 1,
+    "M_Program0_stop_status": 1
+   },
+   "writes": {
+    "M_PRIO_F0_Program00003N2__MR2_1": 1
+   }
+  },
+  {
+   "rule_id": "Program00003N2__MR2",
+   "original_rule_id": "Program00003N2",
+   "role": "T",
+   "scan_kind": "T",
+   "order_key": [
+    10,
+    0,
+    10
+   ],
+   "reads": {
+    "I_Program0_RUN_BUTTON_RISE": 1,
+    "M_Program0_RUN_STATUS": 1,
+    "M_Program0_stop_status": 1,
+    "M_PRIO_F0_Program00003N2__MR2_1": 1
+   },
+   "writes": {
+    "M_Program0_sys_run": 0
+   }
+  },
+  {
+   "rule_id": "PRIO_P__Program00004P0__MR2__Program00003P0__MR2__Program00005P0__12",
+   "original_rule_id": "Program00004P0",
+   "role": "T",
+   "scan_kind": "T",
+   "order_key": [
+    11,
+    0,
+    11
+   ],
+   "reads": {
+    "I_Program0_RUN_BUTTON_RISE": 1,
+    "M_PRIO_F1_Program00003P0__MR2_1": 1,
+    "M_PRIO_F0_Program00003P0__MR2_1": 1,
+    "M_PRIO_F0_Program00003N1__MR2_1": 0,
+    "M_PRIO_F0_Program00003N2__MR2_1": 0
+   },
+   "writes": {
+    "M_PRIO_P_Program00004P0__MR2_Program00003P0__MR2": 1
+   }
+  },
+  {
+   "rule_id": "Program00004P0__MR2",
+   "original_rule_id": "Program00004P0",
+   "role": "T",
+   "scan_kind": "T",
+   "order_key": [
+    12,
+    0,
+    12
+   ],
+   "reads": {
+    "I_Program0_RUN_BUTTON_RISE": 1,
+    "M_Program0_stop_status": 0,
+    "M_Program0_sys_run": 0,
+    "M_PRIO_P_Program00004P0__MR2_Program00003P0__MR2": 0
+   },
+   "writes": {
+    "M_Program0_RUN_STATUS": 1
+   }
+  },
+  {
+   "rule_id": "Program00004P1__MR2",
+   "original_rule_id": "Program00004P1",
+   "role": "T",
+   "scan_kind": "T",
+   "order_key": [
+    13,
+    0,
+    13
+   ],
+   "reads": {
+    "I_Program0_RUN_BUTTON_RISE": 0,
+    "M_Program0_RUN_STATUS": 1,
+    "M_Program0_stop_status": 0,
+    "M_Program0_sys_run": 0,
+    "M_PRIO_P_Program00004P0__MR2_Program00003P0__MR2": 0
+   },
+   "writes": {
+    "M_Program0_RUN_STATUS": 1
+   }
+  },
+  {
+   "rule_id": "Program00004N0__MR2",
+   "original_rule_id": "Program00004N0",
+   "role": "T",
+   "scan_kind": null,
+   "order_key": [
+    14,
+    0,
+    14
+   ],
+   "reads": {
+    "I_Program0_RUN_BUTTON_RISE": 0,
+    "M_Program0_RUN_STATUS": 0
+   },
+   "writes": {
+    "M_Program0_RUN_STATUS": 0
+   }
+  },
+  {
+   "rule_id": "Program00004N1__MR2",
+   "original_rule_id": "Program00004N1",
+   "role": "T",
+   "scan_kind": null,
+   "order_key": [
+    15,
+    0,
+    15
+   ],
+   "reads": {
+    "I_Program0_RUN_BUTTON_RISE": 1,
+    "M_Program0_stop_status": 1
+   },
+   "writes": {
+    "M_Program0_RUN_STATUS": 0
+   }
+  },
+  {
+   "rule_id": "Program00004N2__MR2",
+   "original_rule_id": "Program00004N2",
+   "role": "T",
+   "scan_kind": null,
+   "order_key": [
+    16,
+    0,
+    16
+   ],
+   "reads": {
+    "I_Program0_RUN_BUTTON_RISE": 0,
+    "M_Program0_RUN_STATUS": 1,
+    "M_Program0_stop_status": 1
+   },
+   "writes": {
+    "M_Program0_RUN_STATUS": 0
+   }
+  },
+  {
+   "rule_id": "Program00004N3__MR2~1",
+   "original_rule_id": "Program00004N3",
+   "role": null,
+   "scan_kind": null,
+   "order_key": [
+    17,
+    0,
+    17
+   ],
+   "reads": {
+    "I_Program0_RUN_BUTTON_RISE": 1,
+    "M_Program0_stop_status": 0,
+    "M_Program0_sys_run": 1
+   },
+   "writes": {
+    "M_Program0_RUN_STATUS": 0
+   }
+  },
+  {
+   "rule_id": "Program00004N3__MR2~2",
+   "original_rule_id": "Program00004N3",
+   "role": null,
+   "scan_kind": null,
+   "order_key": [
+    18,
+    0,
+    18
+   ],
+   "reads": {
+    "I_Program0_RUN_BUTTON_RISE": 1,
+    "M_Program0_stop_status": 0,
+    "M_PRIO_P_Program00004P0__MR2_Program00003P0__MR2": 1
+   },
+   "writes": {
+    "M_Program0_RUN_STATUS": 0
+   }
+  },
+  {
+   "rule_id": "Program00004N4__MR2~1",
+   "original_rule_id": "Program00004N4",
+   "role": null,
+   "scan_kind": null,
+   "order_key": [
+    19,
+    0,
+    19
+   ],
+   "reads": {
+    "I_Program0_RUN_BUTTON_RISE": 0,
+    "M_Program0_RUN_STATUS": 1,
+    "M_Program0_stop_status": 0,
+    "M_Program0_sys_run": 1
+   },
+   "writes": {
+    "M_Program0_RUN_STATUS": 0
+   }
+  },
+  {
+   "rule_id": "Program00004N4__MR2~2",
+   "original_rule_id": "Program00004N4",
+   "role": null,
+   "scan_kind": null,
+   "order_key": [
+    20,
+    0,
+    20
+   ],
+   "reads": {
+    "I_Program0_RUN_BUTTON_RISE": 0,
+    "M_Program0_RUN_STATUS": 1,
+    "M_Program0_stop_status": 0,
+    "M_PRIO_P_Program00004P0__MR2_Program00003P0__MR2": 1
+   },
+   "writes": {
+    "M_Program0_RUN_STATUS": 0
+   }
+  },
+  {
+   "rule_id": "Program00005P0",
+   "original_rule_id": "Program00005P0",
+   "role": "S",
+   "scan_kind": "S",
+   "order_key": [
+    21,
+    0,
+    21
+   ],
+   "reads": {
+    "I_Program0_RUN_BUTTON_FALL": 1
+   },
+   "writes": {
+    "M_Program0_sys_run": 0
+   }
+  },
+  {
+   "rule_id": "Program00003P0__MR2__PRV1_1",
+   "original_rule_id": "Program00003P0",
+   "role": "T",
+   "scan_kind": "S",
+   "order_key": [
+    22,
+    0,
+    22
+   ],
+   "reads": {
+    "I_Program0_RUN_BUTTON_FALL": 0,
+    "I_Program0_RUN_BUTTON_RISE": 1,
+    "M_PRIO_F1_Program00003P0__MR2_1": 1,
+    "M_PRIO_F0_Program00003P0__MR2_1": 1,
+    "M_PRIO_F0_Program00003N1__MR2_1": 0,
+    "M_PRIO_F0_Program00003N2__MR2_1": 0
+   },
+   "writes": {
+    "M_Program0_sys_run": 1
+   }
+  },
+  {
+   "rule_id": "PRIO_F1__Program00006P0__MR2__1",
+   "original_rule_id": "Program00006P0",
+   "role": "T",
+   "scan_kind": "T",
+   "order_key": [
+    23,
+    0,
+    23
+   ],
+   "reads": {
+    "I_Program0_cooling_BUTTON_RISE": 1,
+    "M_Program0_RUN_STATUS": 1,
+    "M_Program0_stop_status": 0,
+    "O_Program0_cooling_out": 1
+   },
+   "writes": {
+    "M_PRIO_F1_Program00006P0__MR2_1": 1
+   }
+  },
+  {
+   "rule_id": "PRIO_F0__Program00006P0__MR2__1",
+   "original_rule_id": "Program00006P0",
+   "role": "T",
+   "scan_kind": "T",
+   "order_key": [
+    24,
+    0,
+    24
+   ],
+   "reads": {
+    "I_Program0_cooling_BUTTON_RISE": 1,
+    "M_Program0_RUN_STATUS": 1,
+    "M_Program0_stop_status": 0,
+    "O_Program0_cooling_out": 1
+   },
+   "writes": {
+    "M_PRIO_F0_Program00006P0__MR2_1": 1
+   }
+  },
+  {
+   "rule_id": "Program00006N0",
+   "original_rule_id": "Program00006N0",
+   "role": "T",
+   "scan_kind": "T",
+   "order_key": [
+    25,
+    0,
+    25
+   ],
+   "reads": {
+    "M_Program0_RUN_STATUS": 0
+   },
+   "writes": {
+    "M_Program0_cool_run": 0
+   }
+  },
+  {
+   "rule_id": "Program00006N1__MR2",
+   "original_rule_id": "Program00006N1",
+   "role": "T",
+   "scan_kind": "T",
+   "order_key": [
+    26,
+    0,
+    26
+   ],
+   "reads": {
+    "I_Program0_cooling_BUTTON_RISE": 0,
+    "M_Program0_RUN_STATUS": 1
+   },
+   "writes": {
+    "M_Program0_cool_run": 0
+   }
+  },
+  {
+   "rule_id": "PRIO_F0__Program00006N2__MR2__1",
+   "original_rule_id": "Program00006N2",
+   "role": "T",
+   "scan_kind": "T",
+   "order_key": [
+    27,
+    0,
+    27
+   ],
+   "reads": {
+    "I_Program0_cooling_BUTTON_RISE": 1,
+    "M_Program0_RUN_STATUS": 1,
+    "O_Program0_cooling_out": 0
+   },
+   "writes": {
+    "M_PRIO_F0_Program00006N2__MR2_1": 1
+   }
+  },
+  {
+   "rule_id": "Program00006N2__MR2",
+   "original_rule_id": "Program00006N2",
+   "role": "T",
+   "scan_kind": "T",
+   "order_key": [
+    28,
+    0,
+    28
+   ],
+   "reads": {
+    "I_Program0_cooling_BUTTON_RISE": 1,
+    "M_Program0_RUN_STATUS": 1,
+    "O_Program0_cooling_out": 0,
+    "M_PRIO_F0_Program00006N2__MR2_1": 1
+   },
+   "writes": {
+    "M_Program0_cool_run": 0
+   }
+  },
+  {
+   "rule_id": "PRIO_F0__Program00006N3__MR2__1",
+   "original_rule_id": "Program00006N3",
+   "role": "T",
+   "scan_kind": "T",
+   "order_key": [
+    29,
+    0,
+    29
+   ],
+   "reads": {
+    "I_Program0_cooling_BUTTON_RISE": 1,
+    "M_Program0_RUN_STATUS": 1,
+    "M_Program0_stop_status": 1,
+    "O_Program0_cooling_out": 1
+   },
+   "writes": {
+    "M_PRIO_F0_Program00006N3__MR2_1": 1
+   }
+  },
+  {
+   "rule_id": "Program00006N3__MR2",
+   "original_rule_id": "Program00006N3",
+   "role": "T",
+   "scan_kind": "T",
+   "order_key": [
+    30,
+    0,
+    30
+   ],
+   "reads": {
+    "I_Program0_cooling_BUTTON_RISE": 1,
+    "M_Program0_RUN_STATUS": 1,
+    "M_Program0_stop_status": 1,
+    "O_Program0_cooling_out": 1,
+    "M_PRIO_F0_Program00006N3__MR2_1": 1
+   },
+   "writes": {
+    "M_Program0_cool_run": 0
+   }
+  },
+  {
+   "rule_id": "PRIO_P__Program00007P0__MR2__Program00006P0__MR2__Program00008P0__MR2__9",
+   "original_rule_id": "Program00007P0",
+   "role": "T",
+   "scan_kind": "A",
+   "order_key": [
+    31,
+    0,
+    31
+   ],
+   "reads": {
+    "I_Program0_cooling_BUTTON_RISE": 1,
+    "M_Program0_RUN_STATUS": 1,
+    "M_PRIO_F1_Program00006P0__MR2_1": 1,
+    "M_PRIO_F0_Program00006P0__MR2_1": 1,
+    "M_PRIO_F0_Program00006N2__MR2_1": 0,
+    "M_PRIO_F0_Program00006N3__MR2_1": 0
+   },
+   "writes": {
+    "M_PRIO_P_Program00007P0__MR2_Program00006P0__MR2": 1
+   }
+  },
+  {
+   "rule_id": "Program00007P0__MR2",
+   "original_rule_id": "Program00007P0",
+   "role": "A",
+   "scan_kind": "A",
+   "order_key": [
+    32,
+    0,
+    32
+   ],
+   "reads": {
+    "I_Program0_cooling_BUTTON_RISE": 1,
+    "M_Program0_RUN_STATUS": 1,
+    "M_Program0_cool_run": 0,
+    "M_Program0_stop_status": 0,
+    "M_PRIO_P_Program00007P0__MR2_Program00006P0__MR2": 0
+   },
+   "writes": {
+    "O_Program0_cooling_out": 1
+   }
+  },
+  {
+   "rule_id": "Program00007P1__MR2",
+   "original_rule_id": "Program00007P1",
+   "role": "A",
+   "scan_kind": "A",
+   "order_key": [
+    33,
+    0,
+    33
+   ],
+   "reads": {
+    "I_Program0_cooling_BUTTON_RISE": 0,
+    "M_Program0_RUN_STATUS": 1,
+    "M_Program0_cool_run": 0,
+    "M_Program0_stop_status": 0,
+    "O_Program0_cooling_out": 1,
+    "M_PRIO_P_Program00007P0__MR2_Program00006P0__MR2": 0
+   },
+   "writes": {
+    "O_Program0_cooling_out": 1
+   }
+  },
+  {
+   "rule_id": "Program00007N0",
+   "original_rule_id": "Program00007N0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    34,
+    0,
+    34
+   ],
+   "reads": {
+    "M_Program0_RUN_STATUS": 0
+   },
+   "writes": {
+    "O_Program0_cooling_out": 0
+   }
+  },
+  {
+   "rule_id": "Program00007N1~1",
+   "original_rule_id": "Program00007N1",
+   "role": "A",
+   "scan_kind": "A",
+   "order_key": [
+    35,
+    0,
+    35
+   ],
+   "reads": {
+    "M_Program0_RUN_STATUS": 1,
+    "M_Program0_cool_run": 1
+   },
+   "writes": {
+    "O_Program0_cooling_out": 0
+   }
+  },
+  {
+   "rule_id": "Program00007N1~2",
+   "original_rule_id": "Program00007N1",
+   "role": "A",
+   "scan_kind": "A",
+   "order_key": [
+    36,
+    0,
+    36
+   ],
+   "reads": {
+    "M_Program0_RUN_STATUS": 1,
+    "M_PRIO_P_Program00007P0__MR2_Program00006P0__MR2": 1
+   },
+   "writes": {
+    "O_Program0_cooling_out": 0
+   }
+  },
+  {
+   "rule_id": "Program00007N2__MR2",
+   "original_rule_id": "Program00007N2",
+   "role": "A",
+   "scan_kind": "A",
+   "order_key": [
+    37,
+    0,
+    37
+   ],
+   "reads": {
+    "I_Program0_cooling_BUTTON_RISE": 0,
+    "M_Program0_RUN_STATUS": 1,
+    "M_Program0_cool_run": 0,
+    "O_Program0_cooling_out": 0,
+    "M_PRIO_P_Program00007P0__MR2_Program00006P0__MR2": 0
+   },
+   "writes": {
+    "O_Program0_cooling_out": 0
+   }
+  },
+  {
+   "rule_id": "Program00007N3__MR2",
+   "original_rule_id": "Program00007N3",
+   "role": "A",
+   "scan_kind": "A",
+   "order_key": [
+    38,
+    0,
+    38
+   ],
+   "reads": {
+    "I_Program0_cooling_BUTTON_RISE": 1,
+    "M_Program0_RUN_STATUS": 1,
+    "M_Program0_cool_run": 0,
+    "M_Program0_stop_status": 1,
+    "M_PRIO_P_Program00007P0__MR2_Program00006P0__MR2": 0
+   },
+   "writes": {
+    "O_Program0_cooling_out": 0
+   }
+  },
+  {
+   "rule_id": "Program00007N4__MR2",
+   "original_rule_id": "Program00007N4",
+   "role": "A",
+   "scan_kind": "A",
+   "order_key": [
+    39,
+    0,
+    39
+   ],
+   "reads": {
+    "I_Program0_cooling_BUTTON_RISE": 0,
+    "M_Program0_RUN_STATUS": 1,
+    "M_Program0_cool_run": 0,
+    "M_Program0_stop_status": 1,
+    "O_Program0_cooling_out": 1,
+    "M_PRIO_P_Program00007P0__MR2_Program00006P0__MR2": 0
+   },
+   "writes": {
+    "O_Program0_cooling_out": 0
+   }
+  },
+  {
+   "rule_id": "Program00008P0__MR2",
+   "original_rule_id": "Program00008P0",
+   "role": "T",
+   "scan_kind": "T",
+   "order_key": [
+    40,
+    0,
+    40
+   ],
+   "reads": {
+    "I_Program0_cooling_BUTTON_FALL": 1,
+    "M_Program0_RUN_STATUS": 1,
+    "M_Program0_stop_status": 0
+   },
+   "writes": {
+    "M_Program0_cool_run": 0
+   }
+  },
+  {
+   "rule_id": "Program00006P0__MR2__PRV1_1~1",
+   "original_rule_id": "Program00006P0",
+   "role": null,
+   "scan_kind": null,
+   "order_key": [
+    41,
+    0,
+    41
+   ],
+   "reads": {
+    "I_Program0_cooling_BUTTON_FALL": 0,
+    "I_Program0_cooling_BUTTON_RISE": 1,
+    "M_Program0_RUN_STATUS": 1,
+    "M_PRIO_F1_Program00006P0__MR2_1": 1,
+    "M_PRIO_F0_Program00006P0__MR2_1": 1,
+    "M_PRIO_F0_Program00006N2__MR2_1": 0,
+    "M_PRIO_F0_Program00006N3__MR2_1": 0
+   },
+   "writes": {
+    "M_Program0_cool_run": 1
+   }
+  },
+  {
+   "rule_id": "Program00006P0__MR2__PRV1_1~2",
+   "original_rule_id": "Program00006P0",
+   "role": null,
+   "scan_kind": null,
+   "order_key": [
+    42,
+    0,
+    42
+   ],
+   "reads": {
+    "I_Program0_cooling_BUTTON_RISE": 1,
+    "M_Program0_RUN_STATUS": 1,
+    "M_Program0_stop_status": 1,
+    "M_PRIO_F1_Program00006P0__MR2_1": 1,
+    "M_PRIO_F0_Program00006P0__MR2_1": 1,
+    "M_PRIO_F0_Program00006N2__MR2_1": 0,
+    "M_PRIO_F0_Program00006N3__MR2_1": 0
+   },
+   "writes": {
+    "M_Program0_cool_run": 1
+   }
+  },
+  {
+   "rule_id": "PRIO_F1__Program00009P0__MR2__1",
+   "original_rule_id": "Program00009P0",
+   "role": "T",
+   "scan_kind": "T",
+   "order_key": [
+    43,
+    0,
+    43
+   ],
+   "reads": {
+    "I_Program0_heat_BUTTON_RISE": 1,
+    "M_Program0_RUN_STATUS": 1,
+    "M_Program0_stop_status": 0,
+    "O_Program0_heat_out": 1
+   },
+   "writes": {
+    "M_PRIO_F1_Program00009P0__MR2_1": 1
+   }
+  },
+  {
+   "rule_id": "PRIO_F0__Program00009P0__MR2__1",
+   "original_rule_id": "Program00009P0",
+   "role": "T",
+   "scan_kind": "T",
+   "order_key": [
+    44,
+    0,
+    44
+   ],
+   "reads": {
+    "I_Program0_heat_BUTTON_RISE": 1,
+    "M_Program0_RUN_STATUS": 1,
+    "M_Program0_stop_status": 0,
+    "O_Program0_heat_out": 1
+   },
+   "writes": {
+    "M_PRIO_F0_Program00009P0__MR2_1": 1
+   }
+  },
+  {
+   "rule_id": "Program00009N0",
+   "original_rule_id": "Program00009N0",
+   "role": "T",
+   "scan_kind": "T",
+   "order_key": [
+    45,
+    0,
+    45
+   ],
+   "reads": {
+    "M_Program0_RUN_STATUS": 0
+   },
+   "writes": {
+    "M_Program0_heat_run": 0
+   }
+  },
+  {
+   "rule_id": "Program00009N1__MR2",
+   "original_rule_id": "Program00009N1",
+   "role": "T",
+   "scan_kind": "T",
+   "order_key": [
+    46,
+    0,
+    46
+   ],
+   "reads": {
+    "I_Program0_heat_BUTTON_RISE": 0,
+    "M_Program0_RUN_STATUS": 1
+   },
+   "writes": {
+    "M_Program0_heat_run": 0
+   }
+  },
+  {
+   "rule_id": "PRIO_F0__Program00009N2__MR2__1",
+   "original_rule_id": "Program00009N2",
+   "role": "T",
+   "scan_kind": "T",
+   "order_key": [
+    47,
+    0,
+    47
+   ],
+   "reads": {
+    "I_Program0_heat_BUTTON_RISE": 1,
+    "M_Program0_RUN_STATUS": 1,
+    "O_Program0_heat_out": 0
+   },
+   "writes": {
+    "M_PRIO_F0_Program00009N2__MR2_1": 1
+   }
+  },
+  {
+   "rule_id": "Program00009N2__MR2",
+   "original_rule_id": "Program00009N2",
+   "role": "T",
+   "scan_kind": "T",
+   "order_key": [
+    48,
+    0,
+    48
+   ],
+   "reads": {
+    "I_Program0_heat_BUTTON_RISE": 1,
+    "M_Program0_RUN_STATUS": 1,
+    "O_Program0_heat_out": 0,
+    "M_PRIO_F0_Program00009N2__MR2_1": 1
+   },
+   "writes": {
+    "M_Program0_heat_run": 0
+   }
+  },
+  {
+   "rule_id": "PRIO_F0__Program00009N3__MR2__1",
+   "original_rule_id": "Program00009N3",
+   "role": "T",
+   "scan_kind": "T",
+   "order_key": [
+    49,
+    0,
+    49
+   ],
+   "reads": {
+    "I_Program0_heat_BUTTON_RISE": 1,
+    "M_Program0_RUN_STATUS": 1,
+    "M_Program0_stop_status": 1,
+    "O_Program0_heat_out": 1
+   },
+   "writes": {
+    "M_PRIO_F0_Program00009N3__MR2_1": 1
+   }
+  },
+  {
+   "rule_id": "Program00009N3__MR2",
+   "original_rule_id": "Program00009N3",
+   "role": "T",
+   "scan_kind": "T",
+   "order_key": [
+    50,
+    0,
+    50
+   ],
+   "reads": {
+    "I_Program0_heat_BUTTON_RISE": 1,
+    "M_Program0_RUN_STATUS": 1,
+    "M_Program0_stop_status": 1,
+    "O_Program0_heat_out": 1,
+    "M_PRIO_F0_Program00009N3__MR2_1": 1
+   },
+   "writes": {
+    "M_Program0_heat_run": 0
+   }
+  },
+  {
+   "rule_id": "PRIO_P__Program00010P0__MR2__Program00009P0__MR2__Program00011P0__MR2__10",
+   "original_rule_id": "Program00010P0",
+   "role": "T",
+   "scan_kind": "A",
+   "order_key": [
+    51,
+    0,
+    51
+   ],
+   "reads": {
+    "I_Program0_heat_BUTTON_RISE": 1,
+    "M_Program0_RUN_STATUS": 1,
+    "M_PRIO_F1_Program00009P0__MR2_1": 1,
+    "M_PRIO_F0_Program00009P0__MR2_1": 1,
+    "M_PRIO_F0_Program00009N2__MR2_1": 0,
+    "M_PRIO_F0_Program00009N3__MR2_1": 0
+   },
+   "writes": {
+    "M_PRIO_P_Program00010P0__MR2_Program00009P0__MR2": 1
+   }
+  },
+  {
+   "rule_id": "Program00010P0__MR2",
+   "original_rule_id": "Program00010P0",
+   "role": "A",
+   "scan_kind": "A",
+   "order_key": [
+    52,
+    0,
+    52
+   ],
+   "reads": {
+    "I_Program0_heat_BUTTON_RISE": 1,
+    "M_Program0_RUN_STATUS": 1,
+    "M_Program0_heat_run": 0,
+    "M_Program0_stop_status": 0,
+    "M_PRIO_P_Program00010P0__MR2_Program00009P0__MR2": 0
+   },
+   "writes": {
+    "O_Program0_heat_out": 1
+   }
+  },
+  {
+   "rule_id": "Program00010P1__MR2",
+   "original_rule_id": "Program00010P1",
+   "role": "A",
+   "scan_kind": "A",
+   "order_key": [
+    53,
+    0,
+    53
+   ],
+   "reads": {
+    "I_Program0_heat_BUTTON_RISE": 0,
+    "M_Program0_RUN_STATUS": 1,
+    "M_Program0_heat_run": 0,
+    "M_Program0_stop_status": 0,
+    "O_Program0_heat_out": 1,
+    "M_PRIO_P_Program00010P0__MR2_Program00009P0__MR2": 0
+   },
+   "writes": {
+    "O_Program0_heat_out": 1
+   }
+  },
+  {
+   "rule_id": "Program00010N0",
+   "original_rule_id": "Program00010N0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    54,
+    0,
+    54
+   ],
+   "reads": {
+    "M_Program0_RUN_STATUS": 0
+   },
+   "writes": {
+    "O_Program0_heat_out": 0
+   }
+  },
+  {
+   "rule_id": "Program00010N1__MR2",
+   "original_rule_id": "Program00010N1",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    55,
+    0,
+    55
+   ],
+   "reads": {
+    "I_Program0_heat_BUTTON_RISE": 0,
+    "M_Program0_RUN_STATUS": 1,
+    "O_Program0_heat_out": 0
+   },
+   "writes": {
+    "O_Program0_heat_out": 0
+   }
+  },
+  {
+   "rule_id": "Program00010N2__MR2~1",
+   "original_rule_id": "Program00010N2",
+   "role": null,
+   "scan_kind": null,
+   "order_key": [
+    56,
+    0,
+    56
+   ],
+   "reads": {
+    "I_Program0_heat_BUTTON_RISE": 1,
+    "M_Program0_RUN_STATUS": 1,
+    "M_Program0_heat_run": 1
+   },
+   "writes": {
+    "O_Program0_heat_out": 0
+   }
+  },
+  {
+   "rule_id": "Program00010N2__MR2~2",
+   "original_rule_id": "Program00010N2",
+   "role": null,
+   "scan_kind": null,
+   "order_key": [
+    57,
+    0,
+    57
+   ],
+   "reads": {
+    "I_Program0_heat_BUTTON_RISE": 1,
+    "M_Program0_RUN_STATUS": 1,
+    "M_PRIO_P_Program00010P0__MR2_Program00009P0__MR2": 1
+   },
+   "writes": {
+    "O_Program0_heat_out": 0
+   }
+  },
+  {
+   "rule_id": "Program00010N3__MR2~1",
+   "original_rule_id": "Program00010N3",
+   "role": null,
+   "scan_kind": null,
+   "order_key": [
+    58,
+    0,
+    58
+   ],
+   "reads": {
+    "I_Program0_heat_BUTTON_RISE": 0,
+    "M_Program0_RUN_STATUS": 1,
+    "M_Program0_heat_run": 1,
+    "O_Program0_heat_out": 1
+   },
+   "writes": {
+    "O_Program0_heat_out": 0
+   }
+  },
+  {
+   "rule_id": "Program00010N3__MR2~2",
+   "original_rule_id": "Program00010N3",
+   "role": null,
+   "scan_kind": null,
+   "order_key": [
+    59,
+    0,
+    59
+   ],
+   "reads": {
+    "I_Program0_heat_BUTTON_RISE": 0,
+    "M_Program0_RUN_STATUS": 1,
+    "O_Program0_heat_out": 1,
+    "M_PRIO_P_Program00010P0__MR2_Program00009P0__MR2": 1
+   },
+   "writes": {
+    "O_Program0_heat_out": 0
+   }
+  },
+  {
+   "rule_id": "Program00010N4__MR2",
+   "original_rule_id": "Program00010N4",
+   "role": "A",
+   "scan_kind": "A",
+   "order_key": [
+    60,
+    0,
+    60
+   ],
+   "reads": {
+    "I_Program0_heat_BUTTON_RISE": 1,
+    "M_Program0_RUN_STATUS": 1,
+    "M_Program0_heat_run": 0,
+    "M_Program0_stop_status": 1,
+    "M_PRIO_P_Program00010P0__MR2_Program00009P0__MR2": 0
+   },
+   "writes": {
+    "O_Program0_heat_out": 0
+   }
+  },
+  {
+   "rule_id": "Program00010N5__MR2",
+   "original_rule_id": "Program00010N5",
+   "role": "A",
+   "scan_kind": "A",
+   "order_key": [
+    61,
+    0,
+    61
+   ],
+   "reads": {
+    "I_Program0_heat_BUTTON_RISE": 0,
+    "M_Program0_RUN_STATUS": 1,
+    "M_Program0_heat_run": 0,
+    "M_Program0_stop_status": 1,
+    "O_Program0_heat_out": 1,
+    "M_PRIO_P_Program00010P0__MR2_Program00009P0__MR2": 0
+   },
+   "writes": {
+    "O_Program0_heat_out": 0
+   }
+  },
+  {
+   "rule_id": "Program00011P0__MR2",
+   "original_rule_id": "Program00011P0",
+   "role": "T",
+   "scan_kind": "T",
+   "order_key": [
+    62,
+    0,
+    62
+   ],
+   "reads": {
+    "I_Program0_heat_BUTTON_FALL": 1,
+    "M_Program0_RUN_STATUS": 1,
+    "M_Program0_stop_status": 0
+   },
+   "writes": {
+    "M_Program0_heat_run": 0
+   }
+  },
+  {
+   "rule_id": "Program00009P0__MR2__PRV1_1~1",
+   "original_rule_id": "Program00009P0",
+   "role": null,
+   "scan_kind": null,
+   "order_key": [
+    63,
+    0,
+    63
+   ],
+   "reads": {
+    "I_Program0_heat_BUTTON_FALL": 0,
+    "I_Program0_heat_BUTTON_RISE": 1,
+    "M_Program0_RUN_STATUS": 1,
+    "M_PRIO_F1_Program00009P0__MR2_1": 1,
+    "M_PRIO_F0_Program00009P0__MR2_1": 1,
+    "M_PRIO_F0_Program00009N2__MR2_1": 0,
+    "M_PRIO_F0_Program00009N3__MR2_1": 0
+   },
+   "writes": {
+    "M_Program0_heat_run": 1
+   }
+  },
+  {
+   "rule_id": "Program00009P0__MR2__PRV1_1~2",
+   "original_rule_id": "Program00009P0",
+   "role": null,
+   "scan_kind": null,
+   "order_key": [
+    64,
+    0,
+    64
+   ],
+   "reads": {
+    "I_Program0_heat_BUTTON_RISE": 1,
+    "M_Program0_RUN_STATUS": 1,
+    "M_Program0_stop_status": 1,
+    "M_PRIO_F1_Program00009P0__MR2_1": 1,
+    "M_PRIO_F0_Program00009P0__MR2_1": 1,
+    "M_PRIO_F0_Program00009N2__MR2_1": 0,
+    "M_PRIO_F0_Program00009N3__MR2_1": 0
+   },
+   "writes": {
+    "M_Program0_heat_run": 1
+   }
+  }
+ ]
+}

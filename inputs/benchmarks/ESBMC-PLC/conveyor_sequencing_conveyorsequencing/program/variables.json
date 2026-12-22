@@ -1,0 +1,100 @@
+{
+ "program": "conveyor_sequencing_conveyorsequencing",
+ "version": "v1",
+ "variables": [
+  {
+   "name": "I_Conveyorsequen_Emergency_Stop",
+   "address": "Emergency_Stop:inputVars",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "Conveyorsequen",
+    "group": "inputVars"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_Conveyorsequen_Start_Button",
+   "address": "Start_Button:inputVars",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "Conveyorsequen",
+    "group": "inputVars"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_Conveyorsequen_Stop_Button",
+   "address": "Stop_Button:inputVars",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "Conveyorsequen",
+    "group": "inputVars"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_Conveyorsequen_TON1_Q",
+   "address": "TON1_Q:FB",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "Conveyorsequen",
+    "group": "block_output"
+   },
+   "addressed": true,
+   "note": "output of stateful block TON (untimed IR cannot define it)"
+  },
+  {
+   "name": "M_Conveyorsequen_TON1_IN",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "Conveyorsequen",
+    "group": "localVars"
+   },
+   "addressed": false
+  },
+  {
+   "name": "O_Conveyorsequen_Belt_1",
+   "address": "Belt_1:outputVars",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "Conveyorsequen",
+    "group": "outputVars"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_Conveyorsequen_Belt_2",
+   "address": "Belt_2:outputVars",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "Conveyorsequen",
+    "group": "outputVars"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_Conveyorsequen_Conveyor_Running",
+   "address": "Conveyor_Running:outputVars",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "Conveyorsequen",
+    "group": "outputVars"
+   },
+   "addressed": true
+  }
+ ],
+ "partition_policy": {
+  "external_definition": "declared in an interface section the environment drives/observes, or carrying an address, or standing for a function-block output or edge pulse",
+  "internal_definition": "program-local state written by this program",
+  "encoding_basis": "address_presence"
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "program": "S13_l5sharp_aoi_Test_aoi_Test_Logic",
+ "version": "v1",
+ "module_order": [
+  "AoiTestLogic"
+ ],
+ "rule_count": 1,
+ "rules": [
+  {
+   "id": "AoiTestLogic0000P0",
+   "module": "AoiTestLogic",
+   "title": "OUT InputTest @rung0",
+   "guard": "TRUE",
+   "reads": [],
+   "writes": [
+    "M_AoiTestLogic_InputTest:=1"
+   ],
+   "action": "M_AoiTestLogic_InputTest := 1",
+   "note": "routine=Logic; rung=0; source=OUT InputTest; arm=energise"
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+pair,group,higher_rule,higher_class,higher_position_in_Q,lower_rule,lower_class,lower_position_in_Q,contested_variables_lower_value,Q__all-zero,Q__production_preset,Q_final__all-zero,Q_final__production_preset,Q_final+annotations__all-zero,Q_final+annotations__production_preset,Q_swapped__all-zero,Q_swapped__production_preset
+0,G2,G0004,safety,4,G0007,fault,7,M_G_FaultLatched=0,false (2 scans),false (1 scan),false (2 scans),false (1 scan),true,true,true,true
+1,G4,P0012_OR2,fault,25,P0013,production,26,M_P_PhaseHold=0,true,true,true,true,true,true,true,true
+2,G3,G0004,safety,4,G0008,production,8,O_SYS_FaultLamp=0; O_SYS_StackRed=0,false (2 scans),false (1 scan),false (2 scans),false (1 scan),true,true,true,true
+3,G3,G0005,fault,5,G0008,production,8,O_SYS_FaultLamp=0,false (1 scan),false (1 scan),false (1 scan),false (1 scan),true,true,true,true
+4,G1,CV0011_OR1,fault,126,CV0013,production,130,O_CV_Seg1_Run=1,false (3 scans),false (2 scans),false (3 scans),false (2 scans),true,true,true,true
+5,G1,CV0011_OR1,fault,126,CV0014,production,131,O_CV_Seg3_Run=1,false (6 scans),true,false (6 scans),true,true,true,true,true
+6,G1,CV0011_OR2,fault,127,CV0013,production,130,O_CV_Seg1_Run=1,true,true,true,true,true,true,true,true
+7,G1,CV0011_OR2,fault,127,CV0014,production,131,O_CV_Seg3_Run=1,false (6 scans),true,false (6 scans),true,true,true,true,true
+8,G1,CV0011_OR3,fault,128,CV0013,production,130,O_CV_Seg1_Run=1,false (3 scans),false (2 scans),false (3 scans),false (2 scans),true,true,true,true
+9,G1,CV0011_OR3,fault,128,CV0014,production,131,O_CV_Seg3_Run=1,false (6 scans),true,false (6 scans),true,true,true,true,true

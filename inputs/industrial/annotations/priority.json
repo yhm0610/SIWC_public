@@ -1,0 +1,1254 @@
+{
+ "program": "line3_packcell_a",
+ "basis": "rule title and guard text only; a rule split into OR branches (`<id>_ORk`) has the class of its rung",
+ "class_rank": {
+  "safety": 3,
+  "fault": 2,
+  "production": 1,
+  "other": 0
+ },
+ "rules": {
+  "G0001": {
+   "class": "production",
+   "title": "Start run",
+   "guard_text": "Start with healthy safety chain and robot cell clear.",
+   "reason": "title 'Start run'; guard mentions 'healthy safety chain and robot cell clear' as a precondition",
+   "ambiguous": true,
+   "alternative_class": "safety"
+  },
+  "G0002": {
+   "class": "production",
+   "title": "Stop run",
+   "guard_text": "Stop button pressed during run.",
+   "reason": "title 'Stop run'; operator stop button, not the E-stop chain",
+   "ambiguous": true,
+   "alternative_class": "safety"
+  },
+  "G0003": {
+   "class": "safety",
+   "title": "Interlock aggregate",
+   "guard_text": "All interlocks healthy and robot cell clear.",
+   "reason": "title 'Interlock aggregate'; guard 'All interlocks healthy and robot cell clear'; writes SafeToRun",
+   "ambiguous": true,
+   "alternative_class": "production"
+  },
+  "G0004": {
+   "class": "safety",
+   "title": "E-stop fault",
+   "guard_text": "E-stop chain drops in run context.",
+   "reason": "title 'E-stop fault'; guard 'E-stop chain drops'",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "G0005": {
+   "class": "fault",
+   "title": "Robot fault escalation",
+   "guard_text": "Robot fault input active.",
+   "reason": "title 'Robot fault escalation'",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "G0006": {
+   "class": "fault",
+   "title": "Reset request",
+   "guard_text": "Reset pressed with fault latched.",
+   "reason": "title 'Reset request'; guard 'Reset pressed with fault latched'",
+   "ambiguous": true,
+   "alternative_class": "production"
+  },
+  "G0007": {
+   "class": "fault",
+   "title": "Reset complete",
+   "guard_text": "Reset active and robot at home.",
+   "reason": "title 'Reset complete'; clears M_G_FaultLatched",
+   "ambiguous": true,
+   "alternative_class": "production"
+  },
+  "G0008": {
+   "class": "production",
+   "title": "Healthy lamp cleanup",
+   "guard_text": "Run active without fault.",
+   "reason": "title 'Healthy lamp cleanup'; lamp outputs only",
+   "ambiguous": true,
+   "alternative_class": "fault"
+  },
+  "G0009": {
+   "class": "production",
+   "title": "Cycle complete",
+   "guard_text": "Final module exports done in final phase.",
+   "reason": "title 'Cycle complete': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "G0010": {
+   "class": "production",
+   "title": "Cycle restart",
+   "guard_text": "Restart command from complete state.",
+   "reason": "title 'Cycle restart': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "G0011": {
+   "class": "fault",
+   "title": "Fault ack request",
+   "guard_text": "Fault persists while reset sequence incomplete.",
+   "reason": "title 'Fault ack request'; guard 'Fault persists'",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "G0012": {
+   "class": "production",
+   "title": "Maintenance hold",
+   "guard_text": "Maintenance mode during run.",
+   "reason": "title 'Maintenance hold': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "P0001": {
+   "class": "production",
+   "title": "Init idle",
+   "guard_text": "Run active and no valid one-hot state.",
+   "reason": "title 'Init idle': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "P0002": {
+   "class": "production",
+   "title": "IDLE->MOVE_TO_AS",
+   "guard_text": "Cycle active and infeed present.",
+   "reason": "title 'IDLE->MOVE_TO_AS': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "P0003": {
+   "class": "production",
+   "title": "MOVE_TO_AS->ASSEMBLY",
+   "guard_text": "Arrival at AS.",
+   "reason": "title 'MOVE_TO_AS->ASSEMBLY': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "P0004": {
+   "class": "production",
+   "title": "ASSEMBLY->MOVE_TO_VS",
+   "guard_text": "Assembly + towers done.",
+   "reason": "title 'ASSEMBLY->MOVE_TO_VS': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "P0005": {
+   "class": "production",
+   "title": "ASSEMBLY->MOVE_TO_FN bypass",
+   "guard_text": "Bypass latched with assembly done.",
+   "reason": "title 'ASSEMBLY->MOVE_TO_FN bypass': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "P0006": {
+   "class": "production",
+   "title": "MOVE_TO_VS->VISION",
+   "guard_text": "Arrival at VS.",
+   "reason": "title 'MOVE_TO_VS->VISION': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "P0007": {
+   "class": "production",
+   "title": "VISION->MOVE_TO_FN",
+   "guard_text": "Vision done asserted.",
+   "reason": "title 'VISION->MOVE_TO_FN': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "P0008": {
+   "class": "production",
+   "title": "MOVE_TO_FN->FINAL",
+   "guard_text": "Arrival at FN.",
+   "reason": "title 'MOVE_TO_FN->FINAL': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "P0009": {
+   "class": "production",
+   "title": "FINAL->IDLE",
+   "guard_text": "Final done exported.",
+   "reason": "title 'FINAL->IDLE': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "P0010": {
+   "class": "production",
+   "title": "Bypass from coarse vision",
+   "guard_text": "Coarse latch active in vision phase.",
+   "reason": "title 'Bypass from coarse vision': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "P0011": {
+   "class": "production",
+   "title": "AST route reinforcement",
+   "guard_text": "NG + TypeC latched.",
+   "reason": "title 'AST route reinforcement': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "P0012_OR1": {
+   "class": "fault",
+   "title": "Hold under fault/reset",
+   "guard_text": "Fault or reset active.",
+   "reason": "inherited from P0012: title 'Hold under fault/reset'",
+   "ambiguous": true,
+   "alternative_class": "production",
+   "split_from_rung": "P0012"
+  },
+  "P0012_OR2": {
+   "class": "fault",
+   "title": "Hold under fault/reset",
+   "guard_text": "Fault or reset active.",
+   "reason": "inherited from P0012: title 'Hold under fault/reset'",
+   "ambiguous": true,
+   "alternative_class": "production",
+   "split_from_rung": "P0012"
+  },
+  "P0013": {
+   "class": "production",
+   "title": "Release hold",
+   "guard_text": "Reset done and fault cleared.",
+   "reason": "title 'Release hold'; guard 'Reset done and fault cleared'",
+   "ambiguous": true,
+   "alternative_class": "fault"
+  },
+  "P0014_OR1": {
+   "class": "production",
+   "title": "Any-phase validity",
+   "guard_text": "Any one-hot phase asserted.",
+   "reason": "inherited from P0014: title 'Any-phase validity': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null,
+   "split_from_rung": "P0014"
+  },
+  "P0014_OR2": {
+   "class": "production",
+   "title": "Any-phase validity",
+   "guard_text": "Any one-hot phase asserted.",
+   "reason": "inherited from P0014: title 'Any-phase validity': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null,
+   "split_from_rung": "P0014"
+  },
+  "P0014_OR3": {
+   "class": "production",
+   "title": "Any-phase validity",
+   "guard_text": "Any one-hot phase asserted.",
+   "reason": "inherited from P0014: title 'Any-phase validity': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null,
+   "split_from_rung": "P0014"
+  },
+  "P0014_OR4": {
+   "class": "production",
+   "title": "Any-phase validity",
+   "guard_text": "Any one-hot phase asserted.",
+   "reason": "inherited from P0014: title 'Any-phase validity': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null,
+   "split_from_rung": "P0014"
+  },
+  "P0014_OR5": {
+   "class": "production",
+   "title": "Any-phase validity",
+   "guard_text": "Any one-hot phase asserted.",
+   "reason": "inherited from P0014: title 'Any-phase validity': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null,
+   "split_from_rung": "P0014"
+  },
+  "P0014_OR6": {
+   "class": "production",
+   "title": "Any-phase validity",
+   "guard_text": "Any one-hot phase asserted.",
+   "reason": "inherited from P0014: title 'Any-phase validity': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null,
+   "split_from_rung": "P0014"
+  },
+  "P0014_OR7": {
+   "class": "production",
+   "title": "Any-phase validity",
+   "guard_text": "Any one-hot phase asserted.",
+   "reason": "inherited from P0014: title 'Any-phase validity': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null,
+   "split_from_rung": "P0014"
+  },
+  "P0015": {
+   "class": "production",
+   "title": "AS/VS overlap marker",
+   "guard_text": "Assembly and transfer overlap.",
+   "reason": "title 'AS/VS overlap marker': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "P0016": {
+   "class": "production",
+   "title": "VS/FN overlap marker",
+   "guard_text": "Vision and transfer overlap.",
+   "reason": "title 'VS/FN overlap marker': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "AS0001": {
+   "class": "production",
+   "title": "Seed assembly ready",
+   "guard_text": "Assembly phase active with pressure OK.",
+   "reason": "title 'Seed assembly ready': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "AS0002": {
+   "class": "production",
+   "title": "Clamp command",
+   "guard_text": "Ready and pallet at AS.",
+   "reason": "title 'Clamp command': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "AS0003": {
+   "class": "production",
+   "title": "Clamp confirm",
+   "guard_text": "Clamp extension feedback high.",
+   "reason": "title 'Clamp confirm': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "AS0004": {
+   "class": "production",
+   "title": "Raise robot request",
+   "guard_text": "Service request active.",
+   "reason": "title 'Raise robot request': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "AS0005": {
+   "class": "production",
+   "title": "Grant to place action",
+   "guard_text": "Grant and place interface ready.",
+   "reason": "title 'Grant to place action': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "AS0006": {
+   "class": "production",
+   "title": "Place done",
+   "guard_text": "Job-specific done for AS place.",
+   "reason": "title 'Place done': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "AS0007": {
+   "class": "production",
+   "title": "Unclamp command",
+   "guard_text": "Unclamp stage active and ready.",
+   "reason": "title 'Unclamp command': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "AS0008": {
+   "class": "production",
+   "title": "Unclamp complete",
+   "guard_text": "Retract feedback confirmed.",
+   "reason": "title 'Unclamp complete': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "AS0009": {
+   "class": "production",
+   "title": "Consume AS done",
+   "guard_text": "Phase leaves assembly region.",
+   "reason": "title 'Consume AS done': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "AS0010": {
+   "class": "production",
+   "title": "Retry on grip loss",
+   "guard_text": "Grip quality drops during wait.",
+   "reason": "title 'Retry on grip loss': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "AS0011": {
+   "class": "fault",
+   "title": "Local fault",
+   "guard_text": "Clamp stage anomaly context.",
+   "reason": "title 'Local fault'; writes M_G_FaultLatched",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "AS0012": {
+   "class": "production",
+   "title": "Assembly reset",
+   "guard_text": "Global reset active.",
+   "reason": "title 'Assembly reset': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "AS0013": {
+   "class": "production",
+   "title": "Clamp hold while robot busy",
+   "guard_text": "Robot busy during place wait.",
+   "reason": "title 'Clamp hold while robot busy': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "AS0014": {
+   "class": "production",
+   "title": "Release AS gate",
+   "guard_text": "AS done and transfer to VS enabled.",
+   "reason": "title 'Release AS gate': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "TW10001": {
+   "class": "production",
+   "title": "TW1 ready",
+   "guard_text": "Assembly phase and TW1 ready.",
+   "reason": "title 'TW1 ready': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "TW10002": {
+   "class": "production",
+   "title": "TW1 extend",
+   "guard_text": "Part present in TW1 ready state.",
+   "reason": "title 'TW1 extend': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "TW10003": {
+   "class": "production",
+   "title": "TW1 extend confirm",
+   "guard_text": "Extension feedback high.",
+   "reason": "title 'TW1 extend confirm': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "TW10004": {
+   "class": "production",
+   "title": "TW1 robot request",
+   "guard_text": "TW1 waiting with service demand.",
+   "reason": "title 'TW1 robot request': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "TW10005": {
+   "class": "production",
+   "title": "TW1 grant transition",
+   "guard_text": "TW1 grant active.",
+   "reason": "title 'TW1 grant transition': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "TW10006": {
+   "class": "production",
+   "title": "TW1 retract command",
+   "guard_text": "TW1 job done latch active.",
+   "reason": "title 'TW1 retract command': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "TW10007": {
+   "class": "production",
+   "title": "TW1 done export",
+   "guard_text": "Retract confirmed in done stage.",
+   "reason": "title 'TW1 done export': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "TW10008": {
+   "class": "production",
+   "title": "TW1 done consume",
+   "guard_text": "Phase exits assembly path.",
+   "reason": "title 'TW1 done consume': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "TW10009": {
+   "class": "fault",
+   "title": "TW1 local fault",
+   "guard_text": "TW1 extend anomaly context.",
+   "reason": "title 'TW1 local fault'; writes M_G_FaultLatched",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "TW10010": {
+   "class": "production",
+   "title": "TW1 reset",
+   "guard_text": "Global reset active.",
+   "reason": "title 'TW1 reset': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "TW20001": {
+   "class": "production",
+   "title": "TW2 ready",
+   "guard_text": "Assembly phase and TW2 ready.",
+   "reason": "title 'TW2 ready': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "TW20002": {
+   "class": "production",
+   "title": "TW2 extend",
+   "guard_text": "Part present in TW2 ready state.",
+   "reason": "title 'TW2 extend': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "TW20003": {
+   "class": "production",
+   "title": "TW2 extend confirm",
+   "guard_text": "Extension feedback high.",
+   "reason": "title 'TW2 extend confirm': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "TW20004": {
+   "class": "production",
+   "title": "TW2 robot request",
+   "guard_text": "TW2 waiting with service demand.",
+   "reason": "title 'TW2 robot request': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "TW20005": {
+   "class": "production",
+   "title": "TW2 grant transition",
+   "guard_text": "TW2 grant active.",
+   "reason": "title 'TW2 grant transition': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "TW20006": {
+   "class": "production",
+   "title": "TW2 retract command",
+   "guard_text": "TW2 job done latch active.",
+   "reason": "title 'TW2 retract command': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "TW20007": {
+   "class": "production",
+   "title": "TW2 done export",
+   "guard_text": "Retract confirmed in done stage.",
+   "reason": "title 'TW2 done export': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "TW20008": {
+   "class": "production",
+   "title": "TW2 done consume",
+   "guard_text": "Phase exits assembly path.",
+   "reason": "title 'TW2 done consume': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "TW20009": {
+   "class": "fault",
+   "title": "TW2 local fault",
+   "guard_text": "TW2 extend anomaly context.",
+   "reason": "title 'TW2 local fault'; writes M_G_FaultLatched",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "TW20010": {
+   "class": "production",
+   "title": "TW2 reset",
+   "guard_text": "Global reset active.",
+   "reason": "title 'TW2 reset': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "VS0001": {
+   "class": "production",
+   "title": "Vision ready",
+   "guard_text": "Vision phase and camera ready.",
+   "reason": "title 'Vision ready': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "VS0002": {
+   "class": "production",
+   "title": "Trigger request",
+   "guard_text": "Vision ready in active phase.",
+   "reason": "title 'Trigger request': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "VS0003": {
+   "class": "production",
+   "title": "Trigger ack",
+   "guard_text": "Ack seen with trigger request.",
+   "reason": "title 'Trigger ack': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "VS0004": {
+   "class": "production",
+   "title": "Wait result stage",
+   "guard_text": "Ack stage complete.",
+   "reason": "title 'Wait result stage': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "VS0005": {
+   "class": "production",
+   "title": "Latch entry",
+   "guard_text": "Result valid arrives.",
+   "reason": "title 'Latch entry': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "VS0006": {
+   "class": "production",
+   "title": "Latch quality OK",
+   "guard_text": "OK bit present in latch stage.",
+   "reason": "title 'Latch quality OK': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "VS0007": {
+   "class": "production",
+   "title": "Latch quality NG",
+   "guard_text": "NG bit present in latch stage.",
+   "reason": "title 'Latch quality NG': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "VS0008": {
+   "class": "production",
+   "title": "Latch type A",
+   "guard_text": "Type-A bit present.",
+   "reason": "title 'Latch type A': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "VS0009": {
+   "class": "production",
+   "title": "Latch type B",
+   "guard_text": "Type-B bit present.",
+   "reason": "title 'Latch type B': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "VS0010": {
+   "class": "production",
+   "title": "Latch type C",
+   "guard_text": "Type-C bit present.",
+   "reason": "title 'Latch type C': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "VS0011": {
+   "class": "production",
+   "title": "Latch type NONE",
+   "guard_text": "No explicit A/B/C retained.",
+   "reason": "title 'Latch type NONE': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "VS0012": {
+   "class": "production",
+   "title": "Vision done",
+   "guard_text": "Any result latched.",
+   "reason": "title 'Vision done': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "VS0013": {
+   "class": "production",
+   "title": "Result consumed",
+   "guard_text": "Final classify stage active.",
+   "reason": "title 'Result consumed': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "VS0014": {
+   "class": "production",
+   "title": "Alias propagation hook",
+   "guard_text": "Coarse quality active.",
+   "reason": "title 'Alias propagation hook': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "VS0015": {
+   "class": "production",
+   "title": "Vision reset",
+   "guard_text": "Global reset active.",
+   "reason": "title 'Vision reset': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "RB0001": {
+   "class": "production",
+   "title": "Service window",
+   "guard_text": "Run active, robot ready, no busy/fault, no safety stop latch.",
+   "reason": "title 'Service window'; guard 'no safety stop latch' is a permissive",
+   "ambiguous": true,
+   "alternative_class": "safety"
+  },
+  "RB0002": {
+   "class": "production",
+   "title": "Capture AST store req",
+   "guard_text": "AST store request active.",
+   "reason": "title 'Capture AST store req': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "RB0003": {
+   "class": "production",
+   "title": "Capture AST retrieve req",
+   "guard_text": "AST retrieve request active.",
+   "reason": "title 'Capture AST retrieve req': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "RB0004": {
+   "class": "production",
+   "title": "Select AS",
+   "guard_text": "AS req with no busy/higher lock.",
+   "reason": "title 'Select AS': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "RB0005": {
+   "class": "production",
+   "title": "Select TW1",
+   "guard_text": "TW1 req with AS not selected.",
+   "reason": "title 'Select TW1': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "RB0006": {
+   "class": "production",
+   "title": "Select TW2",
+   "guard_text": "TW2 req with higher selections off.",
+   "reason": "title 'Select TW2': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "RB0007": {
+   "class": "production",
+   "title": "Select AST store",
+   "guard_text": "AST store req with higher selections off.",
+   "reason": "title 'Select AST store': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "RB0008": {
+   "class": "production",
+   "title": "Select AST retrieve",
+   "guard_text": "AST retrieve req with higher selections off.",
+   "reason": "title 'Select AST retrieve': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "RB0009_OR1": {
+   "class": "production",
+   "title": "Select->grant+code",
+   "guard_text": "Any select active in service window.",
+   "reason": "inherited from RB0009: title 'Select->grant+code': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null,
+   "split_from_rung": "RB0009"
+  },
+  "RB0009_OR2": {
+   "class": "production",
+   "title": "Select->grant+code",
+   "guard_text": "Any select active in service window.",
+   "reason": "inherited from RB0009: title 'Select->grant+code': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null,
+   "split_from_rung": "RB0009"
+  },
+  "RB0009_OR3": {
+   "class": "production",
+   "title": "Select->grant+code",
+   "guard_text": "Any select active in service window.",
+   "reason": "inherited from RB0009: title 'Select->grant+code': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null,
+   "split_from_rung": "RB0009"
+  },
+  "RB0009_OR4": {
+   "class": "production",
+   "title": "Select->grant+code",
+   "guard_text": "Any select active in service window.",
+   "reason": "inherited from RB0009: title 'Select->grant+code': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null,
+   "split_from_rung": "RB0009"
+  },
+  "RB0009_OR5": {
+   "class": "production",
+   "title": "Select->grant+code",
+   "guard_text": "Any select active in service window.",
+   "reason": "inherited from RB0009: title 'Select->grant+code': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null,
+   "split_from_rung": "RB0009"
+  },
+  "RB0010_OR1": {
+   "class": "production",
+   "title": "Grant->job start",
+   "guard_text": "Any grant active and robot home.",
+   "reason": "inherited from RB0010: title 'Grant->job start': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null,
+   "split_from_rung": "RB0010"
+  },
+  "RB0010_OR2": {
+   "class": "production",
+   "title": "Grant->job start",
+   "guard_text": "Any grant active and robot home.",
+   "reason": "inherited from RB0010: title 'Grant->job start': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null,
+   "split_from_rung": "RB0010"
+  },
+  "RB0010_OR3": {
+   "class": "production",
+   "title": "Grant->job start",
+   "guard_text": "Any grant active and robot home.",
+   "reason": "inherited from RB0010: title 'Grant->job start': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null,
+   "split_from_rung": "RB0010"
+  },
+  "RB0010_OR4": {
+   "class": "production",
+   "title": "Grant->job start",
+   "guard_text": "Any grant active and robot home.",
+   "reason": "inherited from RB0010: title 'Grant->job start': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null,
+   "split_from_rung": "RB0010"
+  },
+  "RB0010_OR5": {
+   "class": "production",
+   "title": "Grant->job start",
+   "guard_text": "Any grant active and robot home.",
+   "reason": "inherited from RB0010: title 'Grant->job start': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null,
+   "split_from_rung": "RB0010"
+  },
+  "RB0011": {
+   "class": "production",
+   "title": "Busy feedback reinforce",
+   "guard_text": "Busy feedback high.",
+   "reason": "title 'Busy feedback reinforce': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "RB0012": {
+   "class": "production",
+   "title": "AS job done",
+   "guard_text": "AS job done pulse with grip OK.",
+   "reason": "title 'AS job done': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "RB0013": {
+   "class": "production",
+   "title": "TW1 job done",
+   "guard_text": "TW1 job done pulse.",
+   "reason": "title 'TW1 job done': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "RB0014": {
+   "class": "production",
+   "title": "TW2 job done",
+   "guard_text": "TW2 job done pulse.",
+   "reason": "title 'TW2 job done': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "RB0015": {
+   "class": "production",
+   "title": "AST store done",
+   "guard_text": "AST store done pulse.",
+   "reason": "title 'AST store done': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "RB0016": {
+   "class": "production",
+   "title": "AST retrieve done",
+   "guard_text": "AST retrieve done pulse.",
+   "reason": "title 'AST retrieve done': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "RB0017_OR1": {
+   "class": "fault",
+   "title": "Clear grants on busy/fault",
+   "guard_text": "Busy or fault active.",
+   "reason": "inherited from RB0017: title 'Clear grants on busy/fault'; guard 'Busy or fault active'",
+   "ambiguous": true,
+   "alternative_class": "production",
+   "split_from_rung": "RB0017"
+  },
+  "RB0017_OR2": {
+   "class": "fault",
+   "title": "Clear grants on busy/fault",
+   "guard_text": "Busy or fault active.",
+   "reason": "inherited from RB0017: title 'Clear grants on busy/fault'; guard 'Busy or fault active'",
+   "ambiguous": true,
+   "alternative_class": "production",
+   "split_from_rung": "RB0017"
+  },
+  "RB0018": {
+   "class": "fault",
+   "title": "Robot fault escalation",
+   "guard_text": "Robot fault input active.",
+   "reason": "title 'Robot fault escalation'",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "RB0019": {
+   "class": "production",
+   "title": "Done clear in transition",
+   "guard_text": "Transition window with done latches set.",
+   "reason": "title 'Done clear in transition': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "RB0020": {
+   "class": "production",
+   "title": "Arbiter reset",
+   "guard_text": "Global reset active.",
+   "reason": "title 'Arbiter reset': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "RB0021": {
+   "class": "safety",
+   "title": "Fence intrusion safety stop",
+   "guard_text": "Fence door open with worker in robot area (any operating state).",
+   "reason": "title 'Fence intrusion safety stop'; guard 'Fence door open with worker in robot area'",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "CV0001": {
+   "class": "production",
+   "title": "Seg1 move",
+   "guard_text": "Transfer to AS permitted.",
+   "reason": "title 'Seg1 move': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "CV0002": {
+   "class": "production",
+   "title": "AS arrival latch",
+   "guard_text": "Pallet reaches AS.",
+   "reason": "title 'AS arrival latch': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "CV0003": {
+   "class": "production",
+   "title": "Seg2 move",
+   "guard_text": "Transfer to VS permitted after assembly done.",
+   "reason": "title 'Seg2 move': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "CV0004": {
+   "class": "production",
+   "title": "VS arrival latch",
+   "guard_text": "Pallet reaches VS.",
+   "reason": "title 'VS arrival latch': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "CV0005": {
+   "class": "production",
+   "title": "Seg3 move",
+   "guard_text": "Transfer to FN permitted after vision done.",
+   "reason": "title 'Seg3 move': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "CV0006": {
+   "class": "production",
+   "title": "FN arrival latch",
+   "guard_text": "Pallet reaches FN.",
+   "reason": "title 'FN arrival latch': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "CV0007_OR1": {
+   "class": "production",
+   "title": "Route accept",
+   "guard_text": "OK result with type A/B context.",
+   "reason": "inherited from CV0007: title 'Route accept': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null,
+   "split_from_rung": "CV0007"
+  },
+  "CV0007_OR2": {
+   "class": "production",
+   "title": "Route accept",
+   "guard_text": "OK result with type A/B context.",
+   "reason": "inherited from CV0007: title 'Route accept': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null,
+   "split_from_rung": "CV0007"
+  },
+  "CV0008": {
+   "class": "production",
+   "title": "Route reject",
+   "guard_text": "NG result latched.",
+   "reason": "title 'Route reject': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "CV0009": {
+   "class": "production",
+   "title": "Route AST",
+   "guard_text": "Route-to-AST pressure with coarse quality.",
+   "reason": "title 'Route AST': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "CV0010": {
+   "class": "production",
+   "title": "FN gate arbitration",
+   "guard_text": "Final phase with route pressure.",
+   "reason": "title 'FN gate arbitration': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "CV0011_OR1": {
+   "class": "fault",
+   "title": "Interlock suppress run",
+   "guard_text": "Fault/reset/hold active.",
+   "reason": "inherited from CV0011: title 'Interlock suppress run'; guard 'Fault/reset/hold active'",
+   "ambiguous": true,
+   "alternative_class": "production",
+   "split_from_rung": "CV0011"
+  },
+  "CV0011_OR2": {
+   "class": "fault",
+   "title": "Interlock suppress run",
+   "guard_text": "Fault/reset/hold active.",
+   "reason": "inherited from CV0011: title 'Interlock suppress run'; guard 'Fault/reset/hold active'",
+   "ambiguous": true,
+   "alternative_class": "production",
+   "split_from_rung": "CV0011"
+  },
+  "CV0011_OR3": {
+   "class": "fault",
+   "title": "Interlock suppress run",
+   "guard_text": "Fault/reset/hold active.",
+   "reason": "inherited from CV0011: title 'Interlock suppress run'; guard 'Fault/reset/hold active'",
+   "ambiguous": true,
+   "alternative_class": "production",
+   "split_from_rung": "CV0011"
+  },
+  "CV0012": {
+   "class": "production",
+   "title": "Conveyor reset",
+   "guard_text": "Global reset active.",
+   "reason": "title 'Conveyor reset': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "CV0013": {
+   "class": "production",
+   "title": "AS release overlap",
+   "guard_text": "Assembly done while still in assembly phase.",
+   "reason": "title 'AS release overlap': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "CV0014": {
+   "class": "production",
+   "title": "FN discharge overlap",
+   "guard_text": "Final discharge requested.",
+   "reason": "title 'FN discharge overlap': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "FN0001": {
+   "class": "production",
+   "title": "Final ready",
+   "guard_text": "Final phase with pallet at FN.",
+   "reason": "title 'Final ready': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "FN0002": {
+   "class": "production",
+   "title": "Classify accept",
+   "guard_text": "Accept route context active.",
+   "reason": "title 'Classify accept': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "FN0003": {
+   "class": "production",
+   "title": "Classify reject",
+   "guard_text": "Reject route context active.",
+   "reason": "title 'Classify reject': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "FN0004": {
+   "class": "production",
+   "title": "Classify AST",
+   "guard_text": "AST route context active.",
+   "reason": "title 'Classify AST': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "FN0005": {
+   "class": "production",
+   "title": "Discharge request",
+   "guard_text": "Classified part with clear discharge lane.",
+   "reason": "title 'Discharge request': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "FN0006": {
+   "class": "production",
+   "title": "Discharge done",
+   "guard_text": "FN clear feedback during discharge stage.",
+   "reason": "title 'Discharge done': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "FN0007": {
+   "class": "production",
+   "title": "Final done export",
+   "guard_text": "Done stage active in final phase.",
+   "reason": "title 'Final done export': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "FN0008": {
+   "class": "production",
+   "title": "Consume VS result",
+   "guard_text": "Classification consumes vision result.",
+   "reason": "title 'Consume VS result': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "FN0009": {
+   "class": "production",
+   "title": "Final cleanup",
+   "guard_text": "Cycle complete acknowledged.",
+   "reason": "title 'Final cleanup': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "FN0010": {
+   "class": "production",
+   "title": "Gate overlap window",
+   "guard_text": "Transition window with both route requests.",
+   "reason": "title 'Gate overlap window': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "FN0011": {
+   "class": "production",
+   "title": "Final reset",
+   "guard_text": "Global reset active.",
+   "reason": "title 'Final reset': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "AST0001": {
+   "class": "production",
+   "title": "AST ready/store req",
+   "guard_text": "Final requests AST branch.",
+   "reason": "title 'AST ready/store req': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "AST0002": {
+   "class": "production",
+   "title": "AST store command",
+   "guard_text": "Store req active with AST ready.",
+   "reason": "title 'AST store command': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "AST0003": {
+   "class": "production",
+   "title": "AST store done",
+   "guard_text": "Store stage and store done latch active.",
+   "reason": "title 'AST store done': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "AST0004": {
+   "class": "production",
+   "title": "AST retrieve entry",
+   "guard_text": "Retrieve requested while buffer occupied.",
+   "reason": "title 'AST retrieve entry': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "AST0005": {
+   "class": "production",
+   "title": "AST retrieve command",
+   "guard_text": "Retrieve stage active.",
+   "reason": "title 'AST retrieve command': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "AST0006": {
+   "class": "production",
+   "title": "AST retrieve done",
+   "guard_text": "Retrieve job done latch active.",
+   "reason": "title 'AST retrieve done': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "AST0007": {
+   "class": "production",
+   "title": "Release back to FN",
+   "guard_text": "Retrieve done during final phase.",
+   "reason": "title 'Release back to FN': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "AST0008": {
+   "class": "production",
+   "title": "AST full bypass pressure",
+   "guard_text": "AST capacity limit during vision.",
+   "reason": "title 'AST full bypass pressure': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "AST0009": {
+   "class": "production",
+   "title": "AST cmd overlap",
+   "guard_text": "Store and retrieve overlap while robot busy.",
+   "reason": "title 'AST cmd overlap': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  },
+  "AST0010": {
+   "class": "production",
+   "title": "AST reset",
+   "guard_text": "Global reset active.",
+   "reason": "title 'AST reset': no safety or fault wording",
+   "ambiguous": false,
+   "alternative_class": null
+  }
+ }
+}

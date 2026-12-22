@@ -1,0 +1,172 @@
+{
+ "program": "s15a_g_guard_lock_g_guard_lock",
+ "annotations": false,
+ "configuration": {
+  "coupling": "sequential",
+  "scope": "full",
+  "method": "priority",
+  "placement": "virtual"
+ },
+ "compacted": true,
+ "semantics": "D1-D6: one pass in list order, rules hold their value when the guard is false",
+ "variables": [
+  {
+   "name": "I_GGuardLock_DoorClosed",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_GGuardLock_OpenReq",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_GGuardLock_RunCmd",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_GGuardLock_Rundown_Q",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "O_GGuardLock_Motor",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "O_GGuardLock_Unlocked",
+   "class": "external",
+   "auxiliary": null
+  }
+ ],
+ "rules": [
+  {
+   "rule_id": "GGuardLock0001P0__EE2",
+   "original_rule_id": "GGuardLock0001P0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    0,
+    0,
+    0
+   ],
+   "reads": {
+    "I_GGuardLock_OpenReq": 1,
+    "I_GGuardLock_Rundown_Q": 1
+   },
+   "writes": {
+    "O_GGuardLock_Unlocked": 1
+   }
+  },
+  {
+   "rule_id": "GGuardLock0001N0__EE2",
+   "original_rule_id": "GGuardLock0001N0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    1,
+    0,
+    1
+   ],
+   "reads": {
+    "I_GGuardLock_OpenReq": 0
+   },
+   "writes": {
+    "O_GGuardLock_Unlocked": 0
+   }
+  },
+  {
+   "rule_id": "GGuardLock0001N1__EE2",
+   "original_rule_id": "GGuardLock0001N1",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    2,
+    0,
+    2
+   ],
+   "reads": {
+    "I_GGuardLock_OpenReq": 1,
+    "I_GGuardLock_Rundown_Q": 0
+   },
+   "writes": {
+    "O_GGuardLock_Unlocked": 0
+   }
+  },
+  {
+   "rule_id": "GGuardLock0002P0__EE2",
+   "original_rule_id": "GGuardLock0002P0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    3,
+    0,
+    3
+   ],
+   "reads": {
+    "I_GGuardLock_DoorClosed": 1,
+    "I_GGuardLock_OpenReq": 0,
+    "I_GGuardLock_RunCmd": 1
+   },
+   "writes": {
+    "O_GGuardLock_Motor": 1
+   }
+  },
+  {
+   "rule_id": "GGuardLock0002N0__EE2",
+   "original_rule_id": "GGuardLock0002N0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    4,
+    0,
+    4
+   ],
+   "reads": {
+    "I_GGuardLock_DoorClosed": 0
+   },
+   "writes": {
+    "O_GGuardLock_Motor": 0
+   }
+  },
+  {
+   "rule_id": "GGuardLock0002N1__EE2",
+   "original_rule_id": "GGuardLock0002N1",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    5,
+    0,
+    5
+   ],
+   "reads": {
+    "I_GGuardLock_DoorClosed": 1,
+    "I_GGuardLock_OpenReq": 1
+   },
+   "writes": {
+    "O_GGuardLock_Motor": 0
+   }
+  },
+  {
+   "rule_id": "GGuardLock0002N2__EE2",
+   "original_rule_id": "GGuardLock0002N2",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    6,
+    0,
+    6
+   ],
+   "reads": {
+    "I_GGuardLock_DoorClosed": 1,
+    "I_GGuardLock_OpenReq": 0,
+    "I_GGuardLock_RunCmd": 0
+   },
+   "writes": {
+    "O_GGuardLock_Motor": 0
+   }
+  }
+ ]
+}

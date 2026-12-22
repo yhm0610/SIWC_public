@@ -1,0 +1,30 @@
+MODULE main
+VAR
+  in_0 : boolean; -- I_Mutexfail_Enable
+  q_v1 : boolean; -- O_Mutexfail_A
+  q_v2 : boolean; -- O_Mutexfail_B
+  p_v1 : boolean; -- O_Mutexfail_A
+  p_v2 : boolean; -- O_Mutexfail_B
+DEFINE
+  q_g0 := in_0; -- Mutexfail0001P0
+  q_x0_1 := q_g0 | q_v1;
+  q_g1 := !in_0; -- Mutexfail0001N0
+  q_x1_1 := !q_g1 & q_x0_1;
+  q_g2 := in_0; -- Mutexfail0002P0
+  q_x2_2 := q_g2 | q_v2;
+  q_g3 := !in_0; -- Mutexfail0002N0
+  q_x3_2 := !q_g3 & q_x2_2;
+  p_g0 := in_0; -- Mutexfail0001P0__EE2
+  p_x0_1 := !p_g0 & p_v1;
+  p_g1 := !in_0; -- Mutexfail0001N0__EE2
+  p_x1_1 := !p_g1 & p_x0_1;
+  p_g2 := in_0; -- Mutexfail0002P0__EE2
+  p_x2_2 := p_g2 | p_v2;
+  p_g3 := !in_0; -- Mutexfail0002N0__EE2
+  p_x3_2 := !p_g3 & p_x2_2;
+ASSIGN
+  next(q_v1) := q_x1_1;
+  next(q_v2) := q_x3_2;
+  next(p_v1) := p_x1_1;
+  next(p_v2) := p_x3_2;
+INVARSPEC NAME IND := ((q_v1 <-> p_v1) & (q_v2 <-> p_v2)) -> ((q_x1_1 <-> p_x1_1) & (q_x3_2 <-> p_x3_2))

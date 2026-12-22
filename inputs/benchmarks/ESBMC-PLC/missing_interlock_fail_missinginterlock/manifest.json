@@ -1,0 +1,5 @@
+{
+ "program_label": "missing_interlock_fail_missinginterlock",
+ "variable_registry": "program/variables.json",
+ "rules_file": "program/rules.json"
+}

@@ -1,0 +1,2709 @@
+{
+ "program": "line3_packcell_a",
+ "version": "final",
+ "module_order": [
+  "GLOBAL",
+  "PHASE",
+  "ASSEMBLY",
+  "CAP_TOWER_1",
+  "CAP_TOWER_2",
+  "VISION",
+  "ROBOT_ARBITER",
+  "CONVEYOR_ROUTING",
+  "FINAL_HANDLING",
+  "AST_STORAGE"
+ ],
+ "rule_count": 152,
+ "rules": [
+  {
+   "id": "G0001",
+   "module": "GLOBAL",
+   "title": "Start run",
+   "guard": "Start with healthy safety chain and robot cell clear.",
+   "reads": [
+    "I_SYS_StartPB",
+    "I_SYS_EStopOK",
+    "I_SYS_AirOK",
+    "I_SYS_GuardDoorClosed",
+    "I_SYS_AutoMode",
+    "I_RB_WorkerInCell=0"
+   ],
+   "writes": [
+    "M_G_PLC_Run",
+    "M_G_CycleActive",
+    "O_SYS_RunLamp",
+    "O_SYS_StackGreen"
+   ],
+   "action": "Set run/cycle outputs and latches.",
+   "note": "Start enable now includes fenced robot-cell clearance."
+  },
+  {
+   "id": "G0002",
+   "module": "GLOBAL",
+   "title": "Stop run",
+   "guard": "Stop button pressed during run.",
+   "reads": [
+    "I_SYS_StopPB",
+    "M_G_PLC_Run"
+   ],
+   "writes": [
+    "M_G_PLC_Run:=0",
+    "M_G_CycleActive",
+    "M_G_ManualStopLatched",
+    "O_SYS_RunLamp:=0"
+   ],
+   "action": "Drop run and latch stop context.",
+   "note": "Competes with run maintenance."
+  },
+  {
+   "id": "G0003",
+   "module": "GLOBAL",
+   "title": "Interlock aggregate",
+   "guard": "All interlocks healthy and robot cell clear.",
+   "reads": [
+    "I_SYS_EStopOK",
+    "I_SYS_AirOK",
+    "I_SYS_GuardDoorClosed",
+    "I_RB_WorkerInCell=0"
+   ],
+   "writes": [
+    "M_G_InterlockOK",
+    "M_G_SafeToRun"
+   ],
+   "action": "Promote safety channels and robot-cell access state to internal latches.",
+   "note": "Robot-cell access is aggregated into safe-to-run state."
+  },
+  {
+   "id": "G0004",
+   "module": "GLOBAL",
+   "title": "E-stop fault",
+   "guard": "E-stop chain drops in run context.",
+   "reads": [
+    "I_SYS_EStopOK=0",
+    "M_G_PLC_Run"
+   ],
+   "writes": [
+    "M_G_FaultLatched",
+    "M_G_EStopDropLatched",
+    "O_SYS_FaultLamp",
+    "O_SYS_StackRed"
+   ],
+   "action": "Latch global fault and alarms.",
+   "note": "Fault overlaps with local fault writers."
+  },
+  {
+   "id": "G0005",
+   "module": "GLOBAL",
+   "title": "Robot fault escalation",
+   "guard": "Robot fault input active.",
+   "reads": [
+    "I_RB_Fault"
+   ],
+   "writes": [
+    "M_G_FaultLatched",
+    "O_SYS_FaultLamp",
+    "M_RB_FaultLatched"
+   ],
+   "action": "Escalate robot fault to global fault.",
+   "note": "Cross-module fault propagation."
+  },
+  {
+   "id": "G0006",
+   "module": "GLOBAL",
+   "title": "Reset request",
+   "guard": "Reset pressed with fault latched.",
+   "reads": [
+    "I_SYS_ResetPB",
+    "M_G_FaultLatched"
+   ],
+   "writes": [
+    "M_G_ResetRequest",
+    "M_G_ResetInProgress",
+    "O_SYS_ResetPulse",
+    "O_RB_Reset"
+   ],
+   "action": "Start reset and pulse reset outputs.",
+   "note": "Global and robot reset entanglement."
+  },
+  {
+   "id": "G0007",
+   "module": "GLOBAL",
+   "title": "Reset complete",
+   "guard": "Reset active and robot at home.",
+   "reads": [
+    "M_G_ResetInProgress",
+    "I_RB_AtHome"
+   ],
+   "writes": [
+    "M_G_ResetDone",
+    "M_G_FaultLatched:=0",
+    "M_G_ResetInProgress:=0",
+    "M_G_ManualStopLatched:=0"
+   ],
+   "action": "Close reset cycle and clear stop/fault context.",
+   "note": "Affects multiple module cleanup rules."
+  },
+  {
+   "id": "G0008",
+   "module": "GLOBAL",
+   "title": "Healthy lamp cleanup",
+   "guard": "Run active without fault.",
+   "reads": [
+    "M_G_PLC_Run",
+    "M_G_FaultLatched=0"
+   ],
+   "writes": [
+    "O_SYS_FaultLamp:=0",
+    "O_SYS_StackRed:=0"
+   ],
+   "action": "Drop alarm outputs.",
+   "note": "Shared output with fault writers."
+  },
+  {
+   "id": "G0009",
+   "module": "GLOBAL",
+   "title": "Cycle complete",
+   "guard": "Final module exports done in final phase.",
+   "reads": [
+    "M_FN_FinalDoneExport",
+    "M_P_Phase_FINAL"
+   ],
+   "writes": [
+    "M_G_CycleComplete",
+    "M_G_CycleActive:=0",
+    "O_SYS_RunLamp"
+   ],
+   "action": "Mark cycle complete and release active cycle.",
+   "note": "Cross-module closure."
+  },
+  {
+   "id": "G0010",
+   "module": "GLOBAL",
+   "title": "Cycle restart",
+   "guard": "Restart command from complete state.",
+   "reads": [
+    "M_G_CycleComplete",
+    "I_SYS_StartPB",
+    "M_G_SafeToRun"
+   ],
+   "writes": [
+    "M_G_CycleComplete:=0",
+    "M_G_CycleActive",
+    "M_P_Phase_IDLE"
+   ],
+   "action": "Re-arm cycle and seed phase idle.",
+   "note": "Interacts with phase init."
+  },
+  {
+   "id": "G0011",
+   "module": "GLOBAL",
+   "title": "Fault ack request",
+   "guard": "Fault persists while reset sequence incomplete.",
+   "reads": [
+    "M_G_FaultLatched"
+   ],
+   "writes": [
+    "M_G_FaultAckReq",
+    "O_SYS_StackRed"
+   ],
+   "action": "Request explicit fault acknowledgement.",
+   "note": "Potential stale latch."
+  },
+  {
+   "id": "G0012",
+   "module": "GLOBAL",
+   "title": "Maintenance hold",
+   "guard": "Maintenance mode during run.",
+   "reads": [
+    "I_SYS_MaintMode",
+    "M_G_PLC_Run"
+   ],
+   "writes": [
+    "M_P_PhaseHold",
+    "O_SYS_StackGreen",
+    "M_G_CycleActive"
+   ],
+   "action": "Hold phase transitions.",
+   "note": "Creates overlap with normal progression."
+  },
+  {
+   "id": "P0001",
+   "module": "PHASE",
+   "title": "Init idle",
+   "guard": "Run active and no valid one-hot state.",
+   "reads": [
+    "M_G_PLC_Run",
+    "M_P_AnyPhaseValid=0"
+   ],
+   "writes": [
+    "M_P_Phase_IDLE",
+    "M_P_AnyPhaseValid",
+    "M_P_PhaseChangePulse"
+   ],
+   "action": "Seed phase with IDLE.",
+   "note": "Init rung overlaps restart/reset."
+  },
+  {
+   "id": "P0002",
+   "module": "PHASE",
+   "title": "IDLE->MOVE_TO_AS",
+   "guard": "Cycle active and infeed present.",
+   "reads": [
+    "M_P_Phase_IDLE",
+    "M_G_CycleActive",
+    "I_CV_InfeedPresent",
+    "M_G_SafeToRun"
+   ],
+   "writes": [
+    "M_P_Phase_MOVE_TO_AS",
+    "M_P_Phase_IDLE:=0",
+    "M_P_TransferPermit_AS",
+    "M_P_PhaseChangePulse"
+   ],
+   "action": "Begin transfer to AS.",
+   "note": "Coarse supervisory transition."
+  },
+  {
+   "id": "P0003",
+   "module": "PHASE",
+   "title": "MOVE_TO_AS->ASSEMBLY",
+   "guard": "Arrival at AS.",
+   "reads": [
+    "M_P_Phase_MOVE_TO_AS",
+    "I_CV_Pallet_At_AS",
+    "I_CV_AS_Clear"
+   ],
+   "writes": [
+    "M_P_Phase_ASSEMBLY",
+    "M_P_Phase_MOVE_TO_AS:=0",
+    "M_P_TransferPermit_AS",
+    "M_CV_Latch_At_AS"
+   ],
+   "action": "Enter assembly phase.",
+   "note": "Phase-conveyor coupling."
+  },
+  {
+   "id": "P0004",
+   "module": "PHASE",
+   "title": "ASSEMBLY->MOVE_TO_VS",
+   "guard": "Assembly + towers done.",
+   "reads": [
+    "M_P_Phase_ASSEMBLY",
+    "M_AS_DoneExport",
+    "M_TW1_DoneExport",
+    "M_TW2_DoneExport"
+   ],
+   "writes": [
+    "M_P_Phase_MOVE_TO_VS",
+    "M_P_Phase_ASSEMBLY:=0",
+    "M_P_TransferPermit_VS",
+    "M_P_PhaseChangePulse"
+   ],
+   "action": "Advance to VS transfer.",
+   "note": "One successor candidate."
+  },
+  {
+   "id": "P0005",
+   "module": "PHASE",
+   "title": "ASSEMBLY->MOVE_TO_FN bypass",
+   "guard": "Bypass latched with assembly done.",
+   "reads": [
+    "M_P_Phase_ASSEMBLY",
+    "M_AS_DoneExport",
+    "M_P_BypassToFN"
+   ],
+   "writes": [
+    "M_P_Phase_MOVE_TO_FN",
+    "M_P_Phase_ASSEMBLY:=0",
+    "M_P_TransferPermit_FN",
+    "M_P_Overlap_AS_VS"
+   ],
+   "action": "Skip VS and head to FN transfer.",
+   "note": "Second successor candidate (T-T risk)."
+  },
+  {
+   "id": "P0006",
+   "module": "PHASE",
+   "title": "MOVE_TO_VS->VISION",
+   "guard": "Arrival at VS.",
+   "reads": [
+    "M_P_Phase_MOVE_TO_VS",
+    "I_CV_Pallet_At_VS",
+    "I_CV_VS_Clear"
+   ],
+   "writes": [
+    "M_P_Phase_VISION",
+    "M_P_Phase_MOVE_TO_VS:=0",
+    "M_CV_Latch_At_VS",
+    "M_P_PhaseChangePulse"
+   ],
+   "action": "Enter vision phase.",
+   "note": "Consumes external arrival + internal phase."
+  },
+  {
+   "id": "P0007",
+   "module": "PHASE",
+   "title": "VISION->MOVE_TO_FN",
+   "guard": "Vision done asserted.",
+   "reads": [
+    "M_P_Phase_VISION",
+    "M_VS_DONE"
+   ],
+   "writes": [
+    "M_P_Phase_MOVE_TO_FN",
+    "M_P_Phase_VISION:=0",
+    "M_P_TransferPermit_FN",
+    "M_P_PhaseChangePulse"
+   ],
+   "action": "Move toward FN.",
+   "note": "Downstream from latched sensing."
+  },
+  {
+   "id": "P0008",
+   "module": "PHASE",
+   "title": "MOVE_TO_FN->FINAL",
+   "guard": "Arrival at FN.",
+   "reads": [
+    "M_P_Phase_MOVE_TO_FN",
+    "I_CV_Pallet_At_FN",
+    "I_CV_FN_Clear"
+   ],
+   "writes": [
+    "M_P_Phase_FINAL",
+    "M_P_Phase_MOVE_TO_FN:=0",
+    "M_CV_Latch_At_FN",
+    "M_P_Overlap_VS_FN"
+   ],
+   "action": "Enter final phase.",
+   "note": "Transition overlap marker."
+  },
+  {
+   "id": "P0009",
+   "module": "PHASE",
+   "title": "FINAL->IDLE",
+   "guard": "Final done exported.",
+   "reads": [
+    "M_P_Phase_FINAL",
+    "M_FN_FinalDoneExport"
+   ],
+   "writes": [
+    "M_P_Phase_IDLE",
+    "M_P_Phase_FINAL:=0",
+    "M_P_PhaseChangePulse"
+   ],
+   "action": "Return to idle.",
+   "note": "Supervisory closure."
+  },
+  {
+   "id": "P0010",
+   "module": "PHASE",
+   "title": "Bypass from coarse vision",
+   "guard": "Coarse latch active in vision phase.",
+   "reads": [
+    "M_VS_QualityCoarse_L",
+    "M_VS_ResultLatched",
+    "M_P_Phase_VISION"
+   ],
+   "writes": [
+    "M_P_BypassToFN",
+    "M_P_TransitionWindow",
+    "M_P_RouteToAST"
+   ],
+   "action": "Set bypass and route pressure.",
+   "note": "S-S alias bridge to T layer."
+  },
+  {
+   "id": "P0011",
+   "module": "PHASE",
+   "title": "AST route reinforcement",
+   "guard": "NG + TypeC latched.",
+   "reads": [
+    "M_VS_ResultNG_L",
+    "M_VS_TypeC_L",
+    "M_VS_ResultLatched"
+   ],
+   "writes": [
+    "M_P_RouteToAST",
+    "M_P_BypassToFN"
+   ],
+   "action": "Push route toward AST.",
+   "note": "Fine + coarse mixed pressure."
+  },
+  {
+   "id": "P0012_OR1",
+   "module": "PHASE",
+   "title": "Hold under fault/reset",
+   "guard": "Fault or reset active.",
+   "reads": [
+    "M_G_FaultLatched"
+   ],
+   "writes": [
+    "M_P_PhaseHold",
+    "M_P_TransitionWindow"
+   ],
+   "action": "Hold phase movement.",
+   "note": "Abnormal mode overlap. [OR branch 1 of 2 of rung P0012]"
+  },
+  {
+   "id": "P0012_OR2",
+   "module": "PHASE",
+   "title": "Hold under fault/reset",
+   "guard": "Fault or reset active.",
+   "reads": [
+    "M_G_ResetInProgress"
+   ],
+   "writes": [
+    "M_P_PhaseHold",
+    "M_P_TransitionWindow"
+   ],
+   "action": "Hold phase movement.",
+   "note": "Abnormal mode overlap. [OR branch 2 of 2 of rung P0012]"
+  },
+  {
+   "id": "P0013",
+   "module": "PHASE",
+   "title": "Release hold",
+   "guard": "Reset done and fault cleared.",
+   "reads": [
+    "M_G_ResetDone",
+    "M_G_FaultLatched=0"
+   ],
+   "writes": [
+    "M_P_PhaseHold:=0"
+   ],
+   "action": "Release hold flag.",
+   "note": "Competes with maintenance hold."
+  },
+  {
+   "id": "P0014_OR1",
+   "module": "PHASE",
+   "title": "Any-phase validity",
+   "guard": "Any one-hot phase asserted.",
+   "reads": [
+    "M_P_Phase_IDLE"
+   ],
+   "writes": [
+    "M_P_AnyPhaseValid"
+   ],
+   "action": "Refresh validity marker.",
+   "note": "Used by init consistency. [OR branch 1 of 7 of rung P0014]"
+  },
+  {
+   "id": "P0014_OR2",
+   "module": "PHASE",
+   "title": "Any-phase validity",
+   "guard": "Any one-hot phase asserted.",
+   "reads": [
+    "M_P_Phase_MOVE_TO_AS"
+   ],
+   "writes": [
+    "M_P_AnyPhaseValid"
+   ],
+   "action": "Refresh validity marker.",
+   "note": "Used by init consistency. [OR branch 2 of 7 of rung P0014]"
+  },
+  {
+   "id": "P0014_OR3",
+   "module": "PHASE",
+   "title": "Any-phase validity",
+   "guard": "Any one-hot phase asserted.",
+   "reads": [
+    "M_P_Phase_ASSEMBLY"
+   ],
+   "writes": [
+    "M_P_AnyPhaseValid"
+   ],
+   "action": "Refresh validity marker.",
+   "note": "Used by init consistency. [OR branch 3 of 7 of rung P0014]"
+  },
+  {
+   "id": "P0014_OR4",
+   "module": "PHASE",
+   "title": "Any-phase validity",
+   "guard": "Any one-hot phase asserted.",
+   "reads": [
+    "M_P_Phase_MOVE_TO_VS"
+   ],
+   "writes": [
+    "M_P_AnyPhaseValid"
+   ],
+   "action": "Refresh validity marker.",
+   "note": "Used by init consistency. [OR branch 4 of 7 of rung P0014]"
+  },
+  {
+   "id": "P0014_OR5",
+   "module": "PHASE",
+   "title": "Any-phase validity",
+   "guard": "Any one-hot phase asserted.",
+   "reads": [
+    "M_P_Phase_VISION"
+   ],
+   "writes": [
+    "M_P_AnyPhaseValid"
+   ],
+   "action": "Refresh validity marker.",
+   "note": "Used by init consistency. [OR branch 5 of 7 of rung P0014]"
+  },
+  {
+   "id": "P0014_OR6",
+   "module": "PHASE",
+   "title": "Any-phase validity",
+   "guard": "Any one-hot phase asserted.",
+   "reads": [
+    "M_P_Phase_MOVE_TO_FN"
+   ],
+   "writes": [
+    "M_P_AnyPhaseValid"
+   ],
+   "action": "Refresh validity marker.",
+   "note": "Used by init consistency. [OR branch 6 of 7 of rung P0014]"
+  },
+  {
+   "id": "P0014_OR7",
+   "module": "PHASE",
+   "title": "Any-phase validity",
+   "guard": "Any one-hot phase asserted.",
+   "reads": [
+    "M_P_Phase_FINAL"
+   ],
+   "writes": [
+    "M_P_AnyPhaseValid"
+   ],
+   "action": "Refresh validity marker.",
+   "note": "Used by init consistency. [OR branch 7 of 7 of rung P0014]"
+  },
+  {
+   "id": "P0015",
+   "module": "PHASE",
+   "title": "AS/VS overlap marker",
+   "guard": "Assembly and transfer overlap.",
+   "reads": [
+    "M_P_Phase_ASSEMBLY",
+    "M_P_Phase_MOVE_TO_VS",
+    "M_P_TransferPermit_VS"
+   ],
+   "writes": [
+    "M_P_Overlap_AS_VS"
+   ],
+   "action": "Mark overlap.",
+   "note": "T-layer ambiguity indicator."
+  },
+  {
+   "id": "P0016",
+   "module": "PHASE",
+   "title": "VS/FN overlap marker",
+   "guard": "Vision and transfer overlap.",
+   "reads": [
+    "M_P_Phase_VISION",
+    "M_P_Phase_MOVE_TO_FN",
+    "M_P_TransferPermit_FN"
+   ],
+   "writes": [
+    "M_P_Overlap_VS_FN"
+   ],
+   "action": "Mark overlap.",
+   "note": "Downstream A-layer impact."
+  },
+  {
+   "id": "AS0001",
+   "module": "ASSEMBLY",
+   "title": "Seed assembly ready",
+   "guard": "Assembly phase active with pressure OK.",
+   "reads": [
+    "M_P_Phase_ASSEMBLY",
+    "I_AS_PressureOK"
+   ],
+   "writes": [
+    "M_AS_Seq_Ready",
+    "M_AS_PartLocked"
+   ],
+   "action": "Seed local sequence.",
+   "note": "Local sequence not fully controlled by phase."
+  },
+  {
+   "id": "AS0002",
+   "module": "ASSEMBLY",
+   "title": "Clamp command",
+   "guard": "Ready and pallet at AS.",
+   "reads": [
+    "M_AS_Seq_Ready",
+    "I_CV_Pallet_At_AS"
+   ],
+   "writes": [
+    "M_AS_Seq_Clamp",
+    "M_AS_Seq_Ready",
+    "M_AS_ClampCmd_L",
+    "O_AS_ClampExtend",
+    "O_CV_StopGate_AS"
+   ],
+   "action": "Drive clamp and hold gate.",
+   "note": "Mixed local + shared output write."
+  },
+  {
+   "id": "AS0003",
+   "module": "ASSEMBLY",
+   "title": "Clamp confirm",
+   "guard": "Clamp extension feedback high.",
+   "reads": [
+    "M_AS_Seq_Clamp",
+    "I_AS_ClampExtended"
+   ],
+   "writes": [
+    "M_AS_Seq_RequestRobotPlace",
+    "M_AS_Seq_Clamp:=0",
+    "M_AS_RequestService",
+    "O_AS_ClampExtend"
+   ],
+   "action": "Move to robot place request.",
+   "note": "Station->arbiter bridge."
+  },
+  {
+   "id": "AS0004",
+   "module": "ASSEMBLY",
+   "title": "Raise robot request",
+   "guard": "Service request active.",
+   "reads": [
+    "M_AS_RequestService",
+    "M_AS_Seq_RequestRobotPlace"
+   ],
+   "writes": [
+    "M_RB_Req_AS_PLACE",
+    "M_AS_PlaceCmd_L"
+   ],
+   "action": "Write AS robot request latch.",
+   "note": "Shared resource demand source."
+  },
+  {
+   "id": "AS0005",
+   "module": "ASSEMBLY",
+   "title": "Grant to place action",
+   "guard": "Grant and place interface ready.",
+   "reads": [
+    "M_AS_Seq_RequestRobotPlace",
+    "M_RB_Grant_AS_PLACE",
+    "I_AS_PlaceReady"
+   ],
+   "writes": [
+    "M_AS_Seq_WaitRobotPlaceDone",
+    "M_AS_Seq_RequestRobotPlace",
+    "O_AS_PlaceEnable",
+    "O_RB_StartCycle"
+   ],
+   "action": "Start place action + robot cycle.",
+   "note": "Shared output write on O_RB_StartCycle."
+  },
+  {
+   "id": "AS0006",
+   "module": "ASSEMBLY",
+   "title": "Place done",
+   "guard": "Job-specific done for AS place.",
+   "reads": [
+    "M_AS_Seq_WaitRobotPlaceDone",
+    "M_RB_Done_AS_PLACE"
+   ],
+   "writes": [
+    "M_AS_Seq_Unclamp",
+    "M_AS_Seq_WaitRobotPlaceDone:=0",
+    "M_AS_RequestService",
+    "O_AS_PlaceEnable"
+   ],
+   "action": "Proceed to unclamp stage.",
+   "note": "Avoid generic done ambiguity."
+  },
+  {
+   "id": "AS0007",
+   "module": "ASSEMBLY",
+   "title": "Unclamp command",
+   "guard": "Unclamp stage active and ready.",
+   "reads": [
+    "M_AS_Seq_Unclamp",
+    "I_AS_UnclampReady"
+   ],
+   "writes": [
+    "M_AS_UnclampCmd_L",
+    "O_AS_Unclamp",
+    "O_AS_ClampRetract"
+   ],
+   "action": "Issue unclamp/retract outputs.",
+   "note": "Multi-target mixed action."
+  },
+  {
+   "id": "AS0008",
+   "module": "ASSEMBLY",
+   "title": "Unclamp complete",
+   "guard": "Retract feedback confirmed.",
+   "reads": [
+    "M_AS_Seq_Unclamp",
+    "I_AS_ClampRetracted"
+   ],
+   "writes": [
+    "M_AS_Seq_Done",
+    "M_AS_Seq_Unclamp",
+    "M_AS_DoneExport",
+    "O_AS_Unclamp",
+    "O_AS_ClampRetract"
+   ],
+   "action": "Export assembly done.",
+   "note": "Feeds phase transitions."
+  },
+  {
+   "id": "AS0009",
+   "module": "ASSEMBLY",
+   "title": "Consume AS done",
+   "guard": "Phase leaves assembly region.",
+   "reads": [
+    "M_AS_Seq_Done",
+    "M_P_Phase_MOVE_TO_VS"
+   ],
+   "writes": [
+    "M_AS_Seq_Done:=0",
+    "M_AS_DoneExport:=0",
+    "M_AS_PartLocked:=0"
+   ],
+   "action": "Consume done/lock latches.",
+   "note": "Stale latch mitigation."
+  },
+  {
+   "id": "AS0010",
+   "module": "ASSEMBLY",
+   "title": "Retry on grip loss",
+   "guard": "Grip quality drops during wait.",
+   "reads": [
+    "M_AS_Seq_WaitRobotPlaceDone",
+    "I_RB_GripOK=0"
+   ],
+   "writes": [
+    "M_AS_RetryNeeded",
+    "M_AS_RequestService"
+   ],
+   "action": "Request retry path.",
+   "note": "Quality-driven branch."
+  },
+  {
+   "id": "AS0011",
+   "module": "ASSEMBLY",
+   "title": "Local fault",
+   "guard": "Clamp stage anomaly context.",
+   "reads": [
+    "M_AS_Seq_Clamp",
+    "I_AS_ClampExtended",
+    "M_G_CycleActive"
+   ],
+   "writes": [
+    "M_AS_FaultLocal",
+    "M_G_FaultLatched"
+   ],
+   "action": "Escalate local fault.",
+   "note": "Cascade seed from local station."
+  },
+  {
+   "id": "AS0012",
+   "module": "ASSEMBLY",
+   "title": "Assembly reset",
+   "guard": "Global reset active.",
+   "reads": [
+    "M_G_ResetInProgress"
+   ],
+   "writes": [
+    "M_AS_Seq_Ready:=0",
+    "M_AS_Seq_Clamp:=0",
+    "M_AS_Seq_RequestRobotPlace:=0",
+    "M_AS_Seq_WaitRobotPlaceDone:=0",
+    "M_AS_Seq_Unclamp:=0",
+    "M_AS_Seq_Done:=0",
+    "M_AS_RequestService:=0",
+    "M_AS_DoneExport:=0"
+   ],
+   "action": "Clear assembly state.",
+   "note": "Broad reset write."
+  },
+  {
+   "id": "AS0013",
+   "module": "ASSEMBLY",
+   "title": "Clamp hold while robot busy",
+   "guard": "Robot busy during place wait.",
+   "reads": [
+    "M_AS_Seq_WaitRobotPlaceDone",
+    "M_RB_Busy"
+   ],
+   "writes": [
+    "O_AS_ClampExtend",
+    "O_CV_StopGate_AS"
+   ],
+   "action": "Keep clamp and AS gate asserted.",
+   "note": "Output overlap with conveyor."
+  },
+  {
+   "id": "AS0014",
+   "module": "ASSEMBLY",
+   "title": "Release AS gate",
+   "guard": "AS done and transfer to VS enabled.",
+   "reads": [
+    "M_AS_DoneExport",
+    "M_P_TransferPermit_VS",
+    "I_CV_AS_Clear"
+   ],
+   "writes": [
+    "O_CV_StopGate_AS:=0",
+    "M_CV_Seg1_MoveCmd",
+    "M_P_TransferPermit_AS"
+   ],
+   "action": "Release gate and drive seg1 move context.",
+   "note": "Phase + conveyor + local coupling."
+  },
+  {
+   "id": "TW10001",
+   "module": "CAP_TOWER_1",
+   "title": "TW1 ready",
+   "guard": "Assembly phase and TW1 ready.",
+   "reads": [
+    "M_P_Phase_ASSEMBLY",
+    "I_TW1_Ready"
+   ],
+   "writes": [
+    "M_TW1_Seq_Ready"
+   ],
+   "action": "Seed TW1 sequence.",
+   "note": "Station-local one-hot start."
+  },
+  {
+   "id": "TW10002",
+   "module": "CAP_TOWER_1",
+   "title": "TW1 extend",
+   "guard": "Part present in TW1 ready state.",
+   "reads": [
+    "M_TW1_Seq_Ready",
+    "I_TW1_PartPresent"
+   ],
+   "writes": [
+    "M_TW1_Seq_Extend",
+    "M_TW1_Seq_Ready",
+    "O_TW1_PusherExtend",
+    "M_TW1_PusherCmd_L"
+   ],
+   "action": "Command pusher extend.",
+   "note": "Mixed state/output rule."
+  },
+  {
+   "id": "TW10003",
+   "module": "CAP_TOWER_1",
+   "title": "TW1 extend confirm",
+   "guard": "Extension feedback high.",
+   "reads": [
+    "M_TW1_Seq_Extend",
+    "I_TW1_PusherExtended"
+   ],
+   "writes": [
+    "M_TW1_Seq_WaitRobot",
+    "M_TW1_Seq_Extend:=0",
+    "M_TW1_RequestService",
+    "O_TW1_FeederEnable"
+   ],
+   "action": "Move to robot-wait stage.",
+   "note": "Robot demand source."
+  },
+  {
+   "id": "TW10004",
+   "module": "CAP_TOWER_1",
+   "title": "TW1 robot request",
+   "guard": "TW1 waiting with service demand.",
+   "reads": [
+    "M_TW1_Seq_WaitRobot",
+    "M_TW1_RequestService"
+   ],
+   "writes": [
+    "M_RB_Req_TW1_HANDLE"
+   ],
+   "action": "Assert TW1 robot request.",
+   "note": "Shared arbiter contention."
+  },
+  {
+   "id": "TW10005",
+   "module": "CAP_TOWER_1",
+   "title": "TW1 grant transition",
+   "guard": "TW1 grant active.",
+   "reads": [
+    "M_TW1_Seq_WaitRobot",
+    "M_RB_Grant_TW1_HANDLE"
+   ],
+   "writes": [
+    "M_TW1_Seq_Retract",
+    "M_TW1_Seq_WaitRobot:=0",
+    "O_RB_StartCycle",
+    "O_TW1_FeederEnable"
+   ],
+   "action": "Start robot cycle and move to retract stage.",
+   "note": "Competing start-cycle writer."
+  },
+  {
+   "id": "TW10006",
+   "module": "CAP_TOWER_1",
+   "title": "TW1 retract command",
+   "guard": "TW1 job done latch active.",
+   "reads": [
+    "M_TW1_Seq_Retract",
+    "M_RB_Done_TW1_HANDLE"
+   ],
+   "writes": [
+    "O_TW1_PusherRetract",
+    "M_TW1_PusherCmd_L",
+    "M_TW1_Seq_Done",
+    "M_TW1_Seq_Retract:=0"
+   ],
+   "action": "Command retract and set done stage.",
+   "note": "Job-specific completion."
+  },
+  {
+   "id": "TW10007",
+   "module": "CAP_TOWER_1",
+   "title": "TW1 done export",
+   "guard": "Retract confirmed in done stage.",
+   "reads": [
+    "M_TW1_Seq_Done",
+    "I_TW1_PusherRetracted"
+   ],
+   "writes": [
+    "M_TW1_DoneExport",
+    "M_TW1_PartConfirmed",
+    "O_TW1_PusherRetract"
+   ],
+   "action": "Export TW1 done.",
+   "note": "Consumed by phase."
+  },
+  {
+   "id": "TW10008",
+   "module": "CAP_TOWER_1",
+   "title": "TW1 done consume",
+   "guard": "Phase exits assembly path.",
+   "reads": [
+    "M_TW1_DoneExport",
+    "M_P_Phase_MOVE_TO_VS"
+   ],
+   "writes": [
+    "M_TW1_DoneExport:=0",
+    "M_TW1_Seq_Done:=0"
+   ],
+   "action": "Consume TW1 done latch.",
+   "note": "Stale latch control."
+  },
+  {
+   "id": "TW10009",
+   "module": "CAP_TOWER_1",
+   "title": "TW1 local fault",
+   "guard": "TW1 extend anomaly context.",
+   "reads": [
+    "M_TW1_Seq_Extend",
+    "I_TW1_PusherExtended",
+    "M_G_CycleActive"
+   ],
+   "writes": [
+    "M_TW1_FaultLocal",
+    "M_G_FaultLatched"
+   ],
+   "action": "Raise local/global fault.",
+   "note": "Cascade contribution."
+  },
+  {
+   "id": "TW10010",
+   "module": "CAP_TOWER_1",
+   "title": "TW1 reset",
+   "guard": "Global reset active.",
+   "reads": [
+    "M_G_ResetInProgress"
+   ],
+   "writes": [
+    "M_TW1_Seq_Ready:=0",
+    "M_TW1_Seq_Extend:=0",
+    "M_TW1_Seq_WaitRobot:=0",
+    "M_TW1_Seq_Retract:=0",
+    "M_TW1_Seq_Done:=0",
+    "M_TW1_RequestService:=0",
+    "M_TW1_DoneExport:=0"
+   ],
+   "action": "Clear TW1 sequence.",
+   "note": "Broad reset path."
+  },
+  {
+   "id": "TW20001",
+   "module": "CAP_TOWER_2",
+   "title": "TW2 ready",
+   "guard": "Assembly phase and TW2 ready.",
+   "reads": [
+    "M_P_Phase_ASSEMBLY",
+    "I_TW2_Ready"
+   ],
+   "writes": [
+    "M_TW2_Seq_Ready"
+   ],
+   "action": "Seed TW2 sequence.",
+   "note": "Parallel but independent branch."
+  },
+  {
+   "id": "TW20002",
+   "module": "CAP_TOWER_2",
+   "title": "TW2 extend",
+   "guard": "Part present in TW2 ready state.",
+   "reads": [
+    "M_TW2_Seq_Ready",
+    "I_TW2_PartPresent"
+   ],
+   "writes": [
+    "M_TW2_Seq_Extend",
+    "M_TW2_Seq_Ready",
+    "O_TW2_PusherExtend",
+    "M_TW2_PusherCmd_L"
+   ],
+   "action": "Command pusher extend.",
+   "note": "Mixed state/output rule."
+  },
+  {
+   "id": "TW20003",
+   "module": "CAP_TOWER_2",
+   "title": "TW2 extend confirm",
+   "guard": "Extension feedback high.",
+   "reads": [
+    "M_TW2_Seq_Extend",
+    "I_TW2_PusherExtended"
+   ],
+   "writes": [
+    "M_TW2_Seq_WaitRobot",
+    "M_TW2_Seq_Extend:=0",
+    "M_TW2_RequestService",
+    "O_TW2_FeederEnable"
+   ],
+   "action": "Move to robot-wait stage.",
+   "note": "Robot demand source."
+  },
+  {
+   "id": "TW20004",
+   "module": "CAP_TOWER_2",
+   "title": "TW2 robot request",
+   "guard": "TW2 waiting with service demand.",
+   "reads": [
+    "M_TW2_Seq_WaitRobot",
+    "M_TW2_RequestService"
+   ],
+   "writes": [
+    "M_RB_Req_TW2_HANDLE"
+   ],
+   "action": "Assert TW2 robot request.",
+   "note": "Shared arbiter contention."
+  },
+  {
+   "id": "TW20005",
+   "module": "CAP_TOWER_2",
+   "title": "TW2 grant transition",
+   "guard": "TW2 grant active.",
+   "reads": [
+    "M_TW2_Seq_WaitRobot",
+    "M_RB_Grant_TW2_HANDLE"
+   ],
+   "writes": [
+    "M_TW2_Seq_Retract",
+    "M_TW2_Seq_WaitRobot:=0",
+    "O_RB_StartCycle",
+    "O_TW2_FeederEnable"
+   ],
+   "action": "Start robot cycle and move to retract stage.",
+   "note": "Competing start-cycle writer."
+  },
+  {
+   "id": "TW20006",
+   "module": "CAP_TOWER_2",
+   "title": "TW2 retract command",
+   "guard": "TW2 job done latch active.",
+   "reads": [
+    "M_TW2_Seq_Retract",
+    "M_RB_Done_TW2_HANDLE"
+   ],
+   "writes": [
+    "O_TW2_PusherRetract",
+    "M_TW2_PusherCmd_L",
+    "M_TW2_Seq_Done",
+    "M_TW2_Seq_Retract:=0"
+   ],
+   "action": "Command retract and set done stage.",
+   "note": "Job-specific completion."
+  },
+  {
+   "id": "TW20007",
+   "module": "CAP_TOWER_2",
+   "title": "TW2 done export",
+   "guard": "Retract confirmed in done stage.",
+   "reads": [
+    "M_TW2_Seq_Done",
+    "I_TW2_PusherRetracted"
+   ],
+   "writes": [
+    "M_TW2_DoneExport",
+    "M_TW2_PartConfirmed",
+    "O_TW2_PusherRetract"
+   ],
+   "action": "Export TW2 done.",
+   "note": "Consumed by phase."
+  },
+  {
+   "id": "TW20008",
+   "module": "CAP_TOWER_2",
+   "title": "TW2 done consume",
+   "guard": "Phase exits assembly path.",
+   "reads": [
+    "M_TW2_DoneExport",
+    "M_P_Phase_MOVE_TO_VS"
+   ],
+   "writes": [
+    "M_TW2_DoneExport:=0",
+    "M_TW2_Seq_Done:=0"
+   ],
+   "action": "Consume TW2 done latch.",
+   "note": "Stale latch control."
+  },
+  {
+   "id": "TW20009",
+   "module": "CAP_TOWER_2",
+   "title": "TW2 local fault",
+   "guard": "TW2 extend anomaly context.",
+   "reads": [
+    "M_TW2_Seq_Extend",
+    "I_TW2_PusherExtended",
+    "M_G_CycleActive"
+   ],
+   "writes": [
+    "M_TW2_FaultLocal",
+    "M_G_FaultLatched"
+   ],
+   "action": "Raise local/global fault.",
+   "note": "Cascade contribution."
+  },
+  {
+   "id": "TW20010",
+   "module": "CAP_TOWER_2",
+   "title": "TW2 reset",
+   "guard": "Global reset active.",
+   "reads": [
+    "M_G_ResetInProgress"
+   ],
+   "writes": [
+    "M_TW2_Seq_Ready:=0",
+    "M_TW2_Seq_Extend:=0",
+    "M_TW2_Seq_WaitRobot:=0",
+    "M_TW2_Seq_Retract:=0",
+    "M_TW2_Seq_Done:=0",
+    "M_TW2_RequestService:=0",
+    "M_TW2_DoneExport:=0"
+   ],
+   "action": "Clear TW2 sequence.",
+   "note": "Broad reset path."
+  },
+  {
+   "id": "VS0001",
+   "module": "VISION",
+   "title": "Vision ready",
+   "guard": "Vision phase and camera ready.",
+   "reads": [
+    "M_P_Phase_VISION",
+    "I_VS_CameraReady"
+   ],
+   "writes": [
+    "M_VS_Seq_Ready",
+    "O_VS_LightOn"
+   ],
+   "action": "Seed vision sequence.",
+   "note": "Phase-local sensing start."
+  },
+  {
+   "id": "VS0002",
+   "module": "VISION",
+   "title": "Trigger request",
+   "guard": "Vision ready in active phase.",
+   "reads": [
+    "M_VS_Seq_Ready",
+    "M_P_Phase_VISION"
+   ],
+   "writes": [
+    "M_VS_Seq_TriggerReq",
+    "M_VS_Seq_Ready",
+    "O_VS_Trigger"
+   ],
+   "action": "Raise trigger command.",
+   "note": "Pre-decomposition mixed rung."
+  },
+  {
+   "id": "VS0003",
+   "module": "VISION",
+   "title": "Trigger ack",
+   "guard": "Ack seen with trigger request.",
+   "reads": [
+    "M_VS_Seq_TriggerReq",
+    "I_VS_TriggerAck"
+   ],
+   "writes": [
+    "M_VS_Seq_WaitAck",
+    "M_VS_Seq_TriggerReq:=0",
+    "O_VS_Trigger"
+   ],
+   "action": "Move to ack-handled stage.",
+   "note": "Handshake staging."
+  },
+  {
+   "id": "VS0004",
+   "module": "VISION",
+   "title": "Wait result stage",
+   "guard": "Ack stage complete.",
+   "reads": [
+    "M_VS_Seq_WaitAck",
+    "I_VS_TriggerAck"
+   ],
+   "writes": [
+    "M_VS_Seq_WaitResult",
+    "M_VS_Seq_WaitAck:=0"
+   ],
+   "action": "Enter result wait stage.",
+   "note": "Explicit local states."
+  },
+  {
+   "id": "VS0005",
+   "module": "VISION",
+   "title": "Latch entry",
+   "guard": "Result valid arrives.",
+   "reads": [
+    "M_VS_Seq_WaitResult",
+    "I_VS_ResultValid"
+   ],
+   "writes": [
+    "M_VS_Seq_Latch",
+    "M_VS_Seq_WaitResult:=0",
+    "M_VS_LatchHold"
+   ],
+   "action": "Enter latching stage.",
+   "note": "Latched lifecycle setup."
+  },
+  {
+   "id": "VS0006",
+   "module": "VISION",
+   "title": "Latch quality OK",
+   "guard": "OK bit present in latch stage.",
+   "reads": [
+    "M_VS_Seq_Latch",
+    "I_VS_ResultOK"
+   ],
+   "writes": [
+    "M_VS_ResultOK_L",
+    "M_VS_ResultLatched",
+    "M_VS_QualityCoarse_L"
+   ],
+   "action": "Latch OK and coarse quality.",
+   "note": "S-S alias source (coarse collapse)."
+  },
+  {
+   "id": "VS0007",
+   "module": "VISION",
+   "title": "Latch quality NG",
+   "guard": "NG bit present in latch stage.",
+   "reads": [
+    "M_VS_Seq_Latch",
+    "I_VS_ResultNG"
+   ],
+   "writes": [
+    "M_VS_ResultNG_L",
+    "M_VS_ResultLatched",
+    "M_VS_QualityCoarse_L"
+   ],
+   "action": "Latch NG and same coarse quality.",
+   "note": "S-S alias source (coarse collapse)."
+  },
+  {
+   "id": "VS0008",
+   "module": "VISION",
+   "title": "Latch type A",
+   "guard": "Type-A bit present.",
+   "reads": [
+    "M_VS_Seq_Latch",
+    "I_VS_TypeA"
+   ],
+   "writes": [
+    "M_VS_TypeA_L",
+    "M_VS_AnyType_L",
+    "M_VS_ResultLatched"
+   ],
+   "action": "Latch Type A.",
+   "note": "Fine class preserved."
+  },
+  {
+   "id": "VS0009",
+   "module": "VISION",
+   "title": "Latch type B",
+   "guard": "Type-B bit present.",
+   "reads": [
+    "M_VS_Seq_Latch",
+    "I_VS_TypeB"
+   ],
+   "writes": [
+    "M_VS_TypeB_L",
+    "M_VS_AnyType_L",
+    "M_VS_ResultLatched"
+   ],
+   "action": "Latch Type B.",
+   "note": "Fine class preserved."
+  },
+  {
+   "id": "VS0010",
+   "module": "VISION",
+   "title": "Latch type C",
+   "guard": "Type-C bit present.",
+   "reads": [
+    "M_VS_Seq_Latch",
+    "I_VS_TypeC"
+   ],
+   "writes": [
+    "M_VS_TypeC_L",
+    "M_VS_AnyType_L",
+    "M_VS_ResultLatched"
+   ],
+   "action": "Latch Type C.",
+   "note": "Routes to AST branch."
+  },
+  {
+   "id": "VS0011",
+   "module": "VISION",
+   "title": "Latch type NONE",
+   "guard": "No explicit A/B/C retained.",
+   "reads": [
+    "M_VS_Seq_Latch",
+    "M_VS_AnyType_L=0",
+    "I_VS_ResultValid"
+   ],
+   "writes": [
+    "M_VS_TypeNONE_L",
+    "M_VS_ResultLatched"
+   ],
+   "action": "Latch NONE class fallback.",
+   "note": "Uncertain classification path."
+  },
+  {
+   "id": "VS0012",
+   "module": "VISION",
+   "title": "Vision done",
+   "guard": "Any result latched.",
+   "reads": [
+    "M_VS_ResultLatched",
+    "M_VS_Seq_Latch"
+   ],
+   "writes": [
+    "M_VS_Seq_Done",
+    "M_VS_DONE",
+    "M_VS_Seq_Latch:=0",
+    "O_VS_LightOn"
+   ],
+   "action": "Close vision cycle and export done.",
+   "note": "Drives phase transition."
+  },
+  {
+   "id": "VS0013",
+   "module": "VISION",
+   "title": "Result consumed",
+   "guard": "Final classify stage active.",
+   "reads": [
+    "M_VS_Seq_Done",
+    "M_FN_Seq_Classify"
+   ],
+   "writes": [
+    "M_VS_ResultConsumed",
+    "M_VS_Seq_Done:=0",
+    "M_VS_LatchHold:=0"
+   ],
+   "action": "Consume vision result lifecycle.",
+   "note": "Cross-layer latch closure."
+  },
+  {
+   "id": "VS0014",
+   "module": "VISION",
+   "title": "Alias propagation hook",
+   "guard": "Coarse quality active.",
+   "reads": [
+    "M_VS_QualityCoarse_L",
+    "M_VS_ResultLatched"
+   ],
+   "writes": [
+    "M_CV_RoutingLatched",
+    "M_P_TransitionWindow"
+   ],
+   "action": "Propagate coarse pressure to routing/transition.",
+   "note": "S-S to T/A cascade bridge."
+  },
+  {
+   "id": "VS0015",
+   "module": "VISION",
+   "title": "Vision reset",
+   "guard": "Global reset active.",
+   "reads": [
+    "M_G_ResetInProgress"
+   ],
+   "writes": [
+    "M_VS_Seq_Ready:=0",
+    "M_VS_Seq_TriggerReq:=0",
+    "M_VS_Seq_WaitAck:=0",
+    "M_VS_Seq_WaitResult:=0",
+    "M_VS_Seq_Latch:=0",
+    "M_VS_Seq_Done:=0",
+    "M_VS_ResultOK_L:=0",
+    "M_VS_ResultNG_L:=0",
+    "M_VS_TypeA_L:=0",
+    "M_VS_TypeB_L:=0",
+    "M_VS_TypeC_L:=0",
+    "M_VS_TypeNONE_L:=0",
+    "M_VS_ResultLatched:=0",
+    "M_VS_ResultConsumed:=0",
+    "M_VS_DONE:=0",
+    "M_VS_QualityCoarse_L:=0",
+    "M_VS_AnyType_L:=0",
+    "M_VS_LatchHold:=0"
+   ],
+   "action": "Clear all vision latches.",
+   "note": "Large reset footprint."
+  },
+  {
+   "id": "RB0001",
+   "module": "ROBOT_ARBITER",
+   "title": "Service window",
+   "guard": "Run active, robot ready, no busy/fault, no safety stop latch.",
+   "reads": [
+    "M_G_PLC_Run",
+    "I_RB_Ready",
+    "M_RB_Busy=0",
+    "M_G_FaultLatched=0",
+    "M_RB_SafetyStopReq=0"
+   ],
+   "writes": [
+    "M_RB_GrantAny"
+   ],
+   "action": "Open grant window.",
+   "note": "Shared-resource window is gated by the retrofit safety-stop latch, but may still trail already-issued motion."
+  },
+  {
+   "id": "RB0002",
+   "module": "ROBOT_ARBITER",
+   "title": "Capture AST store req",
+   "guard": "AST store request active.",
+   "reads": [
+    "M_AST_StoreReq",
+    "M_P_RouteToAST"
+   ],
+   "writes": [
+    "M_RB_Req_AST_STORE"
+   ],
+   "action": "Latch AST store request.",
+   "note": "Storage contributes to contention."
+  },
+  {
+   "id": "RB0003",
+   "module": "ROBOT_ARBITER",
+   "title": "Capture AST retrieve req",
+   "guard": "AST retrieve request active.",
+   "reads": [
+    "M_AST_RetrieveReq",
+    "I_AST_RetrieveRequest"
+   ],
+   "writes": [
+    "M_RB_Req_AST_RETRIEVE"
+   ],
+   "action": "Latch AST retrieve request.",
+   "note": "Storage contributes to contention."
+  },
+  {
+   "id": "RB0004",
+   "module": "ROBOT_ARBITER",
+   "title": "Select AS",
+   "guard": "AS req with no busy/higher lock.",
+   "reads": [
+    "M_RB_Req_AS_PLACE",
+    "M_RB_Busy=0"
+   ],
+   "writes": [
+    "M_RB_Select_AS_PLACE"
+   ],
+   "action": "Set AS select.",
+   "note": "Priority stage 1."
+  },
+  {
+   "id": "RB0005",
+   "module": "ROBOT_ARBITER",
+   "title": "Select TW1",
+   "guard": "TW1 req with AS not selected.",
+   "reads": [
+    "M_RB_Req_TW1_HANDLE",
+    "M_RB_Select_AS_PLACE=0"
+   ],
+   "writes": [
+    "M_RB_Select_TW1_HANDLE"
+   ],
+   "action": "Set TW1 select.",
+   "note": "Priority stage 2."
+  },
+  {
+   "id": "RB0006",
+   "module": "ROBOT_ARBITER",
+   "title": "Select TW2",
+   "guard": "TW2 req with higher selections off.",
+   "reads": [
+    "M_RB_Req_TW2_HANDLE",
+    "M_RB_Select_AS_PLACE=0",
+    "M_RB_Select_TW1_HANDLE=0"
+   ],
+   "writes": [
+    "M_RB_Select_TW2_HANDLE"
+   ],
+   "action": "Set TW2 select.",
+   "note": "Priority stage 3."
+  },
+  {
+   "id": "RB0007",
+   "module": "ROBOT_ARBITER",
+   "title": "Select AST store",
+   "guard": "AST store req with higher selections off.",
+   "reads": [
+    "M_RB_Req_AST_STORE",
+    "M_RB_Select_AS_PLACE=0",
+    "M_RB_Select_TW1_HANDLE=0",
+    "M_RB_Select_TW2_HANDLE=0"
+   ],
+   "writes": [
+    "M_RB_Select_AST_STORE"
+   ],
+   "action": "Set AST store select.",
+   "note": "Priority stage 4."
+  },
+  {
+   "id": "RB0008",
+   "module": "ROBOT_ARBITER",
+   "title": "Select AST retrieve",
+   "guard": "AST retrieve req with higher selections off.",
+   "reads": [
+    "M_RB_Req_AST_RETRIEVE",
+    "M_RB_Select_AS_PLACE=0",
+    "M_RB_Select_TW1_HANDLE=0",
+    "M_RB_Select_TW2_HANDLE=0",
+    "M_RB_Select_AST_STORE=0"
+   ],
+   "writes": [
+    "M_RB_Select_AST_RETRIEVE"
+   ],
+   "action": "Set AST retrieve select.",
+   "note": "Priority stage 5."
+  },
+  {
+   "id": "RB0009_OR1",
+   "module": "ROBOT_ARBITER",
+   "title": "Select->grant+code",
+   "guard": "Any select active in service window.",
+   "reads": [
+    "M_RB_Select_AS_PLACE",
+    "M_RB_GrantAny"
+   ],
+   "writes": [
+    "M_RB_Grant_AS_PLACE",
+    "M_RB_Grant_TW1_HANDLE",
+    "M_RB_Grant_TW2_HANDLE",
+    "M_RB_Grant_AST_STORE",
+    "M_RB_Grant_AST_RETRIEVE",
+    "O_RB_SelectCode0",
+    "O_RB_SelectCode1",
+    "O_RB_SelectCode2"
+   ],
+   "action": "Emit grants and select codes.",
+   "note": "A-layer multi-writer hotspot. [OR branch 1 of 5 of rung RB0009]"
+  },
+  {
+   "id": "RB0009_OR2",
+   "module": "ROBOT_ARBITER",
+   "title": "Select->grant+code",
+   "guard": "Any select active in service window.",
+   "reads": [
+    "M_RB_Select_TW1_HANDLE",
+    "M_RB_GrantAny"
+   ],
+   "writes": [
+    "M_RB_Grant_AS_PLACE",
+    "M_RB_Grant_TW1_HANDLE",
+    "M_RB_Grant_TW2_HANDLE",
+    "M_RB_Grant_AST_STORE",
+    "M_RB_Grant_AST_RETRIEVE",
+    "O_RB_SelectCode0",
+    "O_RB_SelectCode1",
+    "O_RB_SelectCode2"
+   ],
+   "action": "Emit grants and select codes.",
+   "note": "A-layer multi-writer hotspot. [OR branch 2 of 5 of rung RB0009]"
+  },
+  {
+   "id": "RB0009_OR3",
+   "module": "ROBOT_ARBITER",
+   "title": "Select->grant+code",
+   "guard": "Any select active in service window.",
+   "reads": [
+    "M_RB_Select_TW2_HANDLE",
+    "M_RB_GrantAny"
+   ],
+   "writes": [
+    "M_RB_Grant_AS_PLACE",
+    "M_RB_Grant_TW1_HANDLE",
+    "M_RB_Grant_TW2_HANDLE",
+    "M_RB_Grant_AST_STORE",
+    "M_RB_Grant_AST_RETRIEVE",
+    "O_RB_SelectCode0",
+    "O_RB_SelectCode1",
+    "O_RB_SelectCode2"
+   ],
+   "action": "Emit grants and select codes.",
+   "note": "A-layer multi-writer hotspot. [OR branch 3 of 5 of rung RB0009]"
+  },
+  {
+   "id": "RB0009_OR4",
+   "module": "ROBOT_ARBITER",
+   "title": "Select->grant+code",
+   "guard": "Any select active in service window.",
+   "reads": [
+    "M_RB_Select_AST_STORE",
+    "M_RB_GrantAny"
+   ],
+   "writes": [
+    "M_RB_Grant_AS_PLACE",
+    "M_RB_Grant_TW1_HANDLE",
+    "M_RB_Grant_TW2_HANDLE",
+    "M_RB_Grant_AST_STORE",
+    "M_RB_Grant_AST_RETRIEVE",
+    "O_RB_SelectCode0",
+    "O_RB_SelectCode1",
+    "O_RB_SelectCode2"
+   ],
+   "action": "Emit grants and select codes.",
+   "note": "A-layer multi-writer hotspot. [OR branch 4 of 5 of rung RB0009]"
+  },
+  {
+   "id": "RB0009_OR5",
+   "module": "ROBOT_ARBITER",
+   "title": "Select->grant+code",
+   "guard": "Any select active in service window.",
+   "reads": [
+    "M_RB_Select_AST_RETRIEVE",
+    "M_RB_GrantAny"
+   ],
+   "writes": [
+    "M_RB_Grant_AS_PLACE",
+    "M_RB_Grant_TW1_HANDLE",
+    "M_RB_Grant_TW2_HANDLE",
+    "M_RB_Grant_AST_STORE",
+    "M_RB_Grant_AST_RETRIEVE",
+    "O_RB_SelectCode0",
+    "O_RB_SelectCode1",
+    "O_RB_SelectCode2"
+   ],
+   "action": "Emit grants and select codes.",
+   "note": "A-layer multi-writer hotspot. [OR branch 5 of 5 of rung RB0009]"
+  },
+  {
+   "id": "RB0010_OR1",
+   "module": "ROBOT_ARBITER",
+   "title": "Grant->job start",
+   "guard": "Any grant active and robot home.",
+   "reads": [
+    "M_RB_Grant_AS_PLACE",
+    "I_RB_AtHome"
+   ],
+   "writes": [
+    "M_RB_Busy",
+    "O_RB_StartCycle",
+    "M_RB_Job_AS_PLACE",
+    "M_RB_Job_TW1_HANDLE",
+    "M_RB_Job_TW2_HANDLE",
+    "M_RB_Job_AST_STORE",
+    "M_RB_Job_AST_RETRIEVE"
+   ],
+   "action": "Set busy and active-job latches.",
+   "note": "Normal production launch; can structurally compete with retrofit safety-stop logic. [OR branch 1 of 5 of rung RB0010]"
+  },
+  {
+   "id": "RB0010_OR2",
+   "module": "ROBOT_ARBITER",
+   "title": "Grant->job start",
+   "guard": "Any grant active and robot home.",
+   "reads": [
+    "M_RB_Grant_TW1_HANDLE",
+    "I_RB_AtHome"
+   ],
+   "writes": [
+    "M_RB_Busy",
+    "O_RB_StartCycle",
+    "M_RB_Job_AS_PLACE",
+    "M_RB_Job_TW1_HANDLE",
+    "M_RB_Job_TW2_HANDLE",
+    "M_RB_Job_AST_STORE",
+    "M_RB_Job_AST_RETRIEVE"
+   ],
+   "action": "Set busy and active-job latches.",
+   "note": "Normal production launch; can structurally compete with retrofit safety-stop logic. [OR branch 2 of 5 of rung RB0010]"
+  },
+  {
+   "id": "RB0010_OR3",
+   "module": "ROBOT_ARBITER",
+   "title": "Grant->job start",
+   "guard": "Any grant active and robot home.",
+   "reads": [
+    "M_RB_Grant_TW2_HANDLE",
+    "I_RB_AtHome"
+   ],
+   "writes": [
+    "M_RB_Busy",
+    "O_RB_StartCycle",
+    "M_RB_Job_AS_PLACE",
+    "M_RB_Job_TW1_HANDLE",
+    "M_RB_Job_TW2_HANDLE",
+    "M_RB_Job_AST_STORE",
+    "M_RB_Job_AST_RETRIEVE"
+   ],
+   "action": "Set busy and active-job latches.",
+   "note": "Normal production launch; can structurally compete with retrofit safety-stop logic. [OR branch 3 of 5 of rung RB0010]"
+  },
+  {
+   "id": "RB0010_OR4",
+   "module": "ROBOT_ARBITER",
+   "title": "Grant->job start",
+   "guard": "Any grant active and robot home.",
+   "reads": [
+    "M_RB_Grant_AST_STORE",
+    "I_RB_AtHome"
+   ],
+   "writes": [
+    "M_RB_Busy",
+    "O_RB_StartCycle",
+    "M_RB_Job_AS_PLACE",
+    "M_RB_Job_TW1_HANDLE",
+    "M_RB_Job_TW2_HANDLE",
+    "M_RB_Job_AST_STORE",
+    "M_RB_Job_AST_RETRIEVE"
+   ],
+   "action": "Set busy and active-job latches.",
+   "note": "Normal production launch; can structurally compete with retrofit safety-stop logic. [OR branch 4 of 5 of rung RB0010]"
+  },
+  {
+   "id": "RB0010_OR5",
+   "module": "ROBOT_ARBITER",
+   "title": "Grant->job start",
+   "guard": "Any grant active and robot home.",
+   "reads": [
+    "M_RB_Grant_AST_RETRIEVE",
+    "I_RB_AtHome"
+   ],
+   "writes": [
+    "M_RB_Busy",
+    "O_RB_StartCycle",
+    "M_RB_Job_AS_PLACE",
+    "M_RB_Job_TW1_HANDLE",
+    "M_RB_Job_TW2_HANDLE",
+    "M_RB_Job_AST_STORE",
+    "M_RB_Job_AST_RETRIEVE"
+   ],
+   "action": "Set busy and active-job latches.",
+   "note": "Normal production launch; can structurally compete with retrofit safety-stop logic. [OR branch 5 of 5 of rung RB0010]"
+  },
+  {
+   "id": "RB0011",
+   "module": "ROBOT_ARBITER",
+   "title": "Busy feedback reinforce",
+   "guard": "Busy feedback high.",
+   "reads": [
+    "I_RB_BusyFb",
+    "M_RB_Busy"
+   ],
+   "writes": [
+    "M_RB_Busy",
+    "O_RB_StartCycle"
+   ],
+   "action": "Reinforce busy/start-cycle.",
+   "note": "Busy/start reinforcement can structurally overlap with retrofit safety-stop logic."
+  },
+  {
+   "id": "RB0012",
+   "module": "ROBOT_ARBITER",
+   "title": "AS job done",
+   "guard": "AS job done pulse with grip OK.",
+   "reads": [
+    "M_RB_Job_AS_PLACE",
+    "I_RB_JobDonePulse",
+    "I_RB_GripOK"
+   ],
+   "writes": [
+    "M_RB_Done_AS_PLACE",
+    "M_RB_Busy",
+    "M_RB_Req_AS_PLACE",
+    "M_RB_Job_AS_PLACE:=0"
+   ],
+   "action": "Close AS job.",
+   "note": "Job-specific done path."
+  },
+  {
+   "id": "RB0013",
+   "module": "ROBOT_ARBITER",
+   "title": "TW1 job done",
+   "guard": "TW1 job done pulse.",
+   "reads": [
+    "M_RB_Job_TW1_HANDLE",
+    "I_RB_JobDonePulse"
+   ],
+   "writes": [
+    "M_RB_Done_TW1_HANDLE",
+    "M_RB_Busy",
+    "M_RB_Req_TW1_HANDLE",
+    "M_RB_Job_TW1_HANDLE:=0"
+   ],
+   "action": "Close TW1 job.",
+   "note": "Job-specific done path."
+  },
+  {
+   "id": "RB0014",
+   "module": "ROBOT_ARBITER",
+   "title": "TW2 job done",
+   "guard": "TW2 job done pulse.",
+   "reads": [
+    "M_RB_Job_TW2_HANDLE",
+    "I_RB_JobDonePulse"
+   ],
+   "writes": [
+    "M_RB_Done_TW2_HANDLE",
+    "M_RB_Busy",
+    "M_RB_Req_TW2_HANDLE",
+    "M_RB_Job_TW2_HANDLE:=0"
+   ],
+   "action": "Close TW2 job.",
+   "note": "Job-specific done path."
+  },
+  {
+   "id": "RB0015",
+   "module": "ROBOT_ARBITER",
+   "title": "AST store done",
+   "guard": "AST store done pulse.",
+   "reads": [
+    "M_RB_Job_AST_STORE",
+    "I_RB_JobDonePulse"
+   ],
+   "writes": [
+    "M_RB_Done_AST_STORE",
+    "M_RB_Busy",
+    "M_RB_Req_AST_STORE",
+    "M_RB_Job_AST_STORE:=0"
+   ],
+   "action": "Close AST store job.",
+   "note": "Storage completion path."
+  },
+  {
+   "id": "RB0016",
+   "module": "ROBOT_ARBITER",
+   "title": "AST retrieve done",
+   "guard": "AST retrieve done pulse.",
+   "reads": [
+    "M_RB_Job_AST_RETRIEVE",
+    "I_RB_JobDonePulse"
+   ],
+   "writes": [
+    "M_RB_Done_AST_RETRIEVE",
+    "M_RB_Busy",
+    "M_RB_Req_AST_RETRIEVE",
+    "M_RB_Job_AST_RETRIEVE:=0"
+   ],
+   "action": "Close AST retrieve job.",
+   "note": "Storage completion path."
+  },
+  {
+   "id": "RB0017_OR1",
+   "module": "ROBOT_ARBITER",
+   "title": "Clear grants on busy/fault",
+   "guard": "Busy or fault active.",
+   "reads": [
+    "M_RB_Busy"
+   ],
+   "writes": [
+    "M_RB_Grant_AS_PLACE:=0",
+    "M_RB_Grant_TW1_HANDLE:=0",
+    "M_RB_Grant_TW2_HANDLE:=0",
+    "M_RB_Grant_AST_STORE:=0",
+    "M_RB_Grant_AST_RETRIEVE:=0",
+    "O_RB_StartCycle:=0"
+   ],
+   "action": "Clear grants and suppress start-cycle.",
+   "note": "Competes with launch rules. [OR branch 1 of 2 of rung RB0017]"
+  },
+  {
+   "id": "RB0017_OR2",
+   "module": "ROBOT_ARBITER",
+   "title": "Clear grants on busy/fault",
+   "guard": "Busy or fault active.",
+   "reads": [
+    "M_G_FaultLatched"
+   ],
+   "writes": [
+    "M_RB_Grant_AS_PLACE:=0",
+    "M_RB_Grant_TW1_HANDLE:=0",
+    "M_RB_Grant_TW2_HANDLE:=0",
+    "M_RB_Grant_AST_STORE:=0",
+    "M_RB_Grant_AST_RETRIEVE:=0",
+    "O_RB_StartCycle:=0"
+   ],
+   "action": "Clear grants and suppress start-cycle.",
+   "note": "Competes with launch rules. [OR branch 2 of 2 of rung RB0017]"
+  },
+  {
+   "id": "RB0018",
+   "module": "ROBOT_ARBITER",
+   "title": "Robot fault escalation",
+   "guard": "Robot fault input active.",
+   "reads": [
+    "I_RB_Fault"
+   ],
+   "writes": [
+    "M_RB_FaultLatched",
+    "M_G_FaultLatched",
+    "O_RB_Reset"
+   ],
+   "action": "Escalate and issue robot reset.",
+   "note": "Global cascade hook."
+  },
+  {
+   "id": "RB0019",
+   "module": "ROBOT_ARBITER",
+   "title": "Done clear in transition",
+   "guard": "Transition window with done latches set.",
+   "reads": [
+    "M_RB_Done_AS_PLACE",
+    "M_RB_Done_TW1_HANDLE",
+    "M_RB_Done_TW2_HANDLE",
+    "M_P_TransitionWindow"
+   ],
+   "writes": [
+    "M_RB_Done_AS_PLACE:=0",
+    "M_RB_Done_TW1_HANDLE:=0",
+    "M_RB_Done_TW2_HANDLE:=0"
+   ],
+   "action": "Clear selected done latches.",
+   "note": "Potential race/stale-latch pattern."
+  },
+  {
+   "id": "RB0020",
+   "module": "ROBOT_ARBITER",
+   "title": "Arbiter reset",
+   "guard": "Global reset active.",
+   "reads": [
+    "M_G_ResetInProgress"
+   ],
+   "writes": [
+    "M_RB_Req_AS_PLACE:=0",
+    "M_RB_Req_TW1_HANDLE:=0",
+    "M_RB_Req_TW2_HANDLE:=0",
+    "M_RB_Req_AST_STORE:=0",
+    "M_RB_Req_AST_RETRIEVE:=0",
+    "M_RB_Select_AS_PLACE:=0",
+    "M_RB_Select_TW1_HANDLE:=0",
+    "M_RB_Select_TW2_HANDLE:=0",
+    "M_RB_Select_AST_STORE:=0",
+    "M_RB_Select_AST_RETRIEVE:=0",
+    "M_RB_Grant_AS_PLACE:=0",
+    "M_RB_Grant_TW1_HANDLE:=0",
+    "M_RB_Grant_TW2_HANDLE:=0",
+    "M_RB_Grant_AST_STORE:=0",
+    "M_RB_Grant_AST_RETRIEVE:=0",
+    "M_RB_Busy:=0",
+    "M_RB_Job_AS_PLACE:=0",
+    "M_RB_Job_TW1_HANDLE:=0",
+    "M_RB_Job_TW2_HANDLE:=0",
+    "M_RB_Job_AST_STORE:=0",
+    "M_RB_Job_AST_RETRIEVE:=0",
+    "M_RB_SafetyStopReq:=0"
+   ],
+   "action": "Clear arbiter request/select/grant/job state.",
+   "note": "Large reset footprint, including robot safety-stop latch."
+  },
+  {
+   "id": "RB0021",
+   "module": "ROBOT_ARBITER",
+   "title": "Fence intrusion safety stop",
+   "guard": "Fence door open with worker in robot area (any operating state).",
+   "reads": [
+    "I_SYS_GuardDoorClosed=0",
+    "I_RB_WorkerInCell"
+   ],
+   "writes": [
+    "M_RB_SafetyStopReq",
+    "M_G_FaultLatched",
+    "M_RB_Busy:=0",
+    "O_RB_StartCycle:=0"
+   ],
+   "action": "Latch robot safety stop request and force robot motion stop.",
+   "note": "Retrofit worker-intervention interlock that can structurally conflict with production robot-motion rules."
+  },
+  {
+   "id": "CV0001",
+   "module": "CONVEYOR_ROUTING",
+   "title": "Seg1 move",
+   "guard": "Transfer to AS permitted.",
+   "reads": [
+    "M_P_Phase_MOVE_TO_AS",
+    "M_P_TransferPermit_AS"
+   ],
+   "writes": [
+    "M_CV_Seg1_MoveCmd",
+    "O_CV_Seg1_Run"
+   ],
+   "action": "Run seg1.",
+   "note": "Phase + conveyor coupling."
+  },
+  {
+   "id": "CV0002",
+   "module": "CONVEYOR_ROUTING",
+   "title": "AS arrival latch",
+   "guard": "Pallet reaches AS.",
+   "reads": [
+    "I_CV_Pallet_At_AS",
+    "M_P_Phase_MOVE_TO_AS"
+   ],
+   "writes": [
+    "M_CV_Latch_At_AS",
+    "O_CV_StopGate_AS",
+    "M_CV_Seg1_MoveCmd"
+   ],
+   "action": "Latch AS and gate stop.",
+   "note": "Shared gate output."
+  },
+  {
+   "id": "CV0003",
+   "module": "CONVEYOR_ROUTING",
+   "title": "Seg2 move",
+   "guard": "Transfer to VS permitted after assembly done.",
+   "reads": [
+    "M_P_Phase_MOVE_TO_VS",
+    "M_P_TransferPermit_VS",
+    "M_AS_DoneExport"
+   ],
+   "writes": [
+    "M_CV_Seg2_MoveCmd",
+    "O_CV_Seg2_Run"
+   ],
+   "action": "Run seg2.",
+   "note": "AS->CV coupling."
+  },
+  {
+   "id": "CV0004",
+   "module": "CONVEYOR_ROUTING",
+   "title": "VS arrival latch",
+   "guard": "Pallet reaches VS.",
+   "reads": [
+    "I_CV_Pallet_At_VS",
+    "M_P_Phase_MOVE_TO_VS"
+   ],
+   "writes": [
+    "M_CV_Latch_At_VS",
+    "O_CV_StopGate_VS",
+    "M_CV_Seg2_MoveCmd"
+   ],
+   "action": "Latch VS and gate stop.",
+   "note": "Shared gate output."
+  },
+  {
+   "id": "CV0005",
+   "module": "CONVEYOR_ROUTING",
+   "title": "Seg3 move",
+   "guard": "Transfer to FN permitted after vision done.",
+   "reads": [
+    "M_P_Phase_MOVE_TO_FN",
+    "M_P_TransferPermit_FN",
+    "M_VS_DONE"
+   ],
+   "writes": [
+    "M_CV_Seg3_MoveCmd",
+    "O_CV_Seg3_Run"
+   ],
+   "action": "Run seg3.",
+   "note": "VS->CV coupling."
+  },
+  {
+   "id": "CV0006",
+   "module": "CONVEYOR_ROUTING",
+   "title": "FN arrival latch",
+   "guard": "Pallet reaches FN.",
+   "reads": [
+    "I_CV_Pallet_At_FN",
+    "M_P_Phase_MOVE_TO_FN"
+   ],
+   "writes": [
+    "M_CV_Latch_At_FN",
+    "O_CV_StopGate_FN",
+    "M_CV_Seg3_MoveCmd"
+   ],
+   "action": "Latch FN and gate stop.",
+   "note": "Shared gate output."
+  },
+  {
+   "id": "CV0007_OR1",
+   "module": "CONVEYOR_ROUTING",
+   "title": "Route accept",
+   "guard": "OK result with type A/B context.",
+   "reads": [
+    "M_VS_ResultOK_L",
+    "M_VS_TypeA_L",
+    "M_VS_ResultLatched"
+   ],
+   "writes": [
+    "M_CV_RouteToAccept",
+    "M_CV_RoutingLatched"
+   ],
+   "action": "Latch accept route.",
+   "note": "Fine sensing path. [OR branch 1 of 2 of rung CV0007]"
+  },
+  {
+   "id": "CV0007_OR2",
+   "module": "CONVEYOR_ROUTING",
+   "title": "Route accept",
+   "guard": "OK result with type A/B context.",
+   "reads": [
+    "M_VS_ResultOK_L",
+    "M_VS_TypeB_L",
+    "M_VS_ResultLatched"
+   ],
+   "writes": [
+    "M_CV_RouteToAccept",
+    "M_CV_RoutingLatched"
+   ],
+   "action": "Latch accept route.",
+   "note": "Fine sensing path. [OR branch 2 of 2 of rung CV0007]"
+  },
+  {
+   "id": "CV0008",
+   "module": "CONVEYOR_ROUTING",
+   "title": "Route reject",
+   "guard": "NG result latched.",
+   "reads": [
+    "M_VS_ResultNG_L",
+    "M_VS_ResultLatched"
+   ],
+   "writes": [
+    "M_CV_RouteToReject",
+    "M_CV_RoutingLatched"
+   ],
+   "action": "Latch reject route.",
+   "note": "Competes with AST route."
+  },
+  {
+   "id": "CV0009",
+   "module": "CONVEYOR_ROUTING",
+   "title": "Route AST",
+   "guard": "Route-to-AST pressure with coarse quality.",
+   "reads": [
+    "M_P_RouteToAST",
+    "M_VS_QualityCoarse_L",
+    "M_VS_TypeC_L"
+   ],
+   "writes": [
+    "M_CV_RouteToAST",
+    "M_CV_DivertActive",
+    "O_CV_DivertToAST"
+   ],
+   "action": "Latch AST route and divert command.",
+   "note": "S-S to A cascade point."
+  },
+  {
+   "id": "CV0010",
+   "module": "CONVEYOR_ROUTING",
+   "title": "FN gate arbitration",
+   "guard": "Final phase with route pressure.",
+   "reads": [
+    "M_P_Phase_FINAL",
+    "M_CV_RouteToAST",
+    "M_CV_RouteToReject"
+   ],
+   "writes": [
+    "O_CV_StopGate_FN",
+    "O_CV_DivertToAST"
+   ],
+   "action": "Drive FN stop/divert outputs.",
+   "note": "A-layer output competition."
+  },
+  {
+   "id": "CV0011_OR1",
+   "module": "CONVEYOR_ROUTING",
+   "title": "Interlock suppress run",
+   "guard": "Fault/reset/hold active.",
+   "reads": [
+    "M_G_FaultLatched"
+   ],
+   "writes": [
+    "M_CV_MovePermit",
+    "O_CV_Seg1_Run:=0",
+    "O_CV_Seg2_Run:=0",
+    "O_CV_Seg3_Run:=0"
+   ],
+   "action": "Suppress segment outputs.",
+   "note": "Competes with run writers. [OR branch 1 of 3 of rung CV0011]"
+  },
+  {
+   "id": "CV0011_OR2",
+   "module": "CONVEYOR_ROUTING",
+   "title": "Interlock suppress run",
+   "guard": "Fault/reset/hold active.",
+   "reads": [
+    "M_G_ResetInProgress"
+   ],
+   "writes": [
+    "M_CV_MovePermit",
+    "O_CV_Seg1_Run:=0",
+    "O_CV_Seg2_Run:=0",
+    "O_CV_Seg3_Run:=0"
+   ],
+   "action": "Suppress segment outputs.",
+   "note": "Competes with run writers. [OR branch 2 of 3 of rung CV0011]"
+  },
+  {
+   "id": "CV0011_OR3",
+   "module": "CONVEYOR_ROUTING",
+   "title": "Interlock suppress run",
+   "guard": "Fault/reset/hold active.",
+   "reads": [
+    "M_P_PhaseHold"
+   ],
+   "writes": [
+    "M_CV_MovePermit",
+    "O_CV_Seg1_Run:=0",
+    "O_CV_Seg2_Run:=0",
+    "O_CV_Seg3_Run:=0"
+   ],
+   "action": "Suppress segment outputs.",
+   "note": "Competes with run writers. [OR branch 3 of 3 of rung CV0011]"
+  },
+  {
+   "id": "CV0012",
+   "module": "CONVEYOR_ROUTING",
+   "title": "Conveyor reset",
+   "guard": "Global reset active.",
+   "reads": [
+    "M_G_ResetInProgress"
+   ],
+   "writes": [
+    "M_CV_Seg1_MoveCmd:=0",
+    "M_CV_Seg2_MoveCmd:=0",
+    "M_CV_Seg3_MoveCmd:=0",
+    "M_CV_Latch_At_AS:=0",
+    "M_CV_Latch_At_VS:=0",
+    "M_CV_Latch_At_FN:=0",
+    "M_CV_RouteToReject:=0",
+    "M_CV_RouteToAccept:=0",
+    "M_CV_RouteToAST:=0",
+    "M_CV_RoutingLatched:=0",
+    "M_CV_DivertActive:=0"
+   ],
+   "action": "Clear move and routing latches.",
+   "note": "Large reset footprint."
+  },
+  {
+   "id": "CV0013",
+   "module": "CONVEYOR_ROUTING",
+   "title": "AS release overlap",
+   "guard": "Assembly done while still in assembly phase.",
+   "reads": [
+    "M_AS_DoneExport",
+    "I_CV_AS_Clear",
+    "M_P_Phase_ASSEMBLY"
+   ],
+   "writes": [
+    "O_CV_Seg1_Run",
+    "O_CV_StopGate_AS"
+   ],
+   "action": "Partially release AS transfer path.",
+   "note": "Output overlap with AS logic."
+  },
+  {
+   "id": "CV0014",
+   "module": "CONVEYOR_ROUTING",
+   "title": "FN discharge overlap",
+   "guard": "Final discharge requested.",
+   "reads": [
+    "M_FN_DischargeReq",
+    "I_FN_DischargeClear",
+    "M_P_Phase_FINAL"
+   ],
+   "writes": [
+    "O_CV_Seg3_Run",
+    "O_CV_StopGate_FN"
+   ],
+   "action": "Align seg3 motion with discharge.",
+   "note": "Output overlap with FN logic."
+  },
+  {
+   "id": "FN0001",
+   "module": "FINAL_HANDLING",
+   "title": "Final ready",
+   "guard": "Final phase with pallet at FN.",
+   "reads": [
+    "M_P_Phase_FINAL",
+    "M_CV_Latch_At_FN"
+   ],
+   "writes": [
+    "M_FN_Seq_Ready"
+   ],
+   "action": "Seed final sequence.",
+   "note": "Local one-hot stage."
+  },
+  {
+   "id": "FN0002",
+   "module": "FINAL_HANDLING",
+   "title": "Classify accept",
+   "guard": "Accept route context active.",
+   "reads": [
+    "M_FN_Seq_Ready",
+    "M_VS_ResultOK_L",
+    "M_CV_RouteToAccept"
+   ],
+   "writes": [
+    "M_FN_Seq_Classify",
+    "M_FN_AcceptReq",
+    "O_FN_AcceptGate"
+   ],
+   "action": "Command accept path.",
+   "note": "Consumes fine sensing result."
+  },
+  {
+   "id": "FN0003",
+   "module": "FINAL_HANDLING",
+   "title": "Classify reject",
+   "guard": "Reject route context active.",
+   "reads": [
+    "M_FN_Seq_Ready",
+    "M_VS_ResultNG_L",
+    "M_CV_RouteToReject",
+    "I_FN_RejectBinNotFull"
+   ],
+   "writes": [
+    "M_FN_Seq_Classify",
+    "M_FN_RejectReq",
+    "O_FN_RejectGate"
+   ],
+   "action": "Command reject path.",
+   "note": "Route gate writer."
+  },
+  {
+   "id": "FN0004",
+   "module": "FINAL_HANDLING",
+   "title": "Classify AST",
+   "guard": "AST route context active.",
+   "reads": [
+    "M_FN_Seq_Ready",
+    "M_CV_RouteToAST",
+    "M_P_RouteToAST"
+   ],
+   "writes": [
+    "M_FN_Seq_Classify",
+    "M_FN_ToASTReq",
+    "O_FN_RejectGate"
+   ],
+   "action": "Forward to AST branch.",
+   "note": "Shares gate output with reject path."
+  },
+  {
+   "id": "FN0005",
+   "module": "FINAL_HANDLING",
+   "title": "Discharge request",
+   "guard": "Classified part with clear discharge lane.",
+   "reads": [
+    "M_FN_Seq_Classify",
+    "I_FN_DischargeClear"
+   ],
+   "writes": [
+    "M_FN_Seq_Discharge",
+    "M_FN_DischargeReq",
+    "O_FN_DischargeRun",
+    "O_CV_StopGate_FN"
+   ],
+   "action": "Start discharge.",
+   "note": "Shared output with conveyor."
+  },
+  {
+   "id": "FN0006",
+   "module": "FINAL_HANDLING",
+   "title": "Discharge done",
+   "guard": "FN clear feedback during discharge stage.",
+   "reads": [
+    "M_FN_Seq_Discharge",
+    "I_CV_FN_Clear"
+   ],
+   "writes": [
+    "M_FN_DischargeDone",
+    "M_FN_Seq_Done",
+    "M_FN_Seq_Discharge:=0",
+    "O_FN_DischargeRun"
+   ],
+   "action": "Close discharge stage.",
+   "note": "Feeds cycle closure."
+  },
+  {
+   "id": "FN0007",
+   "module": "FINAL_HANDLING",
+   "title": "Final done export",
+   "guard": "Done stage active in final phase.",
+   "reads": [
+    "M_FN_Seq_Done",
+    "M_P_Phase_FINAL"
+   ],
+   "writes": [
+    "M_FN_FinalDoneExport",
+    "M_FN_Seq_Done"
+   ],
+   "action": "Export final done latch.",
+   "note": "Used by global/phase closure."
+  },
+  {
+   "id": "FN0008",
+   "module": "FINAL_HANDLING",
+   "title": "Consume VS result",
+   "guard": "Classification consumes vision result.",
+   "reads": [
+    "M_FN_Seq_Classify",
+    "M_VS_ResultLatched"
+   ],
+   "writes": [
+    "M_VS_ResultConsumed",
+    "M_VS_ResultLatched:=0"
+   ],
+   "action": "Mark VS result consumed.",
+   "note": "Cross-layer latch lifecycle."
+  },
+  {
+   "id": "FN0009",
+   "module": "FINAL_HANDLING",
+   "title": "Final cleanup",
+   "guard": "Cycle complete acknowledged.",
+   "reads": [
+    "M_FN_FinalDoneExport",
+    "M_G_CycleComplete"
+   ],
+   "writes": [
+    "M_FN_Seq_Ready",
+    "M_FN_Seq_Classify:=0",
+    "M_FN_AcceptReq:=0",
+    "M_FN_RejectReq:=0",
+    "M_FN_ToASTReq:=0"
+   ],
+   "action": "Clear classify context.",
+   "note": "Stale latch mitigation."
+  },
+  {
+   "id": "FN0010",
+   "module": "FINAL_HANDLING",
+   "title": "Gate overlap window",
+   "guard": "Transition window with both route requests.",
+   "reads": [
+    "M_FN_AcceptReq",
+    "M_FN_RejectReq",
+    "M_P_TransitionWindow"
+   ],
+   "writes": [
+    "O_FN_AcceptGate",
+    "O_FN_RejectGate"
+   ],
+   "action": "Drive both gates.",
+   "note": "Intentional A-A actuation conflict."
+  },
+  {
+   "id": "FN0011",
+   "module": "FINAL_HANDLING",
+   "title": "Final reset",
+   "guard": "Global reset active.",
+   "reads": [
+    "M_G_ResetInProgress"
+   ],
+   "writes": [
+    "M_FN_Seq_Ready:=0",
+    "M_FN_Seq_Classify:=0",
+    "M_FN_Seq_Discharge:=0",
+    "M_FN_Seq_Done:=0",
+    "M_FN_AcceptReq:=0",
+    "M_FN_RejectReq:=0",
+    "M_FN_DischargeReq:=0",
+    "M_FN_DischargeDone:=0",
+    "M_FN_FinalDoneExport:=0",
+    "M_FN_ToASTReq:=0"
+   ],
+   "action": "Clear final stage latches.",
+   "note": "Large reset footprint."
+  },
+  {
+   "id": "AST0001",
+   "module": "AST_STORAGE",
+   "title": "AST ready/store req",
+   "guard": "Final requests AST branch.",
+   "reads": [
+    "M_FN_ToASTReq",
+    "M_P_RouteToAST"
+   ],
+   "writes": [
+    "M_AST_Seq_Ready",
+    "M_AST_StoreReq"
+   ],
+   "action": "Seed AST sequence and store demand.",
+   "note": "Storage branch is non-decorative."
+  },
+  {
+   "id": "AST0002",
+   "module": "AST_STORAGE",
+   "title": "AST store command",
+   "guard": "Store req active with AST ready.",
+   "reads": [
+    "M_AST_Seq_Ready",
+    "M_AST_StoreReq"
+   ],
+   "writes": [
+    "M_AST_Seq_Store",
+    "M_RB_Req_AST_STORE",
+    "O_AST_StoreCmd"
+   ],
+   "action": "Start AST store operation.",
+   "note": "Adds robot demand and output command."
+  },
+  {
+   "id": "AST0003",
+   "module": "AST_STORAGE",
+   "title": "AST store done",
+   "guard": "Store stage and store done latch active.",
+   "reads": [
+    "M_AST_Seq_Store",
+    "M_RB_Done_AST_STORE"
+   ],
+   "writes": [
+    "M_AST_StoreDone",
+    "M_AST_Seq_Block",
+    "M_AST_Seq_Store:=0",
+    "O_AST_StoreCmd:=0"
+   ],
+   "action": "Close store and enter block state.",
+   "note": "Storage lifecycle stage."
+  },
+  {
+   "id": "AST0004",
+   "module": "AST_STORAGE",
+   "title": "AST retrieve entry",
+   "guard": "Retrieve requested while buffer occupied.",
+   "reads": [
+    "M_AST_Seq_Block",
+    "I_AST_RetrieveRequest",
+    "I_AST_BufferOccupied"
+   ],
+   "writes": [
+    "M_AST_RetrieveReq",
+    "M_AST_Seq_Retrieve"
+   ],
+   "action": "Start retrieve stage.",
+   "note": "External storage interaction."
+  },
+  {
+   "id": "AST0005",
+   "module": "AST_STORAGE",
+   "title": "AST retrieve command",
+   "guard": "Retrieve stage active.",
+   "reads": [
+    "M_AST_Seq_Retrieve",
+    "M_AST_RetrieveReq"
+   ],
+   "writes": [
+    "M_RB_Req_AST_RETRIEVE",
+    "O_AST_RetrieveCmd"
+   ],
+   "action": "Request robot retrieve job.",
+   "note": "Shared robot contention."
+  },
+  {
+   "id": "AST0006",
+   "module": "AST_STORAGE",
+   "title": "AST retrieve done",
+   "guard": "Retrieve job done latch active.",
+   "reads": [
+    "M_AST_Seq_Retrieve",
+    "M_RB_Done_AST_RETRIEVE"
+   ],
+   "writes": [
+    "M_AST_RetrieveDone",
+    "M_AST_Seq_Ready",
+    "M_AST_Seq_Retrieve:=0",
+    "O_AST_RetrieveCmd:=0"
+   ],
+   "action": "Close retrieve and return ready.",
+   "note": "Storage completion."
+  },
+  {
+   "id": "AST0007",
+   "module": "AST_STORAGE",
+   "title": "Release back to FN",
+   "guard": "Retrieve done during final phase.",
+   "reads": [
+    "M_AST_RetrieveDone",
+    "M_P_Phase_FINAL"
+   ],
+   "writes": [
+    "M_FN_DischargeReq",
+    "M_AST_RetrieveDone",
+    "M_CV_RouteToAccept"
+   ],
+   "action": "Route recovered part toward final discharge.",
+   "note": "Cross-branch reintegration."
+  },
+  {
+   "id": "AST0008",
+   "module": "AST_STORAGE",
+   "title": "AST full bypass pressure",
+   "guard": "AST capacity limit during vision.",
+   "reads": [
+    "I_AST_BufferFull",
+    "M_P_Phase_VISION",
+    "M_VS_QualityCoarse_L"
+   ],
+   "writes": [
+    "M_P_BypassToFN",
+    "M_P_RouteToAST"
+   ],
+   "action": "Push bypass and AST routing pressure.",
+   "note": "Cascade hook from capacity + coarse sensing."
+  },
+  {
+   "id": "AST0009",
+   "module": "AST_STORAGE",
+   "title": "AST cmd overlap",
+   "guard": "Store and retrieve overlap while robot busy.",
+   "reads": [
+    "M_AST_Seq_Store",
+    "M_AST_Seq_Retrieve",
+    "M_RB_Busy"
+   ],
+   "writes": [
+    "O_AST_StoreCmd",
+    "O_AST_RetrieveCmd"
+   ],
+   "action": "Keep both AST outputs active.",
+   "note": "Intentional A-A output conflict."
+  },
+  {
+   "id": "AST0010",
+   "module": "AST_STORAGE",
+   "title": "AST reset",
+   "guard": "Global reset active.",
+   "reads": [
+    "M_G_ResetInProgress"
+   ],
+   "writes": [
+    "M_AST_Seq_Ready:=0",
+    "M_AST_Seq_Store:=0",
+    "M_AST_Seq_Retrieve:=0",
+    "M_AST_Seq_Block:=0",
+    "M_AST_StoreReq:=0",
+    "M_AST_RetrieveReq:=0",
+    "M_AST_StoreDone:=0",
+    "M_AST_RetrieveDone:=0"
+   ],
+   "action": "Clear AST latches.",
+   "note": "Large reset footprint."
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+[
+ {
+  "group": "A",
+  "rule_i": "GTripLockout860001P0__EE2",
+  "rule_j": "GTripLockout860001P1__EE2",
+  "original_rule_i": "GTripLockout860001P0",
+  "original_rule_j": "GTripLockout860001P1",
+  "value_kind": "same",
+  "variables": {
+   "O_GTripLockout86_lockout": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "GTripLockout860001P1__EE2",
+  "rule_j": "GTripLockout860001P2__EE2",
+  "original_rule_i": "GTripLockout860001P1",
+  "original_rule_j": "GTripLockout860001P2",
+  "value_kind": "same",
+  "variables": {
+   "O_GTripLockout86_lockout": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "GTripLockout860001N0__EE2",
+  "rule_j": "GTripLockout860001N1__EE2",
+  "original_rule_i": "GTripLockout860001N0",
+  "original_rule_j": "GTripLockout860001N1",
+  "value_kind": "same",
+  "variables": {
+   "O_GTripLockout86_lockout": [
+    0,
+    0
+   ]
+  }
+ }
+]

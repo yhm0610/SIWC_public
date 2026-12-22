@@ -1,0 +1,58 @@
+[
+ {
+  "group": "S",
+  "rule_i": "Emergencyshutd0001P0",
+  "rule_j": "Emergencyshutd0002P0",
+  "original_rule_i": "Emergencyshutd0001P0",
+  "original_rule_j": "Emergencyshutd0002P0",
+  "value_kind": "same",
+  "variables": {
+   "M_Emergencyshutd_ESD_Latch": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "S",
+  "rule_i": "Emergencyshutd0001P0",
+  "rule_j": "Emergencyshutd0003P0",
+  "original_rule_i": "Emergencyshutd0001P0",
+  "original_rule_j": "Emergencyshutd0003P0",
+  "value_kind": "same",
+  "variables": {
+   "M_Emergencyshutd_ESD_Latch": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "S",
+  "rule_i": "Emergencyshutd0002P0",
+  "rule_j": "Emergencyshutd0003P0",
+  "original_rule_i": "Emergencyshutd0002P0",
+  "original_rule_j": "Emergencyshutd0003P0",
+  "value_kind": "same",
+  "variables": {
+   "M_Emergencyshutd_ESD_Latch": [
+    1,
+    1
+   ]
+  }
+ },
+ {
+  "group": "S",
+  "rule_i": "Emergencyshutd0003P0",
+  "rule_j": "Emergencyshutd0004P0",
+  "original_rule_i": "Emergencyshutd0003P0",
+  "original_rule_j": "Emergencyshutd0004P0",
+  "value_kind": "opp",
+  "variables": {
+   "M_Emergencyshutd_ESD_Latch": [
+    1,
+    0
+   ]
+  }
+ }
+]

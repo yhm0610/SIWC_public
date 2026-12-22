@@ -1,0 +1,77 @@
+{
+ "program": "s15a_g_batch_reactor_g_batch_reactor_bomb",
+ "version": "v1",
+ "variables": [
+  {
+   "name": "I_GBatchReactorB_enable",
+   "address": "enable:inputVars",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "GBatchReactorB",
+    "group": "inputVars"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_GBatchReactorB_feed_cmd",
+   "address": "feed_cmd:inputVars",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "GBatchReactorB",
+    "group": "inputVars"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_GBatchReactorB_maint",
+   "address": "maint:inputVars",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "GBatchReactorB",
+    "group": "inputVars"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_GBatchReactorB_overpressure",
+   "address": "overpressure:inputVars",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "GBatchReactorB",
+    "group": "inputVars"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_GBatchReactorB_feed_valve",
+   "address": "feed_valve:outputVars",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "GBatchReactorB",
+    "group": "outputVars"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_GBatchReactorB_vent",
+   "address": "vent:outputVars",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "GBatchReactorB",
+    "group": "outputVars"
+   },
+   "addressed": true
+  }
+ ],
+ "partition_policy": {
+  "external_definition": "declared in an interface section the environment drives/observes, or carrying an address, or standing for a function-block output or edge pulse",
+  "internal_definition": "program-local state written by this program",
+  "encoding_basis": "address_presence"
+ }
+}

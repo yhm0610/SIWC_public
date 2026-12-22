@@ -1,0 +1,152 @@
+{
+ "program": "S15_logixlibs_Par_Set_AOI_Par_Set_Logic",
+ "version": "v1",
+ "module_order": [
+  "ParSetLogic"
+ ],
+ "rule_count": 10,
+ "rules": [
+  {
+   "id": "ParSetLogic0000P0",
+   "module": "ParSetLogic",
+   "title": "SET Par.Cast.Bit0 @rung1",
+   "guard": "(I_ParSetLogic_CMP_EQU_Type_1 & I_ParSetLogic_asBOOL)",
+   "reads": [
+    "I_ParSetLogic_CMP_EQU_Type_1",
+    "I_ParSetLogic_asBOOL"
+   ],
+   "writes": [
+    "M_ParSetLogic_Par_Cast_Bit0:=1"
+   ],
+   "action": "M_ParSetLogic_Par_Cast_Bit0 := 1",
+   "note": "routine=Logic; rung=1; source=SET Par.Cast.Bit0; arm=energise"
+  },
+  {
+   "id": "ParSetLogic0001P0",
+   "module": "ParSetLogic",
+   "title": "RST Par.Cast.Bit1 @rung1",
+   "guard": "(I_ParSetLogic_CMP_EQU_Type_1 & !I_ParSetLogic_asBOOL)",
+   "reads": [
+    "I_ParSetLogic_CMP_EQU_Type_1",
+    "I_ParSetLogic_asBOOL=0"
+   ],
+   "writes": [
+    "M_ParSetLogic_Par_Cast_Bit1:=0"
+   ],
+   "action": "M_ParSetLogic_Par_Cast_Bit1 := 0",
+   "note": "routine=Logic; rung=1; source=RST Par.Cast.Bit1; arm=de-energise"
+  },
+  {
+   "id": "ParSetLogic0002P0",
+   "module": "ParSetLogic",
+   "title": "WORD_WRITE Par.Cast @rung2",
+   "guard": "(I_ParSetLogic_CMP_EQU_Type_2)",
+   "reads": [
+    "I_ParSetLogic_CMP_EQU_Type_2"
+   ],
+   "writes": [
+    "M_ParSetLogic_Par_Cast:=1"
+   ],
+   "action": "M_ParSetLogic_Par_Cast := 1",
+   "note": "routine=Logic; rung=2; source=WORD_WRITE Par.Cast; arm=energise; mov_src=asINT 1"
+  },
+  {
+   "id": "ParSetLogic0003P0",
+   "module": "ParSetLogic",
+   "title": "WORD_WRITE Par.Cast @rung3",
+   "guard": "(I_ParSetLogic_CMP_EQU_Type_3)",
+   "reads": [
+    "I_ParSetLogic_CMP_EQU_Type_3"
+   ],
+   "writes": [
+    "M_ParSetLogic_Par_Cast:=1"
+   ],
+   "action": "M_ParSetLogic_Par_Cast := 1",
+   "note": "routine=Logic; rung=3; source=WORD_WRITE Par.Cast; arm=energise; mov_src=asUINT 1"
+  },
+  {
+   "id": "ParSetLogic0004P0",
+   "module": "ParSetLogic",
+   "title": "WORD_WRITE Par.Cast @rung4",
+   "guard": "(I_ParSetLogic_CMP_EQU_Type_4)",
+   "reads": [
+    "I_ParSetLogic_CMP_EQU_Type_4"
+   ],
+   "writes": [
+    "M_ParSetLogic_Par_Cast:=1"
+   ],
+   "action": "M_ParSetLogic_Par_Cast := 1",
+   "note": "routine=Logic; rung=4; source=WORD_WRITE Par.Cast; arm=energise; mov_src=asDINT 1"
+  },
+  {
+   "id": "ParSetLogic0005P0",
+   "module": "ParSetLogic",
+   "title": "WORD_WRITE Par.Cast @rung5",
+   "guard": "(I_ParSetLogic_CMP_EQU_Type_5)",
+   "reads": [
+    "I_ParSetLogic_CMP_EQU_Type_5"
+   ],
+   "writes": [
+    "M_ParSetLogic_Par_Cast:=1"
+   ],
+   "action": "M_ParSetLogic_Par_Cast := 1",
+   "note": "routine=Logic; rung=5; source=WORD_WRITE Par.Cast; arm=energise; mov_src=asUDINT 1"
+  },
+  {
+   "id": "ParSetLogic0006P0",
+   "module": "ParSetLogic",
+   "title": "WORD_WRITE Par.Cast @rung6",
+   "guard": "(I_ParSetLogic_CMP_EQU_Type_6)",
+   "reads": [
+    "I_ParSetLogic_CMP_EQU_Type_6"
+   ],
+   "writes": [
+    "M_ParSetLogic_Par_Cast:=1"
+   ],
+   "action": "M_ParSetLogic_Par_Cast := 1",
+   "note": "routine=Logic; rung=6; source=WORD_WRITE Par.Cast; arm=energise; mov_src=asLINT 1"
+  },
+  {
+   "id": "ParSetLogic0007P0",
+   "module": "ParSetLogic",
+   "title": "WORD_WRITE Par.Cast @rung7",
+   "guard": "(I_ParSetLogic_CMP_EQU_Type_7)",
+   "reads": [
+    "I_ParSetLogic_CMP_EQU_Type_7"
+   ],
+   "writes": [
+    "M_ParSetLogic_Par_Cast:=1"
+   ],
+   "action": "M_ParSetLogic_Par_Cast := 1",
+   "note": "routine=Logic; rung=7; source=WORD_WRITE Par.Cast; arm=energise; mov_src=asULINT 1"
+  },
+  {
+   "id": "ParSetLogic0008P0",
+   "module": "ParSetLogic",
+   "title": "WORD_WRITE Par.Cast @rung8",
+   "guard": "(I_ParSetLogic_CMP_EQU_Type_8)",
+   "reads": [
+    "I_ParSetLogic_CMP_EQU_Type_8"
+   ],
+   "writes": [
+    "M_ParSetLogic_Par_Cast:=1"
+   ],
+   "action": "M_ParSetLogic_Par_Cast := 1",
+   "note": "routine=Logic; rung=8; source=WORD_WRITE Par.Cast; arm=energise; mov_src=asREAL 1"
+  },
+  {
+   "id": "ParSetLogic0009P0",
+   "module": "ParSetLogic",
+   "title": "WORD_WRITE Par.Cast @rung9",
+   "guard": "(I_ParSetLogic_CMP_EQU_Type_9)",
+   "reads": [
+    "I_ParSetLogic_CMP_EQU_Type_9"
+   ],
+   "writes": [
+    "M_ParSetLogic_Par_Cast:=1"
+   ],
+   "action": "M_ParSetLogic_Par_Cast := 1",
+   "note": "routine=Logic; rung=9; source=WORD_WRITE Par.Cast; arm=energise; mov_src=asLREAL 1"
+  }
+ ]
+}

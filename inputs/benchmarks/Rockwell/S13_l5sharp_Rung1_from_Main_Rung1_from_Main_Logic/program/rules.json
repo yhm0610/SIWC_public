@@ -1,0 +1,1279 @@
+{
+ "program": "S13_l5sharp_Rung1_from_Main_Rung1_from_Main_Logic",
+ "version": "v1",
+ "module_order": [
+  "Rung1FromMainL"
+ ],
+ "rule_count": 81,
+ "rules": [
+  {
+   "id": "Rung1FromMainL0000P0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch0.ChData @rung0",
+   "guard": "(I_Rung1FromMainL_Input_Data_Pt00_Data)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt00_Data"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch0_ChData:=1"
+   ],
+   "action": "M_Rung1FromMainL_Ch0_ChData := 1",
+   "note": "routine=Logic; rung=0; source=OUT Ch0.ChData; arm=energise"
+  },
+  {
+   "id": "Rung1FromMainL0000N0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch0.ChData @rung0",
+   "guard": "(!I_Rung1FromMainL_Input_Data_Pt00_Data)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt00_Data=0"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch0_ChData:=0"
+   ],
+   "action": "M_Rung1FromMainL_Ch0_ChData := 0",
+   "note": "routine=Logic; rung=0; source=OUT Ch0.ChData; arm=de-energise"
+  },
+  {
+   "id": "Rung1FromMainL0001P0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch0.ChFault @rung0",
+   "guard": "(I_Rung1FromMainL_Input_Data_Pt00_Fault)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt00_Fault"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch0_ChFault:=1"
+   ],
+   "action": "M_Rung1FromMainL_Ch0_ChFault := 1",
+   "note": "routine=Logic; rung=0; source=OUT Ch0.ChFault; arm=energise"
+  },
+  {
+   "id": "Rung1FromMainL0001N0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch0.ChFault @rung0",
+   "guard": "(!I_Rung1FromMainL_Input_Data_Pt00_Fault)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt00_Fault=0"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch0_ChFault:=0"
+   ],
+   "action": "M_Rung1FromMainL_Ch0_ChFault := 0",
+   "note": "routine=Logic; rung=0; source=OUT Ch0.ChFault; arm=de-energise"
+  },
+  {
+   "id": "Rung1FromMainL0002P0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch1.ChData @rung1",
+   "guard": "(I_Rung1FromMainL_Input_Data_Pt01_Data)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt01_Data"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch1_ChData:=1"
+   ],
+   "action": "M_Rung1FromMainL_Ch1_ChData := 1",
+   "note": "routine=Logic; rung=1; source=OUT Ch1.ChData; arm=energise"
+  },
+  {
+   "id": "Rung1FromMainL0002N0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch1.ChData @rung1",
+   "guard": "(!I_Rung1FromMainL_Input_Data_Pt01_Data)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt01_Data=0"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch1_ChData:=0"
+   ],
+   "action": "M_Rung1FromMainL_Ch1_ChData := 0",
+   "note": "routine=Logic; rung=1; source=OUT Ch1.ChData; arm=de-energise"
+  },
+  {
+   "id": "Rung1FromMainL0003P0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch1.ChFault @rung1",
+   "guard": "(I_Rung1FromMainL_Input_Data_Pt01_Fault)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt01_Fault"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch1_ChFault:=1"
+   ],
+   "action": "M_Rung1FromMainL_Ch1_ChFault := 1",
+   "note": "routine=Logic; rung=1; source=OUT Ch1.ChFault; arm=energise"
+  },
+  {
+   "id": "Rung1FromMainL0003N0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch1.ChFault @rung1",
+   "guard": "(!I_Rung1FromMainL_Input_Data_Pt01_Fault)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt01_Fault=0"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch1_ChFault:=0"
+   ],
+   "action": "M_Rung1FromMainL_Ch1_ChFault := 0",
+   "note": "routine=Logic; rung=1; source=OUT Ch1.ChFault; arm=de-energise"
+  },
+  {
+   "id": "Rung1FromMainL0004P0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch2.ChData @rung2",
+   "guard": "(I_Rung1FromMainL_Input_Data_Pt02_Data)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt02_Data"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch2_ChData:=1"
+   ],
+   "action": "M_Rung1FromMainL_Ch2_ChData := 1",
+   "note": "routine=Logic; rung=2; source=OUT Ch2.ChData; arm=energise"
+  },
+  {
+   "id": "Rung1FromMainL0004N0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch2.ChData @rung2",
+   "guard": "(!I_Rung1FromMainL_Input_Data_Pt02_Data)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt02_Data=0"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch2_ChData:=0"
+   ],
+   "action": "M_Rung1FromMainL_Ch2_ChData := 0",
+   "note": "routine=Logic; rung=2; source=OUT Ch2.ChData; arm=de-energise"
+  },
+  {
+   "id": "Rung1FromMainL0005P0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch2.ChFault @rung2",
+   "guard": "(I_Rung1FromMainL_Input_Data_Pt02_Fault)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt02_Fault"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch2_ChFault:=1"
+   ],
+   "action": "M_Rung1FromMainL_Ch2_ChFault := 1",
+   "note": "routine=Logic; rung=2; source=OUT Ch2.ChFault; arm=energise"
+  },
+  {
+   "id": "Rung1FromMainL0005N0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch2.ChFault @rung2",
+   "guard": "(!I_Rung1FromMainL_Input_Data_Pt02_Fault)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt02_Fault=0"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch2_ChFault:=0"
+   ],
+   "action": "M_Rung1FromMainL_Ch2_ChFault := 0",
+   "note": "routine=Logic; rung=2; source=OUT Ch2.ChFault; arm=de-energise"
+  },
+  {
+   "id": "Rung1FromMainL0006P0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch3.ChData @rung3",
+   "guard": "(I_Rung1FromMainL_Input_Data_Pt03_Data)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt03_Data"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch3_ChData:=1"
+   ],
+   "action": "M_Rung1FromMainL_Ch3_ChData := 1",
+   "note": "routine=Logic; rung=3; source=OUT Ch3.ChData; arm=energise"
+  },
+  {
+   "id": "Rung1FromMainL0006N0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch3.ChData @rung3",
+   "guard": "(!I_Rung1FromMainL_Input_Data_Pt03_Data)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt03_Data=0"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch3_ChData:=0"
+   ],
+   "action": "M_Rung1FromMainL_Ch3_ChData := 0",
+   "note": "routine=Logic; rung=3; source=OUT Ch3.ChData; arm=de-energise"
+  },
+  {
+   "id": "Rung1FromMainL0007P0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch3.ChFault @rung3",
+   "guard": "(I_Rung1FromMainL_Input_Data_Pt03_Fault)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt03_Fault"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch3_ChFault:=1"
+   ],
+   "action": "M_Rung1FromMainL_Ch3_ChFault := 1",
+   "note": "routine=Logic; rung=3; source=OUT Ch3.ChFault; arm=energise"
+  },
+  {
+   "id": "Rung1FromMainL0007N0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch3.ChFault @rung3",
+   "guard": "(!I_Rung1FromMainL_Input_Data_Pt03_Fault)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt03_Fault=0"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch3_ChFault:=0"
+   ],
+   "action": "M_Rung1FromMainL_Ch3_ChFault := 0",
+   "note": "routine=Logic; rung=3; source=OUT Ch3.ChFault; arm=de-energise"
+  },
+  {
+   "id": "Rung1FromMainL0008P0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch4.ChData @rung4",
+   "guard": "(I_Rung1FromMainL_Input_Data_Pt04_Data)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt04_Data"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch4_ChData:=1"
+   ],
+   "action": "M_Rung1FromMainL_Ch4_ChData := 1",
+   "note": "routine=Logic; rung=4; source=OUT Ch4.ChData; arm=energise"
+  },
+  {
+   "id": "Rung1FromMainL0008N0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch4.ChData @rung4",
+   "guard": "(!I_Rung1FromMainL_Input_Data_Pt04_Data)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt04_Data=0"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch4_ChData:=0"
+   ],
+   "action": "M_Rung1FromMainL_Ch4_ChData := 0",
+   "note": "routine=Logic; rung=4; source=OUT Ch4.ChData; arm=de-energise"
+  },
+  {
+   "id": "Rung1FromMainL0009P0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch4.ChFault @rung4",
+   "guard": "(I_Rung1FromMainL_Input_Data_Pt04_Fault)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt04_Fault"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch4_ChFault:=1"
+   ],
+   "action": "M_Rung1FromMainL_Ch4_ChFault := 1",
+   "note": "routine=Logic; rung=4; source=OUT Ch4.ChFault; arm=energise"
+  },
+  {
+   "id": "Rung1FromMainL0009N0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch4.ChFault @rung4",
+   "guard": "(!I_Rung1FromMainL_Input_Data_Pt04_Fault)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt04_Fault=0"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch4_ChFault:=0"
+   ],
+   "action": "M_Rung1FromMainL_Ch4_ChFault := 0",
+   "note": "routine=Logic; rung=4; source=OUT Ch4.ChFault; arm=de-energise"
+  },
+  {
+   "id": "Rung1FromMainL0010P0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch5.ChData @rung5",
+   "guard": "(I_Rung1FromMainL_Input_Data_Pt05_Data)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt05_Data"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch5_ChData:=1"
+   ],
+   "action": "M_Rung1FromMainL_Ch5_ChData := 1",
+   "note": "routine=Logic; rung=5; source=OUT Ch5.ChData; arm=energise"
+  },
+  {
+   "id": "Rung1FromMainL0010N0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch5.ChData @rung5",
+   "guard": "(!I_Rung1FromMainL_Input_Data_Pt05_Data)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt05_Data=0"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch5_ChData:=0"
+   ],
+   "action": "M_Rung1FromMainL_Ch5_ChData := 0",
+   "note": "routine=Logic; rung=5; source=OUT Ch5.ChData; arm=de-energise"
+  },
+  {
+   "id": "Rung1FromMainL0011P0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch5.ChFault @rung5",
+   "guard": "(I_Rung1FromMainL_Input_Data_Pt05_Fault)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt05_Fault"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch5_ChFault:=1"
+   ],
+   "action": "M_Rung1FromMainL_Ch5_ChFault := 1",
+   "note": "routine=Logic; rung=5; source=OUT Ch5.ChFault; arm=energise"
+  },
+  {
+   "id": "Rung1FromMainL0011N0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch5.ChFault @rung5",
+   "guard": "(!I_Rung1FromMainL_Input_Data_Pt05_Fault)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt05_Fault=0"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch5_ChFault:=0"
+   ],
+   "action": "M_Rung1FromMainL_Ch5_ChFault := 0",
+   "note": "routine=Logic; rung=5; source=OUT Ch5.ChFault; arm=de-energise"
+  },
+  {
+   "id": "Rung1FromMainL0012P0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch6.ChData @rung6",
+   "guard": "(I_Rung1FromMainL_Input_Data_Pt06_Data)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt06_Data"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch6_ChData:=1"
+   ],
+   "action": "M_Rung1FromMainL_Ch6_ChData := 1",
+   "note": "routine=Logic; rung=6; source=OUT Ch6.ChData; arm=energise"
+  },
+  {
+   "id": "Rung1FromMainL0012N0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch6.ChData @rung6",
+   "guard": "(!I_Rung1FromMainL_Input_Data_Pt06_Data)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt06_Data=0"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch6_ChData:=0"
+   ],
+   "action": "M_Rung1FromMainL_Ch6_ChData := 0",
+   "note": "routine=Logic; rung=6; source=OUT Ch6.ChData; arm=de-energise"
+  },
+  {
+   "id": "Rung1FromMainL0013P0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch6.ChFault @rung6",
+   "guard": "(I_Rung1FromMainL_Input_Data_Pt06_Fault)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt06_Fault"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch6_ChFault:=1"
+   ],
+   "action": "M_Rung1FromMainL_Ch6_ChFault := 1",
+   "note": "routine=Logic; rung=6; source=OUT Ch6.ChFault; arm=energise"
+  },
+  {
+   "id": "Rung1FromMainL0013N0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch6.ChFault @rung6",
+   "guard": "(!I_Rung1FromMainL_Input_Data_Pt06_Fault)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt06_Fault=0"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch6_ChFault:=0"
+   ],
+   "action": "M_Rung1FromMainL_Ch6_ChFault := 0",
+   "note": "routine=Logic; rung=6; source=OUT Ch6.ChFault; arm=de-energise"
+  },
+  {
+   "id": "Rung1FromMainL0014P0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch7.ChData @rung7",
+   "guard": "(I_Rung1FromMainL_Input_Data_Pt07_Data)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt07_Data"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch7_ChData:=1"
+   ],
+   "action": "M_Rung1FromMainL_Ch7_ChData := 1",
+   "note": "routine=Logic; rung=7; source=OUT Ch7.ChData; arm=energise"
+  },
+  {
+   "id": "Rung1FromMainL0014N0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch7.ChData @rung7",
+   "guard": "(!I_Rung1FromMainL_Input_Data_Pt07_Data)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt07_Data=0"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch7_ChData:=0"
+   ],
+   "action": "M_Rung1FromMainL_Ch7_ChData := 0",
+   "note": "routine=Logic; rung=7; source=OUT Ch7.ChData; arm=de-energise"
+  },
+  {
+   "id": "Rung1FromMainL0015P0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch7.ChFault @rung7",
+   "guard": "(I_Rung1FromMainL_Input_Data_Pt07_Fault)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt07_Fault"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch7_ChFault:=1"
+   ],
+   "action": "M_Rung1FromMainL_Ch7_ChFault := 1",
+   "note": "routine=Logic; rung=7; source=OUT Ch7.ChFault; arm=energise"
+  },
+  {
+   "id": "Rung1FromMainL0015N0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch7.ChFault @rung7",
+   "guard": "(!I_Rung1FromMainL_Input_Data_Pt07_Fault)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt07_Fault=0"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch7_ChFault:=0"
+   ],
+   "action": "M_Rung1FromMainL_Ch7_ChFault := 0",
+   "note": "routine=Logic; rung=7; source=OUT Ch7.ChFault; arm=de-energise"
+  },
+  {
+   "id": "Rung1FromMainL0016P0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch8.ChData @rung8",
+   "guard": "(I_Rung1FromMainL_Input_Data_Pt08_Data)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt08_Data"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch8_ChData:=1"
+   ],
+   "action": "M_Rung1FromMainL_Ch8_ChData := 1",
+   "note": "routine=Logic; rung=8; source=OUT Ch8.ChData; arm=energise"
+  },
+  {
+   "id": "Rung1FromMainL0016N0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch8.ChData @rung8",
+   "guard": "(!I_Rung1FromMainL_Input_Data_Pt08_Data)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt08_Data=0"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch8_ChData:=0"
+   ],
+   "action": "M_Rung1FromMainL_Ch8_ChData := 0",
+   "note": "routine=Logic; rung=8; source=OUT Ch8.ChData; arm=de-energise"
+  },
+  {
+   "id": "Rung1FromMainL0017P0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch8.ChFault @rung8",
+   "guard": "(I_Rung1FromMainL_Input_Data_Pt08_Fault)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt08_Fault"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch8_ChFault:=1"
+   ],
+   "action": "M_Rung1FromMainL_Ch8_ChFault := 1",
+   "note": "routine=Logic; rung=8; source=OUT Ch8.ChFault; arm=energise"
+  },
+  {
+   "id": "Rung1FromMainL0017N0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch8.ChFault @rung8",
+   "guard": "(!I_Rung1FromMainL_Input_Data_Pt08_Fault)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt08_Fault=0"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch8_ChFault:=0"
+   ],
+   "action": "M_Rung1FromMainL_Ch8_ChFault := 0",
+   "note": "routine=Logic; rung=8; source=OUT Ch8.ChFault; arm=de-energise"
+  },
+  {
+   "id": "Rung1FromMainL0018P0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch9.ChData @rung9",
+   "guard": "(I_Rung1FromMainL_Input_Data_Pt09_Data)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt09_Data"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch9_ChData:=1"
+   ],
+   "action": "M_Rung1FromMainL_Ch9_ChData := 1",
+   "note": "routine=Logic; rung=9; source=OUT Ch9.ChData; arm=energise"
+  },
+  {
+   "id": "Rung1FromMainL0018N0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch9.ChData @rung9",
+   "guard": "(!I_Rung1FromMainL_Input_Data_Pt09_Data)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt09_Data=0"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch9_ChData:=0"
+   ],
+   "action": "M_Rung1FromMainL_Ch9_ChData := 0",
+   "note": "routine=Logic; rung=9; source=OUT Ch9.ChData; arm=de-energise"
+  },
+  {
+   "id": "Rung1FromMainL0019P0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch9.ChFault @rung9",
+   "guard": "(I_Rung1FromMainL_Input_Data_Pt09_Fault)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt09_Fault"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch9_ChFault:=1"
+   ],
+   "action": "M_Rung1FromMainL_Ch9_ChFault := 1",
+   "note": "routine=Logic; rung=9; source=OUT Ch9.ChFault; arm=energise"
+  },
+  {
+   "id": "Rung1FromMainL0019N0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch9.ChFault @rung9",
+   "guard": "(!I_Rung1FromMainL_Input_Data_Pt09_Fault)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt09_Fault=0"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch9_ChFault:=0"
+   ],
+   "action": "M_Rung1FromMainL_Ch9_ChFault := 0",
+   "note": "routine=Logic; rung=9; source=OUT Ch9.ChFault; arm=de-energise"
+  },
+  {
+   "id": "Rung1FromMainL0020P0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch10.ChData @rung10",
+   "guard": "(I_Rung1FromMainL_Input_Data_Pt10_Data)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt10_Data"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch10_ChData:=1"
+   ],
+   "action": "M_Rung1FromMainL_Ch10_ChData := 1",
+   "note": "routine=Logic; rung=10; source=OUT Ch10.ChData; arm=energise"
+  },
+  {
+   "id": "Rung1FromMainL0020N0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch10.ChData @rung10",
+   "guard": "(!I_Rung1FromMainL_Input_Data_Pt10_Data)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt10_Data=0"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch10_ChData:=0"
+   ],
+   "action": "M_Rung1FromMainL_Ch10_ChData := 0",
+   "note": "routine=Logic; rung=10; source=OUT Ch10.ChData; arm=de-energise"
+  },
+  {
+   "id": "Rung1FromMainL0021P0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch10.ChFault @rung10",
+   "guard": "(I_Rung1FromMainL_Input_Data_Pt10_Fault)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt10_Fault"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch10_ChFault:=1"
+   ],
+   "action": "M_Rung1FromMainL_Ch10_ChFault := 1",
+   "note": "routine=Logic; rung=10; source=OUT Ch10.ChFault; arm=energise"
+  },
+  {
+   "id": "Rung1FromMainL0021N0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch10.ChFault @rung10",
+   "guard": "(!I_Rung1FromMainL_Input_Data_Pt10_Fault)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt10_Fault=0"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch10_ChFault:=0"
+   ],
+   "action": "M_Rung1FromMainL_Ch10_ChFault := 0",
+   "note": "routine=Logic; rung=10; source=OUT Ch10.ChFault; arm=de-energise"
+  },
+  {
+   "id": "Rung1FromMainL0022P0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch11.ChData @rung11",
+   "guard": "(I_Rung1FromMainL_Input_Data_Pt11_Data)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt11_Data"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch11_ChData:=1"
+   ],
+   "action": "M_Rung1FromMainL_Ch11_ChData := 1",
+   "note": "routine=Logic; rung=11; source=OUT Ch11.ChData; arm=energise"
+  },
+  {
+   "id": "Rung1FromMainL0022N0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch11.ChData @rung11",
+   "guard": "(!I_Rung1FromMainL_Input_Data_Pt11_Data)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt11_Data=0"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch11_ChData:=0"
+   ],
+   "action": "M_Rung1FromMainL_Ch11_ChData := 0",
+   "note": "routine=Logic; rung=11; source=OUT Ch11.ChData; arm=de-energise"
+  },
+  {
+   "id": "Rung1FromMainL0023P0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch11.ChFault @rung11",
+   "guard": "(I_Rung1FromMainL_Input_Data_Pt11_Fault)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt11_Fault"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch11_ChFault:=1"
+   ],
+   "action": "M_Rung1FromMainL_Ch11_ChFault := 1",
+   "note": "routine=Logic; rung=11; source=OUT Ch11.ChFault; arm=energise"
+  },
+  {
+   "id": "Rung1FromMainL0023N0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch11.ChFault @rung11",
+   "guard": "(!I_Rung1FromMainL_Input_Data_Pt11_Fault)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt11_Fault=0"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch11_ChFault:=0"
+   ],
+   "action": "M_Rung1FromMainL_Ch11_ChFault := 0",
+   "note": "routine=Logic; rung=11; source=OUT Ch11.ChFault; arm=de-energise"
+  },
+  {
+   "id": "Rung1FromMainL0024P0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch12.ChData @rung12",
+   "guard": "(I_Rung1FromMainL_Input_Data_Pt12_Data)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt12_Data"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch12_ChData:=1"
+   ],
+   "action": "M_Rung1FromMainL_Ch12_ChData := 1",
+   "note": "routine=Logic; rung=12; source=OUT Ch12.ChData; arm=energise"
+  },
+  {
+   "id": "Rung1FromMainL0024N0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch12.ChData @rung12",
+   "guard": "(!I_Rung1FromMainL_Input_Data_Pt12_Data)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt12_Data=0"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch12_ChData:=0"
+   ],
+   "action": "M_Rung1FromMainL_Ch12_ChData := 0",
+   "note": "routine=Logic; rung=12; source=OUT Ch12.ChData; arm=de-energise"
+  },
+  {
+   "id": "Rung1FromMainL0025P0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch12.ChFault @rung12",
+   "guard": "(I_Rung1FromMainL_Input_Data_Pt12_Fault)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt12_Fault"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch12_ChFault:=1"
+   ],
+   "action": "M_Rung1FromMainL_Ch12_ChFault := 1",
+   "note": "routine=Logic; rung=12; source=OUT Ch12.ChFault; arm=energise"
+  },
+  {
+   "id": "Rung1FromMainL0025N0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch12.ChFault @rung12",
+   "guard": "(!I_Rung1FromMainL_Input_Data_Pt12_Fault)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt12_Fault=0"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch12_ChFault:=0"
+   ],
+   "action": "M_Rung1FromMainL_Ch12_ChFault := 0",
+   "note": "routine=Logic; rung=12; source=OUT Ch12.ChFault; arm=de-energise"
+  },
+  {
+   "id": "Rung1FromMainL0026P0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch13.ChData @rung13",
+   "guard": "(I_Rung1FromMainL_Input_Data_Pt13_Data)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt13_Data"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch13_ChData:=1"
+   ],
+   "action": "M_Rung1FromMainL_Ch13_ChData := 1",
+   "note": "routine=Logic; rung=13; source=OUT Ch13.ChData; arm=energise"
+  },
+  {
+   "id": "Rung1FromMainL0026N0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch13.ChData @rung13",
+   "guard": "(!I_Rung1FromMainL_Input_Data_Pt13_Data)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt13_Data=0"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch13_ChData:=0"
+   ],
+   "action": "M_Rung1FromMainL_Ch13_ChData := 0",
+   "note": "routine=Logic; rung=13; source=OUT Ch13.ChData; arm=de-energise"
+  },
+  {
+   "id": "Rung1FromMainL0027P0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch13.ChFault @rung13",
+   "guard": "(I_Rung1FromMainL_Input_Data_Pt13_Fault)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt13_Fault"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch13_ChFault:=1"
+   ],
+   "action": "M_Rung1FromMainL_Ch13_ChFault := 1",
+   "note": "routine=Logic; rung=13; source=OUT Ch13.ChFault; arm=energise"
+  },
+  {
+   "id": "Rung1FromMainL0027N0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch13.ChFault @rung13",
+   "guard": "(!I_Rung1FromMainL_Input_Data_Pt13_Fault)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt13_Fault=0"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch13_ChFault:=0"
+   ],
+   "action": "M_Rung1FromMainL_Ch13_ChFault := 0",
+   "note": "routine=Logic; rung=13; source=OUT Ch13.ChFault; arm=de-energise"
+  },
+  {
+   "id": "Rung1FromMainL0028P0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch14.ChData @rung14",
+   "guard": "(I_Rung1FromMainL_Input_Data_Pt14_Data)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt14_Data"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch14_ChData:=1"
+   ],
+   "action": "M_Rung1FromMainL_Ch14_ChData := 1",
+   "note": "routine=Logic; rung=14; source=OUT Ch14.ChData; arm=energise"
+  },
+  {
+   "id": "Rung1FromMainL0028N0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch14.ChData @rung14",
+   "guard": "(!I_Rung1FromMainL_Input_Data_Pt14_Data)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt14_Data=0"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch14_ChData:=0"
+   ],
+   "action": "M_Rung1FromMainL_Ch14_ChData := 0",
+   "note": "routine=Logic; rung=14; source=OUT Ch14.ChData; arm=de-energise"
+  },
+  {
+   "id": "Rung1FromMainL0029P0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch14.ChFault @rung14",
+   "guard": "(I_Rung1FromMainL_Input_Data_Pt14_Fault)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt14_Fault"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch14_ChFault:=1"
+   ],
+   "action": "M_Rung1FromMainL_Ch14_ChFault := 1",
+   "note": "routine=Logic; rung=14; source=OUT Ch14.ChFault; arm=energise"
+  },
+  {
+   "id": "Rung1FromMainL0029N0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch14.ChFault @rung14",
+   "guard": "(!I_Rung1FromMainL_Input_Data_Pt14_Fault)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt14_Fault=0"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch14_ChFault:=0"
+   ],
+   "action": "M_Rung1FromMainL_Ch14_ChFault := 0",
+   "note": "routine=Logic; rung=14; source=OUT Ch14.ChFault; arm=de-energise"
+  },
+  {
+   "id": "Rung1FromMainL0030P0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch15.ChData @rung15",
+   "guard": "(I_Rung1FromMainL_Input_Data_Pt15_Data)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt15_Data"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch15_ChData:=1"
+   ],
+   "action": "M_Rung1FromMainL_Ch15_ChData := 1",
+   "note": "routine=Logic; rung=15; source=OUT Ch15.ChData; arm=energise"
+  },
+  {
+   "id": "Rung1FromMainL0030N0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch15.ChData @rung15",
+   "guard": "(!I_Rung1FromMainL_Input_Data_Pt15_Data)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt15_Data=0"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch15_ChData:=0"
+   ],
+   "action": "M_Rung1FromMainL_Ch15_ChData := 0",
+   "note": "routine=Logic; rung=15; source=OUT Ch15.ChData; arm=de-energise"
+  },
+  {
+   "id": "Rung1FromMainL0031P0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch15.ChFault @rung15",
+   "guard": "(I_Rung1FromMainL_Input_Data_Pt15_Fault)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt15_Fault"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch15_ChFault:=1"
+   ],
+   "action": "M_Rung1FromMainL_Ch15_ChFault := 1",
+   "note": "routine=Logic; rung=15; source=OUT Ch15.ChFault; arm=energise"
+  },
+  {
+   "id": "Rung1FromMainL0031N0",
+   "module": "Rung1FromMainL",
+   "title": "OUT Ch15.ChFault @rung15",
+   "guard": "(!I_Rung1FromMainL_Input_Data_Pt15_Fault)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt15_Fault=0"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_Ch15_ChFault:=0"
+   ],
+   "action": "M_Rung1FromMainL_Ch15_ChFault := 0",
+   "note": "routine=Logic; rung=15; source=OUT Ch15.ChFault; arm=de-energise"
+  },
+  {
+   "id": "Rung1FromMainL0032P0",
+   "module": "Rung1FromMainL",
+   "title": "OUT IO_Faults @rung16",
+   "guard": "(I_Rung1FromMainL_Input_Data_Pt00_Fault)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt00_Fault"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_IO_Faults:=1"
+   ],
+   "action": "M_Rung1FromMainL_IO_Faults := 1",
+   "note": "routine=Logic; rung=16; source=OUT IO_Faults; arm=energise"
+  },
+  {
+   "id": "Rung1FromMainL0032P1",
+   "module": "Rung1FromMainL",
+   "title": "OUT IO_Faults @rung16",
+   "guard": "(!I_Rung1FromMainL_Input_Data_Pt00_Fault & I_Rung1FromMainL_Input_Data_Pt01_Fault)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt00_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt01_Fault"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_IO_Faults:=1"
+   ],
+   "action": "M_Rung1FromMainL_IO_Faults := 1",
+   "note": "routine=Logic; rung=16; source=OUT IO_Faults; arm=energise"
+  },
+  {
+   "id": "Rung1FromMainL0032P2",
+   "module": "Rung1FromMainL",
+   "title": "OUT IO_Faults @rung16",
+   "guard": "(!I_Rung1FromMainL_Input_Data_Pt00_Fault & !I_Rung1FromMainL_Input_Data_Pt01_Fault & I_Rung1FromMainL_Input_Data_Pt02_Fault)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt00_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt01_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt02_Fault"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_IO_Faults:=1"
+   ],
+   "action": "M_Rung1FromMainL_IO_Faults := 1",
+   "note": "routine=Logic; rung=16; source=OUT IO_Faults; arm=energise"
+  },
+  {
+   "id": "Rung1FromMainL0032P3",
+   "module": "Rung1FromMainL",
+   "title": "OUT IO_Faults @rung16",
+   "guard": "(!I_Rung1FromMainL_Input_Data_Pt00_Fault & !I_Rung1FromMainL_Input_Data_Pt01_Fault & !I_Rung1FromMainL_Input_Data_Pt02_Fault & I_Rung1FromMainL_Input_Data_Pt03_Fault)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt00_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt01_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt02_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt03_Fault"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_IO_Faults:=1"
+   ],
+   "action": "M_Rung1FromMainL_IO_Faults := 1",
+   "note": "routine=Logic; rung=16; source=OUT IO_Faults; arm=energise"
+  },
+  {
+   "id": "Rung1FromMainL0032P4",
+   "module": "Rung1FromMainL",
+   "title": "OUT IO_Faults @rung16",
+   "guard": "(!I_Rung1FromMainL_Input_Data_Pt00_Fault & !I_Rung1FromMainL_Input_Data_Pt01_Fault & !I_Rung1FromMainL_Input_Data_Pt02_Fault & !I_Rung1FromMainL_Input_Data_Pt03_Fault & I_Rung1FromMainL_Input_Data_Pt04_Fault)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt00_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt01_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt02_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt03_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt04_Fault"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_IO_Faults:=1"
+   ],
+   "action": "M_Rung1FromMainL_IO_Faults := 1",
+   "note": "routine=Logic; rung=16; source=OUT IO_Faults; arm=energise"
+  },
+  {
+   "id": "Rung1FromMainL0032P5",
+   "module": "Rung1FromMainL",
+   "title": "OUT IO_Faults @rung16",
+   "guard": "(!I_Rung1FromMainL_Input_Data_Pt00_Fault & !I_Rung1FromMainL_Input_Data_Pt01_Fault & !I_Rung1FromMainL_Input_Data_Pt02_Fault & !I_Rung1FromMainL_Input_Data_Pt03_Fault & !I_Rung1FromMainL_Input_Data_Pt04_Fault & I_Rung1FromMainL_Input_Data_Pt05_Fault)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt00_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt01_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt02_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt03_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt04_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt05_Fault"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_IO_Faults:=1"
+   ],
+   "action": "M_Rung1FromMainL_IO_Faults := 1",
+   "note": "routine=Logic; rung=16; source=OUT IO_Faults; arm=energise"
+  },
+  {
+   "id": "Rung1FromMainL0032P6",
+   "module": "Rung1FromMainL",
+   "title": "OUT IO_Faults @rung16",
+   "guard": "(!I_Rung1FromMainL_Input_Data_Pt00_Fault & !I_Rung1FromMainL_Input_Data_Pt01_Fault & !I_Rung1FromMainL_Input_Data_Pt02_Fault & !I_Rung1FromMainL_Input_Data_Pt03_Fault & !I_Rung1FromMainL_Input_Data_Pt04_Fault & !I_Rung1FromMainL_Input_Data_Pt05_Fault & I_Rung1FromMainL_Input_Data_Pt06_Fault)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt00_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt01_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt02_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt03_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt04_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt05_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt06_Fault"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_IO_Faults:=1"
+   ],
+   "action": "M_Rung1FromMainL_IO_Faults := 1",
+   "note": "routine=Logic; rung=16; source=OUT IO_Faults; arm=energise"
+  },
+  {
+   "id": "Rung1FromMainL0032P7",
+   "module": "Rung1FromMainL",
+   "title": "OUT IO_Faults @rung16",
+   "guard": "(!I_Rung1FromMainL_Input_Data_Pt00_Fault & !I_Rung1FromMainL_Input_Data_Pt01_Fault & !I_Rung1FromMainL_Input_Data_Pt02_Fault & !I_Rung1FromMainL_Input_Data_Pt03_Fault & !I_Rung1FromMainL_Input_Data_Pt04_Fault & !I_Rung1FromMainL_Input_Data_Pt05_Fault & !I_Rung1FromMainL_Input_Data_Pt06_Fault & I_Rung1FromMainL_Input_Data_Pt07_Fault)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt00_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt01_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt02_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt03_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt04_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt05_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt06_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt07_Fault"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_IO_Faults:=1"
+   ],
+   "action": "M_Rung1FromMainL_IO_Faults := 1",
+   "note": "routine=Logic; rung=16; source=OUT IO_Faults; arm=energise"
+  },
+  {
+   "id": "Rung1FromMainL0032P8",
+   "module": "Rung1FromMainL",
+   "title": "OUT IO_Faults @rung16",
+   "guard": "(!I_Rung1FromMainL_Input_Data_Pt00_Fault & !I_Rung1FromMainL_Input_Data_Pt01_Fault & !I_Rung1FromMainL_Input_Data_Pt02_Fault & !I_Rung1FromMainL_Input_Data_Pt03_Fault & !I_Rung1FromMainL_Input_Data_Pt04_Fault & !I_Rung1FromMainL_Input_Data_Pt05_Fault & !I_Rung1FromMainL_Input_Data_Pt06_Fault & !I_Rung1FromMainL_Input_Data_Pt07_Fault & I_Rung1FromMainL_Input_Data_Pt08_Fault)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt00_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt01_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt02_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt03_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt04_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt05_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt06_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt07_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt08_Fault"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_IO_Faults:=1"
+   ],
+   "action": "M_Rung1FromMainL_IO_Faults := 1",
+   "note": "routine=Logic; rung=16; source=OUT IO_Faults; arm=energise"
+  },
+  {
+   "id": "Rung1FromMainL0032P9",
+   "module": "Rung1FromMainL",
+   "title": "OUT IO_Faults @rung16",
+   "guard": "(!I_Rung1FromMainL_Input_Data_Pt00_Fault & !I_Rung1FromMainL_Input_Data_Pt01_Fault & !I_Rung1FromMainL_Input_Data_Pt02_Fault & !I_Rung1FromMainL_Input_Data_Pt03_Fault & !I_Rung1FromMainL_Input_Data_Pt04_Fault & !I_Rung1FromMainL_Input_Data_Pt05_Fault & !I_Rung1FromMainL_Input_Data_Pt06_Fault & !I_Rung1FromMainL_Input_Data_Pt07_Fault & !I_Rung1FromMainL_Input_Data_Pt08_Fault & I_Rung1FromMainL_Input_Data_Pt09_Fault)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt00_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt01_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt02_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt03_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt04_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt05_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt06_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt07_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt08_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt09_Fault"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_IO_Faults:=1"
+   ],
+   "action": "M_Rung1FromMainL_IO_Faults := 1",
+   "note": "routine=Logic; rung=16; source=OUT IO_Faults; arm=energise"
+  },
+  {
+   "id": "Rung1FromMainL0032P10",
+   "module": "Rung1FromMainL",
+   "title": "OUT IO_Faults @rung16",
+   "guard": "(!I_Rung1FromMainL_Input_Data_Pt00_Fault & !I_Rung1FromMainL_Input_Data_Pt01_Fault & !I_Rung1FromMainL_Input_Data_Pt02_Fault & !I_Rung1FromMainL_Input_Data_Pt03_Fault & !I_Rung1FromMainL_Input_Data_Pt04_Fault & !I_Rung1FromMainL_Input_Data_Pt05_Fault & !I_Rung1FromMainL_Input_Data_Pt06_Fault & !I_Rung1FromMainL_Input_Data_Pt07_Fault & !I_Rung1FromMainL_Input_Data_Pt08_Fault & !I_Rung1FromMainL_Input_Data_Pt09_Fault & I_Rung1FromMainL_Input_Data_Pt10_Fault)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt00_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt01_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt02_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt03_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt04_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt05_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt06_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt07_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt08_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt09_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt10_Fault"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_IO_Faults:=1"
+   ],
+   "action": "M_Rung1FromMainL_IO_Faults := 1",
+   "note": "routine=Logic; rung=16; source=OUT IO_Faults; arm=energise"
+  },
+  {
+   "id": "Rung1FromMainL0032P11",
+   "module": "Rung1FromMainL",
+   "title": "OUT IO_Faults @rung16",
+   "guard": "(!I_Rung1FromMainL_Input_Data_Pt00_Fault & !I_Rung1FromMainL_Input_Data_Pt01_Fault & !I_Rung1FromMainL_Input_Data_Pt02_Fault & !I_Rung1FromMainL_Input_Data_Pt03_Fault & !I_Rung1FromMainL_Input_Data_Pt04_Fault & !I_Rung1FromMainL_Input_Data_Pt05_Fault & !I_Rung1FromMainL_Input_Data_Pt06_Fault & !I_Rung1FromMainL_Input_Data_Pt07_Fault & !I_Rung1FromMainL_Input_Data_Pt08_Fault & !I_Rung1FromMainL_Input_Data_Pt09_Fault & !I_Rung1FromMainL_Input_Data_Pt10_Fault & I_Rung1FromMainL_Input_Data_Pt11_Fault)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt00_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt01_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt02_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt03_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt04_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt05_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt06_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt07_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt08_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt09_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt10_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt11_Fault"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_IO_Faults:=1"
+   ],
+   "action": "M_Rung1FromMainL_IO_Faults := 1",
+   "note": "routine=Logic; rung=16; source=OUT IO_Faults; arm=energise"
+  },
+  {
+   "id": "Rung1FromMainL0032P12",
+   "module": "Rung1FromMainL",
+   "title": "OUT IO_Faults @rung16",
+   "guard": "(!I_Rung1FromMainL_Input_Data_Pt00_Fault & !I_Rung1FromMainL_Input_Data_Pt01_Fault & !I_Rung1FromMainL_Input_Data_Pt02_Fault & !I_Rung1FromMainL_Input_Data_Pt03_Fault & !I_Rung1FromMainL_Input_Data_Pt04_Fault & !I_Rung1FromMainL_Input_Data_Pt05_Fault & !I_Rung1FromMainL_Input_Data_Pt06_Fault & !I_Rung1FromMainL_Input_Data_Pt07_Fault & !I_Rung1FromMainL_Input_Data_Pt08_Fault & !I_Rung1FromMainL_Input_Data_Pt09_Fault & !I_Rung1FromMainL_Input_Data_Pt10_Fault & !I_Rung1FromMainL_Input_Data_Pt11_Fault & I_Rung1FromMainL_Input_Data_Pt12_Fault)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt00_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt01_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt02_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt03_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt04_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt05_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt06_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt07_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt08_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt09_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt10_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt11_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt12_Fault"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_IO_Faults:=1"
+   ],
+   "action": "M_Rung1FromMainL_IO_Faults := 1",
+   "note": "routine=Logic; rung=16; source=OUT IO_Faults; arm=energise"
+  },
+  {
+   "id": "Rung1FromMainL0032P13",
+   "module": "Rung1FromMainL",
+   "title": "OUT IO_Faults @rung16",
+   "guard": "(!I_Rung1FromMainL_Input_Data_Pt00_Fault & !I_Rung1FromMainL_Input_Data_Pt01_Fault & !I_Rung1FromMainL_Input_Data_Pt02_Fault & !I_Rung1FromMainL_Input_Data_Pt03_Fault & !I_Rung1FromMainL_Input_Data_Pt04_Fault & !I_Rung1FromMainL_Input_Data_Pt05_Fault & !I_Rung1FromMainL_Input_Data_Pt06_Fault & !I_Rung1FromMainL_Input_Data_Pt07_Fault & !I_Rung1FromMainL_Input_Data_Pt08_Fault & !I_Rung1FromMainL_Input_Data_Pt09_Fault & !I_Rung1FromMainL_Input_Data_Pt10_Fault & !I_Rung1FromMainL_Input_Data_Pt11_Fault & !I_Rung1FromMainL_Input_Data_Pt12_Fault & I_Rung1FromMainL_Input_Data_Pt13_Fault)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt00_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt01_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt02_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt03_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt04_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt05_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt06_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt07_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt08_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt09_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt10_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt11_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt12_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt13_Fault"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_IO_Faults:=1"
+   ],
+   "action": "M_Rung1FromMainL_IO_Faults := 1",
+   "note": "routine=Logic; rung=16; source=OUT IO_Faults; arm=energise"
+  },
+  {
+   "id": "Rung1FromMainL0032P14",
+   "module": "Rung1FromMainL",
+   "title": "OUT IO_Faults @rung16",
+   "guard": "(!I_Rung1FromMainL_Input_Data_Pt00_Fault & !I_Rung1FromMainL_Input_Data_Pt01_Fault & !I_Rung1FromMainL_Input_Data_Pt02_Fault & !I_Rung1FromMainL_Input_Data_Pt03_Fault & !I_Rung1FromMainL_Input_Data_Pt04_Fault & !I_Rung1FromMainL_Input_Data_Pt05_Fault & !I_Rung1FromMainL_Input_Data_Pt06_Fault & !I_Rung1FromMainL_Input_Data_Pt07_Fault & !I_Rung1FromMainL_Input_Data_Pt08_Fault & !I_Rung1FromMainL_Input_Data_Pt09_Fault & !I_Rung1FromMainL_Input_Data_Pt10_Fault & !I_Rung1FromMainL_Input_Data_Pt11_Fault & !I_Rung1FromMainL_Input_Data_Pt12_Fault & !I_Rung1FromMainL_Input_Data_Pt13_Fault & I_Rung1FromMainL_Input_Data_Pt14_Fault)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt00_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt01_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt02_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt03_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt04_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt05_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt06_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt07_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt08_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt09_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt10_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt11_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt12_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt13_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt14_Fault"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_IO_Faults:=1"
+   ],
+   "action": "M_Rung1FromMainL_IO_Faults := 1",
+   "note": "routine=Logic; rung=16; source=OUT IO_Faults; arm=energise"
+  },
+  {
+   "id": "Rung1FromMainL0032P15",
+   "module": "Rung1FromMainL",
+   "title": "OUT IO_Faults @rung16",
+   "guard": "(!I_Rung1FromMainL_Input_Data_Pt00_Fault & !I_Rung1FromMainL_Input_Data_Pt01_Fault & !I_Rung1FromMainL_Input_Data_Pt02_Fault & !I_Rung1FromMainL_Input_Data_Pt03_Fault & !I_Rung1FromMainL_Input_Data_Pt04_Fault & !I_Rung1FromMainL_Input_Data_Pt05_Fault & !I_Rung1FromMainL_Input_Data_Pt06_Fault & !I_Rung1FromMainL_Input_Data_Pt07_Fault & !I_Rung1FromMainL_Input_Data_Pt08_Fault & !I_Rung1FromMainL_Input_Data_Pt09_Fault & !I_Rung1FromMainL_Input_Data_Pt10_Fault & !I_Rung1FromMainL_Input_Data_Pt11_Fault & !I_Rung1FromMainL_Input_Data_Pt12_Fault & !I_Rung1FromMainL_Input_Data_Pt13_Fault & !I_Rung1FromMainL_Input_Data_Pt14_Fault & I_Rung1FromMainL_Input_Data_Pt15_Fault)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt00_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt01_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt02_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt03_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt04_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt05_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt06_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt07_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt08_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt09_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt10_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt11_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt12_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt13_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt14_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt15_Fault"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_IO_Faults:=1"
+   ],
+   "action": "M_Rung1FromMainL_IO_Faults := 1",
+   "note": "routine=Logic; rung=16; source=OUT IO_Faults; arm=energise"
+  },
+  {
+   "id": "Rung1FromMainL0032N0",
+   "module": "Rung1FromMainL",
+   "title": "OUT IO_Faults @rung16",
+   "guard": "(!I_Rung1FromMainL_Input_Data_Pt00_Fault & !I_Rung1FromMainL_Input_Data_Pt01_Fault & !I_Rung1FromMainL_Input_Data_Pt02_Fault & !I_Rung1FromMainL_Input_Data_Pt03_Fault & !I_Rung1FromMainL_Input_Data_Pt04_Fault & !I_Rung1FromMainL_Input_Data_Pt05_Fault & !I_Rung1FromMainL_Input_Data_Pt06_Fault & !I_Rung1FromMainL_Input_Data_Pt07_Fault & !I_Rung1FromMainL_Input_Data_Pt08_Fault & !I_Rung1FromMainL_Input_Data_Pt09_Fault & !I_Rung1FromMainL_Input_Data_Pt10_Fault & !I_Rung1FromMainL_Input_Data_Pt11_Fault & !I_Rung1FromMainL_Input_Data_Pt12_Fault & !I_Rung1FromMainL_Input_Data_Pt13_Fault & !I_Rung1FromMainL_Input_Data_Pt14_Fault & !I_Rung1FromMainL_Input_Data_Pt15_Fault)",
+   "reads": [
+    "I_Rung1FromMainL_Input_Data_Pt00_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt01_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt02_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt03_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt04_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt05_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt06_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt07_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt08_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt09_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt10_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt11_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt12_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt13_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt14_Fault=0",
+    "I_Rung1FromMainL_Input_Data_Pt15_Fault=0"
+   ],
+   "writes": [
+    "M_Rung1FromMainL_IO_Faults:=0"
+   ],
+   "action": "M_Rung1FromMainL_IO_Faults := 0",
+   "note": "routine=Logic; rung=16; source=OUT IO_Faults; arm=de-energise"
+  }
+ ]
+}

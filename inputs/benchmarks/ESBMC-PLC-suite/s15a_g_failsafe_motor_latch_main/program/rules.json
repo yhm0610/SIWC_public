@@ -1,0 +1,122 @@
+{
+ "program": "s15a_g_failsafe_motor_latch_main",
+ "version": "v1",
+ "module_order": [
+  "Main"
+ ],
+ "rule_count": 7,
+ "rules": [
+  {
+   "id": "Main0001P0",
+   "module": "Main",
+   "title": "OUT MOTOR_RUN @rung1",
+   "guard": "(M_Main_MOTOR_RUN & M_Main_STOP_NC & M_Main_THERMAL_OVERLOAD_NC)",
+   "reads": [
+    "M_Main_MOTOR_RUN",
+    "M_Main_STOP_NC",
+    "M_Main_THERMAL_OVERLOAD_NC"
+   ],
+   "writes": [
+    "M_Main_MOTOR_RUN:=1"
+   ],
+   "action": "M_Main_MOTOR_RUN := 1",
+   "note": "source=OUT MOTOR_RUN; arm=energise"
+  },
+  {
+   "id": "Main0001P1",
+   "module": "Main",
+   "title": "OUT MOTOR_RUN @rung1",
+   "guard": "(!M_Main_MOTOR_RUN & M_Main_START & M_Main_STOP_NC & M_Main_THERMAL_OVERLOAD_NC)",
+   "reads": [
+    "M_Main_MOTOR_RUN=0",
+    "M_Main_START",
+    "M_Main_STOP_NC",
+    "M_Main_THERMAL_OVERLOAD_NC"
+   ],
+   "writes": [
+    "M_Main_MOTOR_RUN:=1"
+   ],
+   "action": "M_Main_MOTOR_RUN := 1",
+   "note": "source=OUT MOTOR_RUN; arm=energise"
+  },
+  {
+   "id": "Main0001N0",
+   "module": "Main",
+   "title": "OUT MOTOR_RUN @rung1",
+   "guard": "(!M_Main_MOTOR_RUN & !M_Main_START)",
+   "reads": [
+    "M_Main_MOTOR_RUN=0",
+    "M_Main_START=0"
+   ],
+   "writes": [
+    "M_Main_MOTOR_RUN:=0"
+   ],
+   "action": "M_Main_MOTOR_RUN := 0",
+   "note": "source=OUT MOTOR_RUN; arm=de-energise"
+  },
+  {
+   "id": "Main0001N1",
+   "module": "Main",
+   "title": "OUT MOTOR_RUN @rung1",
+   "guard": "(M_Main_MOTOR_RUN & !M_Main_STOP_NC)",
+   "reads": [
+    "M_Main_MOTOR_RUN",
+    "M_Main_STOP_NC=0"
+   ],
+   "writes": [
+    "M_Main_MOTOR_RUN:=0"
+   ],
+   "action": "M_Main_MOTOR_RUN := 0",
+   "note": "source=OUT MOTOR_RUN; arm=de-energise"
+  },
+  {
+   "id": "Main0001N2",
+   "module": "Main",
+   "title": "OUT MOTOR_RUN @rung1",
+   "guard": "(!M_Main_MOTOR_RUN & M_Main_START & !M_Main_STOP_NC)",
+   "reads": [
+    "M_Main_MOTOR_RUN=0",
+    "M_Main_START",
+    "M_Main_STOP_NC=0"
+   ],
+   "writes": [
+    "M_Main_MOTOR_RUN:=0"
+   ],
+   "action": "M_Main_MOTOR_RUN := 0",
+   "note": "source=OUT MOTOR_RUN; arm=de-energise"
+  },
+  {
+   "id": "Main0001N3",
+   "module": "Main",
+   "title": "OUT MOTOR_RUN @rung1",
+   "guard": "(M_Main_MOTOR_RUN & M_Main_STOP_NC & !M_Main_THERMAL_OVERLOAD_NC)",
+   "reads": [
+    "M_Main_MOTOR_RUN",
+    "M_Main_STOP_NC",
+    "M_Main_THERMAL_OVERLOAD_NC=0"
+   ],
+   "writes": [
+    "M_Main_MOTOR_RUN:=0"
+   ],
+   "action": "M_Main_MOTOR_RUN := 0",
+   "note": "source=OUT MOTOR_RUN; arm=de-energise"
+  },
+  {
+   "id": "Main0001N4",
+   "module": "Main",
+   "title": "OUT MOTOR_RUN @rung1",
+   "guard": "(!M_Main_MOTOR_RUN & M_Main_START & M_Main_STOP_NC & !M_Main_THERMAL_OVERLOAD_NC)",
+   "reads": [
+    "M_Main_MOTOR_RUN=0",
+    "M_Main_START",
+    "M_Main_STOP_NC",
+    "M_Main_THERMAL_OVERLOAD_NC=0"
+   ],
+   "writes": [
+    "M_Main_MOTOR_RUN:=0"
+   ],
+   "action": "M_Main_MOTOR_RUN := 0",
+   "note": "source=OUT MOTOR_RUN; arm=de-energise"
+  }
+ ]
+}

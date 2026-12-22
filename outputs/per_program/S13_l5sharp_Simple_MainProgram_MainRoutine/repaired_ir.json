@@ -1,0 +1,60 @@
+{
+ "program": "S13_l5sharp_Simple_MainProgram_MainRoutine",
+ "annotations": false,
+ "configuration": {
+  "coupling": "sequential",
+  "scope": "full",
+  "method": "priority",
+  "placement": "virtual"
+ },
+ "compacted": true,
+ "semantics": "D1-D6: one pass in list order, rules hold their value when the guard is false",
+ "variables": [
+  {
+   "name": "I_MainprogramMai_CMP_GT_TestDint_TestInt",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "M_MainprogramMai_TestBool",
+   "class": "internal",
+   "auxiliary": null
+  }
+ ],
+ "rules": [
+  {
+   "rule_id": "MainprogramMai0000P0",
+   "original_rule_id": "MainprogramMai0000P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    0,
+    0,
+    0
+   ],
+   "reads": {
+    "I_MainprogramMai_CMP_GT_TestDint_TestInt": 1
+   },
+   "writes": {
+    "M_MainprogramMai_TestBool": 1
+   }
+  },
+  {
+   "rule_id": "MainprogramMai0000N0",
+   "original_rule_id": "MainprogramMai0000N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    1,
+    0,
+    1
+   ],
+   "reads": {
+    "I_MainprogramMai_CMP_GT_TestDint_TestInt": 0
+   },
+   "writes": {
+    "M_MainprogramMai_TestBool": 0
+   }
+  }
+ ]
+}

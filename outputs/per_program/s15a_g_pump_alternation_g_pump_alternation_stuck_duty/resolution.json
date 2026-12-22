@@ -1,0 +1,44 @@
+{
+ "configuration": {
+  "coupling": "sequential",
+  "scope": "full",
+  "method": "priority",
+  "placement": "virtual"
+ },
+ "annotations": false,
+ "opp_pairs_resolved": [],
+ "remaining_opp_pairs_after_redetection": [],
+ "same_value_pairs_after": 1,
+ "dead_writes": [],
+ "compaction": {
+  "rules": [
+   "(i) a resolution or decomposition auxiliary that no rule reads is removed with its writing rows",
+   "(ii) an auxiliary written by one unconditional row and read after it, with no write to a variable of that row's guard between the write and the read, is replaced in the reading guard by that guard; the row is removed when no reader is left",
+   "a row whose guard is constantly false is removed; a row whose guard repeats the previous row of the same target and value is merged into it"
+  ],
+  "note": "Compaction keeps the end-of-scan value of every variable of the original program (checked by simulation and by one-scan induction with NuSMV, see verification/).",
+  "rows": 14,
+  "rungs": 4,
+  "resolution_auxiliaries": 0,
+  "decomposition_auxiliaries": 0,
+  "redetection": {
+   "opp_pairs": 0,
+   "same_value_pairs": 1
+  }
+ },
+ "per_coil_check": {
+  "note": "opposite-value pairs of the set and reset rows of one coil whose guards never hold together under the scan semantics (checked coil by coil on the truth table); not conflicts, not resolved",
+  "excluded_pairs": [
+   {
+    "rule_i": "GPumpAlternati0001P0__EE2",
+    "rule_j": "GPumpAlternati0001N0__EE2",
+    "coil": "GPumpAlternati0001"
+   },
+   {
+    "rule_i": "GPumpAlternati0002P0__EE2",
+    "rule_j": "GPumpAlternati0002N0__EE2",
+    "coil": "GPumpAlternati0002"
+   }
+  ]
+ }
+}

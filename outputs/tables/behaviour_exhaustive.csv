@@ -1,0 +1,7 @@
+benchmark,programs_checked,programs_without_mismatch
+ESBMC-PLC,13,13
+CONTROLLINO,1,1
+Rockwell,40,40
+ESBMC-PLC suite,54,54
+Independent OpenPLC,4,4
+public total,112,112

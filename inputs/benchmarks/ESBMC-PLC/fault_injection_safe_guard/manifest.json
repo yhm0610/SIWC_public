@@ -1,0 +1,5 @@
+{
+ "program_label": "fault_injection_safe_guard",
+ "variable_registry": "program/variables.json",
+ "rules_file": "program/rules.json"
+}

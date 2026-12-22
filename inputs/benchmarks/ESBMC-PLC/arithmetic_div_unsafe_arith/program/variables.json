@@ -1,0 +1,71 @@
+{
+ "program": "arithmetic_div_unsafe_arith",
+ "version": "v1",
+ "variables": [
+  {
+   "name": "O_Arith_Diff",
+   "address": "Diff:outputVars",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "Arith",
+    "group": "outputVars"
+   },
+   "addressed": true,
+   "note": "declared INT, modelled as a boolean flag"
+  },
+  {
+   "name": "O_Arith_Mov",
+   "address": "Mov:outputVars",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "Arith",
+    "group": "outputVars"
+   },
+   "addressed": true,
+   "note": "declared INT, modelled as a boolean flag"
+  },
+  {
+   "name": "O_Arith_Prod",
+   "address": "Prod:outputVars",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "Arith",
+    "group": "outputVars"
+   },
+   "addressed": true,
+   "note": "declared INT, modelled as a boolean flag"
+  },
+  {
+   "name": "O_Arith_Quot",
+   "address": "Quot:outputVars",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "Arith",
+    "group": "outputVars"
+   },
+   "addressed": true,
+   "note": "declared INT, modelled as a boolean flag"
+  },
+  {
+   "name": "O_Arith_Sum",
+   "address": "Sum:outputVars",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "Arith",
+    "group": "outputVars"
+   },
+   "addressed": true,
+   "note": "declared INT, modelled as a boolean flag"
+  }
+ ],
+ "partition_policy": {
+  "external_definition": "declared in an interface section the environment drives/observes, or carrying an address, or standing for a function-block output or edge pulse",
+  "internal_definition": "program-local state written by this program",
+  "encoding_basis": "address_presence"
+ }
+}

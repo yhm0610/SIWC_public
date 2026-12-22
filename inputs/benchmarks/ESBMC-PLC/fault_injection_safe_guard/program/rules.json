@@ -1,0 +1,38 @@
+{
+ "program": "fault_injection_safe_guard",
+ "version": "v1",
+ "module_order": [
+  "Guard"
+ ],
+ "rule_count": 2,
+ "rules": [
+  {
+   "id": "Guard0001P0",
+   "module": "Guard",
+   "title": "OUT Hazard @rung1",
+   "guard": "(!I_Guard_Inhibit)",
+   "reads": [
+    "I_Guard_Inhibit=0"
+   ],
+   "writes": [
+    "O_Guard_Hazard:=1"
+   ],
+   "action": "O_Guard_Hazard := 1",
+   "note": "source=OUT Hazard; arm=energise"
+  },
+  {
+   "id": "Guard0001N0",
+   "module": "Guard",
+   "title": "OUT Hazard @rung1",
+   "guard": "(I_Guard_Inhibit)",
+   "reads": [
+    "I_Guard_Inhibit"
+   ],
+   "writes": [
+    "O_Guard_Hazard:=0"
+   ],
+   "action": "O_Guard_Hazard := 0",
+   "note": "source=OUT Hazard; arm=de-energise"
+  }
+ ]
+}

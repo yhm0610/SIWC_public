@@ -1,0 +1,87 @@
+{
+ "program": "s15a_g_dead_bus_close_check_g_dead_bus_close_check_clean",
+ "version": "v1",
+ "module_order": [
+  "GDeadBusCloseC"
+ ],
+ "rule_count": 5,
+ "rules": [
+  {
+   "id": "GDeadBusCloseC0001P0",
+   "module": "GDeadBusCloseC",
+   "title": "OUT breaker_close @rung1",
+   "guard": "(!I_GDeadBusCloseC_bus_live & I_GDeadBusCloseC_close_request)",
+   "reads": [
+    "I_GDeadBusCloseC_bus_live=0",
+    "I_GDeadBusCloseC_close_request"
+   ],
+   "writes": [
+    "O_GDeadBusCloseC_breaker_close:=1"
+   ],
+   "action": "O_GDeadBusCloseC_breaker_close := 1",
+   "note": "source=OUT breaker_close; arm=energise"
+  },
+  {
+   "id": "GDeadBusCloseC0001P1",
+   "module": "GDeadBusCloseC",
+   "title": "OUT breaker_close @rung1",
+   "guard": "(I_GDeadBusCloseC_bus_live & I_GDeadBusCloseC_close_request & I_GDeadBusCloseC_sync_check_ok)",
+   "reads": [
+    "I_GDeadBusCloseC_bus_live",
+    "I_GDeadBusCloseC_close_request",
+    "I_GDeadBusCloseC_sync_check_ok"
+   ],
+   "writes": [
+    "O_GDeadBusCloseC_breaker_close:=1"
+   ],
+   "action": "O_GDeadBusCloseC_breaker_close := 1",
+   "note": "source=OUT breaker_close; arm=energise"
+  },
+  {
+   "id": "GDeadBusCloseC0001N0",
+   "module": "GDeadBusCloseC",
+   "title": "OUT breaker_close @rung1",
+   "guard": "(I_GDeadBusCloseC_bus_live & !I_GDeadBusCloseC_sync_check_ok)",
+   "reads": [
+    "I_GDeadBusCloseC_bus_live",
+    "I_GDeadBusCloseC_sync_check_ok=0"
+   ],
+   "writes": [
+    "O_GDeadBusCloseC_breaker_close:=0"
+   ],
+   "action": "O_GDeadBusCloseC_breaker_close := 0",
+   "note": "source=OUT breaker_close; arm=de-energise"
+  },
+  {
+   "id": "GDeadBusCloseC0001N1",
+   "module": "GDeadBusCloseC",
+   "title": "OUT breaker_close @rung1",
+   "guard": "(!I_GDeadBusCloseC_bus_live & !I_GDeadBusCloseC_close_request)",
+   "reads": [
+    "I_GDeadBusCloseC_bus_live=0",
+    "I_GDeadBusCloseC_close_request=0"
+   ],
+   "writes": [
+    "O_GDeadBusCloseC_breaker_close:=0"
+   ],
+   "action": "O_GDeadBusCloseC_breaker_close := 0",
+   "note": "source=OUT breaker_close; arm=de-energise"
+  },
+  {
+   "id": "GDeadBusCloseC0001N2",
+   "module": "GDeadBusCloseC",
+   "title": "OUT breaker_close @rung1",
+   "guard": "(I_GDeadBusCloseC_bus_live & !I_GDeadBusCloseC_close_request & I_GDeadBusCloseC_sync_check_ok)",
+   "reads": [
+    "I_GDeadBusCloseC_bus_live",
+    "I_GDeadBusCloseC_close_request=0",
+    "I_GDeadBusCloseC_sync_check_ok"
+   ],
+   "writes": [
+    "O_GDeadBusCloseC_breaker_close:=0"
+   ],
+   "action": "O_GDeadBusCloseC_breaker_close := 0",
+   "note": "source=OUT breaker_close; arm=de-energise"
+  }
+ ]
+}

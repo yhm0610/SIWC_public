@@ -1,0 +1,163 @@
+{
+ "program": "S15_logixlibs_Par_Set_AOI_Par_Set_Logic",
+ "version": "v1",
+ "variables": [
+  {
+   "name": "I_ParSetLogic_CMP_EQU_Type_1",
+   "address": "CMP_EQU_Type_1:ABSTRACT",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "ParSetLogic",
+    "group": "comparison"
+   },
+   "addressed": true,
+   "note": "result of EQU(Type, 1) as an uninterpreted predicate"
+  },
+  {
+   "name": "I_ParSetLogic_CMP_EQU_Type_2",
+   "address": "CMP_EQU_Type_2:ABSTRACT",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "ParSetLogic",
+    "group": "comparison"
+   },
+   "addressed": true,
+   "note": "result of EQU(Type, 2) as an uninterpreted predicate"
+  },
+  {
+   "name": "I_ParSetLogic_CMP_EQU_Type_3",
+   "address": "CMP_EQU_Type_3:ABSTRACT",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "ParSetLogic",
+    "group": "comparison"
+   },
+   "addressed": true,
+   "note": "result of EQU(Type, 3) as an uninterpreted predicate"
+  },
+  {
+   "name": "I_ParSetLogic_CMP_EQU_Type_4",
+   "address": "CMP_EQU_Type_4:ABSTRACT",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "ParSetLogic",
+    "group": "comparison"
+   },
+   "addressed": true,
+   "note": "result of EQU(Type, 4) as an uninterpreted predicate"
+  },
+  {
+   "name": "I_ParSetLogic_CMP_EQU_Type_5",
+   "address": "CMP_EQU_Type_5:ABSTRACT",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "ParSetLogic",
+    "group": "comparison"
+   },
+   "addressed": true,
+   "note": "result of EQU(Type, 5) as an uninterpreted predicate"
+  },
+  {
+   "name": "I_ParSetLogic_CMP_EQU_Type_6",
+   "address": "CMP_EQU_Type_6:ABSTRACT",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "ParSetLogic",
+    "group": "comparison"
+   },
+   "addressed": true,
+   "note": "result of EQU(Type, 6) as an uninterpreted predicate"
+  },
+  {
+   "name": "I_ParSetLogic_CMP_EQU_Type_7",
+   "address": "CMP_EQU_Type_7:ABSTRACT",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "ParSetLogic",
+    "group": "comparison"
+   },
+   "addressed": true,
+   "note": "result of EQU(Type, 7) as an uninterpreted predicate"
+  },
+  {
+   "name": "I_ParSetLogic_CMP_EQU_Type_8",
+   "address": "CMP_EQU_Type_8:ABSTRACT",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "ParSetLogic",
+    "group": "comparison"
+   },
+   "addressed": true,
+   "note": "result of EQU(Type, 8) as an uninterpreted predicate"
+  },
+  {
+   "name": "I_ParSetLogic_CMP_EQU_Type_9",
+   "address": "CMP_EQU_Type_9:ABSTRACT",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "ParSetLogic",
+    "group": "comparison"
+   },
+   "addressed": true,
+   "note": "result of EQU(Type, 9) as an uninterpreted predicate"
+  },
+  {
+   "name": "I_ParSetLogic_asBOOL",
+   "address": "asBOOL:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "ParSetLogic",
+    "group": "read_only"
+   },
+   "addressed": true
+  },
+  {
+   "name": "M_ParSetLogic_Par_Cast",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "ParSetLogic",
+    "group": "written"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_ParSetLogic_Par_Cast_Bit0",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "ParSetLogic",
+    "group": "written"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_ParSetLogic_Par_Cast_Bit1",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "ParSetLogic",
+    "group": "written"
+   },
+   "addressed": false
+  }
+ ],
+ "partition_policy": {
+  "external_definition": "read but never written by this routine, or standing for a one-shot pulse, comparison result or timer/counter output",
+  "internal_definition": "written by this routine",
+  "encoding_basis": "address_presence"
+ }
+}

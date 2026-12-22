@@ -1,0 +1,22 @@
+{
+ "program": "S13_l5sharp_aoi_Test_aoi_Test_Logic",
+ "version": "v1",
+ "variables": [
+  {
+   "name": "M_AoiTestLogic_InputTest",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "AoiTestLogic",
+    "group": "written"
+   },
+   "addressed": false
+  }
+ ],
+ "partition_policy": {
+  "external_definition": "read but never written by this routine, or standing for a one-shot pulse, comparison result or timer/counter output",
+  "internal_definition": "written by this routine",
+  "encoding_basis": "address_presence"
+ }
+}

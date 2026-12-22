@@ -1,0 +1,27 @@
+MODULE main
+VAR
+  in_0 : boolean; -- I_NprogramMain_CMP_CMP_TestSimpleTag_DintMember_MOD_100_1
+  in_1 : boolean; -- I_NprogramMain_LocalBool
+  q_v2 : boolean; -- M_NprogramMain_LocalDint
+  q_v3 : boolean; -- M_NprogramMain_TestAlarmTag_EnableIn
+  p_v2 : boolean; -- M_NprogramMain_LocalDint
+  p_v3 : boolean; -- M_NprogramMain_TestAlarmTag_EnableIn
+DEFINE
+  q_g0 := in_1; -- NprogramMain0000P0
+  q_x0_2 := q_g0 | q_v2;
+  q_g1 := in_0; -- NprogramMain0001P0
+  q_x1_3 := q_g1 | q_v3;
+  q_g2 := !in_0; -- NprogramMain0001N0
+  q_x2_3 := !q_g2 & q_x1_3;
+  p_g0 := in_1; -- NprogramMain0000P0
+  p_x0_2 := !p_g0 & p_v2;
+  p_g1 := in_0; -- NprogramMain0001P0
+  p_x1_3 := p_g1 | p_v3;
+  p_g2 := !in_0; -- NprogramMain0001N0
+  p_x2_3 := !p_g2 & p_x1_3;
+ASSIGN
+  next(q_v2) := q_x0_2;
+  next(q_v3) := q_x2_3;
+  next(p_v2) := p_x0_2;
+  next(p_v3) := p_x2_3;
+INVARSPEC NAME IND := ((q_v2 <-> p_v2) & (q_v3 <-> p_v3)) -> ((q_x0_2 <-> p_x0_2) & (q_x2_3 <-> p_x2_3))

@@ -1,0 +1,22 @@
+item,value
+rules n,152
+variables d,226
+external variables,85
+internal variables,141
+rules after decomposition n*,281
+mixed-read rewrites (MR),62
+mixed-write rewrites (MW),63
+external-to-external rewrites (EE),4
+rungs of the original program,357
+rungs of the resolved program,710
+rows of the resolved program,734
+rules in module GLOBAL,12
+rules in module PHASE,23
+rules in module ASSEMBLY,14
+rules in module CAP_TOWER_1,10
+rules in module CAP_TOWER_2,10
+rules in module VISION,15
+rules in module ROBOT_ARBITER,30
+rules in module CONVEYOR_ROUTING,17
+rules in module FINAL_HANDLING,11
+rules in module AST_STORAGE,10

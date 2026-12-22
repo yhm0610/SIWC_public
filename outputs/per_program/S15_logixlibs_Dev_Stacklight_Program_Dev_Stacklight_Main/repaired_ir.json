@@ -1,0 +1,827 @@
+{
+ "program": "S15_logixlibs_Dev_Stacklight_Program_Dev_Stacklight_Main",
+ "annotations": false,
+ "configuration": {
+  "coupling": "sequential",
+  "scope": "full",
+  "method": "priority",
+  "placement": "virtual"
+ },
+ "compacted": true,
+ "semantics": "D1-D6: one pass in list order, rules hold their value when the guard is false",
+ "variables": [
+  {
+   "name": "I_DevStacklightM_AlwaysFalse",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_DevStacklightM_CMP_EQU_SysDevices_StatusCount_SafetyActive_0",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_DevStacklightM_CMP_EQU_SysWallClock_LocalDateTime_Hour_6",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_DevStacklightM_CMP_EQU_SysWallClock_LocalDateTime_Minute_0",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_DevStacklightM_CMP_GEQ_SysDevices_StatusCount_Active_0",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_DevStacklightM_CMP_GEQ_SysDevices_StatusCount_Fault_0",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_DevStacklightM_CMP_GEQ_SysDevices_StatusCount_Starting_0",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_DevStacklightM_CMP_LIM_0_SysWallClock_LocalDateTime_Second_15",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_DevStacklightM_Dvc_Out_Amber",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_DevStacklightM_Dvc_Out_Blue",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_DevStacklightM_Dvc_Out_Buzzer",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_DevStacklightM_Dvc_Out_Green",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_DevStacklightM_Dvc_Out_Red",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_DevStacklightM_Dvc_Out_White",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "M_DevStacklightM_AmberLED",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_DevStacklightM_BlueLED",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_DevStacklightM_Buzzer",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_DevStacklightM_Dvc_PCmd_Amber",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_DevStacklightM_Dvc_PCmd_AmberPulse",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_DevStacklightM_Dvc_PCmd_Blue",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_DevStacklightM_Dvc_PCmd_BluePulse",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_DevStacklightM_Dvc_PCmd_Buzzer",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_DevStacklightM_Dvc_PCmd_BuzzerPulse",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_DevStacklightM_Dvc_PCmd_Green",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_DevStacklightM_Dvc_PCmd_GreenPulse",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_DevStacklightM_Dvc_PCmd_Red",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_DevStacklightM_Dvc_PCmd_RedPulse",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_DevStacklightM_Dvc_PCmd_White",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_DevStacklightM_Dvc_PCmd_WhitePulse",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_DevStacklightM_GreenLED",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_DevStacklightM_RedLED",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_DevStacklightM_WhiteLED",
+   "class": "internal",
+   "auxiliary": null
+  }
+ ],
+ "rules": [
+  {
+   "rule_id": "DevStacklightM0000P0",
+   "original_rule_id": "DevStacklightM0000P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    0,
+    0,
+    0
+   ],
+   "reads": {
+    "I_DevStacklightM_CMP_GEQ_SysDevices_StatusCount_Fault_0": 1
+   },
+   "writes": {
+    "M_DevStacklightM_Dvc_PCmd_Red": 1
+   }
+  },
+  {
+   "rule_id": "DevStacklightM0000N0",
+   "original_rule_id": "DevStacklightM0000N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    1,
+    0,
+    1
+   ],
+   "reads": {
+    "I_DevStacklightM_CMP_GEQ_SysDevices_StatusCount_Fault_0": 0
+   },
+   "writes": {
+    "M_DevStacklightM_Dvc_PCmd_Red": 0
+   }
+  },
+  {
+   "rule_id": "DevStacklightM0001P0",
+   "original_rule_id": "DevStacklightM0001P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    2,
+    0,
+    2
+   ],
+   "reads": {
+    "I_DevStacklightM_AlwaysFalse": 1
+   },
+   "writes": {
+    "M_DevStacklightM_Dvc_PCmd_RedPulse": 1
+   }
+  },
+  {
+   "rule_id": "DevStacklightM0001N0",
+   "original_rule_id": "DevStacklightM0001N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    3,
+    0,
+    3
+   ],
+   "reads": {
+    "I_DevStacklightM_AlwaysFalse": 0
+   },
+   "writes": {
+    "M_DevStacklightM_Dvc_PCmd_RedPulse": 0
+   }
+  },
+  {
+   "rule_id": "DevStacklightM0002P0",
+   "original_rule_id": "DevStacklightM0002P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    4,
+    0,
+    4
+   ],
+   "reads": {
+    "I_DevStacklightM_CMP_GEQ_SysDevices_StatusCount_Starting_0": 1
+   },
+   "writes": {
+    "M_DevStacklightM_Dvc_PCmd_Amber": 1
+   }
+  },
+  {
+   "rule_id": "DevStacklightM0002N0",
+   "original_rule_id": "DevStacklightM0002N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    5,
+    0,
+    5
+   ],
+   "reads": {
+    "I_DevStacklightM_CMP_GEQ_SysDevices_StatusCount_Starting_0": 0
+   },
+   "writes": {
+    "M_DevStacklightM_Dvc_PCmd_Amber": 0
+   }
+  },
+  {
+   "rule_id": "DevStacklightM0003P0",
+   "original_rule_id": "DevStacklightM0003P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    6,
+    0,
+    6
+   ],
+   "reads": {
+    "I_DevStacklightM_AlwaysFalse": 1
+   },
+   "writes": {
+    "M_DevStacklightM_Dvc_PCmd_AmberPulse": 1
+   }
+  },
+  {
+   "rule_id": "DevStacklightM0003N0",
+   "original_rule_id": "DevStacklightM0003N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    7,
+    0,
+    7
+   ],
+   "reads": {
+    "I_DevStacklightM_AlwaysFalse": 0
+   },
+   "writes": {
+    "M_DevStacklightM_Dvc_PCmd_AmberPulse": 0
+   }
+  },
+  {
+   "rule_id": "DevStacklightM0004P0",
+   "original_rule_id": "DevStacklightM0004P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    8,
+    0,
+    8
+   ],
+   "reads": {
+    "I_DevStacklightM_CMP_GEQ_SysDevices_StatusCount_Active_0": 1
+   },
+   "writes": {
+    "M_DevStacklightM_Dvc_PCmd_Green": 1
+   }
+  },
+  {
+   "rule_id": "DevStacklightM0004N0",
+   "original_rule_id": "DevStacklightM0004N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    9,
+    0,
+    9
+   ],
+   "reads": {
+    "I_DevStacklightM_CMP_GEQ_SysDevices_StatusCount_Active_0": 0
+   },
+   "writes": {
+    "M_DevStacklightM_Dvc_PCmd_Green": 0
+   }
+  },
+  {
+   "rule_id": "DevStacklightM0005P0",
+   "original_rule_id": "DevStacklightM0005P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    10,
+    0,
+    10
+   ],
+   "reads": {
+    "I_DevStacklightM_AlwaysFalse": 1
+   },
+   "writes": {
+    "M_DevStacklightM_Dvc_PCmd_GreenPulse": 1
+   }
+  },
+  {
+   "rule_id": "DevStacklightM0005N0",
+   "original_rule_id": "DevStacklightM0005N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    11,
+    0,
+    11
+   ],
+   "reads": {
+    "I_DevStacklightM_AlwaysFalse": 0
+   },
+   "writes": {
+    "M_DevStacklightM_Dvc_PCmd_GreenPulse": 0
+   }
+  },
+  {
+   "rule_id": "DevStacklightM0006P0",
+   "original_rule_id": "DevStacklightM0006P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    12,
+    0,
+    12
+   ],
+   "reads": {
+    "I_DevStacklightM_CMP_EQU_SysDevices_StatusCount_SafetyActive_0": 1
+   },
+   "writes": {
+    "M_DevStacklightM_Dvc_PCmd_Blue": 1
+   }
+  },
+  {
+   "rule_id": "DevStacklightM0006N0",
+   "original_rule_id": "DevStacklightM0006N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    13,
+    0,
+    13
+   ],
+   "reads": {
+    "I_DevStacklightM_CMP_EQU_SysDevices_StatusCount_SafetyActive_0": 0
+   },
+   "writes": {
+    "M_DevStacklightM_Dvc_PCmd_Blue": 0
+   }
+  },
+  {
+   "rule_id": "DevStacklightM0007P0",
+   "original_rule_id": "DevStacklightM0007P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    14,
+    0,
+    14
+   ],
+   "reads": {
+    "I_DevStacklightM_AlwaysFalse": 1
+   },
+   "writes": {
+    "M_DevStacklightM_Dvc_PCmd_BluePulse": 1
+   }
+  },
+  {
+   "rule_id": "DevStacklightM0007N0",
+   "original_rule_id": "DevStacklightM0007N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    15,
+    0,
+    15
+   ],
+   "reads": {
+    "I_DevStacklightM_AlwaysFalse": 0
+   },
+   "writes": {
+    "M_DevStacklightM_Dvc_PCmd_BluePulse": 0
+   }
+  },
+  {
+   "rule_id": "DevStacklightM0008P0",
+   "original_rule_id": "DevStacklightM0008P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    16,
+    0,
+    16
+   ],
+   "reads": {
+    "I_DevStacklightM_AlwaysFalse": 1
+   },
+   "writes": {
+    "M_DevStacklightM_Dvc_PCmd_White": 1
+   }
+  },
+  {
+   "rule_id": "DevStacklightM0008N0",
+   "original_rule_id": "DevStacklightM0008N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    17,
+    0,
+    17
+   ],
+   "reads": {
+    "I_DevStacklightM_AlwaysFalse": 0
+   },
+   "writes": {
+    "M_DevStacklightM_Dvc_PCmd_White": 0
+   }
+  },
+  {
+   "rule_id": "DevStacklightM0009P0",
+   "original_rule_id": "DevStacklightM0009P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    18,
+    0,
+    18
+   ],
+   "reads": {
+    "I_DevStacklightM_AlwaysFalse": 1
+   },
+   "writes": {
+    "M_DevStacklightM_Dvc_PCmd_WhitePulse": 1
+   }
+  },
+  {
+   "rule_id": "DevStacklightM0009N0",
+   "original_rule_id": "DevStacklightM0009N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    19,
+    0,
+    19
+   ],
+   "reads": {
+    "I_DevStacklightM_AlwaysFalse": 0
+   },
+   "writes": {
+    "M_DevStacklightM_Dvc_PCmd_WhitePulse": 0
+   }
+  },
+  {
+   "rule_id": "DevStacklightM0010P0",
+   "original_rule_id": "DevStacklightM0010P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    20,
+    0,
+    20
+   ],
+   "reads": {
+    "I_DevStacklightM_CMP_EQU_SysWallClock_LocalDateTime_Hour_6": 1,
+    "I_DevStacklightM_CMP_EQU_SysWallClock_LocalDateTime_Minute_0": 1,
+    "I_DevStacklightM_CMP_LIM_0_SysWallClock_LocalDateTime_Second_15": 1
+   },
+   "writes": {
+    "M_DevStacklightM_Dvc_PCmd_Buzzer": 1
+   }
+  },
+  {
+   "rule_id": "DevStacklightM0010N0",
+   "original_rule_id": "DevStacklightM0010N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    21,
+    0,
+    21
+   ],
+   "reads": {
+    "I_DevStacklightM_CMP_EQU_SysWallClock_LocalDateTime_Hour_6": 0
+   },
+   "writes": {
+    "M_DevStacklightM_Dvc_PCmd_Buzzer": 0
+   }
+  },
+  {
+   "rule_id": "DevStacklightM0010N1",
+   "original_rule_id": "DevStacklightM0010N1",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    22,
+    0,
+    22
+   ],
+   "reads": {
+    "I_DevStacklightM_CMP_EQU_SysWallClock_LocalDateTime_Hour_6": 1,
+    "I_DevStacklightM_CMP_EQU_SysWallClock_LocalDateTime_Minute_0": 0
+   },
+   "writes": {
+    "M_DevStacklightM_Dvc_PCmd_Buzzer": 0
+   }
+  },
+  {
+   "rule_id": "DevStacklightM0010N2",
+   "original_rule_id": "DevStacklightM0010N2",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    23,
+    0,
+    23
+   ],
+   "reads": {
+    "I_DevStacklightM_CMP_EQU_SysWallClock_LocalDateTime_Hour_6": 1,
+    "I_DevStacklightM_CMP_EQU_SysWallClock_LocalDateTime_Minute_0": 1,
+    "I_DevStacklightM_CMP_LIM_0_SysWallClock_LocalDateTime_Second_15": 0
+   },
+   "writes": {
+    "M_DevStacklightM_Dvc_PCmd_Buzzer": 0
+   }
+  },
+  {
+   "rule_id": "DevStacklightM0011P0",
+   "original_rule_id": "DevStacklightM0011P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    24,
+    0,
+    24
+   ],
+   "reads": {
+    "I_DevStacklightM_AlwaysFalse": 1
+   },
+   "writes": {
+    "M_DevStacklightM_Dvc_PCmd_BuzzerPulse": 1
+   }
+  },
+  {
+   "rule_id": "DevStacklightM0011N0",
+   "original_rule_id": "DevStacklightM0011N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    25,
+    0,
+    25
+   ],
+   "reads": {
+    "I_DevStacklightM_AlwaysFalse": 0
+   },
+   "writes": {
+    "M_DevStacklightM_Dvc_PCmd_BuzzerPulse": 0
+   }
+  },
+  {
+   "rule_id": "DevStacklightM0012P0",
+   "original_rule_id": "DevStacklightM0012P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    26,
+    0,
+    26
+   ],
+   "reads": {
+    "I_DevStacklightM_Dvc_Out_Red": 1
+   },
+   "writes": {
+    "M_DevStacklightM_RedLED": 1
+   }
+  },
+  {
+   "rule_id": "DevStacklightM0012N0",
+   "original_rule_id": "DevStacklightM0012N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    27,
+    0,
+    27
+   ],
+   "reads": {
+    "I_DevStacklightM_Dvc_Out_Red": 0
+   },
+   "writes": {
+    "M_DevStacklightM_RedLED": 0
+   }
+  },
+  {
+   "rule_id": "DevStacklightM0013P0",
+   "original_rule_id": "DevStacklightM0013P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    28,
+    0,
+    28
+   ],
+   "reads": {
+    "I_DevStacklightM_Dvc_Out_Amber": 1
+   },
+   "writes": {
+    "M_DevStacklightM_AmberLED": 1
+   }
+  },
+  {
+   "rule_id": "DevStacklightM0013N0",
+   "original_rule_id": "DevStacklightM0013N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    29,
+    0,
+    29
+   ],
+   "reads": {
+    "I_DevStacklightM_Dvc_Out_Amber": 0
+   },
+   "writes": {
+    "M_DevStacklightM_AmberLED": 0
+   }
+  },
+  {
+   "rule_id": "DevStacklightM0014P0",
+   "original_rule_id": "DevStacklightM0014P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    30,
+    0,
+    30
+   ],
+   "reads": {
+    "I_DevStacklightM_Dvc_Out_Green": 1
+   },
+   "writes": {
+    "M_DevStacklightM_GreenLED": 1
+   }
+  },
+  {
+   "rule_id": "DevStacklightM0014N0",
+   "original_rule_id": "DevStacklightM0014N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    31,
+    0,
+    31
+   ],
+   "reads": {
+    "I_DevStacklightM_Dvc_Out_Green": 0
+   },
+   "writes": {
+    "M_DevStacklightM_GreenLED": 0
+   }
+  },
+  {
+   "rule_id": "DevStacklightM0015P0",
+   "original_rule_id": "DevStacklightM0015P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    32,
+    0,
+    32
+   ],
+   "reads": {
+    "I_DevStacklightM_Dvc_Out_Blue": 1
+   },
+   "writes": {
+    "M_DevStacklightM_BlueLED": 1
+   }
+  },
+  {
+   "rule_id": "DevStacklightM0015N0",
+   "original_rule_id": "DevStacklightM0015N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    33,
+    0,
+    33
+   ],
+   "reads": {
+    "I_DevStacklightM_Dvc_Out_Blue": 0
+   },
+   "writes": {
+    "M_DevStacklightM_BlueLED": 0
+   }
+  },
+  {
+   "rule_id": "DevStacklightM0016P0",
+   "original_rule_id": "DevStacklightM0016P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    34,
+    0,
+    34
+   ],
+   "reads": {
+    "I_DevStacklightM_Dvc_Out_White": 1
+   },
+   "writes": {
+    "M_DevStacklightM_WhiteLED": 1
+   }
+  },
+  {
+   "rule_id": "DevStacklightM0016N0",
+   "original_rule_id": "DevStacklightM0016N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    35,
+    0,
+    35
+   ],
+   "reads": {
+    "I_DevStacklightM_Dvc_Out_White": 0
+   },
+   "writes": {
+    "M_DevStacklightM_WhiteLED": 0
+   }
+  },
+  {
+   "rule_id": "DevStacklightM0017P0",
+   "original_rule_id": "DevStacklightM0017P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    36,
+    0,
+    36
+   ],
+   "reads": {
+    "I_DevStacklightM_Dvc_Out_Buzzer": 1
+   },
+   "writes": {
+    "M_DevStacklightM_Buzzer": 1
+   }
+  },
+  {
+   "rule_id": "DevStacklightM0017N0",
+   "original_rule_id": "DevStacklightM0017N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    37,
+    0,
+    37
+   ],
+   "reads": {
+    "I_DevStacklightM_Dvc_Out_Buzzer": 0
+   },
+   "writes": {
+    "M_DevStacklightM_Buzzer": 0
+   }
+  }
+ ]
+}

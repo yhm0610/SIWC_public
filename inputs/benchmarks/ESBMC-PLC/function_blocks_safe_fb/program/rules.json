@@ -1,0 +1,38 @@
+{
+ "program": "function_blocks_safe_fb",
+ "version": "v1",
+ "module_order": [
+  "Fb"
+ ],
+ "rule_count": 2,
+ "rules": [
+  {
+   "id": "Fb0001P0",
+   "module": "Fb",
+   "title": "OUT Open @rung1",
+   "guard": "(I_Fb_Gate)",
+   "reads": [
+    "I_Fb_Gate"
+   ],
+   "writes": [
+    "O_Fb_Open:=1"
+   ],
+   "action": "O_Fb_Open := 1",
+   "note": "source=OUT Open; arm=energise"
+  },
+  {
+   "id": "Fb0001N0",
+   "module": "Fb",
+   "title": "OUT Open @rung1",
+   "guard": "(!I_Fb_Gate)",
+   "reads": [
+    "I_Fb_Gate=0"
+   ],
+   "writes": [
+    "O_Fb_Open:=0"
+   ],
+   "action": "O_Fb_Open := 0",
+   "note": "source=OUT Open; arm=de-energise"
+  }
+ ]
+}

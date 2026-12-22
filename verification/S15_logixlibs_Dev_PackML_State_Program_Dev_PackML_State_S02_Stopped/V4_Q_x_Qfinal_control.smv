@@ -1,0 +1,399 @@
+MODULE main
+VAR
+  in_0 : boolean; -- I_DevPackmlState_AlwaysFalse
+  in_1 : boolean; -- I_DevPackmlState_StatePerms_2_Sts_OK
+  q_v2 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_0
+  q_v3 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_1
+  q_v4 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_10
+  q_v5 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_11
+  q_v6 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_12
+  q_v7 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_13
+  q_v8 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_14
+  q_v9 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_15
+  q_v10 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_16
+  q_v11 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_17
+  q_v12 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_18
+  q_v13 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_19
+  q_v14 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_2
+  q_v15 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_20
+  q_v16 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_21
+  q_v17 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_22
+  q_v18 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_23
+  q_v19 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_24
+  q_v20 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_25
+  q_v21 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_26
+  q_v22 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_27
+  q_v23 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_28
+  q_v24 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_29
+  q_v25 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_3
+  q_v26 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_30
+  q_v27 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_31
+  q_v28 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_4
+  q_v29 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_5
+  q_v30 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_6
+  q_v31 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_7
+  q_v32 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_8
+  q_v33 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_9
+  q_v34 : boolean; -- M_DevPackmlState_State_PCmd
+  p_v2 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_0
+  p_v3 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_1
+  p_v4 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_10
+  p_v5 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_11
+  p_v6 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_12
+  p_v7 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_13
+  p_v8 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_14
+  p_v9 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_15
+  p_v10 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_16
+  p_v11 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_17
+  p_v12 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_18
+  p_v13 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_19
+  p_v14 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_2
+  p_v15 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_20
+  p_v16 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_21
+  p_v17 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_22
+  p_v18 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_23
+  p_v19 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_24
+  p_v20 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_25
+  p_v21 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_26
+  p_v22 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_27
+  p_v23 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_28
+  p_v24 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_29
+  p_v25 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_3
+  p_v26 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_30
+  p_v27 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_31
+  p_v28 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_4
+  p_v29 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_5
+  p_v30 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_6
+  p_v31 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_7
+  p_v32 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_8
+  p_v33 : boolean; -- M_DevPackmlState_StatePerms_2_Inp_9
+  p_v34 : boolean; -- M_DevPackmlState_State_PCmd
+DEFINE
+  q_g0 := in_0; -- DevPackmlState0000P0
+  q_x0_2 := q_g0 | q_v2;
+  q_g1 := !in_0; -- DevPackmlState0000N0
+  q_x1_2 := !q_g1 & q_x0_2;
+  q_g2 := in_0; -- DevPackmlState0001P0
+  q_x2_3 := q_g2 | q_v3;
+  q_g3 := !in_0; -- DevPackmlState0001N0
+  q_x3_3 := !q_g3 & q_x2_3;
+  q_g4 := in_0; -- DevPackmlState0002P0
+  q_x4_14 := q_g4 | q_v14;
+  q_g5 := !in_0; -- DevPackmlState0002N0
+  q_x5_14 := !q_g5 & q_x4_14;
+  q_g6 := in_0; -- DevPackmlState0003P0
+  q_x6_25 := q_g6 | q_v25;
+  q_g7 := !in_0; -- DevPackmlState0003N0
+  q_x7_25 := !q_g7 & q_x6_25;
+  q_g8 := in_0; -- DevPackmlState0004P0
+  q_x8_28 := q_g8 | q_v28;
+  q_g9 := !in_0; -- DevPackmlState0004N0
+  q_x9_28 := !q_g9 & q_x8_28;
+  q_g10 := in_0; -- DevPackmlState0005P0
+  q_x10_29 := q_g10 | q_v29;
+  q_g11 := !in_0; -- DevPackmlState0005N0
+  q_x11_29 := !q_g11 & q_x10_29;
+  q_g12 := in_0; -- DevPackmlState0006P0
+  q_x12_30 := q_g12 | q_v30;
+  q_g13 := !in_0; -- DevPackmlState0006N0
+  q_x13_30 := !q_g13 & q_x12_30;
+  q_g14 := in_0; -- DevPackmlState0007P0
+  q_x14_31 := q_g14 | q_v31;
+  q_g15 := !in_0; -- DevPackmlState0007N0
+  q_x15_31 := !q_g15 & q_x14_31;
+  q_g16 := in_0; -- DevPackmlState0008P0
+  q_x16_32 := q_g16 | q_v32;
+  q_g17 := !in_0; -- DevPackmlState0008N0
+  q_x17_32 := !q_g17 & q_x16_32;
+  q_g18 := in_0; -- DevPackmlState0009P0
+  q_x18_33 := q_g18 | q_v33;
+  q_g19 := !in_0; -- DevPackmlState0009N0
+  q_x19_33 := !q_g19 & q_x18_33;
+  q_g20 := in_0; -- DevPackmlState0010P0
+  q_x20_4 := q_g20 | q_v4;
+  q_g21 := !in_0; -- DevPackmlState0010N0
+  q_x21_4 := !q_g21 & q_x20_4;
+  q_g22 := in_0; -- DevPackmlState0011P0
+  q_x22_5 := q_g22 | q_v5;
+  q_g23 := !in_0; -- DevPackmlState0011N0
+  q_x23_5 := !q_g23 & q_x22_5;
+  q_g24 := in_0; -- DevPackmlState0012P0
+  q_x24_6 := q_g24 | q_v6;
+  q_g25 := !in_0; -- DevPackmlState0012N0
+  q_x25_6 := !q_g25 & q_x24_6;
+  q_g26 := in_0; -- DevPackmlState0013P0
+  q_x26_7 := q_g26 | q_v7;
+  q_g27 := !in_0; -- DevPackmlState0013N0
+  q_x27_7 := !q_g27 & q_x26_7;
+  q_g28 := in_0; -- DevPackmlState0014P0
+  q_x28_8 := q_g28 | q_v8;
+  q_g29 := !in_0; -- DevPackmlState0014N0
+  q_x29_8 := !q_g29 & q_x28_8;
+  q_g30 := in_0; -- DevPackmlState0015P0
+  q_x30_9 := q_g30 | q_v9;
+  q_g31 := !in_0; -- DevPackmlState0015N0
+  q_x31_9 := !q_g31 & q_x30_9;
+  q_g32 := in_0; -- DevPackmlState0016P0
+  q_x32_10 := q_g32 | q_v10;
+  q_g33 := !in_0; -- DevPackmlState0016N0
+  q_x33_10 := !q_g33 & q_x32_10;
+  q_g34 := in_0; -- DevPackmlState0017P0
+  q_x34_11 := q_g34 | q_v11;
+  q_g35 := !in_0; -- DevPackmlState0017N0
+  q_x35_11 := !q_g35 & q_x34_11;
+  q_g36 := in_0; -- DevPackmlState0018P0
+  q_x36_12 := q_g36 | q_v12;
+  q_g37 := !in_0; -- DevPackmlState0018N0
+  q_x37_12 := !q_g37 & q_x36_12;
+  q_g38 := in_0; -- DevPackmlState0019P0
+  q_x38_13 := q_g38 | q_v13;
+  q_g39 := !in_0; -- DevPackmlState0019N0
+  q_x39_13 := !q_g39 & q_x38_13;
+  q_g40 := in_0; -- DevPackmlState0020P0
+  q_x40_15 := q_g40 | q_v15;
+  q_g41 := !in_0; -- DevPackmlState0020N0
+  q_x41_15 := !q_g41 & q_x40_15;
+  q_g42 := in_0; -- DevPackmlState0021P0
+  q_x42_16 := q_g42 | q_v16;
+  q_g43 := !in_0; -- DevPackmlState0021N0
+  q_x43_16 := !q_g43 & q_x42_16;
+  q_g44 := in_0; -- DevPackmlState0022P0
+  q_x44_17 := q_g44 | q_v17;
+  q_g45 := !in_0; -- DevPackmlState0022N0
+  q_x45_17 := !q_g45 & q_x44_17;
+  q_g46 := in_0; -- DevPackmlState0023P0
+  q_x46_18 := q_g46 | q_v18;
+  q_g47 := !in_0; -- DevPackmlState0023N0
+  q_x47_18 := !q_g47 & q_x46_18;
+  q_g48 := in_0; -- DevPackmlState0024P0
+  q_x48_19 := q_g48 | q_v19;
+  q_g49 := !in_0; -- DevPackmlState0024N0
+  q_x49_19 := !q_g49 & q_x48_19;
+  q_g50 := in_0; -- DevPackmlState0025P0
+  q_x50_20 := q_g50 | q_v20;
+  q_g51 := !in_0; -- DevPackmlState0025N0
+  q_x51_20 := !q_g51 & q_x50_20;
+  q_g52 := in_0; -- DevPackmlState0026P0
+  q_x52_21 := q_g52 | q_v21;
+  q_g53 := !in_0; -- DevPackmlState0026N0
+  q_x53_21 := !q_g53 & q_x52_21;
+  q_g54 := in_0; -- DevPackmlState0027P0
+  q_x54_22 := q_g54 | q_v22;
+  q_g55 := !in_0; -- DevPackmlState0027N0
+  q_x55_22 := !q_g55 & q_x54_22;
+  q_g56 := in_0; -- DevPackmlState0028P0
+  q_x56_23 := q_g56 | q_v23;
+  q_g57 := !in_0; -- DevPackmlState0028N0
+  q_x57_23 := !q_g57 & q_x56_23;
+  q_g58 := in_0; -- DevPackmlState0029P0
+  q_x58_24 := q_g58 | q_v24;
+  q_g59 := !in_0; -- DevPackmlState0029N0
+  q_x59_24 := !q_g59 & q_x58_24;
+  q_g60 := in_0; -- DevPackmlState0030P0
+  q_x60_26 := q_g60 | q_v26;
+  q_g61 := !in_0; -- DevPackmlState0030N0
+  q_x61_26 := !q_g61 & q_x60_26;
+  q_g62 := in_0; -- DevPackmlState0031P0
+  q_x62_27 := q_g62 | q_v27;
+  q_g63 := !in_0; -- DevPackmlState0031N0
+  q_x63_27 := !q_g63 & q_x62_27;
+  q_g64 := in_1; -- DevPackmlState0032P0
+  q_x64_34 := q_g64 | q_v34;
+  p_g0 := in_0; -- DevPackmlState0000P0
+  p_x0_2 := !p_g0 & p_v2;
+  p_g1 := !in_0; -- DevPackmlState0000N0
+  p_x1_2 := !p_g1 & p_x0_2;
+  p_g2 := in_0; -- DevPackmlState0001P0
+  p_x2_3 := p_g2 | p_v3;
+  p_g3 := !in_0; -- DevPackmlState0001N0
+  p_x3_3 := !p_g3 & p_x2_3;
+  p_g4 := in_0; -- DevPackmlState0002P0
+  p_x4_14 := p_g4 | p_v14;
+  p_g5 := !in_0; -- DevPackmlState0002N0
+  p_x5_14 := !p_g5 & p_x4_14;
+  p_g6 := in_0; -- DevPackmlState0003P0
+  p_x6_25 := p_g6 | p_v25;
+  p_g7 := !in_0; -- DevPackmlState0003N0
+  p_x7_25 := !p_g7 & p_x6_25;
+  p_g8 := in_0; -- DevPackmlState0004P0
+  p_x8_28 := p_g8 | p_v28;
+  p_g9 := !in_0; -- DevPackmlState0004N0
+  p_x9_28 := !p_g9 & p_x8_28;
+  p_g10 := in_0; -- DevPackmlState0005P0
+  p_x10_29 := p_g10 | p_v29;
+  p_g11 := !in_0; -- DevPackmlState0005N0
+  p_x11_29 := !p_g11 & p_x10_29;
+  p_g12 := in_0; -- DevPackmlState0006P0
+  p_x12_30 := p_g12 | p_v30;
+  p_g13 := !in_0; -- DevPackmlState0006N0
+  p_x13_30 := !p_g13 & p_x12_30;
+  p_g14 := in_0; -- DevPackmlState0007P0
+  p_x14_31 := p_g14 | p_v31;
+  p_g15 := !in_0; -- DevPackmlState0007N0
+  p_x15_31 := !p_g15 & p_x14_31;
+  p_g16 := in_0; -- DevPackmlState0008P0
+  p_x16_32 := p_g16 | p_v32;
+  p_g17 := !in_0; -- DevPackmlState0008N0
+  p_x17_32 := !p_g17 & p_x16_32;
+  p_g18 := in_0; -- DevPackmlState0009P0
+  p_x18_33 := p_g18 | p_v33;
+  p_g19 := !in_0; -- DevPackmlState0009N0
+  p_x19_33 := !p_g19 & p_x18_33;
+  p_g20 := in_0; -- DevPackmlState0010P0
+  p_x20_4 := p_g20 | p_v4;
+  p_g21 := !in_0; -- DevPackmlState0010N0
+  p_x21_4 := !p_g21 & p_x20_4;
+  p_g22 := in_0; -- DevPackmlState0011P0
+  p_x22_5 := p_g22 | p_v5;
+  p_g23 := !in_0; -- DevPackmlState0011N0
+  p_x23_5 := !p_g23 & p_x22_5;
+  p_g24 := in_0; -- DevPackmlState0012P0
+  p_x24_6 := p_g24 | p_v6;
+  p_g25 := !in_0; -- DevPackmlState0012N0
+  p_x25_6 := !p_g25 & p_x24_6;
+  p_g26 := in_0; -- DevPackmlState0013P0
+  p_x26_7 := p_g26 | p_v7;
+  p_g27 := !in_0; -- DevPackmlState0013N0
+  p_x27_7 := !p_g27 & p_x26_7;
+  p_g28 := in_0; -- DevPackmlState0014P0
+  p_x28_8 := p_g28 | p_v8;
+  p_g29 := !in_0; -- DevPackmlState0014N0
+  p_x29_8 := !p_g29 & p_x28_8;
+  p_g30 := in_0; -- DevPackmlState0015P0
+  p_x30_9 := p_g30 | p_v9;
+  p_g31 := !in_0; -- DevPackmlState0015N0
+  p_x31_9 := !p_g31 & p_x30_9;
+  p_g32 := in_0; -- DevPackmlState0016P0
+  p_x32_10 := p_g32 | p_v10;
+  p_g33 := !in_0; -- DevPackmlState0016N0
+  p_x33_10 := !p_g33 & p_x32_10;
+  p_g34 := in_0; -- DevPackmlState0017P0
+  p_x34_11 := p_g34 | p_v11;
+  p_g35 := !in_0; -- DevPackmlState0017N0
+  p_x35_11 := !p_g35 & p_x34_11;
+  p_g36 := in_0; -- DevPackmlState0018P0
+  p_x36_12 := p_g36 | p_v12;
+  p_g37 := !in_0; -- DevPackmlState0018N0
+  p_x37_12 := !p_g37 & p_x36_12;
+  p_g38 := in_0; -- DevPackmlState0019P0
+  p_x38_13 := p_g38 | p_v13;
+  p_g39 := !in_0; -- DevPackmlState0019N0
+  p_x39_13 := !p_g39 & p_x38_13;
+  p_g40 := in_0; -- DevPackmlState0020P0
+  p_x40_15 := p_g40 | p_v15;
+  p_g41 := !in_0; -- DevPackmlState0020N0
+  p_x41_15 := !p_g41 & p_x40_15;
+  p_g42 := in_0; -- DevPackmlState0021P0
+  p_x42_16 := p_g42 | p_v16;
+  p_g43 := !in_0; -- DevPackmlState0021N0
+  p_x43_16 := !p_g43 & p_x42_16;
+  p_g44 := in_0; -- DevPackmlState0022P0
+  p_x44_17 := p_g44 | p_v17;
+  p_g45 := !in_0; -- DevPackmlState0022N0
+  p_x45_17 := !p_g45 & p_x44_17;
+  p_g46 := in_0; -- DevPackmlState0023P0
+  p_x46_18 := p_g46 | p_v18;
+  p_g47 := !in_0; -- DevPackmlState0023N0
+  p_x47_18 := !p_g47 & p_x46_18;
+  p_g48 := in_0; -- DevPackmlState0024P0
+  p_x48_19 := p_g48 | p_v19;
+  p_g49 := !in_0; -- DevPackmlState0024N0
+  p_x49_19 := !p_g49 & p_x48_19;
+  p_g50 := in_0; -- DevPackmlState0025P0
+  p_x50_20 := p_g50 | p_v20;
+  p_g51 := !in_0; -- DevPackmlState0025N0
+  p_x51_20 := !p_g51 & p_x50_20;
+  p_g52 := in_0; -- DevPackmlState0026P0
+  p_x52_21 := p_g52 | p_v21;
+  p_g53 := !in_0; -- DevPackmlState0026N0
+  p_x53_21 := !p_g53 & p_x52_21;
+  p_g54 := in_0; -- DevPackmlState0027P0
+  p_x54_22 := p_g54 | p_v22;
+  p_g55 := !in_0; -- DevPackmlState0027N0
+  p_x55_22 := !p_g55 & p_x54_22;
+  p_g56 := in_0; -- DevPackmlState0028P0
+  p_x56_23 := p_g56 | p_v23;
+  p_g57 := !in_0; -- DevPackmlState0028N0
+  p_x57_23 := !p_g57 & p_x56_23;
+  p_g58 := in_0; -- DevPackmlState0029P0
+  p_x58_24 := p_g58 | p_v24;
+  p_g59 := !in_0; -- DevPackmlState0029N0
+  p_x59_24 := !p_g59 & p_x58_24;
+  p_g60 := in_0; -- DevPackmlState0030P0
+  p_x60_26 := p_g60 | p_v26;
+  p_g61 := !in_0; -- DevPackmlState0030N0
+  p_x61_26 := !p_g61 & p_x60_26;
+  p_g62 := in_0; -- DevPackmlState0031P0
+  p_x62_27 := p_g62 | p_v27;
+  p_g63 := !in_0; -- DevPackmlState0031N0
+  p_x63_27 := !p_g63 & p_x62_27;
+  p_g64 := in_1; -- DevPackmlState0032P0
+  p_x64_34 := p_g64 | p_v34;
+ASSIGN
+  next(q_v2) := q_x1_2;
+  next(q_v3) := q_x3_3;
+  next(q_v4) := q_x21_4;
+  next(q_v5) := q_x23_5;
+  next(q_v6) := q_x25_6;
+  next(q_v7) := q_x27_7;
+  next(q_v8) := q_x29_8;
+  next(q_v9) := q_x31_9;
+  next(q_v10) := q_x33_10;
+  next(q_v11) := q_x35_11;
+  next(q_v12) := q_x37_12;
+  next(q_v13) := q_x39_13;
+  next(q_v14) := q_x5_14;
+  next(q_v15) := q_x41_15;
+  next(q_v16) := q_x43_16;
+  next(q_v17) := q_x45_17;
+  next(q_v18) := q_x47_18;
+  next(q_v19) := q_x49_19;
+  next(q_v20) := q_x51_20;
+  next(q_v21) := q_x53_21;
+  next(q_v22) := q_x55_22;
+  next(q_v23) := q_x57_23;
+  next(q_v24) := q_x59_24;
+  next(q_v25) := q_x7_25;
+  next(q_v26) := q_x61_26;
+  next(q_v27) := q_x63_27;
+  next(q_v28) := q_x9_28;
+  next(q_v29) := q_x11_29;
+  next(q_v30) := q_x13_30;
+  next(q_v31) := q_x15_31;
+  next(q_v32) := q_x17_32;
+  next(q_v33) := q_x19_33;
+  next(q_v34) := q_x64_34;
+  next(p_v2) := p_x1_2;
+  next(p_v3) := p_x3_3;
+  next(p_v4) := p_x21_4;
+  next(p_v5) := p_x23_5;
+  next(p_v6) := p_x25_6;
+  next(p_v7) := p_x27_7;
+  next(p_v8) := p_x29_8;
+  next(p_v9) := p_x31_9;
+  next(p_v10) := p_x33_10;
+  next(p_v11) := p_x35_11;
+  next(p_v12) := p_x37_12;
+  next(p_v13) := p_x39_13;
+  next(p_v14) := p_x5_14;
+  next(p_v15) := p_x41_15;
+  next(p_v16) := p_x43_16;
+  next(p_v17) := p_x45_17;
+  next(p_v18) := p_x47_18;
+  next(p_v19) := p_x49_19;
+  next(p_v20) := p_x51_20;
+  next(p_v21) := p_x53_21;
+  next(p_v22) := p_x55_22;
+  next(p_v23) := p_x57_23;
+  next(p_v24) := p_x59_24;
+  next(p_v25) := p_x7_25;
+  next(p_v26) := p_x61_26;
+  next(p_v27) := p_x63_27;
+  next(p_v28) := p_x9_28;
+  next(p_v29) := p_x11_29;
+  next(p_v30) := p_x13_30;
+  next(p_v31) := p_x15_31;
+  next(p_v32) := p_x17_32;
+  next(p_v33) := p_x19_33;
+  next(p_v34) := p_x64_34;
+INVARSPEC NAME IND := ((q_v2 <-> p_v2) & (q_v3 <-> p_v3) & (q_v4 <-> p_v4) & (q_v5 <-> p_v5) & (q_v6 <-> p_v6) & (q_v7 <-> p_v7) & (q_v8 <-> p_v8) & (q_v9 <-> p_v9) & (q_v10 <-> p_v10) & (q_v11 <-> p_v11) & (q_v12 <-> p_v12) & (q_v13 <-> p_v13) & (q_v14 <-> p_v14) & (q_v15 <-> p_v15) & (q_v16 <-> p_v16) & (q_v17 <-> p_v17) & (q_v18 <-> p_v18) & (q_v19 <-> p_v19) & (q_v20 <-> p_v20) & (q_v21 <-> p_v21) & (q_v22 <-> p_v22) & (q_v23 <-> p_v23) & (q_v24 <-> p_v24) & (q_v25 <-> p_v25) & (q_v26 <-> p_v26) & (q_v27 <-> p_v27) & (q_v28 <-> p_v28) & (q_v29 <-> p_v29) & (q_v30 <-> p_v30) & (q_v31 <-> p_v31) & (q_v32 <-> p_v32) & (q_v33 <-> p_v33) & (q_v34 <-> p_v34)) -> ((q_x1_2 <-> p_x1_2) & (q_x3_3 <-> p_x3_3) & (q_x21_4 <-> p_x21_4) & (q_x23_5 <-> p_x23_5) & (q_x25_6 <-> p_x25_6) & (q_x27_7 <-> p_x27_7) & (q_x29_8 <-> p_x29_8) & (q_x31_9 <-> p_x31_9) & (q_x33_10 <-> p_x33_10) & (q_x35_11 <-> p_x35_11) & (q_x37_12 <-> p_x37_12) & (q_x39_13 <-> p_x39_13) & (q_x5_14 <-> p_x5_14) & (q_x41_15 <-> p_x41_15) & (q_x43_16 <-> p_x43_16) & (q_x45_17 <-> p_x45_17) & (q_x47_18 <-> p_x47_18) & (q_x49_19 <-> p_x49_19) & (q_x51_20 <-> p_x51_20) & (q_x53_21 <-> p_x53_21) & (q_x55_22 <-> p_x55_22) & (q_x57_23 <-> p_x57_23) & (q_x59_24 <-> p_x59_24) & (q_x7_25 <-> p_x7_25) & (q_x61_26 <-> p_x61_26) & (q_x63_27 <-> p_x63_27) & (q_x9_28 <-> p_x9_28) & (q_x11_29 <-> p_x11_29) & (q_x13_30 <-> p_x13_30) & (q_x15_31 <-> p_x15_31) & (q_x17_32 <-> p_x17_32) & (q_x19_33 <-> p_x19_33) & (q_x64_34 <-> p_x64_34))

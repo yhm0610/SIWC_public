@@ -1,0 +1,57 @@
+[
+ {
+  "property": "V4",
+  "model": "Q_decomp",
+  "init": "all-zero",
+  "how": "each property: NuSMV -dynamic -coi -n <i> <file> (BDD, 600 s)",
+  "properties": [
+   {
+    "index": 0,
+    "name": "V4",
+    "verdict": "true",
+    "engine": "BDD -dynamic -coi",
+    "seconds": 1.93
+   }
+  ],
+  "program": "S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S15_Resetting",
+  "file": "S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S15_Resetting/V4_Q_x_Q_decomp.smv"
+ },
+ {
+  "property": "V4",
+  "model": "Q final",
+  "init": "free",
+  "how": "one-scan induction: every state variable free at scan start (no init), property IND; NuSMV script go_bmc; check_invar_bmc -a een-sorensson -k 0 -n 0 (bound 0 covers every start state)",
+  "program": "S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S15_Resetting",
+  "file": "S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S15_Resetting/V4_Q_x_Qfinal.smv",
+  "properties": [
+   {
+    "index": 0,
+    "name": "IND",
+    "verdict": "true",
+    "engine": "BMC een-sorensson",
+    "seconds": 1.35,
+    "bmc_k": 0,
+    "meaning": "property holds in every start state (one-scan induction)"
+   }
+  ]
+ },
+ {
+  "property": "V4 negative control",
+  "model": "Q final, one rule inverted",
+  "init": "free",
+  "how": "one-scan induction: every state variable free at scan start (no init), property IND; NuSMV script go_bmc; check_invar_bmc -a een-sorensson -k 0 -n 0 (bound 0 covers every start state)",
+  "program": "S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S15_Resetting",
+  "file": "S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S15_Resetting/V4_Q_x_Qfinal_control.smv",
+  "properties": [
+   {
+    "index": 0,
+    "name": "IND",
+    "verdict": "false",
+    "engine": "BMC een-sorensson",
+    "seconds": 0.5,
+    "bmc_k": 0,
+    "meaning": "counterexample"
+   }
+  ]
+ }
+]

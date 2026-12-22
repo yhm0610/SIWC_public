@@ -1,0 +1,54 @@
+{
+ "program": "s15a_g_comb_or_g_comb_or",
+ "version": "v1",
+ "module_order": [
+  "GCombOr"
+ ],
+ "rule_count": 3,
+ "rules": [
+  {
+   "id": "GCombOr0001P0",
+   "module": "GCombOr",
+   "title": "OUT Y @rung1",
+   "guard": "(I_GCombOr_A)",
+   "reads": [
+    "I_GCombOr_A"
+   ],
+   "writes": [
+    "O_GCombOr_Y:=1"
+   ],
+   "action": "O_GCombOr_Y := 1",
+   "note": "source=OUT Y; arm=energise"
+  },
+  {
+   "id": "GCombOr0001P1",
+   "module": "GCombOr",
+   "title": "OUT Y @rung1",
+   "guard": "(!I_GCombOr_A & I_GCombOr_B)",
+   "reads": [
+    "I_GCombOr_A=0",
+    "I_GCombOr_B"
+   ],
+   "writes": [
+    "O_GCombOr_Y:=1"
+   ],
+   "action": "O_GCombOr_Y := 1",
+   "note": "source=OUT Y; arm=energise"
+  },
+  {
+   "id": "GCombOr0001N0",
+   "module": "GCombOr",
+   "title": "OUT Y @rung1",
+   "guard": "(!I_GCombOr_A & !I_GCombOr_B)",
+   "reads": [
+    "I_GCombOr_A=0",
+    "I_GCombOr_B=0"
+   ],
+   "writes": [
+    "O_GCombOr_Y:=0"
+   ],
+   "action": "O_GCombOr_Y := 0",
+   "note": "source=OUT Y; arm=de-energise"
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "program": "response_blocked_fail_respfail",
+ "version": "v1",
+ "module_order": [
+  "Respfail"
+ ],
+ "rule_count": 3,
+ "rules": [
+  {
+   "id": "Respfail0001P0",
+   "module": "Respfail",
+   "title": "OUT Out @rung1",
+   "guard": "(I_Respfail_Enable & I_Respfail_Start)",
+   "reads": [
+    "I_Respfail_Enable",
+    "I_Respfail_Start"
+   ],
+   "writes": [
+    "O_Respfail_Out:=1"
+   ],
+   "action": "O_Respfail_Out := 1",
+   "note": "source=OUT Out; arm=energise"
+  },
+  {
+   "id": "Respfail0001N0",
+   "module": "Respfail",
+   "title": "OUT Out @rung1",
+   "guard": "(!I_Respfail_Enable)",
+   "reads": [
+    "I_Respfail_Enable=0"
+   ],
+   "writes": [
+    "O_Respfail_Out:=0"
+   ],
+   "action": "O_Respfail_Out := 0",
+   "note": "source=OUT Out; arm=de-energise"
+  },
+  {
+   "id": "Respfail0001N1",
+   "module": "Respfail",
+   "title": "OUT Out @rung1",
+   "guard": "(I_Respfail_Enable & !I_Respfail_Start)",
+   "reads": [
+    "I_Respfail_Enable",
+    "I_Respfail_Start=0"
+   ],
+   "writes": [
+    "O_Respfail_Out:=0"
+   ],
+   "action": "O_Respfail_Out := 0",
+   "note": "source=OUT Out; arm=de-energise"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "program": "S13_l5sharp_Test_TestController_Logic",
+ "version": "v1",
+ "variables": [
+  {
+   "name": "I_Testcontroller_CMP_EQ_Config_LocalArray_0",
+   "address": "CMP_EQ_Config_LocalArray_0:ABSTRACT",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "Testcontroller",
+    "group": "comparison"
+   },
+   "addressed": true,
+   "note": "result of EQ(Config, LocalArray[0]) as an uninterpreted predicate"
+  },
+  {
+   "name": "I_Testcontroller_InOutTest_BoolMember",
+   "address": "InOutTest.BoolMember:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "Testcontroller",
+    "group": "read_only"
+   },
+   "addressed": true
+  },
+  {
+   "name": "M_Testcontroller_InOutArray_0",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "Testcontroller",
+    "group": "written"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_Testcontroller_InputTest",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "Testcontroller",
+    "group": "written"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_Testcontroller_LocalArray_2",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "Testcontroller",
+    "group": "written"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_Testcontroller_LocalBool",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "Testcontroller",
+    "group": "written"
+   },
+   "addressed": false
+  }
+ ],
+ "partition_policy": {
+  "external_definition": "read but never written by this routine, or standing for a one-shot pulse, comparison result or timer/counter output",
+  "internal_definition": "written by this routine",
+  "encoding_basis": "address_presence"
+ }
+}

@@ -1,0 +1,7 @@
+model,init,verdict,engine,seconds
+Q,all-zero,true,BDD,3.05
+Q,production preset,true,BDD,3.23
+Q final,all-zero,true,BDD,9.94
+Q final,production preset,true,BDD,8.96
+Q final +annotations,all-zero,true,BDD,15.86
+Q final +annotations,production preset,true,BDD,12.48

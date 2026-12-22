@@ -1,0 +1,297 @@
+{
+ "program": "s15a_g_pump_alternation_g_pump_alternation_stuck_duty",
+ "annotations": false,
+ "configuration": {
+  "coupling": "sequential",
+  "scope": "full",
+  "method": "priority",
+  "placement": "virtual"
+ },
+ "compacted": true,
+ "semantics": "D1-D6: one pass in list order, rules hold their value when the guard is false",
+ "variables": [
+  {
+   "name": "I_GPumpAlternati_LevelHigh",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_GPumpAlternati_LevelLow",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "O_GPumpAlternati_Call",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "O_GPumpAlternati_Duty",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "O_GPumpAlternati_PumpA",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "O_GPumpAlternati_PumpB",
+   "class": "external",
+   "auxiliary": null
+  }
+ ],
+ "rules": [
+  {
+   "rule_id": "GPumpAlternati0001P0__EE2",
+   "original_rule_id": "GPumpAlternati0001P0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    0,
+    0,
+    0
+   ],
+   "reads": {
+    "I_GPumpAlternati_LevelLow": 0,
+    "O_GPumpAlternati_Call": 1
+   },
+   "writes": {
+    "O_GPumpAlternati_Call": 1
+   }
+  },
+  {
+   "rule_id": "GPumpAlternati0001P1__EE2",
+   "original_rule_id": "GPumpAlternati0001P1",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    1,
+    0,
+    1
+   ],
+   "reads": {
+    "I_GPumpAlternati_LevelHigh": 1,
+    "I_GPumpAlternati_LevelLow": 0,
+    "O_GPumpAlternati_Call": 0
+   },
+   "writes": {
+    "O_GPumpAlternati_Call": 1
+   }
+  },
+  {
+   "rule_id": "GPumpAlternati0001N0__EE2",
+   "original_rule_id": "GPumpAlternati0001N0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    2,
+    0,
+    2
+   ],
+   "reads": {
+    "I_GPumpAlternati_LevelHigh": 0,
+    "O_GPumpAlternati_Call": 0
+   },
+   "writes": {
+    "O_GPumpAlternati_Call": 0
+   }
+  },
+  {
+   "rule_id": "GPumpAlternati0001N1__EE2",
+   "original_rule_id": "GPumpAlternati0001N1",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    3,
+    0,
+    3
+   ],
+   "reads": {
+    "I_GPumpAlternati_LevelLow": 1,
+    "O_GPumpAlternati_Call": 1
+   },
+   "writes": {
+    "O_GPumpAlternati_Call": 0
+   }
+  },
+  {
+   "rule_id": "GPumpAlternati0001N2__EE2",
+   "original_rule_id": "GPumpAlternati0001N2",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    4,
+    0,
+    4
+   ],
+   "reads": {
+    "I_GPumpAlternati_LevelHigh": 1,
+    "I_GPumpAlternati_LevelLow": 1,
+    "O_GPumpAlternati_Call": 0
+   },
+   "writes": {
+    "O_GPumpAlternati_Call": 0
+   }
+  },
+  {
+   "rule_id": "GPumpAlternati0002P0__EE2",
+   "original_rule_id": "GPumpAlternati0002P0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    5,
+    0,
+    5
+   ],
+   "reads": {
+    "I_GPumpAlternati_LevelLow": 1,
+    "O_GPumpAlternati_Duty": 1
+   },
+   "writes": {
+    "O_GPumpAlternati_Duty": 1
+   }
+  },
+  {
+   "rule_id": "GPumpAlternati0002N0__EE2",
+   "original_rule_id": "GPumpAlternati0002N0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    6,
+    0,
+    6
+   ],
+   "reads": {
+    "O_GPumpAlternati_Duty": 0
+   },
+   "writes": {
+    "O_GPumpAlternati_Duty": 0
+   }
+  },
+  {
+   "rule_id": "GPumpAlternati0002N1__EE2",
+   "original_rule_id": "GPumpAlternati0002N1",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    7,
+    0,
+    7
+   ],
+   "reads": {
+    "I_GPumpAlternati_LevelLow": 0,
+    "O_GPumpAlternati_Duty": 1
+   },
+   "writes": {
+    "O_GPumpAlternati_Duty": 0
+   }
+  },
+  {
+   "rule_id": "GPumpAlternati0003P0__EE2",
+   "original_rule_id": "GPumpAlternati0003P0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    8,
+    0,
+    8
+   ],
+   "reads": {
+    "O_GPumpAlternati_Call": 1,
+    "O_GPumpAlternati_Duty": 0
+   },
+   "writes": {
+    "O_GPumpAlternati_PumpA": 1
+   }
+  },
+  {
+   "rule_id": "GPumpAlternati0003N0__EE2",
+   "original_rule_id": "GPumpAlternati0003N0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    9,
+    0,
+    9
+   ],
+   "reads": {
+    "O_GPumpAlternati_Call": 0
+   },
+   "writes": {
+    "O_GPumpAlternati_PumpA": 0
+   }
+  },
+  {
+   "rule_id": "GPumpAlternati0003N1__EE2",
+   "original_rule_id": "GPumpAlternati0003N1",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    10,
+    0,
+    10
+   ],
+   "reads": {
+    "O_GPumpAlternati_Call": 1,
+    "O_GPumpAlternati_Duty": 1
+   },
+   "writes": {
+    "O_GPumpAlternati_PumpA": 0
+   }
+  },
+  {
+   "rule_id": "GPumpAlternati0004P0__EE2",
+   "original_rule_id": "GPumpAlternati0004P0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    11,
+    0,
+    11
+   ],
+   "reads": {
+    "O_GPumpAlternati_Call": 1,
+    "O_GPumpAlternati_Duty": 1
+   },
+   "writes": {
+    "O_GPumpAlternati_PumpB": 1
+   }
+  },
+  {
+   "rule_id": "GPumpAlternati0004N0__EE2",
+   "original_rule_id": "GPumpAlternati0004N0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    12,
+    0,
+    12
+   ],
+   "reads": {
+    "O_GPumpAlternati_Call": 0
+   },
+   "writes": {
+    "O_GPumpAlternati_PumpB": 0
+   }
+  },
+  {
+   "rule_id": "GPumpAlternati0004N1__EE2",
+   "original_rule_id": "GPumpAlternati0004N1",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    13,
+    0,
+    13
+   ],
+   "reads": {
+    "O_GPumpAlternati_Call": 1,
+    "O_GPumpAlternati_Duty": 0
+   },
+   "writes": {
+    "O_GPumpAlternati_PumpB": 0
+   }
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "program": "S13_l5sharp_Test_NProgram_Fault",
+ "version": "v1",
+ "variables": [
+  {
+   "name": "M_NprogramFault_SimpleULint",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "NprogramFault",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared ULINT, modelled as a boolean flag"
+  }
+ ],
+ "partition_policy": {
+  "external_definition": "read but never written by this routine, or standing for a one-shot pulse, comparison result or timer/counter output",
+  "internal_definition": "written by this routine",
+  "encoding_basis": "address_presence"
+ }
+}

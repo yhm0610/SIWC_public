@@ -1,0 +1,99 @@
+{
+ "program": "emergency_shutdown_emergencyshutdown",
+ "version": "v1",
+ "variables": [
+  {
+   "name": "I_Emergencyshutd_High_Pressure_Alarm",
+   "address": "High_Pressure_Alarm:inputVars",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "Emergencyshutd",
+    "group": "inputVars"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_Emergencyshutd_High_Temp_Alarm",
+   "address": "High_Temp_Alarm:inputVars",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "Emergencyshutd",
+    "group": "inputVars"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_Emergencyshutd_Manual_ESD",
+   "address": "Manual_ESD:inputVars",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "Emergencyshutd",
+    "group": "inputVars"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_Emergencyshutd_Reset_Command",
+   "address": "Reset_Command:inputVars",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "Emergencyshutd",
+    "group": "inputVars"
+   },
+   "addressed": true
+  },
+  {
+   "name": "M_Emergencyshutd_ESD_Latch",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "Emergencyshutd",
+    "group": "localVars"
+   },
+   "addressed": false
+  },
+  {
+   "name": "O_Emergencyshutd_Alarm_Active",
+   "address": "Alarm_Active:outputVars",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "Emergencyshutd",
+    "group": "outputVars"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_Emergencyshutd_ESD_Valve_Closed",
+   "address": "ESD_Valve_Closed:outputVars",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "Emergencyshutd",
+    "group": "outputVars"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_Emergencyshutd_Process_Shutdown",
+   "address": "Process_Shutdown:outputVars",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "Emergencyshutd",
+    "group": "outputVars"
+   },
+   "addressed": true
+  }
+ ],
+ "partition_policy": {
+  "external_definition": "declared in an interface section the environment drives/observes, or carrying an address, or standing for a function-block output or edge pulse",
+  "internal_definition": "program-local state written by this program",
+  "encoding_basis": "address_presence"
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "program": "s15a_g_compressor_cycle_g_compressor_cycle",
+ "version": "v1",
+ "variables": [
+  {
+   "name": "I_GCompressorCyc_MinOffDone",
+   "address": "MinOffDone:inputVars",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "GCompressorCyc",
+    "group": "inputVars"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_GCompressorCyc_PressHigh",
+   "address": "PressHigh:inputVars",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "GCompressorCyc",
+    "group": "inputVars"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_GCompressorCyc_PressLow",
+   "address": "PressLow:inputVars",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "GCompressorCyc",
+    "group": "inputVars"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_GCompressorCyc_Load",
+   "address": "Load:outputVars",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "GCompressorCyc",
+    "group": "outputVars"
+   },
+   "addressed": true
+  }
+ ],
+ "partition_policy": {
+  "external_definition": "declared in an interface section the environment drives/observes, or carrying an address, or standing for a function-block output or edge pulse",
+  "internal_definition": "program-local state written by this program",
+  "encoding_basis": "address_presence"
+ }
+}

@@ -1,0 +1,481 @@
+{
+ "note": "inputs_on: for each scan, the external inputs that are 1; every other input is 0. initial_ones: the variables that are 1 in the initial state; every other variable is 0. held_inputs_inverted_scans: scans in which the inversion holds when the inputs of the last scan are held (cap 100).",
+ "pairs": [
+  {
+   "pair": 0,
+   "group": "G2",
+   "higher_rule": "G0004",
+   "lower_rule": "G0007",
+   "model": "line3_packcell_a/priority_inversions/reach_Q_prod.smv",
+   "property": "B0",
+   "init": "production preset",
+   "initial_ones": [
+    "M_AS_RequestService",
+    "M_AS_Seq_RequestRobotPlace",
+    "M_G_CycleActive",
+    "M_G_InterlockOK",
+    "M_G_PLC_Run",
+    "M_G_SafeToRun",
+    "M_P_AnyPhaseValid",
+    "M_P_Phase_ASSEMBLY",
+    "M_RB_Busy",
+    "M_RB_Grant_AS_PLACE",
+    "M_RB_Req_AS_PLACE"
+   ],
+   "scans": 1,
+   "inputs_on": [
+    [
+     "I_RB_AtHome",
+     "I_RB_WorkerInCell",
+     "I_SYS_GuardDoorClosed",
+     "I_SYS_ResetPB"
+    ]
+   ],
+   "held_inputs_inverted_scans": ">=100"
+  },
+  {
+   "pair": 1,
+   "group": "G4",
+   "higher_rule": "P0012_OR2",
+   "lower_rule": "P0013",
+   "counterexample": null,
+   "note": "no reachable scan from either initial state (property true)"
+  },
+  {
+   "pair": 2,
+   "group": "G3",
+   "higher_rule": "G0004",
+   "lower_rule": "G0008",
+   "model": "line3_packcell_a/priority_inversions/reach_Q_prod.smv",
+   "property": "B2",
+   "init": "production preset",
+   "initial_ones": [
+    "M_AS_RequestService",
+    "M_AS_Seq_RequestRobotPlace",
+    "M_G_CycleActive",
+    "M_G_InterlockOK",
+    "M_G_PLC_Run",
+    "M_G_SafeToRun",
+    "M_P_AnyPhaseValid",
+    "M_P_Phase_ASSEMBLY",
+    "M_RB_Busy",
+    "M_RB_Grant_AS_PLACE",
+    "M_RB_Req_AS_PLACE"
+   ],
+   "scans": 1,
+   "inputs_on": [
+    [
+     "I_RB_AtHome",
+     "I_SYS_ResetPB"
+    ]
+   ],
+   "held_inputs_inverted_scans": ">=100"
+  },
+  {
+   "pair": 3,
+   "group": "G3",
+   "higher_rule": "G0005",
+   "lower_rule": "G0008",
+   "model": "line3_packcell_a/priority_inversions/reach_Q_zero.smv",
+   "property": "B3",
+   "init": "all-zero",
+   "initial_ones": [],
+   "scans": 1,
+   "inputs_on": [
+    [
+     "I_RB_AtHome",
+     "I_RB_Fault",
+     "I_SYS_AirOK",
+     "I_SYS_AutoMode",
+     "I_SYS_EStopOK",
+     "I_SYS_GuardDoorClosed",
+     "I_SYS_ResetPB",
+     "I_SYS_StartPB"
+    ]
+   ],
+   "held_inputs_inverted_scans": ">=100"
+  },
+  {
+   "pair": 4,
+   "group": "G1",
+   "higher_rule": "CV0011_OR1",
+   "lower_rule": "CV0013",
+   "model": "line3_packcell_a/priority_inversions/reach_Q_prod.smv",
+   "property": "B4",
+   "init": "production preset",
+   "initial_ones": [
+    "M_AS_RequestService",
+    "M_AS_Seq_RequestRobotPlace",
+    "M_G_CycleActive",
+    "M_G_InterlockOK",
+    "M_G_PLC_Run",
+    "M_G_SafeToRun",
+    "M_P_AnyPhaseValid",
+    "M_P_Phase_ASSEMBLY",
+    "M_RB_Busy",
+    "M_RB_Grant_AS_PLACE",
+    "M_RB_Req_AS_PLACE"
+   ],
+   "scans": 2,
+   "inputs_on": [
+    [
+     "I_AS_ClampExtended",
+     "I_AS_PlaceReady",
+     "I_AS_PressureOK",
+     "I_CV_Pallet_At_AS",
+     "I_RB_AtHome",
+     "I_RB_Fault",
+     "I_RB_GripOK",
+     "I_RB_JobDonePulse",
+     "I_RB_WorkerInCell",
+     "I_SYS_GuardDoorClosed",
+     "I_SYS_ResetPB",
+     "I_SYS_StopPB",
+     "I_TW1_Ready",
+     "I_TW2_PartPresent",
+     "I_TW2_PusherExtended",
+     "I_TW2_Ready"
+    ],
+    [
+     "I_AS_ClampRetracted",
+     "I_CV_AS_Clear",
+     "I_RB_AtHome",
+     "I_RB_Fault",
+     "I_SYS_ResetPB"
+    ]
+   ],
+   "held_inputs_inverted_scans": ">=100"
+  },
+  {
+   "pair": 5,
+   "group": "G1",
+   "higher_rule": "CV0011_OR1",
+   "lower_rule": "CV0014",
+   "model": "line3_packcell_a/priority_inversions/reach_Q_zero.smv",
+   "property": "B5",
+   "init": "all-zero",
+   "initial_ones": [],
+   "scans": 6,
+   "inputs_on": [
+    [
+     "I_AS_PressureOK",
+     "I_CV_AS_Clear",
+     "I_CV_InfeedPresent",
+     "I_CV_Pallet_At_AS",
+     "I_RB_Ready",
+     "I_SYS_AirOK",
+     "I_SYS_AutoMode",
+     "I_SYS_EStopOK",
+     "I_SYS_GuardDoorClosed",
+     "I_SYS_StartPB",
+     "I_TW1_PartPresent",
+     "I_TW1_Ready",
+     "I_TW2_PartPresent",
+     "I_TW2_PusherExtended",
+     "I_TW2_Ready"
+    ],
+    [
+     "I_AS_ClampExtended",
+     "I_AS_PlaceReady",
+     "I_AS_PressureOK",
+     "I_CV_Pallet_At_AS",
+     "I_RB_AtHome",
+     "I_RB_GripOK",
+     "I_RB_JobDonePulse",
+     "I_RB_WorkerInCell",
+     "I_SYS_EStopOK",
+     "I_SYS_GuardDoorClosed",
+     "I_TW1_PusherExtended",
+     "I_TW2_PartPresent",
+     "I_TW2_PusherExtended"
+    ],
+    [
+     "I_AS_ClampExtended",
+     "I_AS_ClampRetracted",
+     "I_CV_Pallet_At_AS",
+     "I_RB_AtHome",
+     "I_RB_Fault",
+     "I_RB_WorkerInCell",
+     "I_SYS_EStopOK",
+     "I_SYS_GuardDoorClosed",
+     "I_TW1_PusherRetracted",
+     "I_TW2_PusherRetracted"
+    ],
+    [
+     "I_AST_BufferFull",
+     "I_AS_ClampExtended",
+     "I_CV_Pallet_At_AS",
+     "I_CV_Pallet_At_VS",
+     "I_CV_VS_Clear",
+     "I_RB_JobDonePulse",
+     "I_RB_WorkerInCell",
+     "I_SYS_EStopOK",
+     "I_SYS_GuardDoorClosed",
+     "I_VS_CameraReady",
+     "I_VS_ResultNG",
+     "I_VS_ResultOK",
+     "I_VS_ResultValid",
+     "I_VS_TriggerAck",
+     "I_VS_TypeC"
+    ],
+    [
+     "I_AST_BufferOccupied",
+     "I_AST_RetrieveRequest",
+     "I_AS_ClampExtended",
+     "I_CV_FN_Clear",
+     "I_CV_Pallet_At_AS",
+     "I_CV_Pallet_At_FN",
+     "I_RB_AtHome",
+     "I_RB_WorkerInCell",
+     "I_SYS_EStopOK",
+     "I_SYS_GuardDoorClosed",
+     "I_SYS_StopPB"
+    ],
+    [
+     "I_FN_DischargeClear",
+     "I_RB_AtHome",
+     "I_RB_Fault",
+     "I_SYS_ResetPB"
+    ]
+   ],
+   "held_inputs_inverted_scans": ">=100"
+  },
+  {
+   "pair": 6,
+   "group": "G1",
+   "higher_rule": "CV0011_OR2",
+   "lower_rule": "CV0013",
+   "counterexample": null,
+   "note": "no reachable scan from either initial state (property true)"
+  },
+  {
+   "pair": 7,
+   "group": "G1",
+   "higher_rule": "CV0011_OR2",
+   "lower_rule": "CV0014",
+   "model": "line3_packcell_a/priority_inversions/reach_Q_zero.smv",
+   "property": "B7",
+   "init": "all-zero",
+   "initial_ones": [],
+   "scans": 6,
+   "inputs_on": [
+    [
+     "I_AS_PressureOK",
+     "I_CV_AS_Clear",
+     "I_CV_InfeedPresent",
+     "I_CV_Pallet_At_AS",
+     "I_RB_Ready",
+     "I_SYS_AirOK",
+     "I_SYS_AutoMode",
+     "I_SYS_EStopOK",
+     "I_SYS_GuardDoorClosed",
+     "I_SYS_StartPB",
+     "I_TW1_PartPresent",
+     "I_TW1_PusherExtended",
+     "I_TW1_Ready",
+     "I_TW2_PartPresent",
+     "I_TW2_PusherExtended",
+     "I_TW2_Ready"
+    ],
+    [
+     "I_AS_ClampExtended",
+     "I_AS_PlaceReady",
+     "I_RB_AtHome",
+     "I_RB_Fault",
+     "I_RB_GripOK",
+     "I_RB_JobDonePulse",
+     "I_RB_WorkerInCell",
+     "I_SYS_GuardDoorClosed",
+     "I_SYS_ResetPB",
+     "I_TW1_PusherExtended",
+     "I_TW2_PartPresent",
+     "I_TW2_PusherExtended"
+    ],
+    [
+     "I_AS_ClampExtended",
+     "I_AS_ClampRetracted",
+     "I_CV_Pallet_At_AS",
+     "I_RB_AtHome",
+     "I_RB_WorkerInCell",
+     "I_SYS_EStopOK",
+     "I_SYS_GuardDoorClosed",
+     "I_TW1_PusherRetracted",
+     "I_TW2_PusherRetracted"
+    ],
+    [
+     "I_AST_BufferFull",
+     "I_AS_ClampExtended",
+     "I_CV_Pallet_At_AS",
+     "I_CV_Pallet_At_VS",
+     "I_CV_VS_Clear",
+     "I_RB_JobDonePulse",
+     "I_RB_WorkerInCell",
+     "I_SYS_EStopOK",
+     "I_SYS_GuardDoorClosed",
+     "I_VS_CameraReady",
+     "I_VS_ResultNG",
+     "I_VS_ResultValid",
+     "I_VS_TriggerAck",
+     "I_VS_TypeC"
+    ],
+    [
+     "I_AST_BufferOccupied",
+     "I_AST_RetrieveRequest",
+     "I_AS_ClampExtended",
+     "I_CV_FN_Clear",
+     "I_CV_Pallet_At_AS",
+     "I_CV_Pallet_At_FN",
+     "I_RB_AtHome",
+     "I_RB_WorkerInCell",
+     "I_SYS_EStopOK",
+     "I_SYS_GuardDoorClosed",
+     "I_SYS_StopPB"
+    ],
+    [
+     "I_FN_DischargeClear",
+     "I_SYS_ResetPB"
+    ]
+   ],
+   "held_inputs_inverted_scans": "2"
+  },
+  {
+   "pair": 8,
+   "group": "G1",
+   "higher_rule": "CV0011_OR3",
+   "lower_rule": "CV0013",
+   "model": "line3_packcell_a/priority_inversions/reach_Q_prod.smv",
+   "property": "B8",
+   "init": "production preset",
+   "initial_ones": [
+    "M_AS_RequestService",
+    "M_AS_Seq_RequestRobotPlace",
+    "M_G_CycleActive",
+    "M_G_InterlockOK",
+    "M_G_PLC_Run",
+    "M_G_SafeToRun",
+    "M_P_AnyPhaseValid",
+    "M_P_Phase_ASSEMBLY",
+    "M_RB_Busy",
+    "M_RB_Grant_AS_PLACE",
+    "M_RB_Req_AS_PLACE"
+   ],
+   "scans": 2,
+   "inputs_on": [
+    [
+     "I_AS_PlaceReady",
+     "I_AS_PressureOK",
+     "I_CV_Pallet_At_AS",
+     "I_RB_AtHome",
+     "I_RB_GripOK",
+     "I_RB_JobDonePulse",
+     "I_RB_WorkerInCell",
+     "I_SYS_EStopOK",
+     "I_SYS_GuardDoorClosed",
+     "I_SYS_MaintMode",
+     "I_TW1_PartPresent",
+     "I_TW1_Ready",
+     "I_TW2_PartPresent",
+     "I_TW2_PusherExtended",
+     "I_TW2_Ready"
+    ],
+    [
+     "I_AS_ClampRetracted",
+     "I_CV_AS_Clear",
+     "I_RB_Fault",
+     "I_RB_WorkerInCell",
+     "I_SYS_EStopOK",
+     "I_SYS_StartPB",
+     "I_SYS_StopPB"
+    ]
+   ],
+   "held_inputs_inverted_scans": ">=100"
+  },
+  {
+   "pair": 9,
+   "group": "G1",
+   "higher_rule": "CV0011_OR3",
+   "lower_rule": "CV0014",
+   "model": "line3_packcell_a/priority_inversions/reach_Q_zero.smv",
+   "property": "B9",
+   "init": "all-zero",
+   "initial_ones": [],
+   "scans": 6,
+   "inputs_on": [
+    [
+     "I_AS_PressureOK",
+     "I_CV_AS_Clear",
+     "I_CV_InfeedPresent",
+     "I_CV_Pallet_At_AS",
+     "I_RB_Ready",
+     "I_SYS_AirOK",
+     "I_SYS_AutoMode",
+     "I_SYS_EStopOK",
+     "I_SYS_GuardDoorClosed",
+     "I_SYS_StartPB",
+     "I_TW1_PartPresent",
+     "I_TW1_Ready",
+     "I_TW2_PartPresent",
+     "I_TW2_PusherExtended",
+     "I_TW2_Ready"
+    ],
+    [
+     "I_AS_ClampExtended",
+     "I_AS_PlaceReady",
+     "I_RB_AtHome",
+     "I_RB_GripOK",
+     "I_RB_JobDonePulse",
+     "I_RB_WorkerInCell",
+     "I_SYS_GuardDoorClosed",
+     "I_SYS_ResetPB",
+     "I_TW1_PusherExtended",
+     "I_TW2_PartPresent",
+     "I_TW2_PusherExtended"
+    ],
+    [
+     "I_AS_ClampExtended",
+     "I_AS_ClampRetracted",
+     "I_CV_Pallet_At_AS",
+     "I_RB_AtHome",
+     "I_RB_Fault",
+     "I_RB_WorkerInCell",
+     "I_SYS_EStopOK",
+     "I_SYS_GuardDoorClosed",
+     "I_TW1_PusherRetracted",
+     "I_TW2_PusherRetracted"
+    ],
+    [
+     "I_AST_BufferFull",
+     "I_AS_ClampExtended",
+     "I_CV_Pallet_At_AS",
+     "I_CV_Pallet_At_VS",
+     "I_CV_VS_Clear",
+     "I_RB_JobDonePulse",
+     "I_RB_WorkerInCell",
+     "I_SYS_GuardDoorClosed",
+     "I_VS_CameraReady",
+     "I_VS_ResultNG",
+     "I_VS_ResultValid",
+     "I_VS_TriggerAck",
+     "I_VS_TypeC"
+    ],
+    [
+     "I_AST_BufferOccupied",
+     "I_AST_RetrieveRequest",
+     "I_AS_ClampExtended",
+     "I_CV_FN_Clear",
+     "I_CV_Pallet_At_AS",
+     "I_CV_Pallet_At_FN",
+     "I_RB_AtHome",
+     "I_RB_WorkerInCell",
+     "I_SYS_GuardDoorClosed",
+     "I_SYS_StopPB"
+    ],
+    [
+     "I_FN_DischargeClear",
+     "I_RB_AtHome"
+    ]
+   ],
+   "held_inputs_inverted_scans": ">=100"
+  }
+ ]
+}

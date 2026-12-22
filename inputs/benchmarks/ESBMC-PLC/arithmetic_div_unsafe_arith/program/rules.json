@@ -1,0 +1,70 @@
+{
+ "program": "arithmetic_div_unsafe_arith",
+ "version": "v1",
+ "module_order": [
+  "Arith"
+ ],
+ "rule_count": 5,
+ "rules": [
+  {
+   "id": "Arith0001P0",
+   "module": "Arith",
+   "title": "WORD_WRITE Sum @rung1",
+   "guard": "TRUE",
+   "reads": [],
+   "writes": [
+    "O_Arith_Sum:=1"
+   ],
+   "action": "O_Arith_Sum := 1",
+   "note": "source=WORD_WRITE Sum; arm=energise; block=ADD block; mov_src=A B"
+  },
+  {
+   "id": "Arith0002P0",
+   "module": "Arith",
+   "title": "WORD_WRITE Diff @rung2",
+   "guard": "TRUE",
+   "reads": [],
+   "writes": [
+    "O_Arith_Diff:=1"
+   ],
+   "action": "O_Arith_Diff := 1",
+   "note": "source=WORD_WRITE Diff; arm=energise; block=SUB block; mov_src=A B"
+  },
+  {
+   "id": "Arith0003P0",
+   "module": "Arith",
+   "title": "WORD_WRITE Prod @rung3",
+   "guard": "TRUE",
+   "reads": [],
+   "writes": [
+    "O_Arith_Prod:=1"
+   ],
+   "action": "O_Arith_Prod := 1",
+   "note": "source=WORD_WRITE Prod; arm=energise; block=MUL block; mov_src=A B"
+  },
+  {
+   "id": "Arith0004P0",
+   "module": "Arith",
+   "title": "WORD_WRITE Quot @rung4",
+   "guard": "TRUE",
+   "reads": [],
+   "writes": [
+    "O_Arith_Quot:=1"
+   ],
+   "action": "O_Arith_Quot := 1",
+   "note": "source=WORD_WRITE Quot; arm=energise; block=DIV block; mov_src=A B"
+  },
+  {
+   "id": "Arith0005P0",
+   "module": "Arith",
+   "title": "WORD_WRITE Mov @rung5",
+   "guard": "TRUE",
+   "reads": [],
+   "writes": [
+    "O_Arith_Mov:=1"
+   ],
+   "action": "O_Arith_Mov := 1",
+   "note": "source=WORD_WRITE Mov; arm=energise; block=MOVE block; mov_src=A"
+  }
+ ]
+}

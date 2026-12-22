@@ -1,0 +1,36 @@
+{
+ "program": "S13_l5sharp_aoi_Test_aoi_Test_Logic",
+ "annotations": false,
+ "configuration": {
+  "coupling": "sequential",
+  "scope": "full",
+  "method": "priority",
+  "placement": "virtual"
+ },
+ "compacted": true,
+ "semantics": "D1-D6: one pass in list order, rules hold their value when the guard is false",
+ "variables": [
+  {
+   "name": "M_AoiTestLogic_InputTest",
+   "class": "internal",
+   "auxiliary": null
+  }
+ ],
+ "rules": [
+  {
+   "rule_id": "AoiTestLogic0000P0",
+   "original_rule_id": "AoiTestLogic0000P0",
+   "role": "T",
+   "scan_kind": null,
+   "order_key": [
+    0,
+    0,
+    0
+   ],
+   "reads": {},
+   "writes": {
+    "M_AoiTestLogic_InputTest": 1
+   }
+  }
+ ]
+}

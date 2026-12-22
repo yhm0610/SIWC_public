@@ -1,0 +1,31 @@
+MODULE main
+VAR
+  in_0 : boolean; -- I_Signals_Alarm
+  in_1 : boolean; -- I_Signals_Btn
+  q_v2 : boolean; -- O_Signals_Light
+  q_v3 : boolean; -- O_Signals_Shutdown
+  p_v2 : boolean; -- O_Signals_Light
+  p_v3 : boolean; -- O_Signals_Shutdown
+DEFINE
+  q_g0 := in_0; -- Signals0001P0
+  q_x0_3 := q_g0 | q_v3;
+  q_g1 := !in_0; -- Signals0001N0
+  q_x1_3 := !q_g1 & q_x0_3;
+  q_g2 := in_1; -- Signals0002P0
+  q_x2_2 := q_g2 | q_v2;
+  q_g3 := !in_1; -- Signals0002N0
+  q_x3_2 := !q_g3 & q_x2_2;
+  p_g0 := in_0; -- Signals0001P0__EE2
+  p_x0_3 := !p_g0 & p_v3;
+  p_g1 := !in_0; -- Signals0001N0__EE2
+  p_x1_3 := !p_g1 & p_x0_3;
+  p_g2 := in_1; -- Signals0002P0__EE2
+  p_x2_2 := p_g2 | p_v2;
+  p_g3 := !in_1; -- Signals0002N0__EE2
+  p_x3_2 := !p_g3 & p_x2_2;
+ASSIGN
+  next(q_v2) := q_x3_2;
+  next(q_v3) := q_x1_3;
+  next(p_v2) := p_x3_2;
+  next(p_v3) := p_x1_3;
+INVARSPEC NAME IND := ((q_v2 <-> p_v2) & (q_v3 <-> p_v3)) -> ((q_x3_2 <-> p_x3_2) & (q_x1_3 <-> p_x1_3))

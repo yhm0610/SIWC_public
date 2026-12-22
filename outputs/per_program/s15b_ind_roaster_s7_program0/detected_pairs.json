@@ -1,0 +1,212 @@
+[
+ {
+  "group": "S",
+  "rule_i": "Program00003N0",
+  "rule_j": "Program00005P0",
+  "original_rule_i": "Program00003N0",
+  "original_rule_j": "Program00005P0",
+  "value_kind": "same",
+  "variables": {
+   "M_Program0_sys_run": [
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "Program00004N0__MR2",
+  "rule_j": "Program00004N2__MR2",
+  "original_rule_i": "Program00004N0",
+  "original_rule_j": "Program00004N2",
+  "value_kind": "same",
+  "variables": {
+   "M_Program0_RUN_STATUS": [
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "Program00004N0__MR2",
+  "rule_j": "Program00004N4__MR2",
+  "original_rule_i": "Program00004N0",
+  "original_rule_j": "Program00004N4",
+  "value_kind": "same",
+  "variables": {
+   "M_Program0_RUN_STATUS": [
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "Program00006P0__MR2",
+  "rule_j": "Program00008P0__MR2",
+  "original_rule_i": "Program00006P0",
+  "original_rule_j": "Program00008P0",
+  "value_kind": "opp",
+  "variables": {
+   "M_Program0_cool_run": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "Program00006N1__MR2",
+  "rule_j": "Program00008P0__MR2",
+  "original_rule_i": "Program00006N1",
+  "original_rule_j": "Program00008P0",
+  "value_kind": "same",
+  "variables": {
+   "M_Program0_cool_run": [
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "Program00006N2__MR2",
+  "rule_j": "Program00008P0__MR2",
+  "original_rule_i": "Program00006N2",
+  "original_rule_j": "Program00008P0",
+  "value_kind": "same",
+  "variables": {
+   "M_Program0_cool_run": [
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "Program00009P0__MR2",
+  "rule_j": "Program00011P0__MR2",
+  "original_rule_i": "Program00009P0",
+  "original_rule_j": "Program00011P0",
+  "value_kind": "opp",
+  "variables": {
+   "M_Program0_heat_run": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "Program00009N1__MR2",
+  "rule_j": "Program00011P0__MR2",
+  "original_rule_i": "Program00009N1",
+  "original_rule_j": "Program00011P0",
+  "value_kind": "same",
+  "variables": {
+   "M_Program0_heat_run": [
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "Program00009N2__MR2",
+  "rule_j": "Program00011P0__MR2",
+  "original_rule_i": "Program00009N2",
+  "original_rule_j": "Program00011P0",
+  "value_kind": "same",
+  "variables": {
+   "M_Program0_heat_run": [
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "Program00007N2__MR2",
+  "rule_j": "Program00007N4__MR2",
+  "original_rule_i": "Program00007N2",
+  "original_rule_j": "Program00007N4",
+  "value_kind": "same",
+  "variables": {
+   "O_Program0_cooling_out": [
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "Program00010N1__MR2",
+  "rule_j": "Program00010N3__MR2",
+  "original_rule_i": "Program00010N1",
+  "original_rule_j": "Program00010N3",
+  "value_kind": "same",
+  "variables": {
+   "O_Program0_heat_out": [
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "Program00010N1__MR2",
+  "rule_j": "Program00010N5__MR2",
+  "original_rule_i": "Program00010N1",
+  "original_rule_j": "Program00010N5",
+  "value_kind": "same",
+  "variables": {
+   "O_Program0_heat_out": [
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "group": "X",
+  "rule_i": "Program00005P0",
+  "rule_j": "Program00003P0__MR2",
+  "original_rule_i": "Program00003P0",
+  "original_rule_j": "Program00005P0",
+  "value_kind": "opp",
+  "variables": {
+   "M_Program0_sys_run": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "group": "X",
+  "rule_i": "Program00005P0",
+  "rule_j": "Program00003N1__MR2",
+  "original_rule_i": "Program00003N1",
+  "original_rule_j": "Program00005P0",
+  "value_kind": "same",
+  "variables": {
+   "M_Program0_sys_run": [
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "group": "X",
+  "rule_i": "Program00005P0",
+  "rule_j": "Program00003N2__MR2",
+  "original_rule_i": "Program00003N2",
+  "original_rule_j": "Program00005P0",
+  "value_kind": "same",
+  "variables": {
+   "M_Program0_sys_run": [
+    0,
+    0
+   ]
+  }
+ }
+]

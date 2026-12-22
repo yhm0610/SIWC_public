@@ -1,0 +1,60 @@
+{
+ "program": "S15_logixlibs_Dev_PF525_Program_Dev_PF525_Main",
+ "annotations": false,
+ "configuration": {
+  "coupling": "sequential",
+  "scope": "full",
+  "method": "priority",
+  "placement": "virtual"
+ },
+ "compacted": true,
+ "semantics": "D1-D6: one pass in list order, rules hold their value when the guard is false",
+ "variables": [
+  {
+   "name": "I_DevPf525Main_AlwaysFalse",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "M_DevPf525Main_Dvc_PCmd_Stop",
+   "class": "internal",
+   "auxiliary": null
+  }
+ ],
+ "rules": [
+  {
+   "rule_id": "DevPf525Main0000P0",
+   "original_rule_id": "DevPf525Main0000P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    0,
+    0,
+    0
+   ],
+   "reads": {
+    "I_DevPf525Main_AlwaysFalse": 1
+   },
+   "writes": {
+    "M_DevPf525Main_Dvc_PCmd_Stop": 1
+   }
+  },
+  {
+   "rule_id": "DevPf525Main0000N0",
+   "original_rule_id": "DevPf525Main0000N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    1,
+    0,
+    1
+   ],
+   "reads": {
+    "I_DevPf525Main_AlwaysFalse": 0
+   },
+   "writes": {
+    "M_DevPf525Main_Dvc_PCmd_Stop": 0
+   }
+  }
+ ]
+}

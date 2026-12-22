@@ -1,0 +1,1323 @@
+{
+ "note": "Original benchmark sources are not included. scripts/fetch_thirdparty.py downloads each pinned archive and checks every listed file against its SHA-256.",
+ "archives": {
+  "esbmc": {
+   "name": "ESBMC-PLC benchmark suite",
+   "origin": "https://doi.org/10.5281/zenodo.20680071",
+   "pinned_ref": "Zenodo record 20680071 (esbmc-1.0.0-tacas2027.zip)",
+   "licence": "CC-BY-4.0 (Zenodo record metadata)",
+   "redistributable": true
+  },
+  "controllino": {
+   "name": "CONTROLLINO OpenPLC_examples",
+   "origin": "https://github.com/CONTROLLINO-PLC/OpenPLC_examples",
+   "pinned_ref": "05b6c7b228f68acd692bbcc5c94721cd171ca0f6 (master, 2024-12-06)",
+   "licence": "NONE detected by GitHub API; no LICENSE file in repo",
+   "redistributable": false
+  },
+  "tutorials": {
+   "name": "OpenPLC_Tutorials",
+   "origin": "https://github.com/virajdesai0309/OpenPLC_Tutorials",
+   "pinned_ref": "42110b7b3db574411ffc9726bbae8d643817d839 (main, 2026-04-25)",
+   "licence": "MIT (GitHub API)",
+   "redistributable": true
+  },
+  "l5sharp": {
+   "name": "L5Sharp test fixtures",
+   "origin": "https://github.com/tnunnink/L5Sharp",
+   "pinned_ref": "8592fbf657f19e7fedac59cef7b616540cf6e6e3 (main, 2026-06-28)",
+   "licence": "MIT (GitHub API)",
+   "redistributable": true
+  },
+  "acd": {
+   "name": "hutcheb/acd sample resources",
+   "origin": "https://github.com/hutcheb/acd",
+   "pinned_ref": "019fb7872e090f71fc11313b5b98ed468a92cc75 (main, 2026-06-22)",
+   "licence": "Apache-2.0 (GitHub API)",
+   "redistributable": true
+  },
+  "logixlibs": {
+   "name": "LogixLibraries",
+   "origin": "https://github.com/JeremyMedders/LogixLibraries",
+   "pinned_ref": "b27a0e7fdf99f644d3d32fb84d45810db469a8f7 (main, 2025-06-12)",
+   "licence": "MIT (GitHub API)",
+   "redistributable": true
+  },
+  "ravcs": {
+   "name": "RockwellAutomation Logix Designer VCS tools",
+   "origin": "https://github.com/RockwellAutomation/ra-logix-designer-vcs-custom-tools",
+   "pinned_ref": "d10fae3d35b240ca6bf38fe83ec633b02ae5b9dc (main, 2026-04-10)",
+   "licence": "MIT (GitHub API)",
+   "redistributable": true
+  },
+  "esbmc_suite_v161": {
+   "name": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "archive_sha256": "277341731ca6def0a173e1358a5feab30dceb7b33443ffbe1e34f3482d2e4403"
+  },
+  "openplc_aas_for_plc": {
+   "name": "OPCUAUniCT/AAS-for-PLC (one OpenPLC program)",
+   "origin": "https://github.com/OPCUAUniCT/AAS-for-PLC",
+   "pinned_ref": "dd42c50bae8f869ad2403daf43e143418830852f",
+   "licence": "GPL-3.0 (GitHub API)",
+   "redistributable": true
+  },
+  "openplc_pallas": {
+   "name": "solarfiretech/Pallas (one OpenPLC program)",
+   "origin": "https://github.com/solarfiretech/Pallas",
+   "pinned_ref": "ead8f71ea242df2cd386def12bcd1d1c3311305d",
+   "licence": "Apache-2.0 (GitHub API)",
+   "redistributable": true
+  },
+  "openplc_real_time_systems": {
+   "name": "omarfaruq-ai/Real-Time-Systems (one OpenPLC program)",
+   "origin": "https://github.com/omarfaruq-ai/Real-Time-Systems",
+   "pinned_ref": "e0e0ca3b1c9d43650af55e10eaa44bcf8780b895",
+   "licence": "GPL-2.0 (GitHub API)",
+   "redistributable": true
+  },
+  "openplc_roaster_s7_200": {
+   "name": "sakunamary/Roaster_s7-200 (one OpenPLC program)",
+   "origin": "https://github.com/sakunamary/Roaster_s7-200",
+   "pinned_ref": "9eab83d0b9965c5da54e5f7abce63fabe2c4e8eb",
+   "licence": "MIT (GitHub API)",
+   "redistributable": true
+  },
+  "openplc_seniordesign": {
+   "name": "jjv432/SeniorDesign (one OpenPLC program)",
+   "origin": "https://github.com/jjv432/SeniorDesign",
+   "pinned_ref": "519ab1ed223ad66c95c558542cc073cf3e8e7288",
+   "licence": "MIT (GitHub API)",
+   "redistributable": true
+  }
+ },
+ "files": [
+  {
+   "corpus": "CONTROLLINO OpenPLC_examples",
+   "origin": "https://github.com/CONTROLLINO-PLC/OpenPLC_examples",
+   "pinned_ref": "05b6c7b228f68acd692bbcc5c94721cd171ca0f6 (master, 2024-12-06)",
+   "licence": "NONE detected by GitHub API; no LICENSE file in repo",
+   "redistributable": false,
+   "path_in_archive": "OpenPLC_examples-master/Dimmer_light_control/plc.xml",
+   "sha256": "35c647733e0b20e94a339daafee2245f0048cbb7032e2e07ef201af5b16f354f",
+   "size_bytes": 37902,
+   "programs": [
+    "dimmer_light_control_dimmer"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite",
+   "origin": "https://doi.org/10.5281/zenodo.20680071",
+   "pinned_ref": "Zenodo record 20680071 (esbmc-1.0.0-tacas2027.zip)",
+   "licence": "CC-BY-4.0 (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-1.0.0-tacas2027/regression/ld/arithmetic_div_unsafe/arith.ld",
+   "sha256": "a3a1cef2936c0e1879f4bc735360f47ae37865835b35d93681274f1bc508e698",
+   "size_bytes": 1981,
+   "programs": [
+    "arithmetic_div_unsafe_arith"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite",
+   "origin": "https://doi.org/10.5281/zenodo.20680071",
+   "pinned_ref": "Zenodo record 20680071 (esbmc-1.0.0-tacas2027.zip)",
+   "licence": "CC-BY-4.0 (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-1.0.0-tacas2027/regression/ld/benchmarks/conveyor_sequencing/conveyor.ld",
+   "sha256": "92c4aca03a02ea0740392bf8bc6813259f36618ca662ddcb9d0686042c7be0fc",
+   "size_bytes": 3073,
+   "programs": [
+    "conveyor_sequencing_conveyorsequencing"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite",
+   "origin": "https://doi.org/10.5281/zenodo.20680071",
+   "pinned_ref": "Zenodo record 20680071 (esbmc-1.0.0-tacas2027.zip)",
+   "licence": "CC-BY-4.0 (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-1.0.0-tacas2027/regression/ld/benchmarks/emergency_shutdown/esd.ld",
+   "sha256": "f26f416f8f7ae5d0d125991b23011d02bc059d5417d8eff3d17fec8386c87885",
+   "size_bytes": 3091,
+   "programs": [
+    "emergency_shutdown_emergencyshutdown"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite",
+   "origin": "https://doi.org/10.5281/zenodo.20680071",
+   "pinned_ref": "Zenodo record 20680071 (esbmc-1.0.0-tacas2027.zip)",
+   "licence": "CC-BY-4.0 (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-1.0.0-tacas2027/regression/ld/fault_injection_unsafe/guard.ld",
+   "sha256": "ac1a9a4861ebe1be808d96420bd73b71108669b3698b97288d21530523a97d52",
+   "size_bytes": 672,
+   "programs": [
+    "fault_injection_safe_guard"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite",
+   "origin": "https://doi.org/10.5281/zenodo.20680071",
+   "pinned_ref": "Zenodo record 20680071 (esbmc-1.0.0-tacas2027.zip)",
+   "licence": "CC-BY-4.0 (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-1.0.0-tacas2027/regression/ld/function_blocks_safe/fb.ld",
+   "sha256": "e34000f7a3c6a08cd6a8ed794c1399de8f45eee2c83e38c847ddfcd78d8bdce4",
+   "size_bytes": 2274,
+   "programs": [
+    "function_blocks_safe_fb"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite",
+   "origin": "https://doi.org/10.5281/zenodo.20680071",
+   "pinned_ref": "Zenodo record 20680071 (esbmc-1.0.0-tacas2027.zip)",
+   "licence": "CC-BY-4.0 (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-1.0.0-tacas2027/regression/ld/invariant_response_safe/signals.ld",
+   "sha256": "9289cae7449a70ef72e99a79f5fa7e0ccde8dc070d7ffa09313a160158e729df",
+   "size_bytes": 1041,
+   "programs": [
+    "invariant_response_safe_signals"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite",
+   "origin": "https://doi.org/10.5281/zenodo.20680071",
+   "pinned_ref": "Zenodo record 20680071 (esbmc-1.0.0-tacas2027.zip)",
+   "licence": "CC-BY-4.0 (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-1.0.0-tacas2027/regression/ld/missing_interlock_fail/missing_interlock.ld",
+   "sha256": "e67414f99ef5512597541427639692426fc4e32037632ee852d5846f37870bca",
+   "size_bytes": 1794,
+   "programs": [
+    "missing_interlock_fail_missinginterlock"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite",
+   "origin": "https://doi.org/10.5281/zenodo.20680071",
+   "pinned_ref": "Zenodo record 20680071 (esbmc-1.0.0-tacas2027.zip)",
+   "licence": "CC-BY-4.0 (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-1.0.0-tacas2027/regression/ld/motor_interlock/motor_interlock.ld",
+   "sha256": "4934d8ec3e7889e533ae4c6ee9ce778a93a73414ba6a76ef1c98d59a1bc33a97",
+   "size_bytes": 2456,
+   "programs": [
+    "motor_interlock_motorinterlock"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite",
+   "origin": "https://doi.org/10.5281/zenodo.20680071",
+   "pinned_ref": "Zenodo record 20680071 (esbmc-1.0.0-tacas2027.zip)",
+   "licence": "CC-BY-4.0 (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-1.0.0-tacas2027/regression/ld/mutual_exclusion_unsafe/unsafe.ld",
+   "sha256": "743876a81063d3721dddc466f33e47c83dd63de14bc18854f206aaf908276f58",
+   "size_bytes": 1122,
+   "programs": [
+    "mutual_exclusion_unsafe_mutexfail"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite",
+   "origin": "https://doi.org/10.5281/zenodo.20680071",
+   "pinned_ref": "Zenodo record 20680071 (esbmc-1.0.0-tacas2027.zip)",
+   "licence": "CC-BY-4.0 (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-1.0.0-tacas2027/regression/ld/response_blocked_fail/response_blocked.ld",
+   "sha256": "e16ab310654f8e287f8df8704a861b44ca55f831bcedfa03d142826c18d94bef",
+   "size_bytes": 981,
+   "programs": [
+    "response_blocked_fail_respfail"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite",
+   "origin": "https://doi.org/10.5281/zenodo.20680071",
+   "pinned_ref": "Zenodo record 20680071 (esbmc-1.0.0-tacas2027.zip)",
+   "licence": "CC-BY-4.0 (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-1.0.0-tacas2027/regression/ld/response_direct/response_direct.ld",
+   "sha256": "d3c1e847b28b93d3baee68eb476253ac2ff3375aef8df6067e4b1ebf091bbe36",
+   "size_bytes": 872,
+   "programs": [
+    "response_direct_respsafe"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite",
+   "origin": "https://doi.org/10.5281/zenodo.20680071",
+   "pinned_ref": "Zenodo record 20680071 (esbmc-1.0.0-tacas2027.zip)",
+   "licence": "CC-BY-4.0 (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-1.0.0-tacas2027/regression/ld/stairs_light_safe/stairs_light.ld",
+   "sha256": "bb4287f3132c9016262bd3a33cd32b2888a1512955ce7f32666124c32b27a997",
+   "size_bytes": 15923,
+   "programs": [
+    "stairs_light_light_control"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite",
+   "origin": "https://doi.org/10.5281/zenodo.20680071",
+   "pinned_ref": "Zenodo record 20680071 (esbmc-1.0.0-tacas2027.zip)",
+   "licence": "CC-BY-4.0 (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-1.0.0-tacas2027/regression/ld/water_control_safe/water_control.ld",
+   "sha256": "3a3caac4931b5adf1a3b90165cc73669fcfe7be6d94c1900893061826baadf41",
+   "size_bytes": 16302,
+   "programs": [
+    "water_control_water_control"
+   ]
+  },
+  {
+   "corpus": "L5Sharp test fixtures",
+   "origin": "https://github.com/tnunnink/L5Sharp",
+   "pinned_ref": "8592fbf657f19e7fedac59cef7b616540cf6e6e3 (main, 2026-06-28)",
+   "licence": "MIT (GitHub API)",
+   "redistributable": true,
+   "path_in_archive": "L5Sharp-main/tests/L5Sharp.Tests.Generators.Data/Files/Definitions.L5X",
+   "sha256": "c7597f064ff267d0bc9b04ccdafe15ddcb2438c28e08c03c377fc1246e50fd26",
+   "size_bytes": 381499,
+   "programs": [
+    "S13_l5sharp_Definitions_TestController_Logic"
+   ]
+  },
+  {
+   "corpus": "L5Sharp test fixtures",
+   "origin": "https://github.com/tnunnink/L5Sharp",
+   "pinned_ref": "8592fbf657f19e7fedac59cef7b616540cf6e6e3 (main, 2026-06-28)",
+   "licence": "MIT (GitHub API)",
+   "redistributable": true,
+   "path_in_archive": "L5Sharp-main/tests/L5Sharp.Tests.Samples/DataTypes/ComplexType.L5X",
+   "sha256": "7b00944366847ed8df6f4b0aa2411eac4b139af6ac6c51c89e82b480f2cb5020",
+   "size_bytes": 17720,
+   "programs": [
+    "S13_l5sharp_ComplexType_ComplexType_Logic"
+   ]
+  },
+  {
+   "corpus": "L5Sharp test fixtures",
+   "origin": "https://github.com/tnunnink/L5Sharp",
+   "pinned_ref": "8592fbf657f19e7fedac59cef7b616540cf6e6e3 (main, 2026-06-28)",
+   "licence": "MIT (GitHub API)",
+   "redistributable": true,
+   "path_in_archive": "L5Sharp-main/tests/L5Sharp.Tests.Samples/DataTypes/NestedType.L5X",
+   "sha256": "65974434e52445f139e5153f429a2aa5b81e8d9cd9eca2306240014329469215",
+   "size_bytes": null,
+   "programs": [
+    "S13_l5sharp_NestedType_NestedType_Logic"
+   ],
+   "path_in_archive_note": "path inferred from the sampling record; the fetch script locates the file by its SHA-256 if the path differs"
+  },
+  {
+   "corpus": "L5Sharp test fixtures",
+   "origin": "https://github.com/tnunnink/L5Sharp",
+   "pinned_ref": "8592fbf657f19e7fedac59cef7b616540cf6e6e3 (main, 2026-06-28)",
+   "licence": "MIT (GitHub API)",
+   "redistributable": true,
+   "path_in_archive": "L5Sharp-main/tests/L5Sharp.Tests.Samples/DataTypes/aoi_Test.L5X",
+   "sha256": "e359f3cf3b60f8fd64cdbc7ed17e4b5539612ea30803a72f9da15b208f3e504a",
+   "size_bytes": 6751,
+   "programs": [
+    "S13_l5sharp_aoi_Test_aoi_Test_Logic"
+   ]
+  },
+  {
+   "corpus": "L5Sharp test fixtures",
+   "origin": "https://github.com/tnunnink/L5Sharp",
+   "pinned_ref": "8592fbf657f19e7fedac59cef7b616540cf6e6e3 (main, 2026-06-28)",
+   "licence": "MIT (GitHub API)",
+   "redistributable": true,
+   "path_in_archive": "L5Sharp-main/tests/L5Sharp.Tests.Samples/Instructions/aoi_Test.L5X",
+   "sha256": "5e73e14cd01f6a8e2bf7f6a1167f5c2247258dd1d8517833cd93ea8828944ee2",
+   "size_bytes": null,
+   "programs": [
+    "S13_l5sharp_Instructions_aoi_Test_aoi_Test_Logic"
+   ],
+   "path_in_archive_note": "path inferred from the sampling record; the fetch script locates the file by its SHA-256 if the path differs"
+  },
+  {
+   "corpus": "L5Sharp test fixtures",
+   "origin": "https://github.com/tnunnink/L5Sharp",
+   "pinned_ref": "8592fbf657f19e7fedac59cef7b616540cf6e6e3 (main, 2026-06-28)",
+   "licence": "MIT (GitHub API)",
+   "redistributable": true,
+   "path_in_archive": "L5Sharp-main/tests/L5Sharp.Tests.Samples/Programs/TestProgram.L5X",
+   "sha256": "ae36c2d015b9b3e410e4f943e7aad2eb09ba7c74654c5b7919ba2498462460f2",
+   "size_bytes": 33711,
+   "programs": [
+    "S13_l5sharp_TestProgram_TestProgram_Logic"
+   ]
+  },
+  {
+   "corpus": "L5Sharp test fixtures",
+   "origin": "https://github.com/tnunnink/L5Sharp",
+   "pinned_ref": "8592fbf657f19e7fedac59cef7b616540cf6e6e3 (main, 2026-06-28)",
+   "licence": "MIT (GitHub API)",
+   "redistributable": true,
+   "path_in_archive": "L5Sharp-main/tests/L5Sharp.Tests.Samples/Projects/LotOfTags.L5X",
+   "sha256": "ff23d53b9858a6d2fba209b61899740af7cdfc1a7a6a11f6f756f9714cd59ffc",
+   "size_bytes": 3137155,
+   "programs": [
+    "S13_l5sharp_LotOfTags_MainProgram_Main",
+    "S13_l5sharp_LotOfTags_NProgram_Main",
+    "S13_l5sharp_LotOfTags_TestController_Logic"
+   ]
+  },
+  {
+   "corpus": "L5Sharp test fixtures",
+   "origin": "https://github.com/tnunnink/L5Sharp",
+   "pinned_ref": "8592fbf657f19e7fedac59cef7b616540cf6e6e3 (main, 2026-06-28)",
+   "licence": "MIT (GitHub API)",
+   "redistributable": true,
+   "path_in_archive": "L5Sharp-main/tests/L5Sharp.Tests.Samples/Projects/Simple.L5X",
+   "sha256": "8d0f3a3083e1cae513ef8603f1a99be5b128ebcc9bdad0cce125faa8f04b5164",
+   "size_bytes": null,
+   "programs": [
+    "S13_l5sharp_Simple_MainProgram_MainRoutine"
+   ],
+   "path_in_archive_note": "path inferred from the sampling record; the fetch script locates the file by its SHA-256 if the path differs"
+  },
+  {
+   "corpus": "L5Sharp test fixtures",
+   "origin": "https://github.com/tnunnink/L5Sharp",
+   "pinned_ref": "8592fbf657f19e7fedac59cef7b616540cf6e6e3 (main, 2026-06-28)",
+   "licence": "MIT (GitHub API)",
+   "redistributable": true,
+   "path_in_archive": "L5Sharp-main/tests/L5Sharp.Tests.Samples/Projects/Test.L5X",
+   "sha256": "8a4e9a0a1dbe06ef00887fe1ba4933ad8ff08f7e0174b855d0d78b25e072370c",
+   "size_bytes": 513521,
+   "programs": [
+    "S13_l5sharp_Test_MainProgram_Main",
+    "S13_l5sharp_Test_NProgram_Fault",
+    "S13_l5sharp_Test_NProgram_Main",
+    "S13_l5sharp_Test_TestController_Logic"
+   ]
+  },
+  {
+   "corpus": "L5Sharp test fixtures",
+   "origin": "https://github.com/tnunnink/L5Sharp",
+   "pinned_ref": "8592fbf657f19e7fedac59cef7b616540cf6e6e3 (main, 2026-06-28)",
+   "licence": "MIT (GitHub API)",
+   "redistributable": true,
+   "path_in_archive": "L5Sharp-main/tests/L5Sharp.Tests.Samples/Routines/FBD.L5X",
+   "sha256": "8fff0ecb3ee76847df33aee9ec1d57e3eaed617ba95645f603648f0c268fab16",
+   "size_bytes": 31575,
+   "programs": [
+    "S13_l5sharp_FBD_FBD_Logic"
+   ]
+  },
+  {
+   "corpus": "L5Sharp test fixtures",
+   "origin": "https://github.com/tnunnink/L5Sharp",
+   "pinned_ref": "8592fbf657f19e7fedac59cef7b616540cf6e6e3 (main, 2026-06-28)",
+   "licence": "MIT (GitHub API)",
+   "redistributable": true,
+   "path_in_archive": "L5Sharp-main/tests/L5Sharp.Tests.Samples/Routines/Main.L5X",
+   "sha256": "530ef5b69263871909f71d90979e5c79bbfd0424dd7b5809787b4d027ea8f7ed",
+   "size_bytes": null,
+   "programs": [
+    "S13_l5sharp_Main_NProgram_Main"
+   ],
+   "path_in_archive_note": "path inferred from the sampling record; the fetch script locates the file by its SHA-256 if the path differs"
+  },
+  {
+   "corpus": "L5Sharp test fixtures",
+   "origin": "https://github.com/tnunnink/L5Sharp",
+   "pinned_ref": "8592fbf657f19e7fedac59cef7b616540cf6e6e3 (main, 2026-06-28)",
+   "licence": "MIT (GitHub API)",
+   "redistributable": true,
+   "path_in_archive": "L5Sharp-main/tests/L5Sharp.Tests.Samples/Routines/ST.L5X",
+   "sha256": "a2e71886b96c197dea9e2ad624002f4784c12a7a5d561c15a39c08bce3f0a90f",
+   "size_bytes": 21674,
+   "programs": [
+    "S13_l5sharp_ST_ST_Logic"
+   ]
+  },
+  {
+   "corpus": "L5Sharp test fixtures",
+   "origin": "https://github.com/tnunnink/L5Sharp",
+   "pinned_ref": "8592fbf657f19e7fedac59cef7b616540cf6e6e3 (main, 2026-06-28)",
+   "licence": "MIT (GitHub API)",
+   "redistributable": true,
+   "path_in_archive": "L5Sharp-main/tests/L5Sharp.Tests.Samples/Rungs/Rung1_from_Main.L5X",
+   "sha256": "9151436b8fdb8271c265a02315fbdcce9e6d26ddd4ab5060d5345a81401360da",
+   "size_bytes": 41950,
+   "programs": [
+    "S13_l5sharp_Rung1_from_Main_Rung1_from_Main_Logic"
+   ]
+  },
+  {
+   "corpus": "L5Sharp test fixtures",
+   "origin": "https://github.com/tnunnink/L5Sharp",
+   "pinned_ref": "8592fbf657f19e7fedac59cef7b616540cf6e6e3 (main, 2026-06-28)",
+   "licence": "MIT (GitHub API)",
+   "redistributable": true,
+   "path_in_archive": "L5Sharp-main/tests/L5Sharp.Tests.Samples/Rungs/Rung2_from_Main.L5X",
+   "sha256": "f62bdc6e4162258648e4967a7fd4db909fe8af482cd2f91f161d04f192ca1323",
+   "size_bytes": 10191,
+   "programs": [
+    "S13_l5sharp_Rung2_from_Main_Rung2_from_Main_Logic"
+   ]
+  },
+  {
+   "corpus": "LogixLibraries",
+   "origin": "https://github.com/JeremyMedders/LogixLibraries",
+   "pinned_ref": "b27a0e7fdf99f644d3d32fb84d45810db469a8f7 (main, 2025-06-12)",
+   "licence": "MIT (GitHub API)",
+   "redistributable": true,
+   "path_in_archive": "LogixLibraries-main/src/Device/Generic/Dev_Stacklight_Program.L5X",
+   "sha256": "ec6870fb00671bb790ed747c2c3e332b4029297d51e9dcc85360419cef9147d1",
+   "size_bytes": 1953248,
+   "programs": [
+    "S15_logixlibs_Dev_Stacklight_Program_Dev_Stacklight_Main"
+   ]
+  },
+  {
+   "corpus": "LogixLibraries",
+   "origin": "https://github.com/JeremyMedders/LogixLibraries",
+   "pinned_ref": "b27a0e7fdf99f644d3d32fb84d45810db469a8f7 (main, 2025-06-12)",
+   "licence": "MIT (GitHub API)",
+   "redistributable": true,
+   "path_in_archive": "LogixLibraries-main/src/Device/Rockwell/PowerFlex 525/Dev_PF525_Program.L5X",
+   "sha256": "da979f48f4aa4de278d8acfd313fc6f1a538a95b58fa3fdeb216a2dce9f98a4f",
+   "size_bytes": 3239933,
+   "programs": [
+    "S15_logixlibs_Dev_PF525_Program_Dev_PF525_Interlocks",
+    "S15_logixlibs_Dev_PF525_Program_Dev_PF525_Main",
+    "S15_logixlibs_Dev_PF525_Program_Dev_PF525_Permissives"
+   ]
+  },
+  {
+   "corpus": "LogixLibraries",
+   "origin": "https://github.com/JeremyMedders/LogixLibraries",
+   "pinned_ref": "b27a0e7fdf99f644d3d32fb84d45810db469a8f7 (main, 2025-06-12)",
+   "licence": "MIT (GitHub API)",
+   "redistributable": true,
+   "path_in_archive": "LogixLibraries-main/src/Parameter/Par_Set_AOI.L5X",
+   "sha256": "fbd7abe8fbcbf579e491a2b23d2d96107881b7a2887b2df22a6508e72569ea42",
+   "size_bytes": 23979,
+   "programs": [
+    "S15_logixlibs_Par_Set_AOI_Par_Set_Logic"
+   ]
+  },
+  {
+   "corpus": "LogixLibraries",
+   "origin": "https://github.com/JeremyMedders/LogixLibraries",
+   "pinned_ref": "b27a0e7fdf99f644d3d32fb84d45810db469a8f7 (main, 2025-06-12)",
+   "licence": "MIT (GitHub API)",
+   "redistributable": true,
+   "path_in_archive": "LogixLibraries-main/src/Process/Dev_PackML_State_Program.L5X",
+   "sha256": "2cc35b111ff7d571e7493f5c3a8706d759a4567489e354e2dcfc9c782c9eca65",
+   "size_bytes": 334576,
+   "programs": [
+    "S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S01_Clearing",
+    "S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S02_Stopped",
+    "S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S03_Starting",
+    "S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S04_Idle",
+    "S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S05_Suspended",
+    "S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S06_Execute",
+    "S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S07_Stopping",
+    "S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S08_Aborting",
+    "S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S09_Aborted",
+    "S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S10_Holding",
+    "S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S11_Held",
+    "S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S12_UnHolding",
+    "S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S13_Suspending",
+    "S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S14_UnSuspendi",
+    "S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S15_Resetting",
+    "S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S16_Completing",
+    "S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S17_Complete"
+   ]
+  },
+  {
+   "corpus": "hutcheb/acd sample resources",
+   "origin": "https://github.com/hutcheb/acd",
+   "pinned_ref": "019fb7872e090f71fc11313b5b98ed468a92cc75 (main, 2026-06-22)",
+   "licence": "Apache-2.0 (GitHub API)",
+   "redistributable": true,
+   "path_in_archive": "acd-main/resources/ACDTestsWithAOI.L5X",
+   "sha256": "89265a5ff85bc7bc14f7e86b0ae6ae2028b354a98cce1cd187fdaa2a35792096",
+   "size_bytes": 21571,
+   "programs": [
+    "S14_acd_ACDTestsWithAOI_MainProgram_MainRoutine"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/building_automation/g_building_lighting/bomb.xml",
+   "sha256": "ece12b8ea4f8517affc49bd3194807248e5eaf53f3d2de6efe39b66708a46e73",
+   "size_bytes": 2982,
+   "programs": [
+    "s15a_g_building_lighting_g_building_lighting_bomb"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/building_automation/g_building_lighting/clean.xml",
+   "sha256": "71cfd8e23ec1e3775d4557295a17e09a16009853347e02354ab556a8a2e19480",
+   "size_bytes": 2519,
+   "programs": [
+    "s15a_g_building_lighting_g_building_lighting_clean"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/building_automation/g_comb_mixed/program.xml",
+   "sha256": "54de48eef918f297793400013184cc0b7069bf8a2816c95885f265db2785b862",
+   "size_bytes": 2171,
+   "programs": [
+    "s15a_g_comb_mixed_g_comb_mixed"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/building_automation/g_comb_or/program.xml",
+   "sha256": "6f4c9406570c73e944bc70e4c2abf3e5da2629d14d2db3a49d87a96655d5acb2",
+   "size_bytes": 1900,
+   "programs": [
+    "s15a_g_comb_or_g_comb_or"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/building_automation/g_door_reversal/momentary.xml",
+   "sha256": "44a7408425fd32f8b20827f7cb9af83d2e8de36e41d473655f643ccc84006f67",
+   "size_bytes": 3707,
+   "programs": [
+    "s15a_g_door_reversal_g_door_reversal_momentary"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/building_automation/g_door_reversal/program.xml",
+   "sha256": "f6673a537b31277180290ac9470b4a694ee3464ced72c377e7395fb3c385b1c1",
+   "size_bytes": 3927,
+   "programs": [
+    "s15a_g_door_reversal_g_door_reversal"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/chemical_batch/g_batch_mixer/bomb.xml",
+   "sha256": "9728f1a03658ad342b3001d1022f3f4f38d18ad91c976e2c65563bdf6179e2a2",
+   "size_bytes": 3198,
+   "programs": [
+    "s15a_g_batch_mixer_g_batch_mixer_bomb"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/chemical_batch/g_batch_mixer/clean.xml",
+   "sha256": "cdd9a6d7a48fb42e51f5c32ef4883876bb1fdec8fb31ece96667214b513305af",
+   "size_bytes": 2734,
+   "programs": [
+    "s15a_g_batch_mixer_g_batch_mixer_clean"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/chemical_batch/g_batch_reactor/bomb.xml",
+   "sha256": "5534627f0e55ca28792b75da1dc40f7a06a8292d7e633830a0b2a54d217308c5",
+   "size_bytes": 3230,
+   "programs": [
+    "s15a_g_batch_reactor_g_batch_reactor_bomb"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/chemical_batch/g_batch_reactor/clean.xml",
+   "sha256": "24b9dfb45c23944e7769395f9faadb84c153f5c601faa9d974d598360aa1be4c",
+   "size_bytes": 2762,
+   "programs": [
+    "s15a_g_batch_reactor_g_batch_reactor_clean"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/chemical_batch/g_phase_hold_permissive/bomb.xml",
+   "sha256": "20267edcf03612c37f332c9690108fc7e32e73758b43bcf16da83c7685b8bf0c",
+   "size_bytes": 3940,
+   "programs": [
+    "s15a_g_phase_hold_permissive_g_phase_hold_permissive_bomb"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/chemical_batch/g_phase_hold_permissive/clean.xml",
+   "sha256": "358665376987a8f74d29323294ce313c4566b455fb5ca5dc97ba9f0556eaaef8",
+   "size_bytes": 3479,
+   "programs": [
+    "s15a_g_phase_hold_permissive_g_phase_hold_permissive_clean"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/chemical_batch/g_vessel_empty_permissive/bomb.xml",
+   "sha256": "ffc3bc4e9601261156bc583c58986fe5bd7f31da23885e0c2bb2be0e3929c51e",
+   "size_bytes": 3516,
+   "programs": [
+    "s15a_g_vessel_empty_permissive_g_vessel_empty_permissive_bomb"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/chemical_batch/g_vessel_empty_permissive/clean.xml",
+   "sha256": "31e4ba659d0ca1b7aeaa1e19dc183c693b4b42f720d81d6ebdecc5940988f885",
+   "size_bytes": 3051,
+   "programs": [
+    "s15a_g_vessel_empty_permissive_g_vessel_empty_permissive_clean"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/elevator/g_elevator_door/bomb.xml",
+   "sha256": "3a7c07acb28c3cf3367e72310dd211654bc3cbf358d12b4a796a75dc27c580d8",
+   "size_bytes": 3247,
+   "programs": [
+    "s15a_g_elevator_door_g_elevator_door_bomb"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/elevator/g_timer_latch_mix/program.xml",
+   "sha256": "9553ee0f55d6885036950e2aa03cd9c33eaee87f6a2693166cefba844e844d84",
+   "size_bytes": 3379,
+   "programs": [
+    "s15a_g_timer_latch_mix_g_timer_latch_mix"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/hvac/g_burner_purge/program.xml",
+   "sha256": "8d5a0314b1d661fb4bba3274854c81e6d33cc703027291751fdf0ebcf3bfbc7f",
+   "size_bytes": 4900,
+   "programs": [
+    "s15a_g_burner_purge_g_burner_purge"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/hvac/g_burner_purge/self_clearing.xml",
+   "sha256": "e9618b8c237c8bb14be0d623a6fd54e867de2b8f7f643b0431ed8c49f446cc16",
+   "size_bytes": 4693,
+   "programs": [
+    "s15a_g_burner_purge_g_burner_purge_self_clearing"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/hvac/g_hvac_fan_delay/bomb.xml",
+   "sha256": "3242c8dd20d2a46dc6169b4906a919aa315a85887a4765c6f90ed4a16491f215",
+   "size_bytes": 3928,
+   "programs": [
+    "s15a_g_hvac_fan_delay_g_hvac_fan_delay_bomb"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/hvac/g_hvac_fan_delay/clean.xml",
+   "sha256": "8ffc7e5fdaa830a9f4668267930923779739fdab07d247bf1b155a950652232f",
+   "size_bytes": 3462,
+   "programs": [
+    "s15a_g_hvac_fan_delay_g_hvac_fan_delay_clean"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/manufacturing/g_comb_and/program.xml",
+   "sha256": "a62808ceb550a254e221b9aba8287ef2fe5a51538a9b4b94b3cd055108a8619a",
+   "size_bytes": 2137,
+   "programs": [
+    "s15a_g_comb_and_g_comb_and"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/manufacturing/g_compressor_cycle/program.xml",
+   "sha256": "6fc4e650e9b3d89960478a88a3eb99e8d548def5c89ecef458a3237a23bffd3b",
+   "size_bytes": 2458,
+   "programs": [
+    "s15a_g_compressor_cycle_g_compressor_cycle"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/manufacturing/g_compressor_cycle/short_cycle.xml",
+   "sha256": "57ac44247b5c587bb43fe4b2817a3cb4b4212f3e22ffb1423e3e243e768299bc",
+   "size_bytes": 2273,
+   "programs": [
+    "s15a_g_compressor_cycle_g_compressor_cycle_short_cycle"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/manufacturing/g_conveyor_interlock/bomb.xml",
+   "sha256": "45d48ef1ac735fd89451c10abb051db8ba35aa8fc8156f5e472181470c3cdcbc",
+   "size_bytes": 3218,
+   "programs": [
+    "s15a_g_conveyor_interlock_g_conveyor_interlock_bomb"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/manufacturing/g_conveyor_interlock/clean.xml",
+   "sha256": "62c65df380f86a7cb12991dd61751d821b66e30e594213fbdab5de93a819bce9",
+   "size_bytes": 2757,
+   "programs": [
+    "s15a_g_conveyor_interlock_g_conveyor_interlock_clean"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/manufacturing/g_guard_lock/no_rundown.xml",
+   "sha256": "0ee531ff14bd7bcb7fab7033eaf2ff397eb2cb0ce1775fec92c40e1864194469",
+   "size_bytes": 2714,
+   "programs": [
+    "s15a_g_guard_lock_g_guard_lock_no_rundown"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/manufacturing/g_guard_lock/program.xml",
+   "sha256": "3ded357e988b3c1906c3d49b29770c562ce3e2c7acecc0220d9bf5e74af8499c",
+   "size_bytes": 4069,
+   "programs": [
+    "s15a_g_guard_lock_g_guard_lock"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/manufacturing/g_two_hand/program.xml",
+   "sha256": "01ffc81a68d2f5588fd5e2274cb2b62881ff51715052c8595f03ef47ecd3eb9d",
+   "size_bytes": 3972,
+   "programs": [
+    "s15a_g_two_hand_g_two_hand"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/manufacturing/g_two_hand/type_i.xml",
+   "sha256": "40e1b1f2e89c6ee1180861e8ec32536125bffb9fdccf689ad1ed4bbe176e8721",
+   "size_bytes": 3062,
+   "programs": [
+    "s15a_g_two_hand_g_two_hand_type_i"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/motor_control/g_estop_reset/auto_reset.xml",
+   "sha256": "b8ca85ab016f7f33e5235895856e1e102397fe9abf87c141744c7100068a0811",
+   "size_bytes": 2653,
+   "programs": [
+    "s15a_g_estop_reset_g_estop_reset_auto"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/motor_control/g_estop_reset/program.xml",
+   "sha256": "f5c1c2055de670844f12e33b4c24e84590bf8c39da8f5e26a24170786c5f3169",
+   "size_bytes": 4288,
+   "programs": [
+    "s15a_g_estop_reset_g_estop_reset"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/motor_control/g_failsafe_motor_latch/failsafe_motor_latch.xml",
+   "sha256": "3d16843f5bb5086fb0887948cc665c0fed82ad29d6fae80361e2347a57f9737f",
+   "size_bytes": 3085,
+   "programs": [
+    "s15a_g_failsafe_motor_latch_main"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/motor_control/g_fwd_rev_interlock/fwd_rev_interlock.xml",
+   "sha256": "f6f091217062da3f29b841655668c6b08385bf3d4d1e5dbfc1abb826ae069d04",
+   "size_bytes": 4588,
+   "programs": [
+    "s15a_g_fwd_rev_interlock_main"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/motor_control/g_star_delta/no_deadtime.xml",
+   "sha256": "665abfd022dcb569e468e7efab7c08acd15fbd578081ef4c99f3d3ddd475cf4c",
+   "size_bytes": 2686,
+   "programs": [
+    "s15a_g_star_delta_g_star_delta_no_deadtime"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/motor_control/g_star_delta/program.xml",
+   "sha256": "cdd9bfe991159cae343d9935b0096e06b76412d4d8069d6ee7a2bb9563423aeb",
+   "size_bytes": 2869,
+   "programs": [
+    "s15a_g_star_delta_g_star_delta"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/packaging/g_ftrig_edge/program.xml",
+   "sha256": "38824ff959f46752fbb8442aafbb7f3f7f258ab08c8a1aaec60f6327b7df3a6a",
+   "size_bytes": 2790,
+   "programs": [
+    "s15a_g_ftrig_edge_g_ftrig_edge"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/packaging/g_packaging_filler/bomb.xml",
+   "sha256": "1d48a0a44a9b641c39dc0d583005752942e03891b33515ea865cc34946facc49",
+   "size_bytes": 3477,
+   "programs": [
+    "s15a_g_packaging_filler_g_packaging_filler_bomb"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/packaging/g_packaging_filler/clean.xml",
+   "sha256": "bef8ce7ea9e9082b386ce914b53546b52b54ad3e84d6d034267814157d37f837",
+   "size_bytes": 3016,
+   "programs": [
+    "s15a_g_packaging_filler_g_packaging_filler_clean"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/power_substation/g_bus_coupler_changeover/bomb.xml",
+   "sha256": "3866017ee7c8b204f89d0d1230bb72f5dcef916ae26e24e9f31aec9882c3d5c6",
+   "size_bytes": 3516,
+   "programs": [
+    "s15a_g_bus_coupler_changeover_g_bus_coupler_changeover_bomb"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/power_substation/g_bus_coupler_changeover/clean.xml",
+   "sha256": "80413e1774d1ac87f4d9973750b2102f9b34f4665a51357d8e8de68188fc6da0",
+   "size_bytes": 3042,
+   "programs": [
+    "s15a_g_bus_coupler_changeover_g_bus_coupler_changeover_clean"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/power_substation/g_busbar_interlock/bomb.xml",
+   "sha256": "8eb726599876db331a8beb8bf6225d2c0b9f3ff9d0e7f5ba29a4a85ed9fcade4",
+   "size_bytes": 2976,
+   "programs": [
+    "s15a_g_busbar_interlock_g_busbar_interlock_bomb"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/power_substation/g_dead_bus_close_check/bomb.xml",
+   "sha256": "7c1dd8485528988e7771bf16377bdfb4ad7245e83ccd9a517759a73745b3b2ee",
+   "size_bytes": 3050,
+   "programs": [
+    "s15a_g_dead_bus_close_check_g_dead_bus_close_check_bomb"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/power_substation/g_dead_bus_close_check/clean.xml",
+   "sha256": "554438481289838aac6505141d1b99217b1465e063d5405b0ec56c31bf526665",
+   "size_bytes": 2584,
+   "programs": [
+    "s15a_g_dead_bus_close_check_g_dead_bus_close_check_clean"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/power_substation/g_substation_breaker/bomb.xml",
+   "sha256": "e441d2245587faf5d786ae931acfd58f36fbb9594ab049393fd013e78663a8a3",
+   "size_bytes": 3259,
+   "programs": [
+    "s15a_g_substation_breaker_g_substation_breaker_bomb"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/power_substation/g_substation_breaker/clean.xml",
+   "sha256": "e09eea0876476367268b30f6e5eaaab3bcb413c9568b1eb3ce7c1157d948ba4d",
+   "size_bytes": 2799,
+   "programs": [
+    "s15a_g_substation_breaker_g_substation_breaker_clean"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/power_substation/g_transformer_protect/bomb.xml",
+   "sha256": "7a3e194e072d3cb7b6b58ef16a8b84ced2fd44a97019dcb15943aa1e92a3ed98",
+   "size_bytes": 3269,
+   "programs": [
+    "s15a_g_transformer_protect_g_transformer_protect_bomb"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/power_substation/g_transformer_protect/clean.xml",
+   "sha256": "9a5889d29e2a265a6708994a86f6bb4ce8c91aff13538cd95b105eb80c08eb9a",
+   "size_bytes": 2800,
+   "programs": [
+    "s15a_g_transformer_protect_g_transformer_protect_clean"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/power_substation/g_trip_lockout_86/bomb.xml",
+   "sha256": "65b405c586e1e078f69a8f78a3a9e021891cacab0335763c71e2313963b25ab5",
+   "size_bytes": 3740,
+   "programs": [
+    "s15a_g_trip_lockout_86_g_trip_lockout_86_bomb"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/power_substation/g_trip_lockout_86/clean.xml",
+   "sha256": "c0d0622a47ced516394f5f3f5a8c43abbfd4989a28d76788e8d43848d009c68c",
+   "size_bytes": 3268,
+   "programs": [
+    "s15a_g_trip_lockout_86_g_trip_lockout_86_clean"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/traffic/g_rtrig_edge/program.xml",
+   "sha256": "1136bfe3dc28955ddf54d957a435f17a7394c2033f89d352c9781271a0746c56",
+   "size_bytes": 2790,
+   "programs": [
+    "s15a_g_rtrig_edge_g_rtrig_edge"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/traffic/g_traffic_light/bomb.xml",
+   "sha256": "6e660342835ca6fadbb759668eaaa233527fee1f89b67483bc381b6c57c326c0",
+   "size_bytes": 2960,
+   "programs": [
+    "s15a_g_traffic_light_g_traffic_light_bomb"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/traffic/g_traffic_light/clean.xml",
+   "sha256": "647b0ea73adf4e71fc55e4412fe1ca4f91c3b009466e5809082fea548e8613d6",
+   "size_bytes": 2501,
+   "programs": [
+    "s15a_g_traffic_light_g_traffic_light_clean"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/water_treatment/g_pump_alternation/program.xml",
+   "sha256": "8987780ce8bd3ba37a7d3a3b71796223b35261fed434feca97427df0c5f860af",
+   "size_bytes": 4704,
+   "programs": [
+    "s15a_g_pump_alternation_g_pump_alternation"
+   ]
+  },
+  {
+   "corpus": "ESBMC-PLC benchmark suite, version 1.6.1",
+   "origin": "https://doi.org/10.5281/zenodo.24702559",
+   "pinned_ref": "Zenodo record 24702559 (esbmc-plc-benchmark-suite-v1.6.1.zip)",
+   "licence": "CC-BY-4.0 (data), MIT (code) (Zenodo record metadata)",
+   "redistributable": true,
+   "path_in_archive": "esbmc-plc-benchmark-suite-v1.6.1/benchmarks/water_treatment/g_pump_alternation/stuck_duty.xml",
+   "sha256": "249cfc022e01931e34ca936728de670a30582c1d10f50af89a945bf57d9f7c50",
+   "size_bytes": 4273,
+   "programs": [
+    "s15a_g_pump_alternation_g_pump_alternation_stuck_duty"
+   ]
+  },
+  {
+   "corpus": "OPCUAUniCT/AAS-for-PLC (one OpenPLC program)",
+   "origin": "https://github.com/OPCUAUniCT/AAS-for-PLC",
+   "pinned_ref": "dd42c50bae8f869ad2403daf43e143418830852f",
+   "licence": "GPL-3.0 (GitHub API)",
+   "redistributable": true,
+   "path_in_archive": "AAS-for-PLC-dd42c50bae8f869ad2403daf43e143418830852f/aas_nodeserver/rsc/openplc/plcTemplate.xml",
+   "sha256": "76751eb5ac773236488dba74218c832ff41eeb5520874ee42f8689369cd1492c",
+   "size_bytes": 75652,
+   "programs": [
+    "s15b_ind_aas_mirror_mainprogram"
+   ]
+  },
+  {
+   "corpus": "jjv432/SeniorDesign (one OpenPLC program)",
+   "origin": "https://github.com/jjv432/SeniorDesign",
+   "pinned_ref": "519ab1ed223ad66c95c558542cc073cf3e8e7288",
+   "licence": "MIT (GitHub API)",
+   "redistributable": true,
+   "path_in_archive": "SeniorDesign-519ab1ed223ad66c95c558542cc073cf3e8e7288/OpenPLCFolders/Lab2b/plc.xml",
+   "sha256": "1365a4e6fc6e92be1c2c03264ff68cefd89e749212fb7cd0f2a6564f0a511ce0",
+   "size_bytes": 24097,
+   "programs": [
+    "s15b_ind_step_sequencer_program0"
+   ]
+  },
+  {
+   "corpus": "omarfaruq-ai/Real-Time-Systems (one OpenPLC program)",
+   "origin": "https://github.com/omarfaruq-ai/Real-Time-Systems",
+   "pinned_ref": "e0e0ca3b1c9d43650af55e10eaa44bcf8780b895",
+   "licence": "GPL-2.0 (GitHub API)",
+   "redistributable": true,
+   "path_in_archive": "Real-Time-Systems-e0e0ca3b1c9d43650af55e10eaa44bcf8780b895/Exercise 5/Project Files/plc.xml",
+   "sha256": "f225ab900316c1ce747135129d682814354dc9f1c91f1d6cb82102b70bb140f2",
+   "size_bytes": 68862,
+   "programs": [
+    "s15b_ind_press_safety_exercise5"
+   ]
+  },
+  {
+   "corpus": "sakunamary/Roaster_s7-200 (one OpenPLC program)",
+   "origin": "https://github.com/sakunamary/Roaster_s7-200",
+   "pinned_ref": "9eab83d0b9965c5da54e5f7abce63fabe2c4e8eb",
+   "licence": "MIT (GitHub API)",
+   "redistributable": true,
+   "path_in_archive": "Roaster_s7-200-9eab83d0b9965c5da54e5f7abce63fabe2c4e8eb/openplc/plc.xml",
+   "sha256": "246d11ea4b2e0eadea938aa8fc026814a0cc1fd0345fce1ba3f41cf599c52c1c",
+   "size_bytes": 123713,
+   "programs": [
+    "s15b_ind_roaster_s7_program0"
+   ]
+  },
+  {
+   "corpus": "solarfiretech/Pallas (one OpenPLC program)",
+   "origin": "https://github.com/solarfiretech/Pallas",
+   "pinned_ref": "ead8f71ea242df2cd386def12bcd1d1c3311305d",
+   "licence": "Apache-2.0 (GitHub API)",
+   "redistributable": true,
+   "path_in_archive": "Pallas-ead8f71ea242df2cd386def12bcd1d1c3311305d/Examples/OpenPLCEditor/Pallas/src/build/OpenPLC Runtime v4/src/plc.xml",
+   "sha256": "351e901f90c4b69867b74bff7e065683f4ba07097dea58c7e3d443d389e25866",
+   "size_bytes": 28611,
+   "programs": [
+    "s15b_ind_cocktail_dispenser_main"
+   ]
+  }
+ ],
+ "unmapped_programs": []
+}

@@ -1,0 +1,118 @@
+benchmark,program,annotations,preprocessing,detection,resolution,compaction,redetection_compacted,total
+first workcell,line3_packcell_a,False,0.3367,0.5186,0.6903,0.1095,23.4968,25.1685
+first workcell,line3_packcell_a,True,0.3473,0.5223,0.7008,0.1142,24.5381,26.273
+ESBMC-PLC,water_control_water_control,False,0.02,0.014,0.0062,0.0006,0.0003,0.0414
+ESBMC-PLC,stairs_light_light_control,False,0.0205,0.0151,0.0071,0.0008,0.0014,0.0448
+CONTROLLINO,dimmer_light_control_dimmer,False,0.0202,0.0145,0.0056,0.0005,0.0006,0.0411
+ESBMC-PLC,arithmetic_div_unsafe_arith,False,0.0195,0.014,0.0052,0.0003,0.0002,0.0388
+ESBMC-PLC,conveyor_sequencing_conveyorsequencing,False,0.0241,0.0161,0.0064,0.0005,0.0006,0.0476
+ESBMC-PLC,emergency_shutdown_emergencyshutdown,False,0.0196,0.0143,0.0058,0.0005,0.0007,0.041
+ESBMC-PLC,fault_injection_safe_guard,False,0.0174,0.0136,0.0044,0.0003,0.0002,0.0357
+ESBMC-PLC,function_blocks_safe_fb,False,0.0184,0.0138,0.0046,0.0003,0.0002,0.0372
+ESBMC-PLC,invariant_response_safe_signals,False,0.0186,0.0135,0.0049,0.0003,0.0002,0.0377
+ESBMC-PLC,missing_interlock_fail_missinginterlock,False,0.0187,0.0143,0.005,0.0003,0.0002,0.039
+ESBMC-PLC,motor_interlock_motorinterlock,False,0.0214,0.0154,0.0064,0.0007,0.0004,0.0447
+ESBMC-PLC,mutual_exclusion_unsafe_mutexfail,False,0.0189,0.0141,0.0049,0.0003,0.0002,0.0384
+ESBMC-PLC,response_blocked_fail_respfail,False,0.0187,0.0136,0.0049,0.0003,0.0002,0.0377
+ESBMC-PLC,response_direct_respsafe,False,0.0181,0.0136,0.0047,0.0003,0.0002,0.037
+Rockwell,S13_l5sharp_ComplexType_ComplexType_Logic,False,0.0198,0.0141,0.0048,0.0002,0.0002,0.0394
+Rockwell,S13_l5sharp_Definitions_TestController_Logic,False,0.0184,0.0139,0.0044,0.0002,0.0002,0.037
+Rockwell,S13_l5sharp_FBD_FBD_Logic,False,0.0177,0.0135,0.0045,0.0002,0.0002,0.0364
+Rockwell,S13_l5sharp_Instructions_aoi_Test_aoi_Test_Logic,False,0.0182,0.0137,0.0047,0.0002,0.0002,0.037
+Rockwell,S13_l5sharp_LotOfTags_NProgram_Main,False,0.0172,0.0134,0.0044,0.0001,0.0001,0.035
+Rockwell,S13_l5sharp_LotOfTags_TestController_Logic,False,0.0181,0.0137,0.0046,0.0002,0.0002,0.0371
+Rockwell,S13_l5sharp_Main_NProgram_Main,False,0.0174,0.0131,0.0042,0.0001,0.0001,0.0355
+Rockwell,S13_l5sharp_NestedType_NestedType_Logic,False,0.0174,0.0133,0.0043,0.0001,0.0001,0.0354
+Rockwell,S13_l5sharp_Rung1_from_Main_Rung1_from_Main_Logic,False,0.0508,0.0484,0.0217,0.0021,0.0235,0.1479
+Rockwell,S13_l5sharp_Rung2_from_Main_Rung2_from_Main_Logic,False,0.0179,0.0136,0.0043,0.0002,0.0002,0.0363
+Rockwell,S13_l5sharp_ST_ST_Logic,False,0.0178,0.0139,0.0045,0.0002,0.0002,0.0366
+Rockwell,S13_l5sharp_Simple_MainProgram_MainRoutine,False,0.0179,0.0137,0.0044,0.0001,0.0002,0.0365
+Rockwell,S13_l5sharp_TestProgram_TestProgram_Logic,False,0.0193,0.0141,0.0044,0.0002,0.0002,0.0386
+Rockwell,S13_l5sharp_Test_NProgram_Fault,False,0.0176,0.0137,0.0044,0.0001,0.0001,0.0363
+Rockwell,S13_l5sharp_Test_NProgram_Main,False,0.0178,0.0136,0.0043,0.0002,0.0002,0.0362
+Rockwell,S13_l5sharp_Test_TestController_Logic,False,0.018,0.0135,0.0046,0.0002,0.0002,0.0368
+Rockwell,S13_l5sharp_aoi_Test_aoi_Test_Logic,False,0.0174,0.0135,0.0043,0.0001,0.0001,0.0354
+Rockwell,S14_acd_ACDTestsWithAOI_MainProgram_MainRoutine,False,0.0183,0.014,0.0046,0.0002,0.0002,0.0371
+Rockwell,S15_logixlibs_Dev_PF525_Program_Dev_PF525_Interlocks,False,0.0395,0.0359,0.0162,0.0013,0.0137,0.1061
+Rockwell,S15_logixlibs_Dev_PF525_Program_Dev_PF525_Main,False,0.0174,0.0136,0.0044,0.0001,0.0002,0.0356
+Rockwell,S15_logixlibs_Dev_PF525_Program_Dev_PF525_Permissives,False,0.0374,0.0338,0.0156,0.0014,0.0126,0.1013
+Rockwell,S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S01_Clearing,False,0.0342,0.031,0.0143,0.0012,0.0103,0.0911
+Rockwell,S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S02_Stopped,False,0.0336,0.0301,0.0145,0.0012,0.0103,0.0903
+Rockwell,S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S03_Starting,False,0.0352,0.0313,0.0148,0.0012,0.0103,0.0943
+Rockwell,S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S04_Idle,False,0.0339,0.0297,0.0146,0.0012,0.0103,0.0906
+Rockwell,S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S05_Suspended,False,0.0337,0.0308,0.0145,0.0012,0.0103,0.0908
+Rockwell,S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S06_Execute,False,0.0336,0.0292,0.0136,0.0012,0.0096,0.0869
+Rockwell,S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S07_Stopping,False,0.0337,0.0305,0.0138,0.0012,0.0104,0.0901
+Rockwell,S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S08_Aborting,False,0.0335,0.0307,0.014,0.0012,0.0102,0.0895
+Rockwell,S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S09_Aborted,False,0.0348,0.0321,0.0148,0.0013,0.0102,0.0929
+Rockwell,S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S10_Holding,False,0.0335,0.031,0.0139,0.0012,0.0101,0.0897
+Rockwell,S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S11_Held,False,0.0341,0.0298,0.0144,0.0012,0.0105,0.0919
+Rockwell,S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S12_UnHolding,False,0.0354,0.0303,0.0143,0.0013,0.0103,0.0911
+Rockwell,S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S13_Suspending,False,0.0344,0.0324,0.0143,0.0013,0.0104,0.0926
+Rockwell,S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S14_UnSuspendi,False,0.0338,0.0321,0.0142,0.0012,0.0102,0.0916
+Rockwell,S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S15_Resetting,False,0.0338,0.0314,0.0139,0.0013,0.0102,0.0911
+Rockwell,S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S16_Completing,False,0.0334,0.0306,0.0141,0.0012,0.0103,0.0901
+Rockwell,S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S17_Complete,False,0.0335,0.0309,0.0139,0.0012,0.0104,0.0894
+Rockwell,S15_logixlibs_Dev_Stacklight_Program_Dev_Stacklight_Main,False,0.0282,0.0209,0.0101,0.0009,0.0043,0.0629
+Rockwell,S15_logixlibs_Par_Set_AOI_Par_Set_Logic,False,0.0206,0.0154,0.0061,0.0003,0.001,0.0432
+Rockwell,S13_l5sharp_LotOfTags_MainProgram_Main,False,0.0205,0.0144,0.0067,0.0007,0.0013,0.0444
+Rockwell,S13_l5sharp_Test_MainProgram_Main,False,0.0208,0.0151,0.0071,0.0008,0.0015,0.0453
+ESBMC-PLC suite,s15a_g_batch_mixer_g_batch_mixer_clean,False,0.0201,0.0148,0.0055,0.0004,0.0003,0.0412
+ESBMC-PLC suite,s15a_g_batch_mixer_g_batch_mixer_bomb,False,0.0209,0.015,0.0057,0.0005,0.0004,0.0427
+ESBMC-PLC suite,s15a_g_batch_reactor_g_batch_reactor_clean,False,0.0203,0.0147,0.0055,0.0004,0.0003,0.0417
+ESBMC-PLC suite,s15a_g_batch_reactor_g_batch_reactor_bomb,False,0.0209,0.0146,0.0059,0.0005,0.0004,0.0426
+ESBMC-PLC suite,s15a_g_building_lighting_g_building_lighting_clean,False,0.0192,0.0138,0.005,0.0003,0.0002,0.0388
+ESBMC-PLC suite,s15a_g_building_lighting_g_building_lighting_bomb,False,0.02,0.0145,0.0057,0.0004,0.0003,0.041
+ESBMC-PLC suite,s15a_g_burner_purge_g_burner_purge,False,0.025,0.0184,0.0085,0.0009,0.0009,0.0535
+ESBMC-PLC suite,s15a_g_burner_purge_g_burner_purge_self_clearing,False,0.0253,0.0167,0.0078,0.0008,0.0007,0.0511
+ESBMC-PLC suite,s15a_g_bus_coupler_changeover_g_bus_coupler_changeover_clean,False,0.0201,0.0148,0.0058,0.0004,0.0003,0.0415
+ESBMC-PLC suite,s15a_g_bus_coupler_changeover_g_bus_coupler_changeover_bomb,False,0.0208,0.0151,0.0059,0.0005,0.0004,0.0425
+ESBMC-PLC suite,s15a_g_busbar_interlock_g_busbar_interlock_bomb,False,0.0221,0.017,0.0062,0.0004,0.0003,0.0466
+ESBMC-PLC suite,s15a_g_comb_and_g_comb_and,False,0.0214,0.016,0.0055,0.0003,0.0002,0.0437
+ESBMC-PLC suite,s15a_g_comb_mixed_g_comb_mixed,False,0.0218,0.0172,0.0058,0.0004,0.0003,0.0457
+ESBMC-PLC suite,s15a_g_comb_or_g_comb_or,False,0.0234,0.0179,0.006,0.0003,0.0002,0.0483
+ESBMC-PLC suite,s15a_g_compressor_cycle_g_compressor_cycle,False,0.0227,0.0174,0.0066,0.0005,0.0004,0.048
+ESBMC-PLC suite,s15a_g_compressor_cycle_g_compressor_cycle_short_cycle,False,0.0224,0.0169,0.0059,0.0004,0.0003,0.046
+ESBMC-PLC suite,s15a_g_conveyor_interlock_g_conveyor_interlock_clean,False,0.0234,0.0166,0.0061,0.0004,0.0003,0.0462
+ESBMC-PLC suite,s15a_g_conveyor_interlock_g_conveyor_interlock_bomb,False,0.0256,0.0179,0.0071,0.0006,0.0005,0.0515
+ESBMC-PLC suite,s15a_g_dead_bus_close_check_g_dead_bus_close_check_clean,False,0.0227,0.0167,0.0058,0.0004,0.0003,0.0463
+ESBMC-PLC suite,s15a_g_dead_bus_close_check_g_dead_bus_close_check_bomb,False,0.0232,0.0173,0.0066,0.0005,0.0003,0.0492
+ESBMC-PLC suite,s15a_g_door_reversal_g_door_reversal,False,0.0266,0.0195,0.0079,0.0007,0.0006,0.0551
+ESBMC-PLC suite,s15a_g_door_reversal_g_door_reversal_momentary,False,0.0246,0.0178,0.0069,0.0007,0.0005,0.0521
+ESBMC-PLC suite,s15a_g_elevator_door_g_elevator_door_bomb,False,0.024,0.0175,0.007,0.0006,0.0005,0.0489
+ESBMC-PLC suite,s15a_g_estop_reset_g_estop_reset,False,0.0272,0.021,0.0081,0.0007,0.0007,0.0578
+ESBMC-PLC suite,s15a_g_estop_reset_g_estop_reset_auto,False,0.0227,0.0169,0.006,0.0004,0.0003,0.0469
+ESBMC-PLC suite,s15a_g_failsafe_motor_latch_main,False,0.0215,0.0168,0.0057,0.0003,0.0004,0.046
+ESBMC-PLC suite,s15a_g_ftrig_edge_g_ftrig_edge,False,0.0232,0.0173,0.0062,0.0004,0.0003,0.0478
+ESBMC-PLC suite,s15a_g_fwd_rev_interlock_main,False,0.0235,0.0179,0.0066,0.0004,0.0008,0.0485
+ESBMC-PLC suite,s15a_g_guard_lock_g_guard_lock,False,0.0242,0.0173,0.0067,0.0005,0.0003,0.0493
+ESBMC-PLC suite,s15a_g_guard_lock_g_guard_lock_no_rundown,False,0.0231,0.0179,0.0061,0.0004,0.0003,0.0473
+ESBMC-PLC suite,s15a_g_hvac_fan_delay_g_hvac_fan_delay_clean,False,0.0284,0.0194,0.0075,0.0005,0.0005,0.0565
+ESBMC-PLC suite,s15a_g_hvac_fan_delay_g_hvac_fan_delay_bomb,False,0.0285,0.0188,0.008,0.001,0.0006,0.0579
+ESBMC-PLC suite,s15a_g_packaging_filler_g_packaging_filler_clean,False,0.0242,0.0172,0.0062,0.0005,0.0003,0.0489
+ESBMC-PLC suite,s15a_g_packaging_filler_g_packaging_filler_bomb,False,0.0258,0.0179,0.0073,0.0006,0.0007,0.0547
+ESBMC-PLC suite,s15a_g_phase_hold_permissive_g_phase_hold_permissive_clean,False,0.0272,0.0194,0.0082,0.0007,0.0005,0.0555
+ESBMC-PLC suite,s15a_g_phase_hold_permissive_g_phase_hold_permissive_bomb,False,0.0269,0.0197,0.0083,0.0008,0.0007,0.0571
+ESBMC-PLC suite,s15a_g_pump_alternation_g_pump_alternation,False,0.0251,0.018,0.0083,0.0009,0.0009,0.054
+ESBMC-PLC suite,s15a_g_pump_alternation_g_pump_alternation_stuck_duty,False,0.0274,0.02,0.0086,0.0008,0.0008,0.0584
+ESBMC-PLC suite,s15a_g_rtrig_edge_g_rtrig_edge,False,0.0235,0.0177,0.0063,0.0005,0.0003,0.0484
+ESBMC-PLC suite,s15a_g_star_delta_g_star_delta,False,0.0236,0.0176,0.0065,0.0005,0.0004,0.0481
+ESBMC-PLC suite,s15a_g_star_delta_g_star_delta_no_deadtime,False,0.0236,0.0173,0.006,0.0004,0.0003,0.047
+ESBMC-PLC suite,s15a_g_substation_breaker_g_substation_breaker_clean,False,0.0227,0.0173,0.0068,0.0004,0.0003,0.047
+ESBMC-PLC suite,s15a_g_substation_breaker_g_substation_breaker_bomb,False,0.0248,0.0178,0.0067,0.0005,0.0004,0.0511
+ESBMC-PLC suite,s15a_g_timer_latch_mix_g_timer_latch_mix,False,0.0227,0.0177,0.0061,0.0004,0.0002,0.0473
+ESBMC-PLC suite,s15a_g_traffic_light_g_traffic_light_clean,False,0.0234,0.0164,0.0059,0.0004,0.0003,0.0463
+ESBMC-PLC suite,s15a_g_traffic_light_g_traffic_light_bomb,False,0.0237,0.0168,0.0064,0.0005,0.0003,0.0479
+ESBMC-PLC suite,s15a_g_transformer_protect_g_transformer_protect_clean,False,0.0252,0.0191,0.0077,0.0004,0.0003,0.0524
+ESBMC-PLC suite,s15a_g_transformer_protect_g_transformer_protect_bomb,False,0.0247,0.0175,0.0069,0.0005,0.0004,0.0501
+ESBMC-PLC suite,s15a_g_trip_lockout_86_g_trip_lockout_86_clean,False,0.024,0.018,0.0072,0.0005,0.0005,0.0507
+ESBMC-PLC suite,s15a_g_trip_lockout_86_g_trip_lockout_86_bomb,False,0.0271,0.0202,0.0079,0.0008,0.0007,0.0562
+ESBMC-PLC suite,s15a_g_two_hand_g_two_hand,False,0.0283,0.0225,0.0111,0.0009,0.0009,0.0613
+ESBMC-PLC suite,s15a_g_two_hand_g_two_hand_type_i,False,0.0235,0.0171,0.0066,0.0005,0.0004,0.0481
+ESBMC-PLC suite,s15a_g_vessel_empty_permissive_g_vessel_empty_permissive_clean,False,0.0238,0.0175,0.0065,0.0005,0.0003,0.0493
+ESBMC-PLC suite,s15a_g_vessel_empty_permissive_g_vessel_empty_permissive_bomb,False,0.0256,0.0177,0.0073,0.0007,0.0005,0.0521
+Independent OpenPLC,s15b_ind_aas_mirror_mainprogram,False,0.1095,0.1179,0.0539,0.0041,0.0191,0.3071
+Independent OpenPLC,s15b_ind_cocktail_dispenser_main,False,0.0406,0.0303,0.0156,0.0018,0.0025,0.092
+Independent OpenPLC,s15b_ind_press_safety_exercise5,False,0.1167,0.1387,0.0716,0.0085,0.0217,0.3606
+Independent OpenPLC,s15b_ind_roaster_s7_program0,False,0.0443,0.036,0.0303,0.0045,0.015,0.1321
+Independent OpenPLC,s15b_ind_step_sequencer_program0,False,0.0278,0.02,0.0088,0.0009,0.0012,0.0587

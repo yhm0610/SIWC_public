@@ -1,0 +1,388 @@
+{
+ "program": "S15_logixlibs_Dev_Stacklight_Program_Dev_Stacklight_Main",
+ "version": "v1",
+ "variables": [
+  {
+   "name": "I_DevStacklightM_AlwaysFalse",
+   "address": "AlwaysFalse:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "DevStacklightM",
+    "group": "read_only"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_DevStacklightM_CMP_EQU_SysDevices_StatusCount_SafetyActive_0",
+   "address": "CMP_EQU_SysDevices_StatusCount_SafetyActive_0:ABSTRACT",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "DevStacklightM",
+    "group": "comparison"
+   },
+   "addressed": true,
+   "note": "result of EQU(SysDevices.StatusCount.SafetyActive, 0) as an uninterpreted predicate"
+  },
+  {
+   "name": "I_DevStacklightM_CMP_EQU_SysWallClock_LocalDateTime_Hour_6",
+   "address": "CMP_EQU_SysWallClock_LocalDateTime_Hour_6:ABSTRACT",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "DevStacklightM",
+    "group": "comparison"
+   },
+   "addressed": true,
+   "note": "result of EQU(SysWallClock.LocalDateTime.Hour, 6) as an uninterpreted predicate"
+  },
+  {
+   "name": "I_DevStacklightM_CMP_EQU_SysWallClock_LocalDateTime_Minute_0",
+   "address": "CMP_EQU_SysWallClock_LocalDateTime_Minute_0:ABSTRACT",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "DevStacklightM",
+    "group": "comparison"
+   },
+   "addressed": true,
+   "note": "result of EQU(SysWallClock.LocalDateTime.Minute, 0) as an uninterpreted predicate"
+  },
+  {
+   "name": "I_DevStacklightM_CMP_GEQ_SysDevices_StatusCount_Active_0",
+   "address": "CMP_GEQ_SysDevices_StatusCount_Active_0:ABSTRACT",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "DevStacklightM",
+    "group": "comparison"
+   },
+   "addressed": true,
+   "note": "result of GEQ(SysDevices.StatusCount.Active, 0) as an uninterpreted predicate"
+  },
+  {
+   "name": "I_DevStacklightM_CMP_GEQ_SysDevices_StatusCount_Fault_0",
+   "address": "CMP_GEQ_SysDevices_StatusCount_Fault_0:ABSTRACT",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "DevStacklightM",
+    "group": "comparison"
+   },
+   "addressed": true,
+   "note": "result of GEQ(SysDevices.StatusCount.Fault, 0) as an uninterpreted predicate"
+  },
+  {
+   "name": "I_DevStacklightM_CMP_GEQ_SysDevices_StatusCount_Starting_0",
+   "address": "CMP_GEQ_SysDevices_StatusCount_Starting_0:ABSTRACT",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "DevStacklightM",
+    "group": "comparison"
+   },
+   "addressed": true,
+   "note": "result of GEQ(SysDevices.StatusCount.Starting, 0) as an uninterpreted predicate"
+  },
+  {
+   "name": "I_DevStacklightM_CMP_LIM_0_SysWallClock_LocalDateTime_Second_15",
+   "address": "CMP_LIM_0_SysWallClock_LocalDateTime_Second_15:ABSTRACT",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "DevStacklightM",
+    "group": "comparison"
+   },
+   "addressed": true,
+   "note": "result of LIM(0, SysWallClock.LocalDateTime.Second, 15) as an uninterpreted predicate"
+  },
+  {
+   "name": "I_DevStacklightM_Dvc_Out_Amber",
+   "address": "Dvc.Out_Amber:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "DevStacklightM",
+    "group": "read_only"
+   },
+   "addressed": true,
+   "note": "declared Dvc_Stacklight, modelled as a boolean flag"
+  },
+  {
+   "name": "I_DevStacklightM_Dvc_Out_Blue",
+   "address": "Dvc.Out_Blue:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "DevStacklightM",
+    "group": "read_only"
+   },
+   "addressed": true,
+   "note": "declared Dvc_Stacklight, modelled as a boolean flag"
+  },
+  {
+   "name": "I_DevStacklightM_Dvc_Out_Buzzer",
+   "address": "Dvc.Out_Buzzer:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "DevStacklightM",
+    "group": "read_only"
+   },
+   "addressed": true,
+   "note": "declared Dvc_Stacklight, modelled as a boolean flag"
+  },
+  {
+   "name": "I_DevStacklightM_Dvc_Out_Green",
+   "address": "Dvc.Out_Green:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "DevStacklightM",
+    "group": "read_only"
+   },
+   "addressed": true,
+   "note": "declared Dvc_Stacklight, modelled as a boolean flag"
+  },
+  {
+   "name": "I_DevStacklightM_Dvc_Out_Red",
+   "address": "Dvc.Out_Red:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "DevStacklightM",
+    "group": "read_only"
+   },
+   "addressed": true,
+   "note": "declared Dvc_Stacklight, modelled as a boolean flag"
+  },
+  {
+   "name": "I_DevStacklightM_Dvc_Out_White",
+   "address": "Dvc.Out_White:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "DevStacklightM",
+    "group": "read_only"
+   },
+   "addressed": true,
+   "note": "declared Dvc_Stacklight, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevStacklightM_AmberLED",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevStacklightM",
+    "group": "written"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_DevStacklightM_BlueLED",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevStacklightM",
+    "group": "written"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_DevStacklightM_Buzzer",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevStacklightM",
+    "group": "written"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_DevStacklightM_Dvc_PCmd_Amber",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevStacklightM",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Dvc_Stacklight, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevStacklightM_Dvc_PCmd_AmberPulse",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevStacklightM",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Dvc_Stacklight, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevStacklightM_Dvc_PCmd_Blue",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevStacklightM",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Dvc_Stacklight, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevStacklightM_Dvc_PCmd_BluePulse",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevStacklightM",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Dvc_Stacklight, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevStacklightM_Dvc_PCmd_Buzzer",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevStacklightM",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Dvc_Stacklight, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevStacklightM_Dvc_PCmd_BuzzerPulse",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevStacklightM",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Dvc_Stacklight, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevStacklightM_Dvc_PCmd_Green",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevStacklightM",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Dvc_Stacklight, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevStacklightM_Dvc_PCmd_GreenPulse",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevStacklightM",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Dvc_Stacklight, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevStacklightM_Dvc_PCmd_Red",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevStacklightM",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Dvc_Stacklight, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevStacklightM_Dvc_PCmd_RedPulse",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevStacklightM",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Dvc_Stacklight, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevStacklightM_Dvc_PCmd_White",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevStacklightM",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Dvc_Stacklight, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevStacklightM_Dvc_PCmd_WhitePulse",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevStacklightM",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Dvc_Stacklight, modelled as a boolean flag"
+  },
+  {
+   "name": "M_DevStacklightM_GreenLED",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevStacklightM",
+    "group": "written"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_DevStacklightM_RedLED",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevStacklightM",
+    "group": "written"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_DevStacklightM_WhiteLED",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevStacklightM",
+    "group": "written"
+   },
+   "addressed": false
+  }
+ ],
+ "partition_policy": {
+  "external_definition": "read but never written by this routine, or standing for a one-shot pulse, comparison result or timer/counter output",
+  "internal_definition": "written by this routine",
+  "encoding_basis": "address_presence"
+ }
+}

@@ -1,0 +1,5 @@
+{
+ "program_label": "s15a_g_fwd_rev_interlock_main",
+ "variable_registry": "program/variables.json",
+ "rules_file": "program/rules.json"
+}

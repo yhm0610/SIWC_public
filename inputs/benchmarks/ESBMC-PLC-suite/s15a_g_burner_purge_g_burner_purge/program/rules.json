@@ -1,0 +1,255 @@
+{
+ "program": "s15a_g_burner_purge_g_burner_purge",
+ "version": "v1",
+ "module_order": [
+  "GBurnerPurge"
+ ],
+ "rule_count": 16,
+ "rules": [
+  {
+   "id": "GBurnerPurge0001P0",
+   "module": "GBurnerPurge",
+   "title": "OUT Fan @rung1",
+   "guard": "(I_GBurnerPurge_CallForHeat)",
+   "reads": [
+    "I_GBurnerPurge_CallForHeat"
+   ],
+   "writes": [
+    "O_GBurnerPurge_Fan:=1"
+   ],
+   "action": "O_GBurnerPurge_Fan := 1",
+   "note": "source=OUT Fan; arm=energise"
+  },
+  {
+   "id": "GBurnerPurge0001N0",
+   "module": "GBurnerPurge",
+   "title": "OUT Fan @rung1",
+   "guard": "(!I_GBurnerPurge_CallForHeat)",
+   "reads": [
+    "I_GBurnerPurge_CallForHeat=0"
+   ],
+   "writes": [
+    "O_GBurnerPurge_Fan:=0"
+   ],
+   "action": "O_GBurnerPurge_Fan := 0",
+   "note": "source=OUT Fan; arm=de-energise"
+  },
+  {
+   "id": "GBurnerPurge0002P0",
+   "module": "GBurnerPurge",
+   "title": "OUT Lockout @rung2",
+   "guard": "(I_GBurnerPurge_FlameFail & !I_GBurnerPurge_ResetBtn)",
+   "reads": [
+    "I_GBurnerPurge_FlameFail",
+    "I_GBurnerPurge_ResetBtn=0"
+   ],
+   "writes": [
+    "O_GBurnerPurge_Lockout:=1"
+   ],
+   "action": "O_GBurnerPurge_Lockout := 1",
+   "note": "source=OUT Lockout; arm=energise"
+  },
+  {
+   "id": "GBurnerPurge0002P1",
+   "module": "GBurnerPurge",
+   "title": "OUT Lockout @rung2",
+   "guard": "(!I_GBurnerPurge_FlameFail & O_GBurnerPurge_Lockout & !I_GBurnerPurge_ResetBtn)",
+   "reads": [
+    "I_GBurnerPurge_FlameFail=0",
+    "O_GBurnerPurge_Lockout",
+    "I_GBurnerPurge_ResetBtn=0"
+   ],
+   "writes": [
+    "O_GBurnerPurge_Lockout:=1"
+   ],
+   "action": "O_GBurnerPurge_Lockout := 1",
+   "note": "source=OUT Lockout; arm=energise"
+  },
+  {
+   "id": "GBurnerPurge0002N0",
+   "module": "GBurnerPurge",
+   "title": "OUT Lockout @rung2",
+   "guard": "(!I_GBurnerPurge_FlameFail & !O_GBurnerPurge_Lockout)",
+   "reads": [
+    "I_GBurnerPurge_FlameFail=0",
+    "O_GBurnerPurge_Lockout=0"
+   ],
+   "writes": [
+    "O_GBurnerPurge_Lockout:=0"
+   ],
+   "action": "O_GBurnerPurge_Lockout := 0",
+   "note": "source=OUT Lockout; arm=de-energise"
+  },
+  {
+   "id": "GBurnerPurge0002N1",
+   "module": "GBurnerPurge",
+   "title": "OUT Lockout @rung2",
+   "guard": "(I_GBurnerPurge_FlameFail & I_GBurnerPurge_ResetBtn)",
+   "reads": [
+    "I_GBurnerPurge_FlameFail",
+    "I_GBurnerPurge_ResetBtn"
+   ],
+   "writes": [
+    "O_GBurnerPurge_Lockout:=0"
+   ],
+   "action": "O_GBurnerPurge_Lockout := 0",
+   "note": "source=OUT Lockout; arm=de-energise"
+  },
+  {
+   "id": "GBurnerPurge0002N2",
+   "module": "GBurnerPurge",
+   "title": "OUT Lockout @rung2",
+   "guard": "(!I_GBurnerPurge_FlameFail & O_GBurnerPurge_Lockout & I_GBurnerPurge_ResetBtn)",
+   "reads": [
+    "I_GBurnerPurge_FlameFail=0",
+    "O_GBurnerPurge_Lockout",
+    "I_GBurnerPurge_ResetBtn"
+   ],
+   "writes": [
+    "O_GBurnerPurge_Lockout:=0"
+   ],
+   "action": "O_GBurnerPurge_Lockout := 0",
+   "note": "source=OUT Lockout; arm=de-energise"
+  },
+  {
+   "id": "GBurnerPurge0003P0",
+   "module": "GBurnerPurge",
+   "title": "OUT Pilot @rung3",
+   "guard": "(I_GBurnerPurge_CallForHeat & !O_GBurnerPurge_Lockout & I_GBurnerPurge_PurgeDone)",
+   "reads": [
+    "I_GBurnerPurge_CallForHeat",
+    "O_GBurnerPurge_Lockout=0",
+    "I_GBurnerPurge_PurgeDone"
+   ],
+   "writes": [
+    "O_GBurnerPurge_Pilot:=1"
+   ],
+   "action": "O_GBurnerPurge_Pilot := 1",
+   "note": "source=OUT Pilot; arm=energise"
+  },
+  {
+   "id": "GBurnerPurge0003N0",
+   "module": "GBurnerPurge",
+   "title": "OUT Pilot @rung3",
+   "guard": "(!I_GBurnerPurge_CallForHeat)",
+   "reads": [
+    "I_GBurnerPurge_CallForHeat=0"
+   ],
+   "writes": [
+    "O_GBurnerPurge_Pilot:=0"
+   ],
+   "action": "O_GBurnerPurge_Pilot := 0",
+   "note": "source=OUT Pilot; arm=de-energise"
+  },
+  {
+   "id": "GBurnerPurge0003N1",
+   "module": "GBurnerPurge",
+   "title": "OUT Pilot @rung3",
+   "guard": "(I_GBurnerPurge_CallForHeat & O_GBurnerPurge_Lockout)",
+   "reads": [
+    "I_GBurnerPurge_CallForHeat",
+    "O_GBurnerPurge_Lockout"
+   ],
+   "writes": [
+    "O_GBurnerPurge_Pilot:=0"
+   ],
+   "action": "O_GBurnerPurge_Pilot := 0",
+   "note": "source=OUT Pilot; arm=de-energise"
+  },
+  {
+   "id": "GBurnerPurge0003N2",
+   "module": "GBurnerPurge",
+   "title": "OUT Pilot @rung3",
+   "guard": "(I_GBurnerPurge_CallForHeat & !O_GBurnerPurge_Lockout & !I_GBurnerPurge_PurgeDone)",
+   "reads": [
+    "I_GBurnerPurge_CallForHeat",
+    "O_GBurnerPurge_Lockout=0",
+    "I_GBurnerPurge_PurgeDone=0"
+   ],
+   "writes": [
+    "O_GBurnerPurge_Pilot:=0"
+   ],
+   "action": "O_GBurnerPurge_Pilot := 0",
+   "note": "source=OUT Pilot; arm=de-energise"
+  },
+  {
+   "id": "GBurnerPurge0004P0",
+   "module": "GBurnerPurge",
+   "title": "OUT MainValve @rung4",
+   "guard": "(I_GBurnerPurge_CallForHeat & I_GBurnerPurge_FlameProven & !O_GBurnerPurge_Lockout & I_GBurnerPurge_PurgeDone)",
+   "reads": [
+    "I_GBurnerPurge_CallForHeat",
+    "I_GBurnerPurge_FlameProven",
+    "O_GBurnerPurge_Lockout=0",
+    "I_GBurnerPurge_PurgeDone"
+   ],
+   "writes": [
+    "O_GBurnerPurge_MainValve:=1"
+   ],
+   "action": "O_GBurnerPurge_MainValve := 1",
+   "note": "source=OUT MainValve; arm=energise"
+  },
+  {
+   "id": "GBurnerPurge0004N0",
+   "module": "GBurnerPurge",
+   "title": "OUT MainValve @rung4",
+   "guard": "(!I_GBurnerPurge_CallForHeat)",
+   "reads": [
+    "I_GBurnerPurge_CallForHeat=0"
+   ],
+   "writes": [
+    "O_GBurnerPurge_MainValve:=0"
+   ],
+   "action": "O_GBurnerPurge_MainValve := 0",
+   "note": "source=OUT MainValve; arm=de-energise"
+  },
+  {
+   "id": "GBurnerPurge0004N1",
+   "module": "GBurnerPurge",
+   "title": "OUT MainValve @rung4",
+   "guard": "(I_GBurnerPurge_CallForHeat & !I_GBurnerPurge_FlameProven)",
+   "reads": [
+    "I_GBurnerPurge_CallForHeat",
+    "I_GBurnerPurge_FlameProven=0"
+   ],
+   "writes": [
+    "O_GBurnerPurge_MainValve:=0"
+   ],
+   "action": "O_GBurnerPurge_MainValve := 0",
+   "note": "source=OUT MainValve; arm=de-energise"
+  },
+  {
+   "id": "GBurnerPurge0004N2",
+   "module": "GBurnerPurge",
+   "title": "OUT MainValve @rung4",
+   "guard": "(I_GBurnerPurge_CallForHeat & I_GBurnerPurge_FlameProven & O_GBurnerPurge_Lockout)",
+   "reads": [
+    "I_GBurnerPurge_CallForHeat",
+    "I_GBurnerPurge_FlameProven",
+    "O_GBurnerPurge_Lockout"
+   ],
+   "writes": [
+    "O_GBurnerPurge_MainValve:=0"
+   ],
+   "action": "O_GBurnerPurge_MainValve := 0",
+   "note": "source=OUT MainValve; arm=de-energise"
+  },
+  {
+   "id": "GBurnerPurge0004N3",
+   "module": "GBurnerPurge",
+   "title": "OUT MainValve @rung4",
+   "guard": "(I_GBurnerPurge_CallForHeat & I_GBurnerPurge_FlameProven & !O_GBurnerPurge_Lockout & !I_GBurnerPurge_PurgeDone)",
+   "reads": [
+    "I_GBurnerPurge_CallForHeat",
+    "I_GBurnerPurge_FlameProven",
+    "O_GBurnerPurge_Lockout=0",
+    "I_GBurnerPurge_PurgeDone=0"
+   ],
+   "writes": [
+    "O_GBurnerPurge_MainValve:=0"
+   ],
+   "action": "O_GBurnerPurge_MainValve := 0",
+   "note": "source=OUT MainValve; arm=de-energise"
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "program": "s15a_g_busbar_interlock_g_busbar_interlock_bomb",
+ "annotations": false,
+ "configuration": {
+  "coupling": "sequential",
+  "scope": "full",
+  "method": "priority",
+  "placement": "virtual"
+ },
+ "compacted": true,
+ "semantics": "D1-D6: one pass in list order, rules hold their value when the guard is false",
+ "variables": [
+  {
+   "name": "I_GBusbarInterlo_feeder_a_cmd",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_GBusbarInterlo_feeder_b_cmd",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_GBusbarInterlo_maint",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "O_GBusbarInterlo_feeder_a",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "O_GBusbarInterlo_feeder_b",
+   "class": "external",
+   "auxiliary": null
+  }
+ ],
+ "rules": [
+  {
+   "rule_id": "GBusbarInterlo0001P0__EE2",
+   "original_rule_id": "GBusbarInterlo0001P0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    0,
+    0,
+    0
+   ],
+   "reads": {
+    "I_GBusbarInterlo_feeder_a_cmd": 1,
+    "I_GBusbarInterlo_feeder_b_cmd": 0
+   },
+   "writes": {
+    "O_GBusbarInterlo_feeder_a": 1
+   }
+  },
+  {
+   "rule_id": "GBusbarInterlo0001P1__EE2",
+   "original_rule_id": "GBusbarInterlo0001P1",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    1,
+    0,
+    1
+   ],
+   "reads": {
+    "I_GBusbarInterlo_feeder_a_cmd": 1,
+    "I_GBusbarInterlo_feeder_b_cmd": 1,
+    "I_GBusbarInterlo_maint": 1
+   },
+   "writes": {
+    "O_GBusbarInterlo_feeder_a": 1
+   }
+  },
+  {
+   "rule_id": "GBusbarInterlo0001N0__EE2",
+   "original_rule_id": "GBusbarInterlo0001N0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    2,
+    0,
+    2
+   ],
+   "reads": {
+    "I_GBusbarInterlo_feeder_a_cmd": 0
+   },
+   "writes": {
+    "O_GBusbarInterlo_feeder_a": 0
+   }
+  },
+  {
+   "rule_id": "GBusbarInterlo0001N1__EE2",
+   "original_rule_id": "GBusbarInterlo0001N1",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    3,
+    0,
+    3
+   ],
+   "reads": {
+    "I_GBusbarInterlo_feeder_a_cmd": 1,
+    "I_GBusbarInterlo_feeder_b_cmd": 1,
+    "I_GBusbarInterlo_maint": 0
+   },
+   "writes": {
+    "O_GBusbarInterlo_feeder_a": 0
+   }
+  },
+  {
+   "rule_id": "GBusbarInterlo0002P0__EE2",
+   "original_rule_id": "GBusbarInterlo0002P0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    4,
+    0,
+    4
+   ],
+   "reads": {
+    "I_GBusbarInterlo_feeder_b_cmd": 1
+   },
+   "writes": {
+    "O_GBusbarInterlo_feeder_b": 1
+   }
+  },
+  {
+   "rule_id": "GBusbarInterlo0002N0__EE2",
+   "original_rule_id": "GBusbarInterlo0002N0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    5,
+    0,
+    5
+   ],
+   "reads": {
+    "I_GBusbarInterlo_feeder_b_cmd": 0
+   },
+   "writes": {
+    "O_GBusbarInterlo_feeder_b": 0
+   }
+  }
+ ]
+}

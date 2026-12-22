@@ -1,0 +1,77 @@
+{
+ "program": "motor_interlock_motorinterlock",
+ "version": "v1",
+ "variables": [
+  {
+   "name": "I_Motorinterlock_OL_Trip",
+   "address": "OL_Trip:inputVars",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "Motorinterlock",
+    "group": "inputVars"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_Motorinterlock_Start_Fwd",
+   "address": "Start_Fwd:inputVars",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "Motorinterlock",
+    "group": "inputVars"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_Motorinterlock_Start_Rev",
+   "address": "Start_Rev:inputVars",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "Motorinterlock",
+    "group": "inputVars"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_Motorinterlock_Stop",
+   "address": "Stop:inputVars",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "Motorinterlock",
+    "group": "inputVars"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_Motorinterlock_Motor_Forward",
+   "address": "Motor_Forward:outputVars",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "Motorinterlock",
+    "group": "outputVars"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_Motorinterlock_Motor_Reverse",
+   "address": "Motor_Reverse:outputVars",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "Motorinterlock",
+    "group": "outputVars"
+   },
+   "addressed": true
+  }
+ ],
+ "partition_policy": {
+  "external_definition": "declared in an interface section the environment drives/observes, or carrying an address, or standing for a function-block output or edge pulse",
+  "internal_definition": "program-local state written by this program",
+  "encoding_basis": "address_presence"
+ }
+}

@@ -1,0 +1,216 @@
+{
+ "program": "s15a_g_trip_lockout_86_g_trip_lockout_86_bomb",
+ "version": "v1",
+ "module_order": [
+  "GTripLockout86"
+ ],
+ "rule_count": 13,
+ "rules": [
+  {
+   "id": "GTripLockout860001P0",
+   "module": "GTripLockout86",
+   "title": "OUT lockout @rung1",
+   "guard": "(O_GTripLockout86_lockout & !I_GTripLockout86_manual_reset)",
+   "reads": [
+    "O_GTripLockout86_lockout",
+    "I_GTripLockout86_manual_reset=0"
+   ],
+   "writes": [
+    "O_GTripLockout86_lockout:=1"
+   ],
+   "action": "O_GTripLockout86_lockout := 1",
+   "note": "source=OUT lockout; arm=energise"
+  },
+  {
+   "id": "GTripLockout860001P1",
+   "module": "GTripLockout86",
+   "title": "OUT lockout @rung1",
+   "guard": "(!O_GTripLockout86_lockout & I_GTripLockout86_protection_trip)",
+   "reads": [
+    "O_GTripLockout86_lockout=0",
+    "I_GTripLockout86_protection_trip"
+   ],
+   "writes": [
+    "O_GTripLockout86_lockout:=1"
+   ],
+   "action": "O_GTripLockout86_lockout := 1",
+   "note": "source=OUT lockout; arm=energise"
+  },
+  {
+   "id": "GTripLockout860001P2",
+   "module": "GTripLockout86",
+   "title": "OUT lockout @rung1",
+   "guard": "(O_GTripLockout86_lockout & I_GTripLockout86_manual_reset & I_GTripLockout86_protection_trip)",
+   "reads": [
+    "O_GTripLockout86_lockout",
+    "I_GTripLockout86_manual_reset",
+    "I_GTripLockout86_protection_trip"
+   ],
+   "writes": [
+    "O_GTripLockout86_lockout:=1"
+   ],
+   "action": "O_GTripLockout86_lockout := 1",
+   "note": "source=OUT lockout; arm=energise"
+  },
+  {
+   "id": "GTripLockout860001N0",
+   "module": "GTripLockout86",
+   "title": "OUT lockout @rung1",
+   "guard": "(!O_GTripLockout86_lockout & !I_GTripLockout86_protection_trip)",
+   "reads": [
+    "O_GTripLockout86_lockout=0",
+    "I_GTripLockout86_protection_trip=0"
+   ],
+   "writes": [
+    "O_GTripLockout86_lockout:=0"
+   ],
+   "action": "O_GTripLockout86_lockout := 0",
+   "note": "source=OUT lockout; arm=de-energise"
+  },
+  {
+   "id": "GTripLockout860001N1",
+   "module": "GTripLockout86",
+   "title": "OUT lockout @rung1",
+   "guard": "(O_GTripLockout86_lockout & I_GTripLockout86_manual_reset & !I_GTripLockout86_protection_trip)",
+   "reads": [
+    "O_GTripLockout86_lockout",
+    "I_GTripLockout86_manual_reset",
+    "I_GTripLockout86_protection_trip=0"
+   ],
+   "writes": [
+    "O_GTripLockout86_lockout:=0"
+   ],
+   "action": "O_GTripLockout86_lockout := 0",
+   "note": "source=OUT lockout; arm=de-energise"
+  },
+  {
+   "id": "GTripLockout860002P0",
+   "module": "GTripLockout86",
+   "title": "OUT reclose @rung2",
+   "guard": "(!O_GTripLockout86_lockout & !I_GTripLockout86_protection_trip & I_GTripLockout86_reclose_request)",
+   "reads": [
+    "O_GTripLockout86_lockout=0",
+    "I_GTripLockout86_protection_trip=0",
+    "I_GTripLockout86_reclose_request"
+   ],
+   "writes": [
+    "O_GTripLockout86_reclose:=1"
+   ],
+   "action": "O_GTripLockout86_reclose := 1",
+   "note": "source=OUT reclose; arm=energise"
+  },
+  {
+   "id": "GTripLockout860002P1",
+   "module": "GTripLockout86",
+   "title": "OUT reclose @rung2",
+   "guard": "(O_GTripLockout86_lockout & I_GTripLockout86_maint & I_GTripLockout86_reclose_request)",
+   "reads": [
+    "O_GTripLockout86_lockout",
+    "I_GTripLockout86_maint",
+    "I_GTripLockout86_reclose_request"
+   ],
+   "writes": [
+    "O_GTripLockout86_reclose:=1"
+   ],
+   "action": "O_GTripLockout86_reclose := 1",
+   "note": "source=OUT reclose; arm=energise"
+  },
+  {
+   "id": "GTripLockout860002P2",
+   "module": "GTripLockout86",
+   "title": "OUT reclose @rung2",
+   "guard": "(!O_GTripLockout86_lockout & I_GTripLockout86_maint & I_GTripLockout86_protection_trip & I_GTripLockout86_reclose_request)",
+   "reads": [
+    "O_GTripLockout86_lockout=0",
+    "I_GTripLockout86_maint",
+    "I_GTripLockout86_protection_trip",
+    "I_GTripLockout86_reclose_request"
+   ],
+   "writes": [
+    "O_GTripLockout86_reclose:=1"
+   ],
+   "action": "O_GTripLockout86_reclose := 1",
+   "note": "source=OUT reclose; arm=energise"
+  },
+  {
+   "id": "GTripLockout860002N0",
+   "module": "GTripLockout86",
+   "title": "OUT reclose @rung2",
+   "guard": "(O_GTripLockout86_lockout & !I_GTripLockout86_maint)",
+   "reads": [
+    "O_GTripLockout86_lockout",
+    "I_GTripLockout86_maint=0"
+   ],
+   "writes": [
+    "O_GTripLockout86_reclose:=0"
+   ],
+   "action": "O_GTripLockout86_reclose := 0",
+   "note": "source=OUT reclose; arm=de-energise"
+  },
+  {
+   "id": "GTripLockout860002N1",
+   "module": "GTripLockout86",
+   "title": "OUT reclose @rung2",
+   "guard": "(!O_GTripLockout86_lockout & !I_GTripLockout86_maint & I_GTripLockout86_protection_trip)",
+   "reads": [
+    "O_GTripLockout86_lockout=0",
+    "I_GTripLockout86_maint=0",
+    "I_GTripLockout86_protection_trip"
+   ],
+   "writes": [
+    "O_GTripLockout86_reclose:=0"
+   ],
+   "action": "O_GTripLockout86_reclose := 0",
+   "note": "source=OUT reclose; arm=de-energise"
+  },
+  {
+   "id": "GTripLockout860002N2",
+   "module": "GTripLockout86",
+   "title": "OUT reclose @rung2",
+   "guard": "(!O_GTripLockout86_lockout & I_GTripLockout86_maint & !I_GTripLockout86_reclose_request)",
+   "reads": [
+    "O_GTripLockout86_lockout=0",
+    "I_GTripLockout86_maint",
+    "I_GTripLockout86_reclose_request=0"
+   ],
+   "writes": [
+    "O_GTripLockout86_reclose:=0"
+   ],
+   "action": "O_GTripLockout86_reclose := 0",
+   "note": "source=OUT reclose; arm=de-energise"
+  },
+  {
+   "id": "GTripLockout860002N3",
+   "module": "GTripLockout86",
+   "title": "OUT reclose @rung2",
+   "guard": "(!O_GTripLockout86_lockout & !I_GTripLockout86_maint & !I_GTripLockout86_protection_trip & !I_GTripLockout86_reclose_request)",
+   "reads": [
+    "O_GTripLockout86_lockout=0",
+    "I_GTripLockout86_maint=0",
+    "I_GTripLockout86_protection_trip=0",
+    "I_GTripLockout86_reclose_request=0"
+   ],
+   "writes": [
+    "O_GTripLockout86_reclose:=0"
+   ],
+   "action": "O_GTripLockout86_reclose := 0",
+   "note": "source=OUT reclose; arm=de-energise"
+  },
+  {
+   "id": "GTripLockout860002N4",
+   "module": "GTripLockout86",
+   "title": "OUT reclose @rung2",
+   "guard": "(O_GTripLockout86_lockout & I_GTripLockout86_maint & !I_GTripLockout86_reclose_request)",
+   "reads": [
+    "O_GTripLockout86_lockout",
+    "I_GTripLockout86_maint",
+    "I_GTripLockout86_reclose_request=0"
+   ],
+   "writes": [
+    "O_GTripLockout86_reclose:=0"
+   ],
+   "action": "O_GTripLockout86_reclose := 0",
+   "note": "source=OUT reclose; arm=de-energise"
+  }
+ ]
+}

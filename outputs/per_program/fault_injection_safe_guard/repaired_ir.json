@@ -1,0 +1,60 @@
+{
+ "program": "fault_injection_safe_guard",
+ "annotations": false,
+ "configuration": {
+  "coupling": "sequential",
+  "scope": "full",
+  "method": "priority",
+  "placement": "virtual"
+ },
+ "compacted": true,
+ "semantics": "D1-D6: one pass in list order, rules hold their value when the guard is false",
+ "variables": [
+  {
+   "name": "I_Guard_Inhibit",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "O_Guard_Hazard",
+   "class": "external",
+   "auxiliary": null
+  }
+ ],
+ "rules": [
+  {
+   "rule_id": "Guard0001P0__EE2",
+   "original_rule_id": "Guard0001P0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    0,
+    0,
+    0
+   ],
+   "reads": {
+    "I_Guard_Inhibit": 0
+   },
+   "writes": {
+    "O_Guard_Hazard": 1
+   }
+  },
+  {
+   "rule_id": "Guard0001N0__EE2",
+   "original_rule_id": "Guard0001N0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    1,
+    0,
+    1
+   ],
+   "reads": {
+    "I_Guard_Inhibit": 1
+   },
+   "writes": {
+    "O_Guard_Hazard": 0
+   }
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "configuration": {
+  "coupling": "sequential",
+  "scope": "full",
+  "method": "priority",
+  "placement": "virtual"
+ },
+ "annotations": false,
+ "opp_pairs_resolved": [
+  {
+   "rule_id_i": "Program00006P0__MR2",
+   "rule_id_j": "Program00008P0__MR2",
+   "winner": "Program00008P0__MR2",
+   "loser": "Program00006P0__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "Program00008P0__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_Program0_cool_run"
+   ],
+   "ancestor_rule_pair": [
+    "Program00006P0",
+    "Program00008P0"
+   ]
+  },
+  {
+   "rule_id_i": "Program00009P0__MR2",
+   "rule_id_j": "Program00011P0__MR2",
+   "winner": "Program00011P0__MR2",
+   "loser": "Program00009P0__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "Program00011P0__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_Program0_heat_run"
+   ],
+   "ancestor_rule_pair": [
+    "Program00009P0",
+    "Program00011P0"
+   ]
+  },
+  {
+   "rule_id_i": "Program00005P0",
+   "rule_id_j": "Program00003P0__MR2",
+   "winner": "Program00005P0",
+   "loser": "Program00003P0__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "Program00005P0",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_Program0_sys_run"
+   ],
+   "ancestor_rule_pair": [
+    "Program00003P0",
+    "Program00005P0"
+   ]
+  }
+ ],
+ "remaining_opp_pairs_after_redetection": [],
+ "same_value_pairs_after": 19,
+ "dead_writes": [],
+ "compaction": {
+  "rules": [
+   "(i) a resolution or decomposition auxiliary that no rule reads is removed with its writing rows",
+   "(ii) an auxiliary written by one unconditional row and read after it, with no write to a variable of that row's guard between the write and the read, is replaced in the reading guard by that guard; the row is removed when no reader is left",
+   "a row whose guard is constantly false is removed; a row whose guard repeats the previous row of the same target and value is merged into it"
+  ],
+  "note": "Compaction keeps the end-of-scan value of every variable of the original program (checked by simulation and by one-scan induction with NuSMV, see verification/).",
+  "rows": 65,
+  "rungs": 38,
+  "resolution_auxiliaries": 15,
+  "decomposition_auxiliaries": 0,
+  "redetection": {
+   "opp_pairs": 0,
+   "same_value_pairs": 19
+  }
+ },
+ "per_coil_check": {
+  "note": "opposite-value pairs of the set and reset rows of one coil whose guards never hold together under the scan semantics (checked coil by coil on the truth table); not conflicts, not resolved",
+  "excluded_pairs": [
+   {
+    "rule_i": "Program00007P1__MR2",
+    "rule_j": "Program00007N2__MR2",
+    "coil": "Program00007"
+   },
+   {
+    "rule_i": "Program00010P1__MR2",
+    "rule_j": "Program00010N1__MR2",
+    "coil": "Program00010"
+   }
+  ]
+ }
+}

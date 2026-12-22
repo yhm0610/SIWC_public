@@ -1,0 +1,62 @@
+{
+ "program": "S13_l5sharp_LotOfTags_TestController_Logic",
+ "version": "v1",
+ "module_order": [
+  "Testcontroller"
+ ],
+ "rule_count": 4,
+ "rules": [
+  {
+   "id": "Testcontroller0000P0",
+   "module": "Testcontroller",
+   "title": "OUT InputTest @rung0",
+   "guard": "TRUE",
+   "reads": [],
+   "writes": [
+    "M_Testcontroller_InputTest:=1"
+   ],
+   "action": "M_Testcontroller_InputTest := 1",
+   "note": "routine=Logic; rung=0; source=OUT InputTest; arm=energise"
+  },
+  {
+   "id": "Testcontroller0001P0",
+   "module": "Testcontroller",
+   "title": "SET LocalBool @rung1",
+   "guard": "(I_Testcontroller_InOutTest_BoolMember)",
+   "reads": [
+    "I_Testcontroller_InOutTest_BoolMember"
+   ],
+   "writes": [
+    "M_Testcontroller_LocalBool:=1"
+   ],
+   "action": "M_Testcontroller_LocalBool := 1",
+   "note": "routine=Logic; rung=1; source=SET LocalBool; arm=energise"
+  },
+  {
+   "id": "Testcontroller0002P0",
+   "module": "Testcontroller",
+   "title": "WORD_WRITE InOutArray[0] @rung2",
+   "guard": "(I_Testcontroller_CMP_EQU_Config_LocalArray_0)",
+   "reads": [
+    "I_Testcontroller_CMP_EQU_Config_LocalArray_0"
+   ],
+   "writes": [
+    "M_Testcontroller_InOutArray_0:=1"
+   ],
+   "action": "M_Testcontroller_InOutArray_0 := 1",
+   "note": "routine=Logic; rung=2; source=WORD_WRITE InOutArray[0]; arm=energise; mov_src=Config"
+  },
+  {
+   "id": "Testcontroller0003P0",
+   "module": "Testcontroller",
+   "title": "WORD_WRITE LocalArray[2] @rung3",
+   "guard": "TRUE",
+   "reads": [],
+   "writes": [
+    "M_Testcontroller_LocalArray_2:=1"
+   ],
+   "action": "M_Testcontroller_LocalArray_2 := 1",
+   "note": "routine=Logic; rung=3; source=WORD_WRITE LocalArray[2]; arm=energise; mov_src=100"
+  }
+ ]
+}

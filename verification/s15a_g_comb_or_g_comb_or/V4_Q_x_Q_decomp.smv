@@ -1,0 +1,37 @@
+MODULE main
+VAR
+  in_0 : boolean; -- I_GCombOr_A
+  in_1 : boolean; -- I_GCombOr_B
+  q_v2 : boolean; -- O_GCombOr_Y
+  p_v2 : boolean; -- O_GCombOr_Y
+  p_v3 : boolean; -- M_NORM_AUX_0001
+  p_v4 : boolean; -- M_NORM_AUX_0002
+  p_v5 : boolean; -- M_NORM_AUX_0003
+DEFINE
+  q_g0 := in_0; -- GCombOr0001P0
+  q_x0_2 := q_g0 | q_v2;
+  q_g1 := in_1 & !in_0; -- GCombOr0001P1
+  q_x1_2 := q_g1 | q_x0_2;
+  q_g2 := !in_0 & !in_1; -- GCombOr0001N0
+  q_x2_2 := !q_g2 & q_x1_2;
+  p_g0 := in_0; -- GCombOr0001P0__EE1
+  p_g1 := p_g0; -- GCombOr0001P0__EE2
+  p_x1_2 := p_g1 | p_v2;
+  p_g2 := in_1 & !in_0; -- GCombOr0001P1__EE1
+  p_g3 := p_g2; -- GCombOr0001P1__EE2
+  p_x3_2 := p_g3 | p_x1_2;
+  p_g4 := !in_0 & !in_1; -- GCombOr0001N0__EE1
+  p_g5 := p_g4; -- GCombOr0001N0__EE2
+  p_x5_2 := !p_g5 & p_x3_2;
+ASSIGN
+  init(q_v2) := FALSE;
+  next(q_v2) := q_x2_2;
+  init(p_v2) := FALSE;
+  next(p_v2) := p_x5_2;
+  init(p_v3) := FALSE;
+  next(p_v3) := p_g0;
+  init(p_v4) := FALSE;
+  next(p_v4) := p_g2;
+  init(p_v5) := FALSE;
+  next(p_v5) := p_g4;
+INVARSPEC NAME V4 := (q_x2_2 <-> p_x5_2)

@@ -1,0 +1,66 @@
+{
+ "program": "S14_acd_ACDTestsWithAOI_MainProgram_MainRoutine",
+ "version": "v1",
+ "module_order": [
+  "MainprogramMai"
+ ],
+ "rule_count": 4,
+ "rules": [
+  {
+   "id": "MainprogramMai0000P0",
+   "module": "MainprogramMai",
+   "title": "OUT DINT.2 @rung1",
+   "guard": "(I_MainprogramMai_DINT_0)",
+   "reads": [
+    "I_MainprogramMai_DINT_0"
+   ],
+   "writes": [
+    "M_MainprogramMai_DINT_2:=1"
+   ],
+   "action": "M_MainprogramMai_DINT_2 := 1",
+   "note": "routine=MainRoutine; rung=1; source=OUT DINT.2; arm=energise"
+  },
+  {
+   "id": "MainprogramMai0000N0",
+   "module": "MainprogramMai",
+   "title": "OUT DINT.2 @rung1",
+   "guard": "(!I_MainprogramMai_DINT_0)",
+   "reads": [
+    "I_MainprogramMai_DINT_0=0"
+   ],
+   "writes": [
+    "M_MainprogramMai_DINT_2:=0"
+   ],
+   "action": "M_MainprogramMai_DINT_2 := 0",
+   "note": "routine=MainRoutine; rung=1; source=OUT DINT.2; arm=de-energise"
+  },
+  {
+   "id": "MainprogramMai0001P0",
+   "module": "MainprogramMai",
+   "title": "OUT DINT.3 @rung2",
+   "guard": "(M_MainprogramMai_DINT_2)",
+   "reads": [
+    "M_MainprogramMai_DINT_2"
+   ],
+   "writes": [
+    "M_MainprogramMai_DINT_3:=1"
+   ],
+   "action": "M_MainprogramMai_DINT_3 := 1",
+   "note": "routine=MainRoutine; rung=2; source=OUT DINT.3; arm=energise"
+  },
+  {
+   "id": "MainprogramMai0001N0",
+   "module": "MainprogramMai",
+   "title": "OUT DINT.3 @rung2",
+   "guard": "(!M_MainprogramMai_DINT_2)",
+   "reads": [
+    "M_MainprogramMai_DINT_2=0"
+   ],
+   "writes": [
+    "M_MainprogramMai_DINT_3:=0"
+   ],
+   "action": "M_MainprogramMai_DINT_3 := 0",
+   "note": "routine=MainRoutine; rung=2; source=OUT DINT.3; arm=de-energise"
+  }
+ ]
+}

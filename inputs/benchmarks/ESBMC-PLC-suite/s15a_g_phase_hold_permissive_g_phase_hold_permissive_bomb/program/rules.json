@@ -1,0 +1,233 @@
+{
+ "program": "s15a_g_phase_hold_permissive_g_phase_hold_permissive_bomb",
+ "version": "v1",
+ "module_order": [
+  "GPhaseHoldPerm"
+ ],
+ "rule_count": 14,
+ "rules": [
+  {
+   "id": "GPhaseHoldPerm0001P0",
+   "module": "GPhaseHoldPerm",
+   "title": "OUT held @rung1",
+   "guard": "(!I_GPhaseHoldPerm_agitator_ok & I_GPhaseHoldPerm_run_command)",
+   "reads": [
+    "I_GPhaseHoldPerm_agitator_ok=0",
+    "I_GPhaseHoldPerm_run_command"
+   ],
+   "writes": [
+    "O_GPhaseHoldPerm_held:=1"
+   ],
+   "action": "O_GPhaseHoldPerm_held := 1",
+   "note": "source=OUT held; arm=energise"
+  },
+  {
+   "id": "GPhaseHoldPerm0001P1",
+   "module": "GPhaseHoldPerm",
+   "title": "OUT held @rung1",
+   "guard": "(I_GPhaseHoldPerm_agitator_ok & O_GPhaseHoldPerm_held & !I_GPhaseHoldPerm_resume_command)",
+   "reads": [
+    "I_GPhaseHoldPerm_agitator_ok",
+    "O_GPhaseHoldPerm_held",
+    "I_GPhaseHoldPerm_resume_command=0"
+   ],
+   "writes": [
+    "O_GPhaseHoldPerm_held:=1"
+   ],
+   "action": "O_GPhaseHoldPerm_held := 1",
+   "note": "source=OUT held; arm=energise"
+  },
+  {
+   "id": "GPhaseHoldPerm0001P2",
+   "module": "GPhaseHoldPerm",
+   "title": "OUT held @rung1",
+   "guard": "(!I_GPhaseHoldPerm_agitator_ok & O_GPhaseHoldPerm_held & !I_GPhaseHoldPerm_resume_command & !I_GPhaseHoldPerm_run_command)",
+   "reads": [
+    "I_GPhaseHoldPerm_agitator_ok=0",
+    "O_GPhaseHoldPerm_held",
+    "I_GPhaseHoldPerm_resume_command=0",
+    "I_GPhaseHoldPerm_run_command=0"
+   ],
+   "writes": [
+    "O_GPhaseHoldPerm_held:=1"
+   ],
+   "action": "O_GPhaseHoldPerm_held := 1",
+   "note": "source=OUT held; arm=energise"
+  },
+  {
+   "id": "GPhaseHoldPerm0001N0",
+   "module": "GPhaseHoldPerm",
+   "title": "OUT held @rung1",
+   "guard": "(I_GPhaseHoldPerm_agitator_ok & !O_GPhaseHoldPerm_held)",
+   "reads": [
+    "I_GPhaseHoldPerm_agitator_ok",
+    "O_GPhaseHoldPerm_held=0"
+   ],
+   "writes": [
+    "O_GPhaseHoldPerm_held:=0"
+   ],
+   "action": "O_GPhaseHoldPerm_held := 0",
+   "note": "source=OUT held; arm=de-energise"
+  },
+  {
+   "id": "GPhaseHoldPerm0001N1",
+   "module": "GPhaseHoldPerm",
+   "title": "OUT held @rung1",
+   "guard": "(I_GPhaseHoldPerm_agitator_ok & O_GPhaseHoldPerm_held & I_GPhaseHoldPerm_resume_command)",
+   "reads": [
+    "I_GPhaseHoldPerm_agitator_ok",
+    "O_GPhaseHoldPerm_held",
+    "I_GPhaseHoldPerm_resume_command"
+   ],
+   "writes": [
+    "O_GPhaseHoldPerm_held:=0"
+   ],
+   "action": "O_GPhaseHoldPerm_held := 0",
+   "note": "source=OUT held; arm=de-energise"
+  },
+  {
+   "id": "GPhaseHoldPerm0001N2",
+   "module": "GPhaseHoldPerm",
+   "title": "OUT held @rung1",
+   "guard": "(!I_GPhaseHoldPerm_agitator_ok & !O_GPhaseHoldPerm_held & !I_GPhaseHoldPerm_run_command)",
+   "reads": [
+    "I_GPhaseHoldPerm_agitator_ok=0",
+    "O_GPhaseHoldPerm_held=0",
+    "I_GPhaseHoldPerm_run_command=0"
+   ],
+   "writes": [
+    "O_GPhaseHoldPerm_held:=0"
+   ],
+   "action": "O_GPhaseHoldPerm_held := 0",
+   "note": "source=OUT held; arm=de-energise"
+  },
+  {
+   "id": "GPhaseHoldPerm0001N3",
+   "module": "GPhaseHoldPerm",
+   "title": "OUT held @rung1",
+   "guard": "(!I_GPhaseHoldPerm_agitator_ok & O_GPhaseHoldPerm_held & I_GPhaseHoldPerm_resume_command & !I_GPhaseHoldPerm_run_command)",
+   "reads": [
+    "I_GPhaseHoldPerm_agitator_ok=0",
+    "O_GPhaseHoldPerm_held",
+    "I_GPhaseHoldPerm_resume_command",
+    "I_GPhaseHoldPerm_run_command=0"
+   ],
+   "writes": [
+    "O_GPhaseHoldPerm_held:=0"
+   ],
+   "action": "O_GPhaseHoldPerm_held := 0",
+   "note": "source=OUT held; arm=de-energise"
+  },
+  {
+   "id": "GPhaseHoldPerm0002P0",
+   "module": "GPhaseHoldPerm",
+   "title": "OUT heater @rung2",
+   "guard": "(I_GPhaseHoldPerm_agitator_ok & !O_GPhaseHoldPerm_held & I_GPhaseHoldPerm_run_command)",
+   "reads": [
+    "I_GPhaseHoldPerm_agitator_ok",
+    "O_GPhaseHoldPerm_held=0",
+    "I_GPhaseHoldPerm_run_command"
+   ],
+   "writes": [
+    "O_GPhaseHoldPerm_heater:=1"
+   ],
+   "action": "O_GPhaseHoldPerm_heater := 1",
+   "note": "source=OUT heater; arm=energise"
+  },
+  {
+   "id": "GPhaseHoldPerm0002P1",
+   "module": "GPhaseHoldPerm",
+   "title": "OUT heater @rung2",
+   "guard": "(!I_GPhaseHoldPerm_agitator_ok & O_GPhaseHoldPerm_held & I_GPhaseHoldPerm_maint)",
+   "reads": [
+    "I_GPhaseHoldPerm_agitator_ok=0",
+    "O_GPhaseHoldPerm_held",
+    "I_GPhaseHoldPerm_maint"
+   ],
+   "writes": [
+    "O_GPhaseHoldPerm_heater:=1"
+   ],
+   "action": "O_GPhaseHoldPerm_heater := 1",
+   "note": "source=OUT heater; arm=energise"
+  },
+  {
+   "id": "GPhaseHoldPerm0002P2",
+   "module": "GPhaseHoldPerm",
+   "title": "OUT heater @rung2",
+   "guard": "(I_GPhaseHoldPerm_agitator_ok & O_GPhaseHoldPerm_held & I_GPhaseHoldPerm_maint)",
+   "reads": [
+    "I_GPhaseHoldPerm_agitator_ok",
+    "O_GPhaseHoldPerm_held",
+    "I_GPhaseHoldPerm_maint"
+   ],
+   "writes": [
+    "O_GPhaseHoldPerm_heater:=1"
+   ],
+   "action": "O_GPhaseHoldPerm_heater := 1",
+   "note": "source=OUT heater; arm=energise"
+  },
+  {
+   "id": "GPhaseHoldPerm0002N0",
+   "module": "GPhaseHoldPerm",
+   "title": "OUT heater @rung2",
+   "guard": "(!I_GPhaseHoldPerm_agitator_ok & !O_GPhaseHoldPerm_held)",
+   "reads": [
+    "I_GPhaseHoldPerm_agitator_ok=0",
+    "O_GPhaseHoldPerm_held=0"
+   ],
+   "writes": [
+    "O_GPhaseHoldPerm_heater:=0"
+   ],
+   "action": "O_GPhaseHoldPerm_heater := 0",
+   "note": "source=OUT heater; arm=de-energise"
+  },
+  {
+   "id": "GPhaseHoldPerm0002N1",
+   "module": "GPhaseHoldPerm",
+   "title": "OUT heater @rung2",
+   "guard": "(!I_GPhaseHoldPerm_agitator_ok & O_GPhaseHoldPerm_held & !I_GPhaseHoldPerm_maint)",
+   "reads": [
+    "I_GPhaseHoldPerm_agitator_ok=0",
+    "O_GPhaseHoldPerm_held",
+    "I_GPhaseHoldPerm_maint=0"
+   ],
+   "writes": [
+    "O_GPhaseHoldPerm_heater:=0"
+   ],
+   "action": "O_GPhaseHoldPerm_heater := 0",
+   "note": "source=OUT heater; arm=de-energise"
+  },
+  {
+   "id": "GPhaseHoldPerm0002N2",
+   "module": "GPhaseHoldPerm",
+   "title": "OUT heater @rung2",
+   "guard": "(I_GPhaseHoldPerm_agitator_ok & !O_GPhaseHoldPerm_held & !I_GPhaseHoldPerm_run_command)",
+   "reads": [
+    "I_GPhaseHoldPerm_agitator_ok",
+    "O_GPhaseHoldPerm_held=0",
+    "I_GPhaseHoldPerm_run_command=0"
+   ],
+   "writes": [
+    "O_GPhaseHoldPerm_heater:=0"
+   ],
+   "action": "O_GPhaseHoldPerm_heater := 0",
+   "note": "source=OUT heater; arm=de-energise"
+  },
+  {
+   "id": "GPhaseHoldPerm0002N3",
+   "module": "GPhaseHoldPerm",
+   "title": "OUT heater @rung2",
+   "guard": "(I_GPhaseHoldPerm_agitator_ok & O_GPhaseHoldPerm_held & !I_GPhaseHoldPerm_maint)",
+   "reads": [
+    "I_GPhaseHoldPerm_agitator_ok",
+    "O_GPhaseHoldPerm_held",
+    "I_GPhaseHoldPerm_maint=0"
+   ],
+   "writes": [
+    "O_GPhaseHoldPerm_heater:=0"
+   ],
+   "action": "O_GPhaseHoldPerm_heater := 0",
+   "note": "source=OUT heater; arm=de-energise"
+  }
+ ]
+}

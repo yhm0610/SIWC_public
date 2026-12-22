@@ -1,0 +1,38 @@
+{
+ "program": "S13_l5sharp_Simple_MainProgram_MainRoutine",
+ "version": "v1",
+ "module_order": [
+  "MainprogramMai"
+ ],
+ "rule_count": 2,
+ "rules": [
+  {
+   "id": "MainprogramMai0000P0",
+   "module": "MainprogramMai",
+   "title": "OUT TestBool @rung0",
+   "guard": "(I_MainprogramMai_CMP_GT_TestDint_TestInt)",
+   "reads": [
+    "I_MainprogramMai_CMP_GT_TestDint_TestInt"
+   ],
+   "writes": [
+    "M_MainprogramMai_TestBool:=1"
+   ],
+   "action": "M_MainprogramMai_TestBool := 1",
+   "note": "routine=MainRoutine; rung=0; source=OUT TestBool; arm=energise"
+  },
+  {
+   "id": "MainprogramMai0000N0",
+   "module": "MainprogramMai",
+   "title": "OUT TestBool @rung0",
+   "guard": "(!I_MainprogramMai_CMP_GT_TestDint_TestInt)",
+   "reads": [
+    "I_MainprogramMai_CMP_GT_TestDint_TestInt=0"
+   ],
+   "writes": [
+    "M_MainprogramMai_TestBool:=0"
+   ],
+   "action": "M_MainprogramMai_TestBool := 0",
+   "note": "routine=MainRoutine; rung=0; source=OUT TestBool; arm=de-energise"
+  }
+ ]
+}

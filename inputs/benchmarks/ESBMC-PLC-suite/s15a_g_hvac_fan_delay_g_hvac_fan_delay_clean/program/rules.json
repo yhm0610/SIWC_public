@@ -1,0 +1,143 @@
+{
+ "program": "s15a_g_hvac_fan_delay_g_hvac_fan_delay_clean",
+ "version": "v1",
+ "module_order": [
+  "GHvacFanDelayC"
+ ],
+ "rule_count": 9,
+ "rules": [
+  {
+   "id": "GHvacFanDelayC0001P0",
+   "module": "GHvacFanDelayC",
+   "title": "OUT heat @rung1",
+   "guard": "(!I_GHvacFanDelayC_cool_call & I_GHvacFanDelayC_enable & I_GHvacFanDelayC_heat_call)",
+   "reads": [
+    "I_GHvacFanDelayC_cool_call=0",
+    "I_GHvacFanDelayC_enable",
+    "I_GHvacFanDelayC_heat_call"
+   ],
+   "writes": [
+    "O_GHvacFanDelayC_heat:=1"
+   ],
+   "action": "O_GHvacFanDelayC_heat := 1",
+   "note": "source=OUT heat; arm=energise"
+  },
+  {
+   "id": "GHvacFanDelayC0001N0",
+   "module": "GHvacFanDelayC",
+   "title": "OUT heat @rung1",
+   "guard": "(I_GHvacFanDelayC_cool_call)",
+   "reads": [
+    "I_GHvacFanDelayC_cool_call"
+   ],
+   "writes": [
+    "O_GHvacFanDelayC_heat:=0"
+   ],
+   "action": "O_GHvacFanDelayC_heat := 0",
+   "note": "source=OUT heat; arm=de-energise"
+  },
+  {
+   "id": "GHvacFanDelayC0001N1",
+   "module": "GHvacFanDelayC",
+   "title": "OUT heat @rung1",
+   "guard": "(!I_GHvacFanDelayC_cool_call & !I_GHvacFanDelayC_enable)",
+   "reads": [
+    "I_GHvacFanDelayC_cool_call=0",
+    "I_GHvacFanDelayC_enable=0"
+   ],
+   "writes": [
+    "O_GHvacFanDelayC_heat:=0"
+   ],
+   "action": "O_GHvacFanDelayC_heat := 0",
+   "note": "source=OUT heat; arm=de-energise"
+  },
+  {
+   "id": "GHvacFanDelayC0001N2",
+   "module": "GHvacFanDelayC",
+   "title": "OUT heat @rung1",
+   "guard": "(!I_GHvacFanDelayC_cool_call & I_GHvacFanDelayC_enable & !I_GHvacFanDelayC_heat_call)",
+   "reads": [
+    "I_GHvacFanDelayC_cool_call=0",
+    "I_GHvacFanDelayC_enable",
+    "I_GHvacFanDelayC_heat_call=0"
+   ],
+   "writes": [
+    "O_GHvacFanDelayC_heat:=0"
+   ],
+   "action": "O_GHvacFanDelayC_heat := 0",
+   "note": "source=OUT heat; arm=de-energise"
+  },
+  {
+   "id": "GHvacFanDelayC0002P0",
+   "module": "GHvacFanDelayC",
+   "title": "OUT cool @rung2",
+   "guard": "(I_GHvacFanDelayC_cool_call & I_GHvacFanDelayC_enable)",
+   "reads": [
+    "I_GHvacFanDelayC_cool_call",
+    "I_GHvacFanDelayC_enable"
+   ],
+   "writes": [
+    "O_GHvacFanDelayC_cool:=1"
+   ],
+   "action": "O_GHvacFanDelayC_cool := 1",
+   "note": "source=OUT cool; arm=energise"
+  },
+  {
+   "id": "GHvacFanDelayC0002N0",
+   "module": "GHvacFanDelayC",
+   "title": "OUT cool @rung2",
+   "guard": "(!I_GHvacFanDelayC_cool_call)",
+   "reads": [
+    "I_GHvacFanDelayC_cool_call=0"
+   ],
+   "writes": [
+    "O_GHvacFanDelayC_cool:=0"
+   ],
+   "action": "O_GHvacFanDelayC_cool := 0",
+   "note": "source=OUT cool; arm=de-energise"
+  },
+  {
+   "id": "GHvacFanDelayC0002N1",
+   "module": "GHvacFanDelayC",
+   "title": "OUT cool @rung2",
+   "guard": "(I_GHvacFanDelayC_cool_call & !I_GHvacFanDelayC_enable)",
+   "reads": [
+    "I_GHvacFanDelayC_cool_call",
+    "I_GHvacFanDelayC_enable=0"
+   ],
+   "writes": [
+    "O_GHvacFanDelayC_cool:=0"
+   ],
+   "action": "O_GHvacFanDelayC_cool := 0",
+   "note": "source=OUT cool; arm=de-energise"
+  },
+  {
+   "id": "GHvacFanDelayC0003P0",
+   "module": "GHvacFanDelayC",
+   "title": "OUT fan @rung3",
+   "guard": "(I_GHvacFanDelayC_enable)",
+   "reads": [
+    "I_GHvacFanDelayC_enable"
+   ],
+   "writes": [
+    "O_GHvacFanDelayC_fan:=1"
+   ],
+   "action": "O_GHvacFanDelayC_fan := 1",
+   "note": "source=OUT fan; arm=energise"
+  },
+  {
+   "id": "GHvacFanDelayC0003N0",
+   "module": "GHvacFanDelayC",
+   "title": "OUT fan @rung3",
+   "guard": "(!I_GHvacFanDelayC_enable)",
+   "reads": [
+    "I_GHvacFanDelayC_enable=0"
+   ],
+   "writes": [
+    "O_GHvacFanDelayC_fan:=0"
+   ],
+   "action": "O_GHvacFanDelayC_fan := 0",
+   "note": "source=OUT fan; arm=de-energise"
+  }
+ ]
+}

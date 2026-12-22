@@ -1,0 +1,78 @@
+{
+ "program": "S13_l5sharp_Instructions_aoi_Test_aoi_Test_Logic",
+ "version": "v1",
+ "variables": [
+  {
+   "name": "I_AoiTestLogic_CMP_EQU_Config_LocalArray_0",
+   "address": "CMP_EQU_Config_LocalArray_0:ABSTRACT",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "AoiTestLogic",
+    "group": "comparison"
+   },
+   "addressed": true,
+   "note": "result of EQU(Config, LocalArray[0]) as an uninterpreted predicate"
+  },
+  {
+   "name": "I_AoiTestLogic_InOutTest_BoolMember",
+   "address": "InOutTest.BoolMember:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "AoiTestLogic",
+    "group": "read_only"
+   },
+   "addressed": true
+  },
+  {
+   "name": "M_AoiTestLogic_InOutArray_0",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "AoiTestLogic",
+    "group": "written"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_AoiTestLogic_InputTest",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "AoiTestLogic",
+    "group": "written"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_AoiTestLogic_LocalArray_2",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "AoiTestLogic",
+    "group": "written"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_AoiTestLogic_LocalBool",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "AoiTestLogic",
+    "group": "written"
+   },
+   "addressed": false
+  }
+ ],
+ "partition_policy": {
+  "external_definition": "read but never written by this routine, or standing for a one-shot pulse, comparison result or timer/counter output",
+  "internal_definition": "written by this routine",
+  "encoding_basis": "address_presence"
+ }
+}

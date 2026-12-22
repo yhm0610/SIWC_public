@@ -1,0 +1,44 @@
+[
+ {
+  "group": "T",
+  "rule_i": "MainprogramMai0001P0",
+  "rule_j": "MainprogramMai0002P0",
+  "original_rule_i": "MainprogramMai0001P0",
+  "original_rule_j": "MainprogramMai0002P0",
+  "value_kind": "opp",
+  "variables": {
+   "M_MainprogramMai_SimpleBool": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "MainprogramMai0001N0",
+  "rule_j": "MainprogramMai0002P0",
+  "original_rule_i": "MainprogramMai0001N0",
+  "original_rule_j": "MainprogramMai0002P0",
+  "value_kind": "same",
+  "variables": {
+   "M_MainprogramMai_SimpleBool": [
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "group": "X",
+  "rule_i": "MainprogramMai0007P0",
+  "rule_j": "MainprogramMai0003P0",
+  "original_rule_i": "MainprogramMai0003P0",
+  "original_rule_j": "MainprogramMai0007P0",
+  "value_kind": "opp",
+  "variables": {
+   "M_MainprogramMai_TestComplexTag_SimpleMember_BoolMember": [
+    0,
+    1
+   ]
+  }
+ }
+]

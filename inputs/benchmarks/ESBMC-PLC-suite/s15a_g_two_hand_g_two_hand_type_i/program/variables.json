@@ -1,0 +1,66 @@
+{
+ "program": "s15a_g_two_hand_g_two_hand_type_i",
+ "version": "v1",
+ "variables": [
+  {
+   "name": "I_GTwoHandTypeI_LH",
+   "address": "LH:inputVars",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "GTwoHandTypeI",
+    "group": "inputVars"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_GTwoHandTypeI_RH",
+   "address": "RH:inputVars",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "GTwoHandTypeI",
+    "group": "inputVars"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_GTwoHandTypeI_Armed",
+   "address": "Armed:outputVars",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "GTwoHandTypeI",
+    "group": "outputVars"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_GTwoHandTypeI_BothOff",
+   "address": "BothOff:outputVars",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "GTwoHandTypeI",
+    "group": "outputVars"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_GTwoHandTypeI_Stroke",
+   "address": "Stroke:outputVars",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "GTwoHandTypeI",
+    "group": "outputVars"
+   },
+   "addressed": true
+  }
+ ],
+ "partition_policy": {
+  "external_definition": "declared in an interface section the environment drives/observes, or carrying an address, or standing for a function-block output or edge pulse",
+  "internal_definition": "program-local state written by this program",
+  "encoding_basis": "address_presence"
+ }
+}

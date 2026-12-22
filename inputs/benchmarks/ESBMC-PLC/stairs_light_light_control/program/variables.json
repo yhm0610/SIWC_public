@@ -1,0 +1,69 @@
+{
+ "program": "stairs_light_light_control",
+ "version": "v1",
+ "variables": [
+  {
+   "name": "I_LightControl_TOF0_Q",
+   "address": "TOF0.Q:FB",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "LightControl",
+    "group": "block_output"
+   },
+   "addressed": true,
+   "note": "output Q of block TOF (TOF0) driving ladder power flow"
+  },
+  {
+   "name": "I_LightControl_control_button_down_RISE",
+   "address": "control_button_down:RISE",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "LightControl",
+    "group": "edge"
+   },
+   "addressed": true,
+   "note": "edge contact modelled as a free external input (untimed IR has no previous scan)"
+  },
+  {
+   "name": "I_LightControl_control_button_up_RISE",
+   "address": "control_button_up:RISE",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "LightControl",
+    "group": "edge"
+   },
+   "addressed": true,
+   "note": "edge contact modelled as a free external input (untimed IR has no previous scan)"
+  },
+  {
+   "name": "M_LightControl_lights_buttons_state",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "LightControl",
+    "group": "localVars"
+   },
+   "addressed": false
+  },
+  {
+   "name": "O_LightControl_stairs_light",
+   "address": "%QX0.0",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "LightControl",
+    "group": "localVars"
+   },
+   "addressed": true
+  }
+ ],
+ "partition_policy": {
+  "external_definition": "declared in an interface section the environment drives/observes, or carrying an address, or standing for a function-block output or edge pulse",
+  "internal_definition": "program-local state written by this program",
+  "encoding_basis": "address_presence"
+ }
+}

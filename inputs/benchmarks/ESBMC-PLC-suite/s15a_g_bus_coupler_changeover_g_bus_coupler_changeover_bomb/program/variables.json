@@ -1,0 +1,77 @@
+{
+ "program": "s15a_g_bus_coupler_changeover_g_bus_coupler_changeover_bomb",
+ "version": "v1",
+ "variables": [
+  {
+   "name": "I_GBusCouplerCha_incomer_a_healthy",
+   "address": "incomer_a_healthy:inputVars",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "GBusCouplerCha",
+    "group": "inputVars"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_GBusCouplerCha_incomer_b_healthy",
+   "address": "incomer_b_healthy:inputVars",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "GBusCouplerCha",
+    "group": "inputVars"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_GBusCouplerCha_maint",
+   "address": "maint:inputVars",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "GBusCouplerCha",
+    "group": "inputVars"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_GBusCouplerCha_coupler",
+   "address": "coupler:outputVars",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "GBusCouplerCha",
+    "group": "outputVars"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_GBusCouplerCha_incomer_a",
+   "address": "incomer_a:outputVars",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "GBusCouplerCha",
+    "group": "outputVars"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_GBusCouplerCha_incomer_b",
+   "address": "incomer_b:outputVars",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "GBusCouplerCha",
+    "group": "outputVars"
+   },
+   "addressed": true
+  }
+ ],
+ "partition_policy": {
+  "external_definition": "declared in an interface section the environment drives/observes, or carrying an address, or standing for a function-block output or edge pulse",
+  "internal_definition": "program-local state written by this program",
+  "encoding_basis": "address_presence"
+ }
+}

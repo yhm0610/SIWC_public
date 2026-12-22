@@ -1,0 +1,55 @@
+group,property,kind,formula,program,init,verdict,counterexample_scans,engine
+G1,RG1,requirement,(fire(CV0011) -> O_CV_Seg1_Run=0 & O_CV_Seg3_Run=0),Q,all-zero,false,3,BDD -dynamic -coi
+G1,RG1,requirement,(fire(CV0011) -> O_CV_Seg1_Run=0 & O_CV_Seg3_Run=0),Q,production preset,false,2,BDD -dynamic -coi
+G1,RG1,requirement,(fire(CV0011) -> O_CV_Seg1_Run=0 & O_CV_Seg3_Run=0),Q final,all-zero,false,3,BDD -dynamic -coi
+G1,RG1,requirement,(fire(CV0011) -> O_CV_Seg1_Run=0 & O_CV_Seg3_Run=0),Q final,production preset,false,2,BDD -dynamic -coi
+G1,RG1,requirement,(fire(CV0011) -> O_CV_Seg1_Run=0 & O_CV_Seg3_Run=0),Q final+annotations,all-zero,true,,BDD -dynamic -coi
+G1,RG1,requirement,(fire(CV0011) -> O_CV_Seg1_Run=0 & O_CV_Seg3_Run=0),Q final+annotations,production preset,true,,BDD -dynamic -coi
+G1,NG1_0,negated control,fire(CV0011) -> !(O_CV_Seg1_Run=0 & O_CV_Seg3_Run=0),Q,all-zero,false,1,BDD -dynamic -coi
+G1,NG1_0,negated control,fire(CV0011) -> !(O_CV_Seg1_Run=0 & O_CV_Seg3_Run=0),Q,production preset,false,1,BDD -dynamic -coi
+G1,NG1_0,negated control,fire(CV0011) -> !(O_CV_Seg1_Run=0 & O_CV_Seg3_Run=0),Q final,all-zero,false,1,BDD -dynamic -coi
+G1,NG1_0,negated control,fire(CV0011) -> !(O_CV_Seg1_Run=0 & O_CV_Seg3_Run=0),Q final,production preset,false,1,BDD -dynamic -coi
+G1,NG1_0,negated control,fire(CV0011) -> !(O_CV_Seg1_Run=0 & O_CV_Seg3_Run=0),Q final+annotations,all-zero,false,1,BDD -dynamic -coi
+G1,NG1_0,negated control,fire(CV0011) -> !(O_CV_Seg1_Run=0 & O_CV_Seg3_Run=0),Q final+annotations,production preset,false,1,BDD -dynamic -coi
+G2,RG2,requirement,(fire(G0004) -> M_G_FaultLatched=1),Q,all-zero,false,2,BDD -dynamic -coi
+G2,RG2,requirement,(fire(G0004) -> M_G_FaultLatched=1),Q,production preset,false,1,BDD -dynamic -coi
+G2,RG2,requirement,(fire(G0004) -> M_G_FaultLatched=1),Q final,all-zero,false,2,BDD -dynamic -coi
+G2,RG2,requirement,(fire(G0004) -> M_G_FaultLatched=1),Q final,production preset,false,1,BDD -dynamic -coi
+G2,RG2,requirement,(fire(G0004) -> M_G_FaultLatched=1),Q final+annotations,all-zero,true,,BDD -dynamic -coi
+G2,RG2,requirement,(fire(G0004) -> M_G_FaultLatched=1),Q final+annotations,production preset,true,,BDD -dynamic -coi
+G2,NG2_0,negated control,fire(G0004) -> !(M_G_FaultLatched=1),Q,all-zero,false,2,BDD -dynamic -coi
+G2,NG2_0,negated control,fire(G0004) -> !(M_G_FaultLatched=1),Q,production preset,false,1,BDD -dynamic -coi
+G2,NG2_0,negated control,fire(G0004) -> !(M_G_FaultLatched=1),Q final,all-zero,false,2,BDD -dynamic -coi
+G2,NG2_0,negated control,fire(G0004) -> !(M_G_FaultLatched=1),Q final,production preset,false,1,BDD -dynamic -coi
+G2,NG2_0,negated control,fire(G0004) -> !(M_G_FaultLatched=1),Q final+annotations,all-zero,false,2,BDD -dynamic -coi
+G2,NG2_0,negated control,fire(G0004) -> !(M_G_FaultLatched=1),Q final+annotations,production preset,false,1,BDD -dynamic -coi
+G3,RG3,requirement,(fire(G0004 | G0005) -> O_SYS_FaultLamp=1) & (fire(G0004) -> O_SYS_StackRed=1),Q,all-zero,false,1,BDD -dynamic -coi
+G3,RG3,requirement,(fire(G0004 | G0005) -> O_SYS_FaultLamp=1) & (fire(G0004) -> O_SYS_StackRed=1),Q,production preset,false,1,BDD -dynamic -coi
+G3,RG3,requirement,(fire(G0004 | G0005) -> O_SYS_FaultLamp=1) & (fire(G0004) -> O_SYS_StackRed=1),Q final,all-zero,false,1,BDD -dynamic -coi
+G3,RG3,requirement,(fire(G0004 | G0005) -> O_SYS_FaultLamp=1) & (fire(G0004) -> O_SYS_StackRed=1),Q final,production preset,false,1,BDD -dynamic -coi
+G3,RG3,requirement,(fire(G0004 | G0005) -> O_SYS_FaultLamp=1) & (fire(G0004) -> O_SYS_StackRed=1),Q final+annotations,all-zero,true,,BDD -dynamic -coi
+G3,RG3,requirement,(fire(G0004 | G0005) -> O_SYS_FaultLamp=1) & (fire(G0004) -> O_SYS_StackRed=1),Q final+annotations,production preset,true,,BDD -dynamic -coi
+G3,NG3_0,negated control,fire(G0004 | G0005) -> !(O_SYS_FaultLamp=1),Q,all-zero,false,1,BDD -dynamic -coi
+G3,NG3_0,negated control,fire(G0004 | G0005) -> !(O_SYS_FaultLamp=1),Q,production preset,false,1,BDD -dynamic -coi
+G3,NG3_0,negated control,fire(G0004 | G0005) -> !(O_SYS_FaultLamp=1),Q final,all-zero,false,1,BDD -dynamic -coi
+G3,NG3_0,negated control,fire(G0004 | G0005) -> !(O_SYS_FaultLamp=1),Q final,production preset,false,1,BDD -dynamic -coi
+G3,NG3_0,negated control,fire(G0004 | G0005) -> !(O_SYS_FaultLamp=1),Q final+annotations,all-zero,false,1,BDD -dynamic -coi
+G3,NG3_0,negated control,fire(G0004 | G0005) -> !(O_SYS_FaultLamp=1),Q final+annotations,production preset,false,1,BDD -dynamic -coi
+G3,NG3_1,negated control,fire(G0004) -> !(O_SYS_StackRed=1),Q,all-zero,false,2,BDD -dynamic -coi
+G3,NG3_1,negated control,fire(G0004) -> !(O_SYS_StackRed=1),Q,production preset,false,1,BDD -dynamic -coi
+G3,NG3_1,negated control,fire(G0004) -> !(O_SYS_StackRed=1),Q final,all-zero,false,2,BDD -dynamic -coi
+G3,NG3_1,negated control,fire(G0004) -> !(O_SYS_StackRed=1),Q final,production preset,false,1,BDD -dynamic -coi
+G3,NG3_1,negated control,fire(G0004) -> !(O_SYS_StackRed=1),Q final+annotations,all-zero,false,2,BDD -dynamic -coi
+G3,NG3_1,negated control,fire(G0004) -> !(O_SYS_StackRed=1),Q final+annotations,production preset,false,1,BDD -dynamic -coi
+G4,RG4,requirement,(fire(P0012_OR2) -> M_P_PhaseHold=1),Q,all-zero,true,,BMC een-sorensson
+G4,RG4,requirement,(fire(P0012_OR2) -> M_P_PhaseHold=1),Q,production preset,true,,BDD -dynamic -coi
+G4,RG4,requirement,(fire(P0012_OR2) -> M_P_PhaseHold=1),Q final,all-zero,true,,BMC een-sorensson
+G4,RG4,requirement,(fire(P0012_OR2) -> M_P_PhaseHold=1),Q final,production preset,true,,BDD -dynamic -coi
+G4,RG4,requirement,(fire(P0012_OR2) -> M_P_PhaseHold=1),Q final+annotations,all-zero,true,,BDD -dynamic -coi
+G4,RG4,requirement,(fire(P0012_OR2) -> M_P_PhaseHold=1),Q final+annotations,production preset,true,,BDD -dynamic -coi
+G4,NG4_0,negated control,fire(P0012_OR2) -> !(M_P_PhaseHold=1),Q,all-zero,false,1,BDD -dynamic -coi
+G4,NG4_0,negated control,fire(P0012_OR2) -> !(M_P_PhaseHold=1),Q,production preset,false,1,BDD -dynamic -coi
+G4,NG4_0,negated control,fire(P0012_OR2) -> !(M_P_PhaseHold=1),Q final,all-zero,false,1,BDD -dynamic -coi
+G4,NG4_0,negated control,fire(P0012_OR2) -> !(M_P_PhaseHold=1),Q final,production preset,false,1,BDD -dynamic -coi
+G4,NG4_0,negated control,fire(P0012_OR2) -> !(M_P_PhaseHold=1),Q final+annotations,all-zero,false,1,BDD -dynamic -coi
+G4,NG4_0,negated control,fire(P0012_OR2) -> !(M_P_PhaseHold=1),Q final+annotations,production preset,false,1,BDD -dynamic -coi

@@ -1,0 +1,44 @@
+MODULE main
+VAR
+  in_0 : boolean; -- I_GPackagingFill_bottle_present
+  in_1 : boolean; -- I_GPackagingFill_full
+  in_2 : boolean; -- I_GPackagingFill_start
+  q_v3 : boolean; -- O_GPackagingFill_fill_valve
+  q_v4 : boolean; -- O_GPackagingFill_reject
+  p_v3 : boolean; -- O_GPackagingFill_fill_valve
+  p_v4 : boolean; -- O_GPackagingFill_reject
+DEFINE
+  q_g0 := in_0 & in_2 & !in_1; -- GPackagingFill0001P0
+  q_x0_3 := q_g0 | q_v3;
+  q_g1 := !in_0; -- GPackagingFill0001N0
+  q_x1_3 := !q_g1 & q_x0_3;
+  q_g2 := in_0 & in_1; -- GPackagingFill0001N1
+  q_x2_3 := !q_g2 & q_x1_3;
+  q_g3 := in_0 & !in_1 & !in_2; -- GPackagingFill0001N2
+  q_x3_3 := !q_g3 & q_x2_3;
+  q_g4 := in_2 & !in_0; -- GPackagingFill0002P0
+  q_x4_4 := q_g4 | q_v4;
+  q_g5 := in_0; -- GPackagingFill0002N0
+  q_x5_4 := !q_g5 & q_x4_4;
+  q_g6 := !in_0 & !in_2; -- GPackagingFill0002N1
+  q_x6_4 := !q_g6 & q_x5_4;
+  p_g0 := in_0 & in_2 & !in_1; -- GPackagingFill0001P0__EE2
+  p_x0_3 := p_g0 | p_v3;
+  p_g1 := !in_0; -- GPackagingFill0001N0__EE2
+  p_x1_3 := !p_g1 & p_x0_3;
+  p_g2 := in_0 & in_1; -- GPackagingFill0001N1__EE2
+  p_x2_3 := !p_g2 & p_x1_3;
+  p_g3 := in_0 & !in_1 & !in_2; -- GPackagingFill0001N2__EE2
+  p_x3_3 := !p_g3 & p_x2_3;
+  p_g4 := in_2 & !in_0; -- GPackagingFill0002P0__EE2
+  p_x4_4 := p_g4 | p_v4;
+  p_g5 := in_0; -- GPackagingFill0002N0__EE2
+  p_x5_4 := !p_g5 & p_x4_4;
+  p_g6 := !in_0 & !in_2; -- GPackagingFill0002N1__EE2
+  p_x6_4 := !p_g6 & p_x5_4;
+ASSIGN
+  next(q_v3) := q_x3_3;
+  next(q_v4) := q_x6_4;
+  next(p_v3) := p_x3_3;
+  next(p_v4) := p_x6_4;
+INVARSPEC NAME IND := ((q_v3 <-> p_v3) & (q_v4 <-> p_v4)) -> ((q_x3_3 <-> p_x3_3) & (q_x6_4 <-> p_x6_4))

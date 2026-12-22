@@ -1,0 +1,5 @@
+{
+ "program_label": "function_blocks_safe_fb",
+ "variable_registry": "program/variables.json",
+ "rules_file": "program/rules.json"
+}

@@ -1,0 +1,263 @@
+<?xml version='1.0' encoding='utf-8'?>
+<project xmlns="http://www.plcopen.org/xml/tc6_0201">
+  <fileHeader companyName="" productName="STA-SIWC PLCopen export" productVersion="1" creationDateTime="2026-12-21T00:00:00" />
+  <contentHeader name="water_control_water_control Qfinal" modificationDateTime="2026-12-21T00:00:00">
+    <coordinateInfo>
+      <fbd><scaling x="1" y="1" /></fbd>
+      <ld><scaling x="1" y="1" /></ld>
+      <sfc><scaling x="1" y="1" /></sfc>
+    </coordinateInfo>
+  </contentHeader>
+  <types>
+    <dataTypes />
+    <pous>
+      <pou name="PLC_PRG" pouType="program">
+        <interface>
+          <localVars>
+            <variable name="I_WaterControl_Automatic_Manual_Switch" address="%IX0.0">
+              <type><BOOL /></type>
+            </variable>
+            <variable name="I_WaterControl_Pool_Low_Level_Sensor" address="%IX0.1">
+              <type><BOOL /></type>
+            </variable>
+            <variable name="I_WaterControl_Start_Button" address="%IX0.2">
+              <type><BOOL /></type>
+            </variable>
+            <variable name="I_WaterControl_Stop_Button" address="%IX0.3">
+              <type><BOOL /></type>
+            </variable>
+            <variable name="I_WaterControl_Tank_High_Level_Sensor" address="%IX0.4">
+              <type><BOOL /></type>
+            </variable>
+            <variable name="I_WaterControl_Tank_Low_Level_Sensor" address="%IX0.5">
+              <type><BOOL /></type>
+            </variable>
+            <variable name="O_WaterControl_Water_Pump" address="%QX0.0">
+              <type><BOOL /></type>
+            </variable>
+          </localVars>
+        </interface>
+        <body>
+          <LD>
+            <leftPowerRail localId="0">
+              <position x="0" y="0" />
+              <connectionPointOut formalParameter="none" />
+            </leftPowerRail>
+            <comment localId="1" height="0" width="0">
+              <position x="0" y="100" />
+              <content>
+                <xhtml xmlns="http://www.w3.org/1999/xhtml">R WaterControl0002P0__EE2 WaterControl0002P1__EE2</xhtml>
+              </content>
+            </comment>
+            <vendorElement localId="2">
+              <position x="0" y="100" />
+              <alternativeText><xhtml xmlns="http://www.w3.org/1999/xhtml" /></alternativeText>
+              <addData>
+                <data name="http://www.3s-software.com/plcopenxml/fbdelementtype" handleUnknown="implementation">
+                  <ElementType xmlns="">networktitle</ElementType>
+                </data>
+              </addData>
+            </vendorElement>
+            <contact localId="3" negated="true" storage="none" edge="none">
+              <position x="180" y="120" />
+              <connectionPointIn><connection refLocalId="0" /></connectionPointIn>
+              <connectionPointOut />
+              <variable>I_WaterControl_Pool_Low_Level_Sensor</variable>
+            </contact>
+            <contact localId="4" negated="false" storage="none" edge="none">
+              <position x="180" y="200" />
+              <connectionPointIn><connection refLocalId="0" /></connectionPointIn>
+              <connectionPointOut />
+              <variable>I_WaterControl_Pool_Low_Level_Sensor</variable>
+            </contact>
+            <contact localId="5" negated="false" storage="none" edge="none">
+              <position x="360" y="200" />
+              <connectionPointIn><connection refLocalId="4" /></connectionPointIn>
+              <connectionPointOut />
+              <variable>I_WaterControl_Stop_Button</variable>
+            </contact>
+            <coil localId="6" negated="false" storage="reset">
+              <position x="540" y="120" />
+              <connectionPointIn><connection refLocalId="3" /><connection refLocalId="5" /></connectionPointIn>
+              <connectionPointOut />
+              <variable>O_WaterControl_Water_Pump</variable>
+            </coil>
+            <comment localId="7" height="0" width="0">
+              <position x="0" y="360" />
+              <content>
+                <xhtml xmlns="http://www.w3.org/1999/xhtml">S WaterControl0001P0__EE2__PRV1_1 WaterControl0001P1__EE2__PRV1_1 WaterControl0001P2__EE2__PRV1_1</xhtml>
+              </content>
+            </comment>
+            <vendorElement localId="8">
+              <position x="0" y="360" />
+              <alternativeText><xhtml xmlns="http://www.w3.org/1999/xhtml" /></alternativeText>
+              <addData>
+                <data name="http://www.3s-software.com/plcopenxml/fbdelementtype" handleUnknown="implementation">
+                  <ElementType xmlns="">networktitle</ElementType>
+                </data>
+              </addData>
+            </vendorElement>
+            <contact localId="9" negated="false" storage="none" edge="none">
+              <position x="180" y="380" />
+              <connectionPointIn><connection refLocalId="0" /></connectionPointIn>
+              <connectionPointOut />
+              <variable>I_WaterControl_Automatic_Manual_Switch</variable>
+            </contact>
+            <contact localId="10" negated="false" storage="none" edge="none">
+              <position x="360" y="380" />
+              <connectionPointIn><connection refLocalId="9" /></connectionPointIn>
+              <connectionPointOut />
+              <variable>I_WaterControl_Pool_Low_Level_Sensor</variable>
+            </contact>
+            <contact localId="11" negated="true" storage="none" edge="none">
+              <position x="540" y="380" />
+              <connectionPointIn><connection refLocalId="10" /></connectionPointIn>
+              <connectionPointOut />
+              <variable>I_WaterControl_Stop_Button</variable>
+            </contact>
+            <contact localId="12" negated="true" storage="none" edge="none">
+              <position x="720" y="380" />
+              <connectionPointIn><connection refLocalId="11" /></connectionPointIn>
+              <connectionPointOut />
+              <variable>I_WaterControl_Tank_High_Level_Sensor</variable>
+            </contact>
+            <contact localId="13" negated="true" storage="none" edge="none">
+              <position x="900" y="380" />
+              <connectionPointIn><connection refLocalId="12" /></connectionPointIn>
+              <connectionPointOut />
+              <variable>I_WaterControl_Tank_Low_Level_Sensor</variable>
+            </contact>
+            <contact localId="14" negated="true" storage="none" edge="none">
+              <position x="180" y="460" />
+              <connectionPointIn><connection refLocalId="0" /></connectionPointIn>
+              <connectionPointOut />
+              <variable>I_WaterControl_Automatic_Manual_Switch</variable>
+            </contact>
+            <contact localId="15" negated="false" storage="none" edge="none">
+              <position x="360" y="460" />
+              <connectionPointIn><connection refLocalId="14" /></connectionPointIn>
+              <connectionPointOut />
+              <variable>I_WaterControl_Pool_Low_Level_Sensor</variable>
+            </contact>
+            <contact localId="16" negated="false" storage="none" edge="none">
+              <position x="540" y="460" />
+              <connectionPointIn><connection refLocalId="15" /></connectionPointIn>
+              <connectionPointOut />
+              <variable>I_WaterControl_Start_Button</variable>
+            </contact>
+            <contact localId="17" negated="true" storage="none" edge="none">
+              <position x="720" y="460" />
+              <connectionPointIn><connection refLocalId="16" /></connectionPointIn>
+              <connectionPointOut />
+              <variable>I_WaterControl_Stop_Button</variable>
+            </contact>
+            <contact localId="18" negated="true" storage="none" edge="none">
+              <position x="900" y="460" />
+              <connectionPointIn><connection refLocalId="17" /></connectionPointIn>
+              <connectionPointOut />
+              <variable>I_WaterControl_Tank_High_Level_Sensor</variable>
+            </contact>
+            <contact localId="19" negated="false" storage="none" edge="none">
+              <position x="180" y="540" />
+              <connectionPointIn><connection refLocalId="0" /></connectionPointIn>
+              <connectionPointOut />
+              <variable>I_WaterControl_Automatic_Manual_Switch</variable>
+            </contact>
+            <contact localId="20" negated="false" storage="none" edge="none">
+              <position x="360" y="540" />
+              <connectionPointIn><connection refLocalId="19" /></connectionPointIn>
+              <connectionPointOut />
+              <variable>I_WaterControl_Pool_Low_Level_Sensor</variable>
+            </contact>
+            <contact localId="21" negated="false" storage="none" edge="none">
+              <position x="540" y="540" />
+              <connectionPointIn><connection refLocalId="20" /></connectionPointIn>
+              <connectionPointOut />
+              <variable>I_WaterControl_Start_Button</variable>
+            </contact>
+            <contact localId="22" negated="true" storage="none" edge="none">
+              <position x="720" y="540" />
+              <connectionPointIn><connection refLocalId="21" /></connectionPointIn>
+              <connectionPointOut />
+              <variable>I_WaterControl_Stop_Button</variable>
+            </contact>
+            <contact localId="23" negated="true" storage="none" edge="none">
+              <position x="900" y="540" />
+              <connectionPointIn><connection refLocalId="22" /></connectionPointIn>
+              <connectionPointOut />
+              <variable>I_WaterControl_Tank_High_Level_Sensor</variable>
+            </contact>
+            <contact localId="24" negated="false" storage="none" edge="none">
+              <position x="1080" y="540" />
+              <connectionPointIn><connection refLocalId="23" /></connectionPointIn>
+              <connectionPointOut />
+              <variable>I_WaterControl_Tank_Low_Level_Sensor</variable>
+            </contact>
+            <coil localId="25" negated="false" storage="set">
+              <position x="1260" y="380" />
+              <connectionPointIn><connection refLocalId="13" /><connection refLocalId="18" /><connection refLocalId="24" /></connectionPointIn>
+              <connectionPointOut />
+              <variable>O_WaterControl_Water_Pump</variable>
+            </coil>
+            <comment localId="26" height="0" width="0">
+              <position x="0" y="700" />
+              <content>
+                <xhtml xmlns="http://www.w3.org/1999/xhtml">R WaterControl0002P2__EE2</xhtml>
+              </content>
+            </comment>
+            <vendorElement localId="27">
+              <position x="0" y="700" />
+              <alternativeText><xhtml xmlns="http://www.w3.org/1999/xhtml" /></alternativeText>
+              <addData>
+                <data name="http://www.3s-software.com/plcopenxml/fbdelementtype" handleUnknown="implementation">
+                  <ElementType xmlns="">networktitle</ElementType>
+                </data>
+              </addData>
+            </vendorElement>
+            <contact localId="28" negated="false" storage="none" edge="none">
+              <position x="180" y="720" />
+              <connectionPointIn><connection refLocalId="0" /></connectionPointIn>
+              <connectionPointOut />
+              <variable>I_WaterControl_Pool_Low_Level_Sensor</variable>
+            </contact>
+            <contact localId="29" negated="true" storage="none" edge="none">
+              <position x="360" y="720" />
+              <connectionPointIn><connection refLocalId="28" /></connectionPointIn>
+              <connectionPointOut />
+              <variable>I_WaterControl_Stop_Button</variable>
+            </contact>
+            <contact localId="30" negated="false" storage="none" edge="none">
+              <position x="540" y="720" />
+              <connectionPointIn><connection refLocalId="29" /></connectionPointIn>
+              <connectionPointOut />
+              <variable>I_WaterControl_Tank_High_Level_Sensor</variable>
+            </contact>
+            <coil localId="31" negated="false" storage="reset">
+              <position x="720" y="720" />
+              <connectionPointIn><connection refLocalId="30" /></connectionPointIn>
+              <connectionPointOut />
+              <variable>O_WaterControl_Water_Pump</variable>
+            </coil>
+            <rightPowerRail localId="2147483646">
+              <position x="0" y="0" />
+              <connectionPointIn />
+            </rightPowerRail>
+          </LD>
+        </body>
+        <addData>
+          <data name="http://www.3s-software.com/plcopenxml/objectid" handleUnknown="discard">
+            <ObjectId>75b1f31d-979f-5c3c-ac91-7ccb9fa6561c</ObjectId>
+          </data>
+        </addData>
+      </pou>
+    </pous>
+  </types>
+  <instances>
+    <configurations />
+  </instances>
+  <addData>
+    <data name="http://www.3s-software.com/plcopenxml/projectstructure" handleUnknown="discard">
+      <ProjectStructure><Object Name="PLC_PRG" ObjectId="75b1f31d-979f-5c3c-ac91-7ccb9fa6561c" /></ProjectStructure>
+    </data>
+  </addData>
+</project>

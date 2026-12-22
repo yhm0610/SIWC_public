@@ -1,0 +1,16 @@
+[
+ {
+  "group": "A",
+  "rule_i": "GTimerLatchMix0001P0__EE2",
+  "rule_j": "GTimerLatchMix0002P0__EE2",
+  "original_rule_i": "GTimerLatchMix0001P0",
+  "original_rule_j": "GTimerLatchMix0002P0",
+  "value_kind": "opp",
+  "variables": {
+   "O_GTimerLatchMix_Alarm": [
+    1,
+    0
+   ]
+  }
+ }
+]

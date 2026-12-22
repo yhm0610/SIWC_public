@@ -1,0 +1,82 @@
+{
+ "program": "s15a_g_traffic_light_g_traffic_light_clean",
+ "version": "v1",
+ "module_order": [
+  "GTrafficLightC"
+ ],
+ "rule_count": 5,
+ "rules": [
+  {
+   "id": "GTrafficLightC0001P0",
+   "module": "GTrafficLightC",
+   "title": "OUT ns_green @rung1",
+   "guard": "(!I_GTrafficLightC_ew_req & I_GTrafficLightC_ns_req)",
+   "reads": [
+    "I_GTrafficLightC_ew_req=0",
+    "I_GTrafficLightC_ns_req"
+   ],
+   "writes": [
+    "O_GTrafficLightC_ns_green:=1"
+   ],
+   "action": "O_GTrafficLightC_ns_green := 1",
+   "note": "source=OUT ns_green; arm=energise"
+  },
+  {
+   "id": "GTrafficLightC0001N0",
+   "module": "GTrafficLightC",
+   "title": "OUT ns_green @rung1",
+   "guard": "(I_GTrafficLightC_ew_req)",
+   "reads": [
+    "I_GTrafficLightC_ew_req"
+   ],
+   "writes": [
+    "O_GTrafficLightC_ns_green:=0"
+   ],
+   "action": "O_GTrafficLightC_ns_green := 0",
+   "note": "source=OUT ns_green; arm=de-energise"
+  },
+  {
+   "id": "GTrafficLightC0001N1",
+   "module": "GTrafficLightC",
+   "title": "OUT ns_green @rung1",
+   "guard": "(!I_GTrafficLightC_ew_req & !I_GTrafficLightC_ns_req)",
+   "reads": [
+    "I_GTrafficLightC_ew_req=0",
+    "I_GTrafficLightC_ns_req=0"
+   ],
+   "writes": [
+    "O_GTrafficLightC_ns_green:=0"
+   ],
+   "action": "O_GTrafficLightC_ns_green := 0",
+   "note": "source=OUT ns_green; arm=de-energise"
+  },
+  {
+   "id": "GTrafficLightC0002P0",
+   "module": "GTrafficLightC",
+   "title": "OUT ew_green @rung2",
+   "guard": "(I_GTrafficLightC_ew_req)",
+   "reads": [
+    "I_GTrafficLightC_ew_req"
+   ],
+   "writes": [
+    "O_GTrafficLightC_ew_green:=1"
+   ],
+   "action": "O_GTrafficLightC_ew_green := 1",
+   "note": "source=OUT ew_green; arm=energise"
+  },
+  {
+   "id": "GTrafficLightC0002N0",
+   "module": "GTrafficLightC",
+   "title": "OUT ew_green @rung2",
+   "guard": "(!I_GTrafficLightC_ew_req)",
+   "reads": [
+    "I_GTrafficLightC_ew_req=0"
+   ],
+   "writes": [
+    "O_GTrafficLightC_ew_green:=0"
+   ],
+   "action": "O_GTrafficLightC_ew_green := 0",
+   "note": "source=OUT ew_green; arm=de-energise"
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "program": "S13_l5sharp_ComplexType_ComplexType_Logic",
+ "annotations": false,
+ "configuration": {
+  "coupling": "sequential",
+  "scope": "full",
+  "method": "priority",
+  "placement": "virtual"
+ },
+ "compacted": true,
+ "semantics": "D1-D6: one pass in list order, rules hold their value when the guard is false",
+ "variables": [
+  {
+   "name": "I_ComplextypeLog_CMP_EQU_Config_LocalArray_0",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_ComplextypeLog_InOutTest_BoolMember",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "M_ComplextypeLog_InOutArray_0",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_ComplextypeLog_InputTest",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_ComplextypeLog_LocalArray_2",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_ComplextypeLog_LocalBool",
+   "class": "internal",
+   "auxiliary": null
+  }
+ ],
+ "rules": [
+  {
+   "rule_id": "ComplextypeLog0000P0",
+   "original_rule_id": "ComplextypeLog0000P0",
+   "role": "T",
+   "scan_kind": null,
+   "order_key": [
+    0,
+    0,
+    0
+   ],
+   "reads": {},
+   "writes": {
+    "M_ComplextypeLog_InputTest": 1
+   }
+  },
+  {
+   "rule_id": "ComplextypeLog0001P0",
+   "original_rule_id": "ComplextypeLog0001P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    1,
+    0,
+    1
+   ],
+   "reads": {
+    "I_ComplextypeLog_InOutTest_BoolMember": 1
+   },
+   "writes": {
+    "M_ComplextypeLog_LocalBool": 1
+   }
+  },
+  {
+   "rule_id": "ComplextypeLog0002P0",
+   "original_rule_id": "ComplextypeLog0002P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    2,
+    0,
+    2
+   ],
+   "reads": {
+    "I_ComplextypeLog_CMP_EQU_Config_LocalArray_0": 1
+   },
+   "writes": {
+    "M_ComplextypeLog_InOutArray_0": 1
+   }
+  },
+  {
+   "rule_id": "ComplextypeLog0003P0",
+   "original_rule_id": "ComplextypeLog0003P0",
+   "role": "T",
+   "scan_kind": null,
+   "order_key": [
+    3,
+    0,
+    3
+   ],
+   "reads": {},
+   "writes": {
+    "M_ComplextypeLog_LocalArray_2": 1
+   }
+  }
+ ]
+}

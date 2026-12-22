@@ -1,0 +1,22 @@
+{
+ "program": "S13_l5sharp_Test_NProgram_Fault",
+ "version": "v1",
+ "module_order": [
+  "NprogramFault"
+ ],
+ "rule_count": 1,
+ "rules": [
+  {
+   "id": "NprogramFault0000P0",
+   "module": "NprogramFault",
+   "title": "WORD_WRITE SimpleULint @rung0",
+   "guard": "TRUE",
+   "reads": [],
+   "writes": [
+    "M_NprogramFault_SimpleULint:=1"
+   ],
+   "action": "M_NprogramFault_SimpleULint := 1",
+   "note": "routine=Fault; rung=0; source=WORD_WRITE SimpleULint; arm=energise; mov_src=L1M1:1:C.Ch0Config.HighSignal"
+  }
+ ]
+}

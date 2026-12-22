@@ -1,0 +1,168 @@
+{
+ "program": "motor_interlock_motorinterlock",
+ "version": "v1",
+ "module_order": [
+  "Motorinterlock"
+ ],
+ "rule_count": 10,
+ "rules": [
+  {
+   "id": "Motorinterlock0001P0",
+   "module": "Motorinterlock",
+   "title": "OUT Motor_Forward @rung1",
+   "guard": "(!O_Motorinterlock_Motor_Reverse & !I_Motorinterlock_OL_Trip & I_Motorinterlock_Start_Fwd & !I_Motorinterlock_Stop)",
+   "reads": [
+    "O_Motorinterlock_Motor_Reverse=0",
+    "I_Motorinterlock_OL_Trip=0",
+    "I_Motorinterlock_Start_Fwd",
+    "I_Motorinterlock_Stop=0"
+   ],
+   "writes": [
+    "O_Motorinterlock_Motor_Forward:=1"
+   ],
+   "action": "O_Motorinterlock_Motor_Forward := 1",
+   "note": "source=OUT Motor_Forward; arm=energise"
+  },
+  {
+   "id": "Motorinterlock0001N0",
+   "module": "Motorinterlock",
+   "title": "OUT Motor_Forward @rung1",
+   "guard": "(O_Motorinterlock_Motor_Reverse)",
+   "reads": [
+    "O_Motorinterlock_Motor_Reverse"
+   ],
+   "writes": [
+    "O_Motorinterlock_Motor_Forward:=0"
+   ],
+   "action": "O_Motorinterlock_Motor_Forward := 0",
+   "note": "source=OUT Motor_Forward; arm=de-energise"
+  },
+  {
+   "id": "Motorinterlock0001N1",
+   "module": "Motorinterlock",
+   "title": "OUT Motor_Forward @rung1",
+   "guard": "(!O_Motorinterlock_Motor_Reverse & I_Motorinterlock_OL_Trip)",
+   "reads": [
+    "O_Motorinterlock_Motor_Reverse=0",
+    "I_Motorinterlock_OL_Trip"
+   ],
+   "writes": [
+    "O_Motorinterlock_Motor_Forward:=0"
+   ],
+   "action": "O_Motorinterlock_Motor_Forward := 0",
+   "note": "source=OUT Motor_Forward; arm=de-energise"
+  },
+  {
+   "id": "Motorinterlock0001N2",
+   "module": "Motorinterlock",
+   "title": "OUT Motor_Forward @rung1",
+   "guard": "(!O_Motorinterlock_Motor_Reverse & !I_Motorinterlock_OL_Trip & !I_Motorinterlock_Start_Fwd)",
+   "reads": [
+    "O_Motorinterlock_Motor_Reverse=0",
+    "I_Motorinterlock_OL_Trip=0",
+    "I_Motorinterlock_Start_Fwd=0"
+   ],
+   "writes": [
+    "O_Motorinterlock_Motor_Forward:=0"
+   ],
+   "action": "O_Motorinterlock_Motor_Forward := 0",
+   "note": "source=OUT Motor_Forward; arm=de-energise"
+  },
+  {
+   "id": "Motorinterlock0001N3",
+   "module": "Motorinterlock",
+   "title": "OUT Motor_Forward @rung1",
+   "guard": "(!O_Motorinterlock_Motor_Reverse & !I_Motorinterlock_OL_Trip & I_Motorinterlock_Start_Fwd & I_Motorinterlock_Stop)",
+   "reads": [
+    "O_Motorinterlock_Motor_Reverse=0",
+    "I_Motorinterlock_OL_Trip=0",
+    "I_Motorinterlock_Start_Fwd",
+    "I_Motorinterlock_Stop"
+   ],
+   "writes": [
+    "O_Motorinterlock_Motor_Forward:=0"
+   ],
+   "action": "O_Motorinterlock_Motor_Forward := 0",
+   "note": "source=OUT Motor_Forward; arm=de-energise"
+  },
+  {
+   "id": "Motorinterlock0002P0",
+   "module": "Motorinterlock",
+   "title": "OUT Motor_Reverse @rung2",
+   "guard": "(!O_Motorinterlock_Motor_Forward & !I_Motorinterlock_OL_Trip & I_Motorinterlock_Start_Rev & !I_Motorinterlock_Stop)",
+   "reads": [
+    "O_Motorinterlock_Motor_Forward=0",
+    "I_Motorinterlock_OL_Trip=0",
+    "I_Motorinterlock_Start_Rev",
+    "I_Motorinterlock_Stop=0"
+   ],
+   "writes": [
+    "O_Motorinterlock_Motor_Reverse:=1"
+   ],
+   "action": "O_Motorinterlock_Motor_Reverse := 1",
+   "note": "source=OUT Motor_Reverse; arm=energise"
+  },
+  {
+   "id": "Motorinterlock0002N0",
+   "module": "Motorinterlock",
+   "title": "OUT Motor_Reverse @rung2",
+   "guard": "(O_Motorinterlock_Motor_Forward)",
+   "reads": [
+    "O_Motorinterlock_Motor_Forward"
+   ],
+   "writes": [
+    "O_Motorinterlock_Motor_Reverse:=0"
+   ],
+   "action": "O_Motorinterlock_Motor_Reverse := 0",
+   "note": "source=OUT Motor_Reverse; arm=de-energise"
+  },
+  {
+   "id": "Motorinterlock0002N1",
+   "module": "Motorinterlock",
+   "title": "OUT Motor_Reverse @rung2",
+   "guard": "(!O_Motorinterlock_Motor_Forward & I_Motorinterlock_OL_Trip)",
+   "reads": [
+    "O_Motorinterlock_Motor_Forward=0",
+    "I_Motorinterlock_OL_Trip"
+   ],
+   "writes": [
+    "O_Motorinterlock_Motor_Reverse:=0"
+   ],
+   "action": "O_Motorinterlock_Motor_Reverse := 0",
+   "note": "source=OUT Motor_Reverse; arm=de-energise"
+  },
+  {
+   "id": "Motorinterlock0002N2",
+   "module": "Motorinterlock",
+   "title": "OUT Motor_Reverse @rung2",
+   "guard": "(!O_Motorinterlock_Motor_Forward & !I_Motorinterlock_OL_Trip & !I_Motorinterlock_Start_Rev)",
+   "reads": [
+    "O_Motorinterlock_Motor_Forward=0",
+    "I_Motorinterlock_OL_Trip=0",
+    "I_Motorinterlock_Start_Rev=0"
+   ],
+   "writes": [
+    "O_Motorinterlock_Motor_Reverse:=0"
+   ],
+   "action": "O_Motorinterlock_Motor_Reverse := 0",
+   "note": "source=OUT Motor_Reverse; arm=de-energise"
+  },
+  {
+   "id": "Motorinterlock0002N3",
+   "module": "Motorinterlock",
+   "title": "OUT Motor_Reverse @rung2",
+   "guard": "(!O_Motorinterlock_Motor_Forward & !I_Motorinterlock_OL_Trip & I_Motorinterlock_Start_Rev & I_Motorinterlock_Stop)",
+   "reads": [
+    "O_Motorinterlock_Motor_Forward=0",
+    "I_Motorinterlock_OL_Trip=0",
+    "I_Motorinterlock_Start_Rev",
+    "I_Motorinterlock_Stop"
+   ],
+   "writes": [
+    "O_Motorinterlock_Motor_Reverse:=0"
+   ],
+   "action": "O_Motorinterlock_Motor_Reverse := 0",
+   "note": "source=OUT Motor_Reverse; arm=de-energise"
+  }
+ ]
+}

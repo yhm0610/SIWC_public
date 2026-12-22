@@ -1,0 +1,186 @@
+{
+ "program": "s15a_g_bus_coupler_changeover_g_bus_coupler_changeover_bomb",
+ "annotations": false,
+ "configuration": {
+  "coupling": "sequential",
+  "scope": "full",
+  "method": "priority",
+  "placement": "virtual"
+ },
+ "compacted": true,
+ "semantics": "D1-D6: one pass in list order, rules hold their value when the guard is false",
+ "variables": [
+  {
+   "name": "I_GBusCouplerCha_incomer_a_healthy",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_GBusCouplerCha_incomer_b_healthy",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_GBusCouplerCha_maint",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "O_GBusCouplerCha_coupler",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "O_GBusCouplerCha_incomer_a",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "O_GBusCouplerCha_incomer_b",
+   "class": "external",
+   "auxiliary": null
+  }
+ ],
+ "rules": [
+  {
+   "rule_id": "GBusCouplerCha0001P0__EE2",
+   "original_rule_id": "GBusCouplerCha0001P0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    0,
+    0,
+    0
+   ],
+   "reads": {
+    "I_GBusCouplerCha_incomer_a_healthy": 1
+   },
+   "writes": {
+    "O_GBusCouplerCha_incomer_a": 1
+   }
+  },
+  {
+   "rule_id": "GBusCouplerCha0001N0__EE2",
+   "original_rule_id": "GBusCouplerCha0001N0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    1,
+    0,
+    1
+   ],
+   "reads": {
+    "I_GBusCouplerCha_incomer_a_healthy": 0
+   },
+   "writes": {
+    "O_GBusCouplerCha_incomer_a": 0
+   }
+  },
+  {
+   "rule_id": "GBusCouplerCha0002P0__EE2",
+   "original_rule_id": "GBusCouplerCha0002P0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    2,
+    0,
+    2
+   ],
+   "reads": {
+    "I_GBusCouplerCha_incomer_b_healthy": 1
+   },
+   "writes": {
+    "O_GBusCouplerCha_incomer_b": 1
+   }
+  },
+  {
+   "rule_id": "GBusCouplerCha0002N0__EE2",
+   "original_rule_id": "GBusCouplerCha0002N0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    3,
+    0,
+    3
+   ],
+   "reads": {
+    "I_GBusCouplerCha_incomer_b_healthy": 0
+   },
+   "writes": {
+    "O_GBusCouplerCha_incomer_b": 0
+   }
+  },
+  {
+   "rule_id": "GBusCouplerCha0003P0__EE2",
+   "original_rule_id": "GBusCouplerCha0003P0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    4,
+    0,
+    4
+   ],
+   "reads": {
+    "I_GBusCouplerCha_incomer_a_healthy": 0,
+    "I_GBusCouplerCha_incomer_b_healthy": 1
+   },
+   "writes": {
+    "O_GBusCouplerCha_coupler": 1
+   }
+  },
+  {
+   "rule_id": "GBusCouplerCha0003P1__EE2",
+   "original_rule_id": "GBusCouplerCha0003P1",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    5,
+    0,
+    5
+   ],
+   "reads": {
+    "I_GBusCouplerCha_incomer_a_healthy": 1,
+    "I_GBusCouplerCha_maint": 1
+   },
+   "writes": {
+    "O_GBusCouplerCha_coupler": 1
+   }
+  },
+  {
+   "rule_id": "GBusCouplerCha0003N0__EE2",
+   "original_rule_id": "GBusCouplerCha0003N0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    6,
+    0,
+    6
+   ],
+   "reads": {
+    "I_GBusCouplerCha_incomer_a_healthy": 0,
+    "I_GBusCouplerCha_incomer_b_healthy": 0
+   },
+   "writes": {
+    "O_GBusCouplerCha_coupler": 0
+   }
+  },
+  {
+   "rule_id": "GBusCouplerCha0003N1__EE2",
+   "original_rule_id": "GBusCouplerCha0003N1",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    7,
+    0,
+    7
+   ],
+   "reads": {
+    "I_GBusCouplerCha_incomer_a_healthy": 1,
+    "I_GBusCouplerCha_maint": 0
+   },
+   "writes": {
+    "O_GBusCouplerCha_coupler": 0
+   }
+  }
+ ]
+}

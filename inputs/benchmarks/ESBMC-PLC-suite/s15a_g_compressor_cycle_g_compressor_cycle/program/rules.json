@@ -1,0 +1,105 @@
+{
+ "program": "s15a_g_compressor_cycle_g_compressor_cycle",
+ "version": "v1",
+ "module_order": [
+  "GCompressorCyc"
+ ],
+ "rule_count": 6,
+ "rules": [
+  {
+   "id": "GCompressorCyc0001P0",
+   "module": "GCompressorCyc",
+   "title": "OUT Load @rung1",
+   "guard": "(O_GCompressorCyc_Load & !I_GCompressorCyc_PressHigh)",
+   "reads": [
+    "O_GCompressorCyc_Load",
+    "I_GCompressorCyc_PressHigh=0"
+   ],
+   "writes": [
+    "O_GCompressorCyc_Load:=1"
+   ],
+   "action": "O_GCompressorCyc_Load := 1",
+   "note": "source=OUT Load; arm=energise"
+  },
+  {
+   "id": "GCompressorCyc0001P1",
+   "module": "GCompressorCyc",
+   "title": "OUT Load @rung1",
+   "guard": "(!O_GCompressorCyc_Load & I_GCompressorCyc_MinOffDone & !I_GCompressorCyc_PressHigh & I_GCompressorCyc_PressLow)",
+   "reads": [
+    "O_GCompressorCyc_Load=0",
+    "I_GCompressorCyc_MinOffDone",
+    "I_GCompressorCyc_PressHigh=0",
+    "I_GCompressorCyc_PressLow"
+   ],
+   "writes": [
+    "O_GCompressorCyc_Load:=1"
+   ],
+   "action": "O_GCompressorCyc_Load := 1",
+   "note": "source=OUT Load; arm=energise"
+  },
+  {
+   "id": "GCompressorCyc0001N0",
+   "module": "GCompressorCyc",
+   "title": "OUT Load @rung1",
+   "guard": "(!O_GCompressorCyc_Load & !I_GCompressorCyc_MinOffDone)",
+   "reads": [
+    "O_GCompressorCyc_Load=0",
+    "I_GCompressorCyc_MinOffDone=0"
+   ],
+   "writes": [
+    "O_GCompressorCyc_Load:=0"
+   ],
+   "action": "O_GCompressorCyc_Load := 0",
+   "note": "source=OUT Load; arm=de-energise"
+  },
+  {
+   "id": "GCompressorCyc0001N1",
+   "module": "GCompressorCyc",
+   "title": "OUT Load @rung1",
+   "guard": "(!O_GCompressorCyc_Load & I_GCompressorCyc_MinOffDone & !I_GCompressorCyc_PressLow)",
+   "reads": [
+    "O_GCompressorCyc_Load=0",
+    "I_GCompressorCyc_MinOffDone",
+    "I_GCompressorCyc_PressLow=0"
+   ],
+   "writes": [
+    "O_GCompressorCyc_Load:=0"
+   ],
+   "action": "O_GCompressorCyc_Load := 0",
+   "note": "source=OUT Load; arm=de-energise"
+  },
+  {
+   "id": "GCompressorCyc0001N2",
+   "module": "GCompressorCyc",
+   "title": "OUT Load @rung1",
+   "guard": "(O_GCompressorCyc_Load & I_GCompressorCyc_PressHigh)",
+   "reads": [
+    "O_GCompressorCyc_Load",
+    "I_GCompressorCyc_PressHigh"
+   ],
+   "writes": [
+    "O_GCompressorCyc_Load:=0"
+   ],
+   "action": "O_GCompressorCyc_Load := 0",
+   "note": "source=OUT Load; arm=de-energise"
+  },
+  {
+   "id": "GCompressorCyc0001N3",
+   "module": "GCompressorCyc",
+   "title": "OUT Load @rung1",
+   "guard": "(!O_GCompressorCyc_Load & I_GCompressorCyc_MinOffDone & I_GCompressorCyc_PressHigh & I_GCompressorCyc_PressLow)",
+   "reads": [
+    "O_GCompressorCyc_Load=0",
+    "I_GCompressorCyc_MinOffDone",
+    "I_GCompressorCyc_PressHigh",
+    "I_GCompressorCyc_PressLow"
+   ],
+   "writes": [
+    "O_GCompressorCyc_Load:=0"
+   ],
+   "action": "O_GCompressorCyc_Load := 0",
+   "note": "source=OUT Load; arm=de-energise"
+  }
+ ]
+}

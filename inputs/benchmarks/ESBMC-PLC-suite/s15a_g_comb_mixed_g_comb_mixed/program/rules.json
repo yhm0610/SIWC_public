@@ -1,0 +1,87 @@
+{
+ "program": "s15a_g_comb_mixed_g_comb_mixed",
+ "version": "v1",
+ "module_order": [
+  "GCombMixed"
+ ],
+ "rule_count": 5,
+ "rules": [
+  {
+   "id": "GCombMixed0001P0",
+   "module": "GCombMixed",
+   "title": "OUT Y @rung1",
+   "guard": "(I_GCombMixed_A & !I_GCombMixed_B)",
+   "reads": [
+    "I_GCombMixed_A",
+    "I_GCombMixed_B=0"
+   ],
+   "writes": [
+    "O_GCombMixed_Y:=1"
+   ],
+   "action": "O_GCombMixed_Y := 1",
+   "note": "source=OUT Y; arm=energise"
+  },
+  {
+   "id": "GCombMixed0001P1",
+   "module": "GCombMixed",
+   "title": "OUT Y @rung1",
+   "guard": "(!I_GCombMixed_A & I_GCombMixed_C)",
+   "reads": [
+    "I_GCombMixed_A=0",
+    "I_GCombMixed_C"
+   ],
+   "writes": [
+    "O_GCombMixed_Y:=1"
+   ],
+   "action": "O_GCombMixed_Y := 1",
+   "note": "source=OUT Y; arm=energise"
+  },
+  {
+   "id": "GCombMixed0001P2",
+   "module": "GCombMixed",
+   "title": "OUT Y @rung1",
+   "guard": "(I_GCombMixed_A & I_GCombMixed_B & I_GCombMixed_C)",
+   "reads": [
+    "I_GCombMixed_A",
+    "I_GCombMixed_B",
+    "I_GCombMixed_C"
+   ],
+   "writes": [
+    "O_GCombMixed_Y:=1"
+   ],
+   "action": "O_GCombMixed_Y := 1",
+   "note": "source=OUT Y; arm=energise"
+  },
+  {
+   "id": "GCombMixed0001N0",
+   "module": "GCombMixed",
+   "title": "OUT Y @rung1",
+   "guard": "(!I_GCombMixed_A & !I_GCombMixed_C)",
+   "reads": [
+    "I_GCombMixed_A=0",
+    "I_GCombMixed_C=0"
+   ],
+   "writes": [
+    "O_GCombMixed_Y:=0"
+   ],
+   "action": "O_GCombMixed_Y := 0",
+   "note": "source=OUT Y; arm=de-energise"
+  },
+  {
+   "id": "GCombMixed0001N1",
+   "module": "GCombMixed",
+   "title": "OUT Y @rung1",
+   "guard": "(I_GCombMixed_A & I_GCombMixed_B & !I_GCombMixed_C)",
+   "reads": [
+    "I_GCombMixed_A",
+    "I_GCombMixed_B",
+    "I_GCombMixed_C=0"
+   ],
+   "writes": [
+    "O_GCombMixed_Y:=0"
+   ],
+   "action": "O_GCombMixed_Y := 0",
+   "note": "source=OUT Y; arm=de-energise"
+  }
+ ]
+}

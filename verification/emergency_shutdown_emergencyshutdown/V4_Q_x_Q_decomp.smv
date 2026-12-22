@@ -1,0 +1,81 @@
+MODULE main
+VAR
+  in_0 : boolean; -- I_Emergencyshutd_High_Pressure_Alarm
+  in_1 : boolean; -- I_Emergencyshutd_High_Temp_Alarm
+  in_2 : boolean; -- I_Emergencyshutd_Manual_ESD
+  in_3 : boolean; -- I_Emergencyshutd_Reset_Command
+  q_v4 : boolean; -- M_Emergencyshutd_ESD_Latch
+  q_v5 : boolean; -- O_Emergencyshutd_Alarm_Active
+  q_v6 : boolean; -- O_Emergencyshutd_ESD_Valve_Closed
+  q_v7 : boolean; -- O_Emergencyshutd_Process_Shutdown
+  p_v4 : boolean; -- M_Emergencyshutd_ESD_Latch
+  p_v5 : boolean; -- O_Emergencyshutd_Alarm_Active
+  p_v6 : boolean; -- O_Emergencyshutd_ESD_Valve_Closed
+  p_v7 : boolean; -- O_Emergencyshutd_Process_Shutdown
+  p_v8 : boolean; -- M_NORM_AUX_0001
+  p_v9 : boolean; -- M_NORM_AUX_0002
+DEFINE
+  q_g0 := in_0; -- Emergencyshutd0001P0
+  q_x0_4 := q_g0 | q_v4;
+  q_g1 := in_1; -- Emergencyshutd0002P0
+  q_x1_4 := q_g1 | q_x0_4;
+  q_g2 := in_2; -- Emergencyshutd0003P0
+  q_x2_4 := q_g2 | q_x1_4;
+  q_g3 := in_3 & !in_0 & !in_1; -- Emergencyshutd0004P0
+  q_x3_4 := !q_g3 & q_x2_4;
+  q_g4 := q_x3_4; -- Emergencyshutd0005P0
+  q_x4_6 := q_g4 | q_v6;
+  q_g5 := !q_x3_4; -- Emergencyshutd0005N0
+  q_x5_6 := !q_g5 & q_x4_6;
+  q_g6 := q_x3_4; -- Emergencyshutd0006P0
+  q_x6_7 := q_g6 | q_v7;
+  q_g7 := !q_x3_4; -- Emergencyshutd0006N0
+  q_x7_7 := !q_g7 & q_x6_7;
+  q_g8 := in_0; -- Emergencyshutd0007P0
+  q_x8_5 := q_g8 | q_v5;
+  q_g9 := !in_0; -- Emergencyshutd0007N0
+  q_x9_5 := !q_g9 & q_x8_5;
+  p_g0 := in_0; -- Emergencyshutd0001P0
+  p_x0_4 := p_g0 | p_v4;
+  p_g1 := in_1; -- Emergencyshutd0002P0
+  p_x1_4 := p_g1 | p_x0_4;
+  p_g2 := in_2; -- Emergencyshutd0003P0
+  p_x2_4 := p_g2 | p_x1_4;
+  p_g3 := in_3 & !in_0 & !in_1; -- Emergencyshutd0004P0
+  p_x3_4 := !p_g3 & p_x2_4;
+  p_g4 := p_x3_4; -- Emergencyshutd0005P0
+  p_x4_6 := p_g4 | p_v6;
+  p_g5 := !p_x3_4; -- Emergencyshutd0005N0
+  p_x5_6 := !p_g5 & p_x4_6;
+  p_g6 := p_x3_4; -- Emergencyshutd0006P0
+  p_x6_7 := p_g6 | p_v7;
+  p_g7 := !p_x3_4; -- Emergencyshutd0006N0
+  p_x7_7 := !p_g7 & p_x6_7;
+  p_g8 := in_0; -- Emergencyshutd0007P0__EE1
+  p_g9 := p_g8; -- Emergencyshutd0007P0__EE2
+  p_x9_5 := p_g9 | p_v5;
+  p_g10 := !in_0; -- Emergencyshutd0007N0__EE1
+  p_g11 := p_g10; -- Emergencyshutd0007N0__EE2
+  p_x11_5 := !p_g11 & p_x9_5;
+ASSIGN
+  init(q_v4) := FALSE;
+  next(q_v4) := q_x3_4;
+  init(q_v5) := FALSE;
+  next(q_v5) := q_x9_5;
+  init(q_v6) := FALSE;
+  next(q_v6) := q_x5_6;
+  init(q_v7) := FALSE;
+  next(q_v7) := q_x7_7;
+  init(p_v4) := FALSE;
+  next(p_v4) := p_x3_4;
+  init(p_v5) := FALSE;
+  next(p_v5) := p_x11_5;
+  init(p_v6) := FALSE;
+  next(p_v6) := p_x5_6;
+  init(p_v7) := FALSE;
+  next(p_v7) := p_x7_7;
+  init(p_v8) := FALSE;
+  next(p_v8) := p_g8;
+  init(p_v9) := FALSE;
+  next(p_v9) := p_g10;
+INVARSPEC NAME V4 := (q_x9_5 <-> p_x11_5) & (q_x5_6 <-> p_x5_6) & (q_x7_7 <-> p_x7_7)

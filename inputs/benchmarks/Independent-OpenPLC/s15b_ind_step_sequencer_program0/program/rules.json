@@ -1,0 +1,285 @@
+{
+ "program": "s15b_ind_step_sequencer_program0",
+ "version": "v1",
+ "module_order": [
+  "Program0"
+ ],
+ "rule_count": 18,
+ "rules": [
+  {
+   "id": "Program00001P0",
+   "module": "Program0",
+   "title": "OUT St0 @rung1",
+   "guard": "(I_Program0_B2)",
+   "reads": [
+    "I_Program0_B2"
+   ],
+   "writes": [
+    "M_Program0_St0:=1"
+   ],
+   "action": "M_Program0_St0 := 1",
+   "note": "source=OUT St0; arm=energise"
+  },
+  {
+   "id": "Program00001P1",
+   "module": "Program0",
+   "title": "OUT St0 @rung1",
+   "guard": "(!I_Program0_B2 & !M_Program0_St1 & !M_Program0_St2)",
+   "reads": [
+    "I_Program0_B2=0",
+    "M_Program0_St1=0",
+    "M_Program0_St2=0"
+   ],
+   "writes": [
+    "M_Program0_St0:=1"
+   ],
+   "action": "M_Program0_St0 := 1",
+   "note": "source=OUT St0; arm=energise"
+  },
+  {
+   "id": "Program00001N0",
+   "module": "Program0",
+   "title": "OUT St0 @rung1",
+   "guard": "(!I_Program0_B2 & M_Program0_St1)",
+   "reads": [
+    "I_Program0_B2=0",
+    "M_Program0_St1"
+   ],
+   "writes": [
+    "M_Program0_St0:=0"
+   ],
+   "action": "M_Program0_St0 := 0",
+   "note": "source=OUT St0; arm=de-energise"
+  },
+  {
+   "id": "Program00001N1",
+   "module": "Program0",
+   "title": "OUT St0 @rung1",
+   "guard": "(!I_Program0_B2 & !M_Program0_St1 & M_Program0_St2)",
+   "reads": [
+    "I_Program0_B2=0",
+    "M_Program0_St1=0",
+    "M_Program0_St2"
+   ],
+   "writes": [
+    "M_Program0_St0:=0"
+   ],
+   "action": "M_Program0_St0 := 0",
+   "note": "source=OUT St0; arm=de-energise"
+  },
+  {
+   "id": "Program00002P0",
+   "module": "Program0",
+   "title": "OUT St1 @rung2",
+   "guard": "(I_Program0_B1 & !I_Program0_B2 & M_Program0_St0 & !M_Program0_St1)",
+   "reads": [
+    "I_Program0_B1",
+    "I_Program0_B2=0",
+    "M_Program0_St0",
+    "M_Program0_St1=0"
+   ],
+   "writes": [
+    "M_Program0_St1:=1"
+   ],
+   "action": "M_Program0_St1 := 1",
+   "note": "source=OUT St1; arm=energise"
+  },
+  {
+   "id": "Program00002P1",
+   "module": "Program0",
+   "title": "OUT St1 @rung2",
+   "guard": "(!I_Program0_B1 & !I_Program0_B2 & M_Program0_St1)",
+   "reads": [
+    "I_Program0_B1=0",
+    "I_Program0_B2=0",
+    "M_Program0_St1"
+   ],
+   "writes": [
+    "M_Program0_St1:=1"
+   ],
+   "action": "M_Program0_St1 := 1",
+   "note": "source=OUT St1; arm=energise"
+  },
+  {
+   "id": "Program00002P2",
+   "module": "Program0",
+   "title": "OUT St1 @rung2",
+   "guard": "(I_Program0_B1 & !I_Program0_B2 & !M_Program0_St0 & M_Program0_St1)",
+   "reads": [
+    "I_Program0_B1",
+    "I_Program0_B2=0",
+    "M_Program0_St0=0",
+    "M_Program0_St1"
+   ],
+   "writes": [
+    "M_Program0_St1:=1"
+   ],
+   "action": "M_Program0_St1 := 1",
+   "note": "source=OUT St1; arm=energise"
+  },
+  {
+   "id": "Program00002P3",
+   "module": "Program0",
+   "title": "OUT St1 @rung2",
+   "guard": "(I_Program0_B1 & !I_Program0_B2 & M_Program0_St0 & M_Program0_St1)",
+   "reads": [
+    "I_Program0_B1",
+    "I_Program0_B2=0",
+    "M_Program0_St0",
+    "M_Program0_St1"
+   ],
+   "writes": [
+    "M_Program0_St1:=1"
+   ],
+   "action": "M_Program0_St1 := 1",
+   "note": "source=OUT St1; arm=energise"
+  },
+  {
+   "id": "Program00002N0",
+   "module": "Program0",
+   "title": "OUT St1 @rung2",
+   "guard": "(!I_Program0_B1 & !M_Program0_St1)",
+   "reads": [
+    "I_Program0_B1=0",
+    "M_Program0_St1=0"
+   ],
+   "writes": [
+    "M_Program0_St1:=0"
+   ],
+   "action": "M_Program0_St1 := 0",
+   "note": "source=OUT St1; arm=de-energise"
+  },
+  {
+   "id": "Program00002N1",
+   "module": "Program0",
+   "title": "OUT St1 @rung2",
+   "guard": "(I_Program0_B1 & I_Program0_B2)",
+   "reads": [
+    "I_Program0_B1",
+    "I_Program0_B2"
+   ],
+   "writes": [
+    "M_Program0_St1:=0"
+   ],
+   "action": "M_Program0_St1 := 0",
+   "note": "source=OUT St1; arm=de-energise"
+  },
+  {
+   "id": "Program00002N2",
+   "module": "Program0",
+   "title": "OUT St1 @rung2",
+   "guard": "(!I_Program0_B1 & I_Program0_B2 & M_Program0_St1)",
+   "reads": [
+    "I_Program0_B1=0",
+    "I_Program0_B2",
+    "M_Program0_St1"
+   ],
+   "writes": [
+    "M_Program0_St1:=0"
+   ],
+   "action": "M_Program0_St1 := 0",
+   "note": "source=OUT St1; arm=de-energise"
+  },
+  {
+   "id": "Program00002N3",
+   "module": "Program0",
+   "title": "OUT St1 @rung2",
+   "guard": "(I_Program0_B1 & !I_Program0_B2 & !M_Program0_St0 & !M_Program0_St1)",
+   "reads": [
+    "I_Program0_B1",
+    "I_Program0_B2=0",
+    "M_Program0_St0=0",
+    "M_Program0_St1=0"
+   ],
+   "writes": [
+    "M_Program0_St1:=0"
+   ],
+   "action": "M_Program0_St1 := 0",
+   "note": "source=OUT St1; arm=de-energise"
+  },
+  {
+   "id": "Program00003P0",
+   "module": "Program0",
+   "title": "OUT StepRun @rung3",
+   "guard": "(I_Program0_B3)",
+   "reads": [
+    "I_Program0_B3"
+   ],
+   "writes": [
+    "O_Program0_StepRun:=1"
+   ],
+   "action": "O_Program0_StepRun := 1",
+   "note": "source=OUT StepRun; arm=energise"
+  },
+  {
+   "id": "Program00003N0",
+   "module": "Program0",
+   "title": "OUT StepRun @rung3",
+   "guard": "(!I_Program0_B3)",
+   "reads": [
+    "I_Program0_B3=0"
+   ],
+   "writes": [
+    "O_Program0_StepRun:=0"
+   ],
+   "action": "O_Program0_StepRun := 0",
+   "note": "source=OUT StepRun; arm=de-energise"
+  },
+  {
+   "id": "Program00004P0",
+   "module": "Program0",
+   "title": "OUT StepDone @rung4",
+   "guard": "(I_Program0_TON0_Q)",
+   "reads": [
+    "I_Program0_TON0_Q"
+   ],
+   "writes": [
+    "M_Program0_StepDone:=1"
+   ],
+   "action": "M_Program0_StepDone := 1",
+   "note": "source=OUT StepDone; arm=energise"
+  },
+  {
+   "id": "Program00004N0",
+   "module": "Program0",
+   "title": "OUT StepDone @rung4",
+   "guard": "(!I_Program0_TON0_Q)",
+   "reads": [
+    "I_Program0_TON0_Q=0"
+   ],
+   "writes": [
+    "M_Program0_StepDone:=0"
+   ],
+   "action": "M_Program0_StepDone := 0",
+   "note": "source=OUT StepDone; arm=de-energise"
+  },
+  {
+   "id": "Program00005P0",
+   "module": "Program0",
+   "title": "OUT DC @rung5",
+   "guard": "(M_Program0_St1)",
+   "reads": [
+    "M_Program0_St1"
+   ],
+   "writes": [
+    "O_Program0_DC:=1"
+   ],
+   "action": "O_Program0_DC := 1",
+   "note": "source=OUT DC; arm=energise"
+  },
+  {
+   "id": "Program00005N0",
+   "module": "Program0",
+   "title": "OUT DC @rung5",
+   "guard": "(!M_Program0_St1)",
+   "reads": [
+    "M_Program0_St1=0"
+   ],
+   "writes": [
+    "O_Program0_DC:=0"
+   ],
+   "action": "O_Program0_DC := 0",
+   "note": "source=OUT DC; arm=de-energise"
+  }
+ ]
+}

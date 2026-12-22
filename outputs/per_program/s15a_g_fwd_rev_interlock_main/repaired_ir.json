@@ -1,0 +1,288 @@
+{
+ "program": "s15a_g_fwd_rev_interlock_main",
+ "annotations": false,
+ "configuration": {
+  "coupling": "sequential",
+  "scope": "full",
+  "method": "priority",
+  "placement": "virtual"
+ },
+ "compacted": true,
+ "semantics": "D1-D6: one pass in list order, rules hold their value when the guard is false",
+ "variables": [
+  {
+   "name": "M_Main_M1_FWD",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_Main_M2_REV",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_Main_START_FWD",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_Main_START_REV",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_Main_STOP",
+   "class": "internal",
+   "auxiliary": null
+  }
+ ],
+ "rules": [
+  {
+   "rule_id": "Main0001P0",
+   "original_rule_id": "Main0001P0",
+   "role": "T",
+   "scan_kind": null,
+   "order_key": [
+    0,
+    0,
+    0
+   ],
+   "reads": {
+    "M_Main_M1_FWD": 1,
+    "M_Main_M2_REV": 0,
+    "M_Main_STOP": 0
+   },
+   "writes": {
+    "M_Main_M1_FWD": 1
+   }
+  },
+  {
+   "rule_id": "Main0001P1",
+   "original_rule_id": "Main0001P1",
+   "role": "T",
+   "scan_kind": null,
+   "order_key": [
+    1,
+    0,
+    1
+   ],
+   "reads": {
+    "M_Main_M1_FWD": 0,
+    "M_Main_M2_REV": 0,
+    "M_Main_START_FWD": 1,
+    "M_Main_STOP": 0
+   },
+   "writes": {
+    "M_Main_M1_FWD": 1
+   }
+  },
+  {
+   "rule_id": "Main0001N0",
+   "original_rule_id": "Main0001N0",
+   "role": "T",
+   "scan_kind": null,
+   "order_key": [
+    2,
+    0,
+    2
+   ],
+   "reads": {
+    "M_Main_M1_FWD": 0,
+    "M_Main_START_FWD": 0
+   },
+   "writes": {
+    "M_Main_M1_FWD": 0
+   }
+  },
+  {
+   "rule_id": "Main0001N1",
+   "original_rule_id": "Main0001N1",
+   "role": "T",
+   "scan_kind": null,
+   "order_key": [
+    3,
+    0,
+    3
+   ],
+   "reads": {
+    "M_Main_M1_FWD": 1,
+    "M_Main_M2_REV": 1
+   },
+   "writes": {
+    "M_Main_M1_FWD": 0
+   }
+  },
+  {
+   "rule_id": "Main0001N2",
+   "original_rule_id": "Main0001N2",
+   "role": "T",
+   "scan_kind": null,
+   "order_key": [
+    4,
+    0,
+    4
+   ],
+   "reads": {
+    "M_Main_M1_FWD": 0,
+    "M_Main_M2_REV": 1,
+    "M_Main_START_FWD": 1
+   },
+   "writes": {
+    "M_Main_M1_FWD": 0
+   }
+  },
+  {
+   "rule_id": "Main0001N3",
+   "original_rule_id": "Main0001N3",
+   "role": "T",
+   "scan_kind": null,
+   "order_key": [
+    5,
+    0,
+    5
+   ],
+   "reads": {
+    "M_Main_M1_FWD": 1,
+    "M_Main_M2_REV": 0,
+    "M_Main_STOP": 1
+   },
+   "writes": {
+    "M_Main_M1_FWD": 0
+   }
+  },
+  {
+   "rule_id": "Main0001N4",
+   "original_rule_id": "Main0001N4",
+   "role": "T",
+   "scan_kind": null,
+   "order_key": [
+    6,
+    0,
+    6
+   ],
+   "reads": {
+    "M_Main_M1_FWD": 0,
+    "M_Main_M2_REV": 0,
+    "M_Main_START_FWD": 1,
+    "M_Main_STOP": 1
+   },
+   "writes": {
+    "M_Main_M1_FWD": 0
+   }
+  },
+  {
+   "rule_id": "Main0002P0",
+   "original_rule_id": "Main0002P0",
+   "role": "T",
+   "scan_kind": null,
+   "order_key": [
+    7,
+    0,
+    7
+   ],
+   "reads": {
+    "M_Main_M1_FWD": 0,
+    "M_Main_M2_REV": 1,
+    "M_Main_STOP": 0
+   },
+   "writes": {
+    "M_Main_M2_REV": 1
+   }
+  },
+  {
+   "rule_id": "Main0002P1",
+   "original_rule_id": "Main0002P1",
+   "role": "T",
+   "scan_kind": null,
+   "order_key": [
+    8,
+    0,
+    8
+   ],
+   "reads": {
+    "M_Main_M1_FWD": 0,
+    "M_Main_M2_REV": 0,
+    "M_Main_START_REV": 1,
+    "M_Main_STOP": 0
+   },
+   "writes": {
+    "M_Main_M2_REV": 1
+   }
+  },
+  {
+   "rule_id": "Main0002N0",
+   "original_rule_id": "Main0002N0",
+   "role": "T",
+   "scan_kind": null,
+   "order_key": [
+    9,
+    0,
+    9
+   ],
+   "reads": {
+    "M_Main_M1_FWD": 1
+   },
+   "writes": {
+    "M_Main_M2_REV": 0
+   }
+  },
+  {
+   "rule_id": "Main0002N1",
+   "original_rule_id": "Main0002N1",
+   "role": "T",
+   "scan_kind": null,
+   "order_key": [
+    10,
+    0,
+    10
+   ],
+   "reads": {
+    "M_Main_M1_FWD": 0,
+    "M_Main_M2_REV": 0,
+    "M_Main_START_REV": 0
+   },
+   "writes": {
+    "M_Main_M2_REV": 0
+   }
+  },
+  {
+   "rule_id": "Main0002N2",
+   "original_rule_id": "Main0002N2",
+   "role": "T",
+   "scan_kind": null,
+   "order_key": [
+    11,
+    0,
+    11
+   ],
+   "reads": {
+    "M_Main_M1_FWD": 0,
+    "M_Main_M2_REV": 1,
+    "M_Main_STOP": 1
+   },
+   "writes": {
+    "M_Main_M2_REV": 0
+   }
+  },
+  {
+   "rule_id": "Main0002N3",
+   "original_rule_id": "Main0002N3",
+   "role": "T",
+   "scan_kind": null,
+   "order_key": [
+    12,
+    0,
+    12
+   ],
+   "reads": {
+    "M_Main_M1_FWD": 0,
+    "M_Main_M2_REV": 0,
+    "M_Main_START_REV": 1,
+    "M_Main_STOP": 1
+   },
+   "writes": {
+    "M_Main_M2_REV": 0
+   }
+  }
+ ]
+}

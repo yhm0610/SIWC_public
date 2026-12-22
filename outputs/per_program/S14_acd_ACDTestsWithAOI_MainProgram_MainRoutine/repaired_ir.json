@@ -1,0 +1,99 @@
+{
+ "program": "S14_acd_ACDTestsWithAOI_MainProgram_MainRoutine",
+ "annotations": false,
+ "configuration": {
+  "coupling": "sequential",
+  "scope": "full",
+  "method": "priority",
+  "placement": "virtual"
+ },
+ "compacted": true,
+ "semantics": "D1-D6: one pass in list order, rules hold their value when the guard is false",
+ "variables": [
+  {
+   "name": "I_MainprogramMai_DINT_0",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "M_MainprogramMai_DINT_2",
+   "class": "internal",
+   "auxiliary": null
+  },
+  {
+   "name": "M_MainprogramMai_DINT_3",
+   "class": "internal",
+   "auxiliary": null
+  }
+ ],
+ "rules": [
+  {
+   "rule_id": "MainprogramMai0000P0",
+   "original_rule_id": "MainprogramMai0000P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    0,
+    0,
+    0
+   ],
+   "reads": {
+    "I_MainprogramMai_DINT_0": 1
+   },
+   "writes": {
+    "M_MainprogramMai_DINT_2": 1
+   }
+  },
+  {
+   "rule_id": "MainprogramMai0000N0",
+   "original_rule_id": "MainprogramMai0000N0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    1,
+    0,
+    1
+   ],
+   "reads": {
+    "I_MainprogramMai_DINT_0": 0
+   },
+   "writes": {
+    "M_MainprogramMai_DINT_2": 0
+   }
+  },
+  {
+   "rule_id": "MainprogramMai0001P0",
+   "original_rule_id": "MainprogramMai0001P0",
+   "role": "T",
+   "scan_kind": null,
+   "order_key": [
+    2,
+    0,
+    2
+   ],
+   "reads": {
+    "M_MainprogramMai_DINT_2": 1
+   },
+   "writes": {
+    "M_MainprogramMai_DINT_3": 1
+   }
+  },
+  {
+   "rule_id": "MainprogramMai0001N0",
+   "original_rule_id": "MainprogramMai0001N0",
+   "role": "T",
+   "scan_kind": null,
+   "order_key": [
+    3,
+    0,
+    3
+   ],
+   "reads": {
+    "M_MainprogramMai_DINT_2": 0
+   },
+   "writes": {
+    "M_MainprogramMai_DINT_3": 0
+   }
+  }
+ ]
+}

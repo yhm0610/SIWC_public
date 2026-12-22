@@ -1,0 +1,34 @@
+{
+ "program": "S13_l5sharp_Simple_MainProgram_MainRoutine",
+ "version": "v1",
+ "variables": [
+  {
+   "name": "I_MainprogramMai_CMP_GT_TestDint_TestInt",
+   "address": "CMP_GT_TestDint_TestInt:ABSTRACT",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "MainprogramMai",
+    "group": "comparison"
+   },
+   "addressed": true,
+   "note": "result of GT(TestDint, TestInt) as an uninterpreted predicate"
+  },
+  {
+   "name": "M_MainprogramMai_TestBool",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "MainprogramMai",
+    "group": "written"
+   },
+   "addressed": false
+  }
+ ],
+ "partition_policy": {
+  "external_definition": "read but never written by this routine, or standing for a one-shot pulse, comparison result or timer/counter output",
+  "internal_definition": "written by this routine",
+  "encoding_basis": "address_presence"
+ }
+}

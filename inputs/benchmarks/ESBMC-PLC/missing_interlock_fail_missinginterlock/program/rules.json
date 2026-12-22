@@ -1,0 +1,66 @@
+{
+ "program": "missing_interlock_fail_missinginterlock",
+ "version": "v1",
+ "module_order": [
+  "Missinginterlo"
+ ],
+ "rule_count": 4,
+ "rules": [
+  {
+   "id": "Missinginterlo0001P0",
+   "module": "Missinginterlo",
+   "title": "OUT Motor_Forward @rung1",
+   "guard": "(I_Missinginterlo_Start_Fwd)",
+   "reads": [
+    "I_Missinginterlo_Start_Fwd"
+   ],
+   "writes": [
+    "O_Missinginterlo_Motor_Forward:=1"
+   ],
+   "action": "O_Missinginterlo_Motor_Forward := 1",
+   "note": "source=OUT Motor_Forward; arm=energise"
+  },
+  {
+   "id": "Missinginterlo0001N0",
+   "module": "Missinginterlo",
+   "title": "OUT Motor_Forward @rung1",
+   "guard": "(!I_Missinginterlo_Start_Fwd)",
+   "reads": [
+    "I_Missinginterlo_Start_Fwd=0"
+   ],
+   "writes": [
+    "O_Missinginterlo_Motor_Forward:=0"
+   ],
+   "action": "O_Missinginterlo_Motor_Forward := 0",
+   "note": "source=OUT Motor_Forward; arm=de-energise"
+  },
+  {
+   "id": "Missinginterlo0002P0",
+   "module": "Missinginterlo",
+   "title": "OUT Motor_Reverse @rung2",
+   "guard": "(I_Missinginterlo_Start_Rev)",
+   "reads": [
+    "I_Missinginterlo_Start_Rev"
+   ],
+   "writes": [
+    "O_Missinginterlo_Motor_Reverse:=1"
+   ],
+   "action": "O_Missinginterlo_Motor_Reverse := 1",
+   "note": "source=OUT Motor_Reverse; arm=energise"
+  },
+  {
+   "id": "Missinginterlo0002N0",
+   "module": "Missinginterlo",
+   "title": "OUT Motor_Reverse @rung2",
+   "guard": "(!I_Missinginterlo_Start_Rev)",
+   "reads": [
+    "I_Missinginterlo_Start_Rev=0"
+   ],
+   "writes": [
+    "O_Missinginterlo_Motor_Reverse:=0"
+   ],
+   "action": "O_Missinginterlo_Motor_Reverse := 0",
+   "note": "source=OUT Motor_Reverse; arm=de-energise"
+  }
+ ]
+}

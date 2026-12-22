@@ -1,0 +1,5 @@
+{
+ "program_label": "s15a_g_failsafe_motor_latch_main",
+ "variable_registry": "program/variables.json",
+ "rules_file": "program/rules.json"
+}

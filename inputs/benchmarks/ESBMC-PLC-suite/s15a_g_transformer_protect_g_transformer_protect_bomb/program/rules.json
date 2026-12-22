@@ -1,0 +1,135 @@
+{
+ "program": "s15a_g_transformer_protect_g_transformer_protect_bomb",
+ "version": "v1",
+ "module_order": [
+  "GTransformerPr"
+ ],
+ "rule_count": 8,
+ "rules": [
+  {
+   "id": "GTransformerPr0001P0",
+   "module": "GTransformerPr",
+   "title": "OUT transformer_on @rung1",
+   "guard": "(I_GTransformerPr_energize_cmd & !I_GTransformerPr_lockout & I_GTransformerPr_maint & I_GTransformerPr_oil_temp_high)",
+   "reads": [
+    "I_GTransformerPr_energize_cmd",
+    "I_GTransformerPr_lockout=0",
+    "I_GTransformerPr_maint",
+    "I_GTransformerPr_oil_temp_high"
+   ],
+   "writes": [
+    "O_GTransformerPr_transformer_on:=1"
+   ],
+   "action": "O_GTransformerPr_transformer_on := 1",
+   "note": "source=OUT transformer_on; arm=energise"
+  },
+  {
+   "id": "GTransformerPr0001P1",
+   "module": "GTransformerPr",
+   "title": "OUT transformer_on @rung1",
+   "guard": "(I_GTransformerPr_energize_cmd & !I_GTransformerPr_lockout & !I_GTransformerPr_maint & !I_GTransformerPr_oil_temp_high)",
+   "reads": [
+    "I_GTransformerPr_energize_cmd",
+    "I_GTransformerPr_lockout=0",
+    "I_GTransformerPr_maint=0",
+    "I_GTransformerPr_oil_temp_high=0"
+   ],
+   "writes": [
+    "O_GTransformerPr_transformer_on:=1"
+   ],
+   "action": "O_GTransformerPr_transformer_on := 1",
+   "note": "source=OUT transformer_on; arm=energise"
+  },
+  {
+   "id": "GTransformerPr0001P2",
+   "module": "GTransformerPr",
+   "title": "OUT transformer_on @rung1",
+   "guard": "(I_GTransformerPr_energize_cmd & !I_GTransformerPr_lockout & I_GTransformerPr_maint & !I_GTransformerPr_oil_temp_high)",
+   "reads": [
+    "I_GTransformerPr_energize_cmd",
+    "I_GTransformerPr_lockout=0",
+    "I_GTransformerPr_maint",
+    "I_GTransformerPr_oil_temp_high=0"
+   ],
+   "writes": [
+    "O_GTransformerPr_transformer_on:=1"
+   ],
+   "action": "O_GTransformerPr_transformer_on := 1",
+   "note": "source=OUT transformer_on; arm=energise"
+  },
+  {
+   "id": "GTransformerPr0001N0",
+   "module": "GTransformerPr",
+   "title": "OUT transformer_on @rung1",
+   "guard": "(!I_GTransformerPr_energize_cmd)",
+   "reads": [
+    "I_GTransformerPr_energize_cmd=0"
+   ],
+   "writes": [
+    "O_GTransformerPr_transformer_on:=0"
+   ],
+   "action": "O_GTransformerPr_transformer_on := 0",
+   "note": "source=OUT transformer_on; arm=de-energise"
+  },
+  {
+   "id": "GTransformerPr0001N1",
+   "module": "GTransformerPr",
+   "title": "OUT transformer_on @rung1",
+   "guard": "(I_GTransformerPr_energize_cmd & I_GTransformerPr_lockout)",
+   "reads": [
+    "I_GTransformerPr_energize_cmd",
+    "I_GTransformerPr_lockout"
+   ],
+   "writes": [
+    "O_GTransformerPr_transformer_on:=0"
+   ],
+   "action": "O_GTransformerPr_transformer_on := 0",
+   "note": "source=OUT transformer_on; arm=de-energise"
+  },
+  {
+   "id": "GTransformerPr0001N2",
+   "module": "GTransformerPr",
+   "title": "OUT transformer_on @rung1",
+   "guard": "(I_GTransformerPr_energize_cmd & !I_GTransformerPr_lockout & !I_GTransformerPr_maint & I_GTransformerPr_oil_temp_high)",
+   "reads": [
+    "I_GTransformerPr_energize_cmd",
+    "I_GTransformerPr_lockout=0",
+    "I_GTransformerPr_maint=0",
+    "I_GTransformerPr_oil_temp_high"
+   ],
+   "writes": [
+    "O_GTransformerPr_transformer_on:=0"
+   ],
+   "action": "O_GTransformerPr_transformer_on := 0",
+   "note": "source=OUT transformer_on; arm=de-energise"
+  },
+  {
+   "id": "GTransformerPr0002P0",
+   "module": "GTransformerPr",
+   "title": "OUT trip @rung2",
+   "guard": "(I_GTransformerPr_oil_temp_high)",
+   "reads": [
+    "I_GTransformerPr_oil_temp_high"
+   ],
+   "writes": [
+    "O_GTransformerPr_trip:=1"
+   ],
+   "action": "O_GTransformerPr_trip := 1",
+   "note": "source=OUT trip; arm=energise"
+  },
+  {
+   "id": "GTransformerPr0002N0",
+   "module": "GTransformerPr",
+   "title": "OUT trip @rung2",
+   "guard": "(!I_GTransformerPr_oil_temp_high)",
+   "reads": [
+    "I_GTransformerPr_oil_temp_high=0"
+   ],
+   "writes": [
+    "O_GTransformerPr_trip:=0"
+   ],
+   "action": "O_GTransformerPr_trip := 0",
+   "note": "source=OUT trip; arm=de-energise"
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+[
+ {
+  "group": "A",
+  "rule_i": "GDoorReversal0001N0__EE2",
+  "rule_j": "GDoorReversal0001N2__EE2",
+  "original_rule_i": "GDoorReversal0001N0",
+  "original_rule_j": "GDoorReversal0001N2",
+  "value_kind": "same",
+  "variables": {
+   "O_GDoorReversal_Reversing": [
+    0,
+    0
+   ]
+  }
+ }
+]

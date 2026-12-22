@@ -1,0 +1,4502 @@
+{
+ "configuration": {
+  "coupling": "sequential",
+  "scope": "full",
+  "method": "priority",
+  "placement": "virtual"
+ },
+ "annotations": false,
+ "opp_pairs_resolved": [
+  {
+   "rule_id_i": "G0002__MR2__MWI",
+   "rule_id_j": "G0007__MR2",
+   "winner": "G0007__MR2",
+   "loser": "G0002__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "G0007__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_G_ManualStopLatched"
+   ],
+   "ancestor_rule_pair": [
+    "G0002",
+    "G0007"
+   ]
+  },
+  {
+   "rule_id_i": "G0002__MR2__MWI",
+   "rule_id_j": "G0009__MWI",
+   "winner": "G0009__MWI",
+   "loser": "G0002__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "G0009__MWI",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_G_CycleActive"
+   ],
+   "ancestor_rule_pair": [
+    "G0002",
+    "G0009"
+   ]
+  },
+  {
+   "rule_id_i": "G0004__MR2__MWI",
+   "rule_id_j": "G0007__MR2",
+   "winner": "G0007__MR2",
+   "loser": "G0004__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "G0007__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_G_FaultLatched"
+   ],
+   "ancestor_rule_pair": [
+    "G0004",
+    "G0007"
+   ]
+  },
+  {
+   "rule_id_i": "G0006__MR2__MWI",
+   "rule_id_j": "G0007__MR2",
+   "winner": "G0007__MR2",
+   "loser": "G0006__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "G0007__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_G_ResetInProgress"
+   ],
+   "ancestor_rule_pair": [
+    "G0006",
+    "G0007"
+   ]
+  },
+  {
+   "rule_id_i": "G0007__MR2",
+   "rule_id_j": "AS0011__MR2",
+   "winner": "AS0011__MR2",
+   "loser": "G0007__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "AS0011__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_G_FaultLatched"
+   ],
+   "ancestor_rule_pair": [
+    "AS0011",
+    "G0007"
+   ]
+  },
+  {
+   "rule_id_i": "G0007__MR2",
+   "rule_id_j": "TW10009__MR2",
+   "winner": "TW10009__MR2",
+   "loser": "G0007__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "TW10009__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_G_FaultLatched"
+   ],
+   "ancestor_rule_pair": [
+    "G0007",
+    "TW10009"
+   ]
+  },
+  {
+   "rule_id_i": "G0007__MR2",
+   "rule_id_j": "TW20009__MR2",
+   "winner": "TW20009__MR2",
+   "loser": "G0007__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "TW20009__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_G_FaultLatched"
+   ],
+   "ancestor_rule_pair": [
+    "G0007",
+    "TW20009"
+   ]
+  },
+  {
+   "rule_id_i": "G0009__MWI",
+   "rule_id_j": "G0010__MR2",
+   "winner": "G0010__MR2",
+   "loser": "G0009__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "G0010__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_G_CycleActive",
+    "M_G_CycleComplete"
+   ],
+   "ancestor_rule_pair": [
+    "G0009",
+    "G0010"
+   ]
+  },
+  {
+   "rule_id_i": "G0009__MWI",
+   "rule_id_j": "G0012__MR2__MWI",
+   "winner": "G0012__MR2__MWI",
+   "loser": "G0009__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "G0012__MR2__MWI",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_G_CycleActive"
+   ],
+   "ancestor_rule_pair": [
+    "G0009",
+    "G0012"
+   ]
+  },
+  {
+   "rule_id_i": "G0010__MR2",
+   "rule_id_j": "P0002__MR2",
+   "winner": "P0002__MR2",
+   "loser": "G0010__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "P0002__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_P_Phase_IDLE"
+   ],
+   "ancestor_rule_pair": [
+    "G0010",
+    "P0002"
+   ]
+  },
+  {
+   "rule_id_i": "G0012__MR2__MWI",
+   "rule_id_j": "P0013",
+   "winner": "P0013",
+   "loser": "G0012__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "P0013",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_P_PhaseHold"
+   ],
+   "ancestor_rule_pair": [
+    "G0012",
+    "P0013"
+   ]
+  },
+  {
+   "rule_id_i": "P0001",
+   "rule_id_j": "P0002__MR2",
+   "winner": "P0002__MR2",
+   "loser": "P0001",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "P0002__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_P_Phase_IDLE"
+   ],
+   "ancestor_rule_pair": [
+    "P0001",
+    "P0002"
+   ]
+  },
+  {
+   "rule_id_i": "P0002__MR2",
+   "rule_id_j": "P0003__MR2",
+   "winner": "P0003__MR2",
+   "loser": "P0002__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "P0003__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_P_Phase_MOVE_TO_AS"
+   ],
+   "ancestor_rule_pair": [
+    "P0002",
+    "P0003"
+   ]
+  },
+  {
+   "rule_id_i": "P0002__MR2",
+   "rule_id_j": "P0009",
+   "winner": "P0009",
+   "loser": "P0002__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "P0009",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_P_Phase_IDLE"
+   ],
+   "ancestor_rule_pair": [
+    "P0002",
+    "P0009"
+   ]
+  },
+  {
+   "rule_id_i": "P0003__MR2",
+   "rule_id_j": "P0004",
+   "winner": "P0004",
+   "loser": "P0003__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "P0004",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_P_Phase_ASSEMBLY"
+   ],
+   "ancestor_rule_pair": [
+    "P0003",
+    "P0004"
+   ]
+  },
+  {
+   "rule_id_i": "P0003__MR2",
+   "rule_id_j": "P0005",
+   "winner": "P0005",
+   "loser": "P0003__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "P0005",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_P_Phase_ASSEMBLY"
+   ],
+   "ancestor_rule_pair": [
+    "P0003",
+    "P0005"
+   ]
+  },
+  {
+   "rule_id_i": "P0003__MR2",
+   "rule_id_j": "CV0012",
+   "winner": "CV0012",
+   "loser": "P0003__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "CV0012",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_CV_Latch_At_AS"
+   ],
+   "ancestor_rule_pair": [
+    "CV0012",
+    "P0003"
+   ]
+  },
+  {
+   "rule_id_i": "P0004",
+   "rule_id_j": "P0006__MR2",
+   "winner": "P0006__MR2",
+   "loser": "P0004",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "P0006__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_P_Phase_MOVE_TO_VS"
+   ],
+   "ancestor_rule_pair": [
+    "P0004",
+    "P0006"
+   ]
+  },
+  {
+   "rule_id_i": "P0005",
+   "rule_id_j": "P0008__MR2",
+   "winner": "P0008__MR2",
+   "loser": "P0005",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "P0008__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_P_Phase_MOVE_TO_FN"
+   ],
+   "ancestor_rule_pair": [
+    "P0005",
+    "P0008"
+   ]
+  },
+  {
+   "rule_id_i": "P0006__MR2",
+   "rule_id_j": "P0007",
+   "winner": "P0007",
+   "loser": "P0006__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "P0007",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_P_Phase_VISION"
+   ],
+   "ancestor_rule_pair": [
+    "P0006",
+    "P0007"
+   ]
+  },
+  {
+   "rule_id_i": "P0006__MR2",
+   "rule_id_j": "CV0012",
+   "winner": "CV0012",
+   "loser": "P0006__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "CV0012",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_CV_Latch_At_VS"
+   ],
+   "ancestor_rule_pair": [
+    "CV0012",
+    "P0006"
+   ]
+  },
+  {
+   "rule_id_i": "P0007",
+   "rule_id_j": "P0008__MR2",
+   "winner": "P0008__MR2",
+   "loser": "P0007",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "P0008__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_P_Phase_MOVE_TO_FN"
+   ],
+   "ancestor_rule_pair": [
+    "P0007",
+    "P0008"
+   ]
+  },
+  {
+   "rule_id_i": "P0008__MR2",
+   "rule_id_j": "P0009",
+   "winner": "P0009",
+   "loser": "P0008__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "P0009",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_P_Phase_FINAL"
+   ],
+   "ancestor_rule_pair": [
+    "P0008",
+    "P0009"
+   ]
+  },
+  {
+   "rule_id_i": "P0008__MR2",
+   "rule_id_j": "CV0012",
+   "winner": "CV0012",
+   "loser": "P0008__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "CV0012",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_CV_Latch_At_FN"
+   ],
+   "ancestor_rule_pair": [
+    "CV0012",
+    "P0008"
+   ]
+  },
+  {
+   "rule_id_i": "P0012_OR2",
+   "rule_id_j": "P0013",
+   "winner": "P0013",
+   "loser": "P0012_OR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "P0013",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_P_PhaseHold"
+   ],
+   "ancestor_rule_pair": [
+    "P0012_OR2",
+    "P0013"
+   ]
+  },
+  {
+   "rule_id_i": "AS0001__MR2",
+   "rule_id_j": "AS0009",
+   "winner": "AS0009",
+   "loser": "AS0001__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "AS0009",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_AS_PartLocked"
+   ],
+   "ancestor_rule_pair": [
+    "AS0001",
+    "AS0009"
+   ]
+  },
+  {
+   "rule_id_i": "AS0001__MR2",
+   "rule_id_j": "AS0012",
+   "winner": "AS0012",
+   "loser": "AS0001__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "AS0012",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_AS_Seq_Ready"
+   ],
+   "ancestor_rule_pair": [
+    "AS0001",
+    "AS0012"
+   ]
+  },
+  {
+   "rule_id_i": "AS0002__MR2__MWI",
+   "rule_id_j": "AS0003__MR2__MWI",
+   "winner": "AS0003__MR2__MWI",
+   "loser": "AS0002__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "AS0003__MR2__MWI",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_AS_Seq_Clamp"
+   ],
+   "ancestor_rule_pair": [
+    "AS0002",
+    "AS0003"
+   ]
+  },
+  {
+   "rule_id_i": "AS0002__MR2__MWI",
+   "rule_id_j": "AS0012",
+   "winner": "AS0012",
+   "loser": "AS0002__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "AS0012",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_AS_Seq_Clamp",
+    "M_AS_Seq_Ready"
+   ],
+   "ancestor_rule_pair": [
+    "AS0002",
+    "AS0012"
+   ]
+  },
+  {
+   "rule_id_i": "AS0003__MR2__MWI",
+   "rule_id_j": "AS0012",
+   "winner": "AS0012",
+   "loser": "AS0003__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "AS0012",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_AS_RequestService",
+    "M_AS_Seq_RequestRobotPlace"
+   ],
+   "ancestor_rule_pair": [
+    "AS0003",
+    "AS0012"
+   ]
+  },
+  {
+   "rule_id_i": "AS0004",
+   "rule_id_j": "RB0020",
+   "winner": "RB0020",
+   "loser": "AS0004",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0020",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Req_AS_PLACE"
+   ],
+   "ancestor_rule_pair": [
+    "AS0004",
+    "RB0020"
+   ]
+  },
+  {
+   "rule_id_i": "AS0005__MR2__MWI",
+   "rule_id_j": "AS0006__MWI",
+   "winner": "AS0006__MWI",
+   "loser": "AS0005__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "AS0006__MWI",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_AS_Seq_WaitRobotPlaceDone"
+   ],
+   "ancestor_rule_pair": [
+    "AS0005",
+    "AS0006"
+   ]
+  },
+  {
+   "rule_id_i": "AS0005__MR2__MWI",
+   "rule_id_j": "AS0012",
+   "winner": "AS0012",
+   "loser": "AS0005__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "AS0012",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_AS_Seq_RequestRobotPlace",
+    "M_AS_Seq_WaitRobotPlaceDone"
+   ],
+   "ancestor_rule_pair": [
+    "AS0005",
+    "AS0012"
+   ]
+  },
+  {
+   "rule_id_i": "AS0006__MWI",
+   "rule_id_j": "AS0012",
+   "winner": "AS0012",
+   "loser": "AS0006__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "AS0012",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_AS_RequestService",
+    "M_AS_Seq_Unclamp"
+   ],
+   "ancestor_rule_pair": [
+    "AS0006",
+    "AS0012"
+   ]
+  },
+  {
+   "rule_id_i": "AS0008__MR2__MWI",
+   "rule_id_j": "AS0009",
+   "winner": "AS0009",
+   "loser": "AS0008__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "AS0009",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_AS_DoneExport",
+    "M_AS_Seq_Done"
+   ],
+   "ancestor_rule_pair": [
+    "AS0008",
+    "AS0009"
+   ]
+  },
+  {
+   "rule_id_i": "AS0008__MR2__MWI",
+   "rule_id_j": "AS0012",
+   "winner": "AS0012",
+   "loser": "AS0008__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "AS0012",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_AS_DoneExport",
+    "M_AS_Seq_Done",
+    "M_AS_Seq_Unclamp"
+   ],
+   "ancestor_rule_pair": [
+    "AS0008",
+    "AS0012"
+   ]
+  },
+  {
+   "rule_id_i": "AS0010__MR2",
+   "rule_id_j": "AS0012",
+   "winner": "AS0012",
+   "loser": "AS0010__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "AS0012",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_AS_RequestService"
+   ],
+   "ancestor_rule_pair": [
+    "AS0010",
+    "AS0012"
+   ]
+  },
+  {
+   "rule_id_i": "AS0014__MR2__MWI",
+   "rule_id_j": "CV0012",
+   "winner": "CV0012",
+   "loser": "AS0014__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "CV0012",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_CV_Seg1_MoveCmd"
+   ],
+   "ancestor_rule_pair": [
+    "AS0014",
+    "CV0012"
+   ]
+  },
+  {
+   "rule_id_i": "TW10001__MR2",
+   "rule_id_j": "TW10010",
+   "winner": "TW10010",
+   "loser": "TW10001__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "TW10010",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_TW1_Seq_Ready"
+   ],
+   "ancestor_rule_pair": [
+    "TW10001",
+    "TW10010"
+   ]
+  },
+  {
+   "rule_id_i": "TW10002__MR2__MWI",
+   "rule_id_j": "TW10003__MR2__MWI",
+   "winner": "TW10003__MR2__MWI",
+   "loser": "TW10002__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "TW10003__MR2__MWI",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_TW1_Seq_Extend"
+   ],
+   "ancestor_rule_pair": [
+    "TW10002",
+    "TW10003"
+   ]
+  },
+  {
+   "rule_id_i": "TW10002__MR2__MWI",
+   "rule_id_j": "TW10010",
+   "winner": "TW10010",
+   "loser": "TW10002__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "TW10010",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_TW1_Seq_Extend",
+    "M_TW1_Seq_Ready"
+   ],
+   "ancestor_rule_pair": [
+    "TW10002",
+    "TW10010"
+   ]
+  },
+  {
+   "rule_id_i": "TW10003__MR2__MWI",
+   "rule_id_j": "TW10005__MWI",
+   "winner": "TW10005__MWI",
+   "loser": "TW10003__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "TW10005__MWI",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_TW1_Seq_WaitRobot"
+   ],
+   "ancestor_rule_pair": [
+    "TW10003",
+    "TW10005"
+   ]
+  },
+  {
+   "rule_id_i": "TW10003__MR2__MWI",
+   "rule_id_j": "TW10010",
+   "winner": "TW10010",
+   "loser": "TW10003__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "TW10010",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_TW1_RequestService",
+    "M_TW1_Seq_WaitRobot"
+   ],
+   "ancestor_rule_pair": [
+    "TW10003",
+    "TW10010"
+   ]
+  },
+  {
+   "rule_id_i": "TW10004",
+   "rule_id_j": "RB0020",
+   "winner": "RB0020",
+   "loser": "TW10004",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0020",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Req_TW1_HANDLE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0020",
+    "TW10004"
+   ]
+  },
+  {
+   "rule_id_i": "TW10005__MWI",
+   "rule_id_j": "TW10006__MWI",
+   "winner": "TW10006__MWI",
+   "loser": "TW10005__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "TW10006__MWI",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_TW1_Seq_Retract"
+   ],
+   "ancestor_rule_pair": [
+    "TW10005",
+    "TW10006"
+   ]
+  },
+  {
+   "rule_id_i": "TW10005__MWI",
+   "rule_id_j": "TW10010",
+   "winner": "TW10010",
+   "loser": "TW10005__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "TW10010",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_TW1_Seq_Retract"
+   ],
+   "ancestor_rule_pair": [
+    "TW10005",
+    "TW10010"
+   ]
+  },
+  {
+   "rule_id_i": "TW10006__MWI",
+   "rule_id_j": "TW10008",
+   "winner": "TW10008",
+   "loser": "TW10006__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "TW10008",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_TW1_Seq_Done"
+   ],
+   "ancestor_rule_pair": [
+    "TW10006",
+    "TW10008"
+   ]
+  },
+  {
+   "rule_id_i": "TW10006__MWI",
+   "rule_id_j": "TW10010",
+   "winner": "TW10010",
+   "loser": "TW10006__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "TW10010",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_TW1_Seq_Done"
+   ],
+   "ancestor_rule_pair": [
+    "TW10006",
+    "TW10010"
+   ]
+  },
+  {
+   "rule_id_i": "TW10007__MR2__MWI",
+   "rule_id_j": "TW10008",
+   "winner": "TW10008",
+   "loser": "TW10007__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "TW10008",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_TW1_DoneExport"
+   ],
+   "ancestor_rule_pair": [
+    "TW10007",
+    "TW10008"
+   ]
+  },
+  {
+   "rule_id_i": "TW10007__MR2__MWI",
+   "rule_id_j": "TW10010",
+   "winner": "TW10010",
+   "loser": "TW10007__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "TW10010",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_TW1_DoneExport"
+   ],
+   "ancestor_rule_pair": [
+    "TW10007",
+    "TW10010"
+   ]
+  },
+  {
+   "rule_id_i": "TW20001__MR2",
+   "rule_id_j": "TW20010",
+   "winner": "TW20010",
+   "loser": "TW20001__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "TW20010",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_TW2_Seq_Ready"
+   ],
+   "ancestor_rule_pair": [
+    "TW20001",
+    "TW20010"
+   ]
+  },
+  {
+   "rule_id_i": "TW20002__MR2__MWI",
+   "rule_id_j": "TW20003__MR2__MWI",
+   "winner": "TW20003__MR2__MWI",
+   "loser": "TW20002__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "TW20003__MR2__MWI",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_TW2_Seq_Extend"
+   ],
+   "ancestor_rule_pair": [
+    "TW20002",
+    "TW20003"
+   ]
+  },
+  {
+   "rule_id_i": "TW20002__MR2__MWI",
+   "rule_id_j": "TW20010",
+   "winner": "TW20010",
+   "loser": "TW20002__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "TW20010",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_TW2_Seq_Extend",
+    "M_TW2_Seq_Ready"
+   ],
+   "ancestor_rule_pair": [
+    "TW20002",
+    "TW20010"
+   ]
+  },
+  {
+   "rule_id_i": "TW20003__MR2__MWI",
+   "rule_id_j": "TW20005__MWI",
+   "winner": "TW20005__MWI",
+   "loser": "TW20003__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "TW20005__MWI",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_TW2_Seq_WaitRobot"
+   ],
+   "ancestor_rule_pair": [
+    "TW20003",
+    "TW20005"
+   ]
+  },
+  {
+   "rule_id_i": "TW20003__MR2__MWI",
+   "rule_id_j": "TW20010",
+   "winner": "TW20010",
+   "loser": "TW20003__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "TW20010",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_TW2_RequestService",
+    "M_TW2_Seq_WaitRobot"
+   ],
+   "ancestor_rule_pair": [
+    "TW20003",
+    "TW20010"
+   ]
+  },
+  {
+   "rule_id_i": "TW20004",
+   "rule_id_j": "RB0020",
+   "winner": "RB0020",
+   "loser": "TW20004",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0020",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Req_TW2_HANDLE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0020",
+    "TW20004"
+   ]
+  },
+  {
+   "rule_id_i": "TW20005__MWI",
+   "rule_id_j": "TW20006__MWI",
+   "winner": "TW20006__MWI",
+   "loser": "TW20005__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "TW20006__MWI",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_TW2_Seq_Retract"
+   ],
+   "ancestor_rule_pair": [
+    "TW20005",
+    "TW20006"
+   ]
+  },
+  {
+   "rule_id_i": "TW20005__MWI",
+   "rule_id_j": "TW20010",
+   "winner": "TW20010",
+   "loser": "TW20005__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "TW20010",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_TW2_Seq_Retract"
+   ],
+   "ancestor_rule_pair": [
+    "TW20005",
+    "TW20010"
+   ]
+  },
+  {
+   "rule_id_i": "TW20006__MWI",
+   "rule_id_j": "TW20008",
+   "winner": "TW20008",
+   "loser": "TW20006__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "TW20008",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_TW2_Seq_Done"
+   ],
+   "ancestor_rule_pair": [
+    "TW20006",
+    "TW20008"
+   ]
+  },
+  {
+   "rule_id_i": "TW20006__MWI",
+   "rule_id_j": "TW20010",
+   "winner": "TW20010",
+   "loser": "TW20006__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "TW20010",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_TW2_Seq_Done"
+   ],
+   "ancestor_rule_pair": [
+    "TW20006",
+    "TW20010"
+   ]
+  },
+  {
+   "rule_id_i": "TW20007__MR2__MWI",
+   "rule_id_j": "TW20008",
+   "winner": "TW20008",
+   "loser": "TW20007__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "TW20008",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_TW2_DoneExport"
+   ],
+   "ancestor_rule_pair": [
+    "TW20007",
+    "TW20008"
+   ]
+  },
+  {
+   "rule_id_i": "TW20007__MR2__MWI",
+   "rule_id_j": "TW20010",
+   "winner": "TW20010",
+   "loser": "TW20007__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "TW20010",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_TW2_DoneExport"
+   ],
+   "ancestor_rule_pair": [
+    "TW20007",
+    "TW20010"
+   ]
+  },
+  {
+   "rule_id_i": "VS0001__MR2__MWI",
+   "rule_id_j": "VS0015",
+   "winner": "VS0015",
+   "loser": "VS0001__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "VS0015",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_VS_Seq_Ready"
+   ],
+   "ancestor_rule_pair": [
+    "VS0001",
+    "VS0015"
+   ]
+  },
+  {
+   "rule_id_i": "VS0002__MWI",
+   "rule_id_j": "VS0003__MR2__MWI",
+   "winner": "VS0003__MR2__MWI",
+   "loser": "VS0002__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "VS0003__MR2__MWI",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_VS_Seq_TriggerReq"
+   ],
+   "ancestor_rule_pair": [
+    "VS0002",
+    "VS0003"
+   ]
+  },
+  {
+   "rule_id_i": "VS0002__MWI",
+   "rule_id_j": "VS0015",
+   "winner": "VS0015",
+   "loser": "VS0002__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "VS0015",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_VS_Seq_Ready",
+    "M_VS_Seq_TriggerReq"
+   ],
+   "ancestor_rule_pair": [
+    "VS0002",
+    "VS0015"
+   ]
+  },
+  {
+   "rule_id_i": "VS0003__MR2__MWI",
+   "rule_id_j": "VS0004__MR2",
+   "winner": "VS0004__MR2",
+   "loser": "VS0003__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "VS0004__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_VS_Seq_WaitAck"
+   ],
+   "ancestor_rule_pair": [
+    "VS0003",
+    "VS0004"
+   ]
+  },
+  {
+   "rule_id_i": "VS0003__MR2__MWI",
+   "rule_id_j": "VS0015",
+   "winner": "VS0015",
+   "loser": "VS0003__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "VS0015",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_VS_Seq_WaitAck"
+   ],
+   "ancestor_rule_pair": [
+    "VS0003",
+    "VS0015"
+   ]
+  },
+  {
+   "rule_id_i": "VS0004__MR2",
+   "rule_id_j": "VS0005__MR2",
+   "winner": "VS0005__MR2",
+   "loser": "VS0004__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "VS0005__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_VS_Seq_WaitResult"
+   ],
+   "ancestor_rule_pair": [
+    "VS0004",
+    "VS0005"
+   ]
+  },
+  {
+   "rule_id_i": "VS0004__MR2",
+   "rule_id_j": "VS0015",
+   "winner": "VS0015",
+   "loser": "VS0004__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "VS0015",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_VS_Seq_WaitResult"
+   ],
+   "ancestor_rule_pair": [
+    "VS0004",
+    "VS0015"
+   ]
+  },
+  {
+   "rule_id_i": "VS0005__MR2",
+   "rule_id_j": "VS0012__MWI",
+   "winner": "VS0012__MWI",
+   "loser": "VS0005__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "VS0012__MWI",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_VS_Seq_Latch"
+   ],
+   "ancestor_rule_pair": [
+    "VS0005",
+    "VS0012"
+   ]
+  },
+  {
+   "rule_id_i": "VS0005__MR2",
+   "rule_id_j": "VS0013",
+   "winner": "VS0013",
+   "loser": "VS0005__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "VS0013",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_VS_LatchHold"
+   ],
+   "ancestor_rule_pair": [
+    "VS0005",
+    "VS0013"
+   ]
+  },
+  {
+   "rule_id_i": "VS0005__MR2",
+   "rule_id_j": "VS0015",
+   "winner": "VS0015",
+   "loser": "VS0005__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "VS0015",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_VS_LatchHold",
+    "M_VS_Seq_Latch"
+   ],
+   "ancestor_rule_pair": [
+    "VS0005",
+    "VS0015"
+   ]
+  },
+  {
+   "rule_id_i": "VS0006__MR2",
+   "rule_id_j": "VS0015",
+   "winner": "VS0015",
+   "loser": "VS0006__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "VS0015",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_VS_QualityCoarse_L",
+    "M_VS_ResultLatched",
+    "M_VS_ResultOK_L"
+   ],
+   "ancestor_rule_pair": [
+    "VS0006",
+    "VS0015"
+   ]
+  },
+  {
+   "rule_id_i": "VS0006__MR2",
+   "rule_id_j": "FN0008",
+   "winner": "FN0008",
+   "loser": "VS0006__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "FN0008",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_VS_ResultLatched"
+   ],
+   "ancestor_rule_pair": [
+    "FN0008",
+    "VS0006"
+   ]
+  },
+  {
+   "rule_id_i": "VS0007__MR2",
+   "rule_id_j": "VS0015",
+   "winner": "VS0015",
+   "loser": "VS0007__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "VS0015",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_VS_QualityCoarse_L",
+    "M_VS_ResultLatched",
+    "M_VS_ResultNG_L"
+   ],
+   "ancestor_rule_pair": [
+    "VS0007",
+    "VS0015"
+   ]
+  },
+  {
+   "rule_id_i": "VS0007__MR2",
+   "rule_id_j": "FN0008",
+   "winner": "FN0008",
+   "loser": "VS0007__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "FN0008",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_VS_ResultLatched"
+   ],
+   "ancestor_rule_pair": [
+    "FN0008",
+    "VS0007"
+   ]
+  },
+  {
+   "rule_id_i": "VS0008__MR2",
+   "rule_id_j": "VS0015",
+   "winner": "VS0015",
+   "loser": "VS0008__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "VS0015",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_VS_AnyType_L",
+    "M_VS_ResultLatched",
+    "M_VS_TypeA_L"
+   ],
+   "ancestor_rule_pair": [
+    "VS0008",
+    "VS0015"
+   ]
+  },
+  {
+   "rule_id_i": "VS0008__MR2",
+   "rule_id_j": "FN0008",
+   "winner": "FN0008",
+   "loser": "VS0008__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "FN0008",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_VS_ResultLatched"
+   ],
+   "ancestor_rule_pair": [
+    "FN0008",
+    "VS0008"
+   ]
+  },
+  {
+   "rule_id_i": "VS0009__MR2",
+   "rule_id_j": "VS0015",
+   "winner": "VS0015",
+   "loser": "VS0009__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "VS0015",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_VS_AnyType_L",
+    "M_VS_ResultLatched",
+    "M_VS_TypeB_L"
+   ],
+   "ancestor_rule_pair": [
+    "VS0009",
+    "VS0015"
+   ]
+  },
+  {
+   "rule_id_i": "VS0009__MR2",
+   "rule_id_j": "FN0008",
+   "winner": "FN0008",
+   "loser": "VS0009__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "FN0008",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_VS_ResultLatched"
+   ],
+   "ancestor_rule_pair": [
+    "FN0008",
+    "VS0009"
+   ]
+  },
+  {
+   "rule_id_i": "VS0010__MR2",
+   "rule_id_j": "VS0015",
+   "winner": "VS0015",
+   "loser": "VS0010__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "VS0015",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_VS_AnyType_L",
+    "M_VS_ResultLatched",
+    "M_VS_TypeC_L"
+   ],
+   "ancestor_rule_pair": [
+    "VS0010",
+    "VS0015"
+   ]
+  },
+  {
+   "rule_id_i": "VS0010__MR2",
+   "rule_id_j": "FN0008",
+   "winner": "FN0008",
+   "loser": "VS0010__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "FN0008",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_VS_ResultLatched"
+   ],
+   "ancestor_rule_pair": [
+    "FN0008",
+    "VS0010"
+   ]
+  },
+  {
+   "rule_id_i": "VS0011__MR2",
+   "rule_id_j": "VS0015",
+   "winner": "VS0015",
+   "loser": "VS0011__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "VS0015",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_VS_ResultLatched",
+    "M_VS_TypeNONE_L"
+   ],
+   "ancestor_rule_pair": [
+    "VS0011",
+    "VS0015"
+   ]
+  },
+  {
+   "rule_id_i": "VS0011__MR2",
+   "rule_id_j": "FN0008",
+   "winner": "FN0008",
+   "loser": "VS0011__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "FN0008",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_VS_ResultLatched"
+   ],
+   "ancestor_rule_pair": [
+    "FN0008",
+    "VS0011"
+   ]
+  },
+  {
+   "rule_id_i": "VS0012__MWI",
+   "rule_id_j": "VS0013",
+   "winner": "VS0013",
+   "loser": "VS0012__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "VS0013",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_VS_Seq_Done"
+   ],
+   "ancestor_rule_pair": [
+    "VS0012",
+    "VS0013"
+   ]
+  },
+  {
+   "rule_id_i": "VS0012__MWI",
+   "rule_id_j": "VS0015",
+   "winner": "VS0015",
+   "loser": "VS0012__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "VS0015",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_VS_DONE",
+    "M_VS_Seq_Done"
+   ],
+   "ancestor_rule_pair": [
+    "VS0012",
+    "VS0015"
+   ]
+  },
+  {
+   "rule_id_i": "VS0013",
+   "rule_id_j": "VS0015",
+   "winner": "VS0015",
+   "loser": "VS0013",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "VS0015",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_VS_ResultConsumed"
+   ],
+   "ancestor_rule_pair": [
+    "VS0013",
+    "VS0015"
+   ]
+  },
+  {
+   "rule_id_i": "VS0014",
+   "rule_id_j": "CV0012",
+   "winner": "CV0012",
+   "loser": "VS0014",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "CV0012",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_CV_RoutingLatched"
+   ],
+   "ancestor_rule_pair": [
+    "CV0012",
+    "VS0014"
+   ]
+  },
+  {
+   "rule_id_i": "VS0015",
+   "rule_id_j": "FN0008",
+   "winner": "FN0008",
+   "loser": "VS0015",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "FN0008",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_VS_ResultConsumed"
+   ],
+   "ancestor_rule_pair": [
+    "FN0008",
+    "VS0015"
+   ]
+  },
+  {
+   "rule_id_i": "RB0002",
+   "rule_id_j": "RB0020",
+   "winner": "RB0020",
+   "loser": "RB0002",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0020",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Req_AST_STORE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0002",
+    "RB0020"
+   ]
+  },
+  {
+   "rule_id_i": "RB0003__MR2",
+   "rule_id_j": "RB0020",
+   "winner": "RB0020",
+   "loser": "RB0003__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0020",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Req_AST_RETRIEVE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0003",
+    "RB0020"
+   ]
+  },
+  {
+   "rule_id_i": "RB0004",
+   "rule_id_j": "RB0020",
+   "winner": "RB0020",
+   "loser": "RB0004",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0020",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Select_AS_PLACE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0004",
+    "RB0020"
+   ]
+  },
+  {
+   "rule_id_i": "RB0005",
+   "rule_id_j": "RB0020",
+   "winner": "RB0020",
+   "loser": "RB0005",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0020",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Select_TW1_HANDLE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0005",
+    "RB0020"
+   ]
+  },
+  {
+   "rule_id_i": "RB0006",
+   "rule_id_j": "RB0020",
+   "winner": "RB0020",
+   "loser": "RB0006",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0020",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Select_TW2_HANDLE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0006",
+    "RB0020"
+   ]
+  },
+  {
+   "rule_id_i": "RB0007",
+   "rule_id_j": "RB0020",
+   "winner": "RB0020",
+   "loser": "RB0007",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0020",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Select_AST_STORE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0007",
+    "RB0020"
+   ]
+  },
+  {
+   "rule_id_i": "RB0008",
+   "rule_id_j": "RB0020",
+   "winner": "RB0020",
+   "loser": "RB0008",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0020",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Select_AST_RETRIEVE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0008",
+    "RB0020"
+   ]
+  },
+  {
+   "rule_id_i": "RB0009_OR1__MWI",
+   "rule_id_j": "RB0017_OR1__MWI",
+   "winner": "RB0017_OR1__MWI",
+   "loser": "RB0009_OR1__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0017_OR1__MWI",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Grant_AST_RETRIEVE",
+    "M_RB_Grant_AST_STORE",
+    "M_RB_Grant_AS_PLACE",
+    "M_RB_Grant_TW1_HANDLE",
+    "M_RB_Grant_TW2_HANDLE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0009_OR1",
+    "RB0017_OR1"
+   ]
+  },
+  {
+   "rule_id_i": "RB0009_OR1__MWI",
+   "rule_id_j": "RB0017_OR2__MWI",
+   "winner": "RB0017_OR2__MWI",
+   "loser": "RB0009_OR1__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0017_OR2__MWI",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Grant_AST_RETRIEVE",
+    "M_RB_Grant_AST_STORE",
+    "M_RB_Grant_AS_PLACE",
+    "M_RB_Grant_TW1_HANDLE",
+    "M_RB_Grant_TW2_HANDLE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0009_OR1",
+    "RB0017_OR2"
+   ]
+  },
+  {
+   "rule_id_i": "RB0009_OR1__MWI",
+   "rule_id_j": "RB0020",
+   "winner": "RB0020",
+   "loser": "RB0009_OR1__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0020",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Grant_AST_RETRIEVE",
+    "M_RB_Grant_AST_STORE",
+    "M_RB_Grant_AS_PLACE",
+    "M_RB_Grant_TW1_HANDLE",
+    "M_RB_Grant_TW2_HANDLE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0009_OR1",
+    "RB0020"
+   ]
+  },
+  {
+   "rule_id_i": "RB0009_OR2__MWI",
+   "rule_id_j": "RB0017_OR1__MWI",
+   "winner": "RB0017_OR1__MWI",
+   "loser": "RB0009_OR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0017_OR1__MWI",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Grant_AST_RETRIEVE",
+    "M_RB_Grant_AST_STORE",
+    "M_RB_Grant_AS_PLACE",
+    "M_RB_Grant_TW1_HANDLE",
+    "M_RB_Grant_TW2_HANDLE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0009_OR2",
+    "RB0017_OR1"
+   ]
+  },
+  {
+   "rule_id_i": "RB0009_OR2__MWI",
+   "rule_id_j": "RB0017_OR2__MWI",
+   "winner": "RB0017_OR2__MWI",
+   "loser": "RB0009_OR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0017_OR2__MWI",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Grant_AST_RETRIEVE",
+    "M_RB_Grant_AST_STORE",
+    "M_RB_Grant_AS_PLACE",
+    "M_RB_Grant_TW1_HANDLE",
+    "M_RB_Grant_TW2_HANDLE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0009_OR2",
+    "RB0017_OR2"
+   ]
+  },
+  {
+   "rule_id_i": "RB0009_OR2__MWI",
+   "rule_id_j": "RB0020",
+   "winner": "RB0020",
+   "loser": "RB0009_OR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0020",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Grant_AST_RETRIEVE",
+    "M_RB_Grant_AST_STORE",
+    "M_RB_Grant_AS_PLACE",
+    "M_RB_Grant_TW1_HANDLE",
+    "M_RB_Grant_TW2_HANDLE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0009_OR2",
+    "RB0020"
+   ]
+  },
+  {
+   "rule_id_i": "RB0009_OR3__MWI",
+   "rule_id_j": "RB0017_OR1__MWI",
+   "winner": "RB0017_OR1__MWI",
+   "loser": "RB0009_OR3__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0017_OR1__MWI",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Grant_AST_RETRIEVE",
+    "M_RB_Grant_AST_STORE",
+    "M_RB_Grant_AS_PLACE",
+    "M_RB_Grant_TW1_HANDLE",
+    "M_RB_Grant_TW2_HANDLE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0009_OR3",
+    "RB0017_OR1"
+   ]
+  },
+  {
+   "rule_id_i": "RB0009_OR3__MWI",
+   "rule_id_j": "RB0017_OR2__MWI",
+   "winner": "RB0017_OR2__MWI",
+   "loser": "RB0009_OR3__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0017_OR2__MWI",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Grant_AST_RETRIEVE",
+    "M_RB_Grant_AST_STORE",
+    "M_RB_Grant_AS_PLACE",
+    "M_RB_Grant_TW1_HANDLE",
+    "M_RB_Grant_TW2_HANDLE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0009_OR3",
+    "RB0017_OR2"
+   ]
+  },
+  {
+   "rule_id_i": "RB0009_OR3__MWI",
+   "rule_id_j": "RB0020",
+   "winner": "RB0020",
+   "loser": "RB0009_OR3__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0020",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Grant_AST_RETRIEVE",
+    "M_RB_Grant_AST_STORE",
+    "M_RB_Grant_AS_PLACE",
+    "M_RB_Grant_TW1_HANDLE",
+    "M_RB_Grant_TW2_HANDLE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0009_OR3",
+    "RB0020"
+   ]
+  },
+  {
+   "rule_id_i": "RB0009_OR4__MWI",
+   "rule_id_j": "RB0017_OR1__MWI",
+   "winner": "RB0017_OR1__MWI",
+   "loser": "RB0009_OR4__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0017_OR1__MWI",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Grant_AST_RETRIEVE",
+    "M_RB_Grant_AST_STORE",
+    "M_RB_Grant_AS_PLACE",
+    "M_RB_Grant_TW1_HANDLE",
+    "M_RB_Grant_TW2_HANDLE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0009_OR4",
+    "RB0017_OR1"
+   ]
+  },
+  {
+   "rule_id_i": "RB0009_OR4__MWI",
+   "rule_id_j": "RB0017_OR2__MWI",
+   "winner": "RB0017_OR2__MWI",
+   "loser": "RB0009_OR4__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0017_OR2__MWI",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Grant_AST_RETRIEVE",
+    "M_RB_Grant_AST_STORE",
+    "M_RB_Grant_AS_PLACE",
+    "M_RB_Grant_TW1_HANDLE",
+    "M_RB_Grant_TW2_HANDLE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0009_OR4",
+    "RB0017_OR2"
+   ]
+  },
+  {
+   "rule_id_i": "RB0009_OR4__MWI",
+   "rule_id_j": "RB0020",
+   "winner": "RB0020",
+   "loser": "RB0009_OR4__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0020",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Grant_AST_RETRIEVE",
+    "M_RB_Grant_AST_STORE",
+    "M_RB_Grant_AS_PLACE",
+    "M_RB_Grant_TW1_HANDLE",
+    "M_RB_Grant_TW2_HANDLE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0009_OR4",
+    "RB0020"
+   ]
+  },
+  {
+   "rule_id_i": "RB0009_OR5__MWI",
+   "rule_id_j": "RB0017_OR1__MWI",
+   "winner": "RB0017_OR1__MWI",
+   "loser": "RB0009_OR5__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0017_OR1__MWI",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Grant_AST_RETRIEVE",
+    "M_RB_Grant_AST_STORE",
+    "M_RB_Grant_AS_PLACE",
+    "M_RB_Grant_TW1_HANDLE",
+    "M_RB_Grant_TW2_HANDLE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0009_OR5",
+    "RB0017_OR1"
+   ]
+  },
+  {
+   "rule_id_i": "RB0009_OR5__MWI",
+   "rule_id_j": "RB0017_OR2__MWI",
+   "winner": "RB0017_OR2__MWI",
+   "loser": "RB0009_OR5__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0017_OR2__MWI",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Grant_AST_RETRIEVE",
+    "M_RB_Grant_AST_STORE",
+    "M_RB_Grant_AS_PLACE",
+    "M_RB_Grant_TW1_HANDLE",
+    "M_RB_Grant_TW2_HANDLE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0009_OR5",
+    "RB0017_OR2"
+   ]
+  },
+  {
+   "rule_id_i": "RB0009_OR5__MWI",
+   "rule_id_j": "RB0020",
+   "winner": "RB0020",
+   "loser": "RB0009_OR5__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0020",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Grant_AST_RETRIEVE",
+    "M_RB_Grant_AST_STORE",
+    "M_RB_Grant_AS_PLACE",
+    "M_RB_Grant_TW1_HANDLE",
+    "M_RB_Grant_TW2_HANDLE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0009_OR5",
+    "RB0020"
+   ]
+  },
+  {
+   "rule_id_i": "RB0010_OR1__MR2__MWI",
+   "rule_id_j": "RB0012__MR2",
+   "winner": "RB0012__MR2",
+   "loser": "RB0010_OR1__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0012__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Job_AS_PLACE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR1",
+    "RB0012"
+   ]
+  },
+  {
+   "rule_id_i": "RB0010_OR1__MR2__MWI",
+   "rule_id_j": "RB0013__MR2",
+   "winner": "RB0013__MR2",
+   "loser": "RB0010_OR1__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0013__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Job_TW1_HANDLE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR1",
+    "RB0013"
+   ]
+  },
+  {
+   "rule_id_i": "RB0010_OR1__MR2__MWI",
+   "rule_id_j": "RB0014__MR2",
+   "winner": "RB0014__MR2",
+   "loser": "RB0010_OR1__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0014__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Job_TW2_HANDLE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR1",
+    "RB0014"
+   ]
+  },
+  {
+   "rule_id_i": "RB0010_OR1__MR2__MWI",
+   "rule_id_j": "RB0015__MR2",
+   "winner": "RB0015__MR2",
+   "loser": "RB0010_OR1__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0015__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Job_AST_STORE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR1",
+    "RB0015"
+   ]
+  },
+  {
+   "rule_id_i": "RB0010_OR1__MR2__MWI",
+   "rule_id_j": "RB0016__MR2",
+   "winner": "RB0016__MR2",
+   "loser": "RB0010_OR1__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0016__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Job_AST_RETRIEVE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR1",
+    "RB0016"
+   ]
+  },
+  {
+   "rule_id_i": "RB0010_OR1__MR2__MWI",
+   "rule_id_j": "RB0020",
+   "winner": "RB0020",
+   "loser": "RB0010_OR1__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0020",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Busy",
+    "M_RB_Job_AST_RETRIEVE",
+    "M_RB_Job_AST_STORE",
+    "M_RB_Job_AS_PLACE",
+    "M_RB_Job_TW1_HANDLE",
+    "M_RB_Job_TW2_HANDLE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR1",
+    "RB0020"
+   ]
+  },
+  {
+   "rule_id_i": "RB0010_OR2__MR2__MWI",
+   "rule_id_j": "RB0012__MR2",
+   "winner": "RB0012__MR2",
+   "loser": "RB0010_OR2__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0012__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Job_AS_PLACE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR2",
+    "RB0012"
+   ]
+  },
+  {
+   "rule_id_i": "RB0010_OR2__MR2__MWI",
+   "rule_id_j": "RB0013__MR2",
+   "winner": "RB0013__MR2",
+   "loser": "RB0010_OR2__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0013__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Job_TW1_HANDLE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR2",
+    "RB0013"
+   ]
+  },
+  {
+   "rule_id_i": "RB0010_OR2__MR2__MWI",
+   "rule_id_j": "RB0014__MR2",
+   "winner": "RB0014__MR2",
+   "loser": "RB0010_OR2__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0014__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Job_TW2_HANDLE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR2",
+    "RB0014"
+   ]
+  },
+  {
+   "rule_id_i": "RB0010_OR2__MR2__MWI",
+   "rule_id_j": "RB0015__MR2",
+   "winner": "RB0015__MR2",
+   "loser": "RB0010_OR2__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0015__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Job_AST_STORE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR2",
+    "RB0015"
+   ]
+  },
+  {
+   "rule_id_i": "RB0010_OR2__MR2__MWI",
+   "rule_id_j": "RB0016__MR2",
+   "winner": "RB0016__MR2",
+   "loser": "RB0010_OR2__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0016__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Job_AST_RETRIEVE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR2",
+    "RB0016"
+   ]
+  },
+  {
+   "rule_id_i": "RB0010_OR2__MR2__MWI",
+   "rule_id_j": "RB0020",
+   "winner": "RB0020",
+   "loser": "RB0010_OR2__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0020",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Busy",
+    "M_RB_Job_AST_RETRIEVE",
+    "M_RB_Job_AST_STORE",
+    "M_RB_Job_AS_PLACE",
+    "M_RB_Job_TW1_HANDLE",
+    "M_RB_Job_TW2_HANDLE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR2",
+    "RB0020"
+   ]
+  },
+  {
+   "rule_id_i": "RB0010_OR3__MR2__MWI",
+   "rule_id_j": "RB0012__MR2",
+   "winner": "RB0012__MR2",
+   "loser": "RB0010_OR3__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0012__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Job_AS_PLACE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR3",
+    "RB0012"
+   ]
+  },
+  {
+   "rule_id_i": "RB0010_OR3__MR2__MWI",
+   "rule_id_j": "RB0013__MR2",
+   "winner": "RB0013__MR2",
+   "loser": "RB0010_OR3__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0013__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Job_TW1_HANDLE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR3",
+    "RB0013"
+   ]
+  },
+  {
+   "rule_id_i": "RB0010_OR3__MR2__MWI",
+   "rule_id_j": "RB0014__MR2",
+   "winner": "RB0014__MR2",
+   "loser": "RB0010_OR3__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0014__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Job_TW2_HANDLE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR3",
+    "RB0014"
+   ]
+  },
+  {
+   "rule_id_i": "RB0010_OR3__MR2__MWI",
+   "rule_id_j": "RB0015__MR2",
+   "winner": "RB0015__MR2",
+   "loser": "RB0010_OR3__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0015__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Job_AST_STORE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR3",
+    "RB0015"
+   ]
+  },
+  {
+   "rule_id_i": "RB0010_OR3__MR2__MWI",
+   "rule_id_j": "RB0016__MR2",
+   "winner": "RB0016__MR2",
+   "loser": "RB0010_OR3__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0016__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Job_AST_RETRIEVE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR3",
+    "RB0016"
+   ]
+  },
+  {
+   "rule_id_i": "RB0010_OR3__MR2__MWI",
+   "rule_id_j": "RB0020",
+   "winner": "RB0020",
+   "loser": "RB0010_OR3__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0020",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Busy",
+    "M_RB_Job_AST_RETRIEVE",
+    "M_RB_Job_AST_STORE",
+    "M_RB_Job_AS_PLACE",
+    "M_RB_Job_TW1_HANDLE",
+    "M_RB_Job_TW2_HANDLE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR3",
+    "RB0020"
+   ]
+  },
+  {
+   "rule_id_i": "RB0010_OR4__MR2__MWI",
+   "rule_id_j": "RB0012__MR2",
+   "winner": "RB0012__MR2",
+   "loser": "RB0010_OR4__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0012__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Job_AS_PLACE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR4",
+    "RB0012"
+   ]
+  },
+  {
+   "rule_id_i": "RB0010_OR4__MR2__MWI",
+   "rule_id_j": "RB0013__MR2",
+   "winner": "RB0013__MR2",
+   "loser": "RB0010_OR4__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0013__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Job_TW1_HANDLE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR4",
+    "RB0013"
+   ]
+  },
+  {
+   "rule_id_i": "RB0010_OR4__MR2__MWI",
+   "rule_id_j": "RB0014__MR2",
+   "winner": "RB0014__MR2",
+   "loser": "RB0010_OR4__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0014__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Job_TW2_HANDLE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR4",
+    "RB0014"
+   ]
+  },
+  {
+   "rule_id_i": "RB0010_OR4__MR2__MWI",
+   "rule_id_j": "RB0015__MR2",
+   "winner": "RB0015__MR2",
+   "loser": "RB0010_OR4__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0015__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Job_AST_STORE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR4",
+    "RB0015"
+   ]
+  },
+  {
+   "rule_id_i": "RB0010_OR4__MR2__MWI",
+   "rule_id_j": "RB0016__MR2",
+   "winner": "RB0016__MR2",
+   "loser": "RB0010_OR4__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0016__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Job_AST_RETRIEVE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR4",
+    "RB0016"
+   ]
+  },
+  {
+   "rule_id_i": "RB0010_OR4__MR2__MWI",
+   "rule_id_j": "RB0020",
+   "winner": "RB0020",
+   "loser": "RB0010_OR4__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0020",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Busy",
+    "M_RB_Job_AST_RETRIEVE",
+    "M_RB_Job_AST_STORE",
+    "M_RB_Job_AS_PLACE",
+    "M_RB_Job_TW1_HANDLE",
+    "M_RB_Job_TW2_HANDLE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR4",
+    "RB0020"
+   ]
+  },
+  {
+   "rule_id_i": "RB0010_OR5__MR2__MWI",
+   "rule_id_j": "RB0012__MR2",
+   "winner": "RB0012__MR2",
+   "loser": "RB0010_OR5__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0012__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Job_AS_PLACE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR5",
+    "RB0012"
+   ]
+  },
+  {
+   "rule_id_i": "RB0010_OR5__MR2__MWI",
+   "rule_id_j": "RB0013__MR2",
+   "winner": "RB0013__MR2",
+   "loser": "RB0010_OR5__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0013__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Job_TW1_HANDLE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR5",
+    "RB0013"
+   ]
+  },
+  {
+   "rule_id_i": "RB0010_OR5__MR2__MWI",
+   "rule_id_j": "RB0014__MR2",
+   "winner": "RB0014__MR2",
+   "loser": "RB0010_OR5__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0014__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Job_TW2_HANDLE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR5",
+    "RB0014"
+   ]
+  },
+  {
+   "rule_id_i": "RB0010_OR5__MR2__MWI",
+   "rule_id_j": "RB0015__MR2",
+   "winner": "RB0015__MR2",
+   "loser": "RB0010_OR5__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0015__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Job_AST_STORE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR5",
+    "RB0015"
+   ]
+  },
+  {
+   "rule_id_i": "RB0010_OR5__MR2__MWI",
+   "rule_id_j": "RB0016__MR2",
+   "winner": "RB0016__MR2",
+   "loser": "RB0010_OR5__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0016__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Job_AST_RETRIEVE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR5",
+    "RB0016"
+   ]
+  },
+  {
+   "rule_id_i": "RB0010_OR5__MR2__MWI",
+   "rule_id_j": "RB0020",
+   "winner": "RB0020",
+   "loser": "RB0010_OR5__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0020",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Busy",
+    "M_RB_Job_AST_RETRIEVE",
+    "M_RB_Job_AST_STORE",
+    "M_RB_Job_AS_PLACE",
+    "M_RB_Job_TW1_HANDLE",
+    "M_RB_Job_TW2_HANDLE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR5",
+    "RB0020"
+   ]
+  },
+  {
+   "rule_id_i": "RB0011__MR2__MWI",
+   "rule_id_j": "RB0020",
+   "winner": "RB0020",
+   "loser": "RB0011__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0020",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Busy"
+   ],
+   "ancestor_rule_pair": [
+    "RB0011",
+    "RB0020"
+   ]
+  },
+  {
+   "rule_id_i": "RB0012__MR2",
+   "rule_id_j": "RB0019",
+   "winner": "RB0019",
+   "loser": "RB0012__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0019",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Done_AS_PLACE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0012",
+    "RB0019"
+   ]
+  },
+  {
+   "rule_id_i": "RB0012__MR2",
+   "rule_id_j": "RB0020",
+   "winner": "RB0020",
+   "loser": "RB0012__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0020",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Busy",
+    "M_RB_Req_AS_PLACE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0012",
+    "RB0020"
+   ]
+  },
+  {
+   "rule_id_i": "RB0013__MR2",
+   "rule_id_j": "RB0019",
+   "winner": "RB0019",
+   "loser": "RB0013__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0019",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Done_TW1_HANDLE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0013",
+    "RB0019"
+   ]
+  },
+  {
+   "rule_id_i": "RB0013__MR2",
+   "rule_id_j": "RB0020",
+   "winner": "RB0020",
+   "loser": "RB0013__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0020",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Busy",
+    "M_RB_Req_TW1_HANDLE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0013",
+    "RB0020"
+   ]
+  },
+  {
+   "rule_id_i": "RB0014__MR2",
+   "rule_id_j": "RB0019",
+   "winner": "RB0019",
+   "loser": "RB0014__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0019",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Done_TW2_HANDLE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0014",
+    "RB0019"
+   ]
+  },
+  {
+   "rule_id_i": "RB0014__MR2",
+   "rule_id_j": "RB0020",
+   "winner": "RB0020",
+   "loser": "RB0014__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0020",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Busy",
+    "M_RB_Req_TW2_HANDLE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0014",
+    "RB0020"
+   ]
+  },
+  {
+   "rule_id_i": "RB0015__MR2",
+   "rule_id_j": "RB0020",
+   "winner": "RB0020",
+   "loser": "RB0015__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0020",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Busy",
+    "M_RB_Req_AST_STORE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0015",
+    "RB0020"
+   ]
+  },
+  {
+   "rule_id_i": "RB0016__MR2",
+   "rule_id_j": "RB0020",
+   "winner": "RB0020",
+   "loser": "RB0016__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0020",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Busy",
+    "M_RB_Req_AST_RETRIEVE"
+   ],
+   "ancestor_rule_pair": [
+    "RB0016",
+    "RB0020"
+   ]
+  },
+  {
+   "rule_id_i": "RB0020",
+   "rule_id_j": "AST0002__MWI",
+   "winner": "AST0002__MWI",
+   "loser": "RB0020",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "AST0002__MWI",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Req_AST_STORE"
+   ],
+   "ancestor_rule_pair": [
+    "AST0002",
+    "RB0020"
+   ]
+  },
+  {
+   "rule_id_i": "RB0020",
+   "rule_id_j": "AST0005__MWI",
+   "winner": "AST0005__MWI",
+   "loser": "RB0020",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "AST0005__MWI",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Req_AST_RETRIEVE"
+   ],
+   "ancestor_rule_pair": [
+    "AST0005",
+    "RB0020"
+   ]
+  },
+  {
+   "rule_id_i": "CV0001__MWI",
+   "rule_id_j": "CV0012",
+   "winner": "CV0012",
+   "loser": "CV0001__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "CV0012",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_CV_Seg1_MoveCmd"
+   ],
+   "ancestor_rule_pair": [
+    "CV0001",
+    "CV0012"
+   ]
+  },
+  {
+   "rule_id_i": "CV0002__MR2__MWI",
+   "rule_id_j": "CV0012",
+   "winner": "CV0012",
+   "loser": "CV0002__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "CV0012",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_CV_Latch_At_AS",
+    "M_CV_Seg1_MoveCmd"
+   ],
+   "ancestor_rule_pair": [
+    "CV0002",
+    "CV0012"
+   ]
+  },
+  {
+   "rule_id_i": "CV0003__MWI",
+   "rule_id_j": "CV0012",
+   "winner": "CV0012",
+   "loser": "CV0003__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "CV0012",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_CV_Seg2_MoveCmd"
+   ],
+   "ancestor_rule_pair": [
+    "CV0003",
+    "CV0012"
+   ]
+  },
+  {
+   "rule_id_i": "CV0004__MR2__MWI",
+   "rule_id_j": "CV0012",
+   "winner": "CV0012",
+   "loser": "CV0004__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "CV0012",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_CV_Latch_At_VS",
+    "M_CV_Seg2_MoveCmd"
+   ],
+   "ancestor_rule_pair": [
+    "CV0004",
+    "CV0012"
+   ]
+  },
+  {
+   "rule_id_i": "CV0005__MWI",
+   "rule_id_j": "CV0012",
+   "winner": "CV0012",
+   "loser": "CV0005__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "CV0012",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_CV_Seg3_MoveCmd"
+   ],
+   "ancestor_rule_pair": [
+    "CV0005",
+    "CV0012"
+   ]
+  },
+  {
+   "rule_id_i": "CV0006__MR2__MWI",
+   "rule_id_j": "CV0012",
+   "winner": "CV0012",
+   "loser": "CV0006__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "CV0012",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_CV_Latch_At_FN",
+    "M_CV_Seg3_MoveCmd"
+   ],
+   "ancestor_rule_pair": [
+    "CV0006",
+    "CV0012"
+   ]
+  },
+  {
+   "rule_id_i": "CV0007_OR1",
+   "rule_id_j": "CV0012",
+   "winner": "CV0012",
+   "loser": "CV0007_OR1",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "CV0012",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_CV_RouteToAccept",
+    "M_CV_RoutingLatched"
+   ],
+   "ancestor_rule_pair": [
+    "CV0007_OR1",
+    "CV0012"
+   ]
+  },
+  {
+   "rule_id_i": "CV0007_OR2",
+   "rule_id_j": "CV0012",
+   "winner": "CV0012",
+   "loser": "CV0007_OR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "CV0012",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_CV_RouteToAccept",
+    "M_CV_RoutingLatched"
+   ],
+   "ancestor_rule_pair": [
+    "CV0007_OR2",
+    "CV0012"
+   ]
+  },
+  {
+   "rule_id_i": "CV0008",
+   "rule_id_j": "CV0012",
+   "winner": "CV0012",
+   "loser": "CV0008",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "CV0012",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_CV_RouteToReject",
+    "M_CV_RoutingLatched"
+   ],
+   "ancestor_rule_pair": [
+    "CV0008",
+    "CV0012"
+   ]
+  },
+  {
+   "rule_id_i": "CV0009__MWI",
+   "rule_id_j": "CV0012",
+   "winner": "CV0012",
+   "loser": "CV0009__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "CV0012",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_CV_DivertActive",
+    "M_CV_RouteToAST"
+   ],
+   "ancestor_rule_pair": [
+    "CV0009",
+    "CV0012"
+   ]
+  },
+  {
+   "rule_id_i": "CV0012",
+   "rule_id_j": "AST0007",
+   "winner": "AST0007",
+   "loser": "CV0012",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "AST0007",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_CV_RouteToAccept"
+   ],
+   "ancestor_rule_pair": [
+    "AST0007",
+    "CV0012"
+   ]
+  },
+  {
+   "rule_id_i": "FN0001",
+   "rule_id_j": "FN0011",
+   "winner": "FN0011",
+   "loser": "FN0001",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "FN0011",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_FN_Seq_Ready"
+   ],
+   "ancestor_rule_pair": [
+    "FN0001",
+    "FN0011"
+   ]
+  },
+  {
+   "rule_id_i": "FN0002__MWI",
+   "rule_id_j": "FN0009",
+   "winner": "FN0009",
+   "loser": "FN0002__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "FN0009",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_FN_AcceptReq",
+    "M_FN_Seq_Classify"
+   ],
+   "ancestor_rule_pair": [
+    "FN0002",
+    "FN0009"
+   ]
+  },
+  {
+   "rule_id_i": "FN0002__MWI",
+   "rule_id_j": "FN0011",
+   "winner": "FN0011",
+   "loser": "FN0002__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "FN0011",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_FN_AcceptReq",
+    "M_FN_Seq_Classify"
+   ],
+   "ancestor_rule_pair": [
+    "FN0002",
+    "FN0011"
+   ]
+  },
+  {
+   "rule_id_i": "FN0003__MR2__MWI",
+   "rule_id_j": "FN0009",
+   "winner": "FN0009",
+   "loser": "FN0003__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "FN0009",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_FN_RejectReq",
+    "M_FN_Seq_Classify"
+   ],
+   "ancestor_rule_pair": [
+    "FN0003",
+    "FN0009"
+   ]
+  },
+  {
+   "rule_id_i": "FN0003__MR2__MWI",
+   "rule_id_j": "FN0011",
+   "winner": "FN0011",
+   "loser": "FN0003__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "FN0011",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_FN_RejectReq",
+    "M_FN_Seq_Classify"
+   ],
+   "ancestor_rule_pair": [
+    "FN0003",
+    "FN0011"
+   ]
+  },
+  {
+   "rule_id_i": "FN0004__MWI",
+   "rule_id_j": "FN0009",
+   "winner": "FN0009",
+   "loser": "FN0004__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "FN0009",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_FN_Seq_Classify",
+    "M_FN_ToASTReq"
+   ],
+   "ancestor_rule_pair": [
+    "FN0004",
+    "FN0009"
+   ]
+  },
+  {
+   "rule_id_i": "FN0004__MWI",
+   "rule_id_j": "FN0011",
+   "winner": "FN0011",
+   "loser": "FN0004__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "FN0011",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_FN_Seq_Classify",
+    "M_FN_ToASTReq"
+   ],
+   "ancestor_rule_pair": [
+    "FN0004",
+    "FN0011"
+   ]
+  },
+  {
+   "rule_id_i": "FN0005__MR2__MWI",
+   "rule_id_j": "FN0006__MR2__MWI",
+   "winner": "FN0006__MR2__MWI",
+   "loser": "FN0005__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "FN0006__MR2__MWI",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_FN_Seq_Discharge"
+   ],
+   "ancestor_rule_pair": [
+    "FN0005",
+    "FN0006"
+   ]
+  },
+  {
+   "rule_id_i": "FN0005__MR2__MWI",
+   "rule_id_j": "FN0011",
+   "winner": "FN0011",
+   "loser": "FN0005__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "FN0011",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_FN_DischargeReq",
+    "M_FN_Seq_Discharge"
+   ],
+   "ancestor_rule_pair": [
+    "FN0005",
+    "FN0011"
+   ]
+  },
+  {
+   "rule_id_i": "FN0006__MR2__MWI",
+   "rule_id_j": "FN0011",
+   "winner": "FN0011",
+   "loser": "FN0006__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "FN0011",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_FN_DischargeDone",
+    "M_FN_Seq_Done"
+   ],
+   "ancestor_rule_pair": [
+    "FN0006",
+    "FN0011"
+   ]
+  },
+  {
+   "rule_id_i": "FN0007",
+   "rule_id_j": "FN0011",
+   "winner": "FN0011",
+   "loser": "FN0007",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "FN0011",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_FN_FinalDoneExport",
+    "M_FN_Seq_Done"
+   ],
+   "ancestor_rule_pair": [
+    "FN0007",
+    "FN0011"
+   ]
+  },
+  {
+   "rule_id_i": "FN0009",
+   "rule_id_j": "FN0011",
+   "winner": "FN0011",
+   "loser": "FN0009",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "FN0011",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_FN_Seq_Ready"
+   ],
+   "ancestor_rule_pair": [
+    "FN0009",
+    "FN0011"
+   ]
+  },
+  {
+   "rule_id_i": "FN0011",
+   "rule_id_j": "AST0007",
+   "winner": "AST0007",
+   "loser": "FN0011",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "AST0007",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_FN_DischargeReq"
+   ],
+   "ancestor_rule_pair": [
+    "AST0007",
+    "FN0011"
+   ]
+  },
+  {
+   "rule_id_i": "AST0001",
+   "rule_id_j": "AST0010",
+   "winner": "AST0010",
+   "loser": "AST0001",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "AST0010",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_AST_Seq_Ready",
+    "M_AST_StoreReq"
+   ],
+   "ancestor_rule_pair": [
+    "AST0001",
+    "AST0010"
+   ]
+  },
+  {
+   "rule_id_i": "AST0002__MWI",
+   "rule_id_j": "AST0003__MWI",
+   "winner": "AST0003__MWI",
+   "loser": "AST0002__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "AST0003__MWI",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_AST_Seq_Store"
+   ],
+   "ancestor_rule_pair": [
+    "AST0002",
+    "AST0003"
+   ]
+  },
+  {
+   "rule_id_i": "AST0002__MWI",
+   "rule_id_j": "AST0010",
+   "winner": "AST0010",
+   "loser": "AST0002__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "AST0010",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_AST_Seq_Store"
+   ],
+   "ancestor_rule_pair": [
+    "AST0002",
+    "AST0010"
+   ]
+  },
+  {
+   "rule_id_i": "AST0003__MWI",
+   "rule_id_j": "AST0010",
+   "winner": "AST0010",
+   "loser": "AST0003__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "AST0010",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_AST_Seq_Block",
+    "M_AST_StoreDone"
+   ],
+   "ancestor_rule_pair": [
+    "AST0003",
+    "AST0010"
+   ]
+  },
+  {
+   "rule_id_i": "AST0004__MR2",
+   "rule_id_j": "AST0006__MWI",
+   "winner": "AST0006__MWI",
+   "loser": "AST0004__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "AST0006__MWI",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_AST_Seq_Retrieve"
+   ],
+   "ancestor_rule_pair": [
+    "AST0004",
+    "AST0006"
+   ]
+  },
+  {
+   "rule_id_i": "AST0004__MR2",
+   "rule_id_j": "AST0010",
+   "winner": "AST0010",
+   "loser": "AST0004__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "AST0010",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_AST_RetrieveReq",
+    "M_AST_Seq_Retrieve"
+   ],
+   "ancestor_rule_pair": [
+    "AST0004",
+    "AST0010"
+   ]
+  },
+  {
+   "rule_id_i": "AST0006__MWI",
+   "rule_id_j": "AST0010",
+   "winner": "AST0010",
+   "loser": "AST0006__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "AST0010",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_AST_RetrieveDone",
+    "M_AST_Seq_Ready"
+   ],
+   "ancestor_rule_pair": [
+    "AST0006",
+    "AST0010"
+   ]
+  },
+  {
+   "rule_id_i": "AST0007",
+   "rule_id_j": "AST0010",
+   "winner": "AST0010",
+   "loser": "AST0007",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "AST0010",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_AST_RetrieveDone"
+   ],
+   "ancestor_rule_pair": [
+    "AST0007",
+    "AST0010"
+   ]
+  },
+  {
+   "rule_id_i": "G0001__MWE__EE2",
+   "rule_id_j": "G0002__MR2__MWE",
+   "winner": "G0002__MR2__MWE",
+   "loser": "G0001__MWE__EE2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "G0002__MR2__MWE",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_SYS_RunLamp"
+   ],
+   "ancestor_rule_pair": [
+    "G0001",
+    "G0002"
+   ]
+  },
+  {
+   "rule_id_i": "G0002__MR2__MWE",
+   "rule_id_j": "G0009__MWE",
+   "winner": "G0009__MWE",
+   "loser": "G0002__MR2__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "G0009__MWE",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_SYS_RunLamp"
+   ],
+   "ancestor_rule_pair": [
+    "G0002",
+    "G0009"
+   ]
+  },
+  {
+   "rule_id_i": "G0004__MR2__MWE",
+   "rule_id_j": "G0008",
+   "winner": "G0008",
+   "loser": "G0004__MR2__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "G0008",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_SYS_FaultLamp",
+    "O_SYS_StackRed"
+   ],
+   "ancestor_rule_pair": [
+    "G0004",
+    "G0008"
+   ]
+  },
+  {
+   "rule_id_i": "G0005__MWE__EE2",
+   "rule_id_j": "G0008",
+   "winner": "G0008",
+   "loser": "G0005__MWE__EE2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "G0008",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_SYS_FaultLamp"
+   ],
+   "ancestor_rule_pair": [
+    "G0005",
+    "G0008"
+   ]
+  },
+  {
+   "rule_id_i": "AS0002__MR2__MWE",
+   "rule_id_j": "AS0014__MR2__MWE",
+   "winner": "AS0014__MR2__MWE",
+   "loser": "AS0002__MR2__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "AS0014__MR2__MWE",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_CV_StopGate_AS"
+   ],
+   "ancestor_rule_pair": [
+    "AS0002",
+    "AS0014"
+   ]
+  },
+  {
+   "rule_id_i": "AS0005__MR2__MWE",
+   "rule_id_j": "RB0017_OR1__MWE",
+   "winner": "RB0017_OR1__MWE",
+   "loser": "AS0005__MR2__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0017_OR1__MWE",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_RB_StartCycle"
+   ],
+   "ancestor_rule_pair": [
+    "AS0005",
+    "RB0017_OR1"
+   ]
+  },
+  {
+   "rule_id_i": "AS0005__MR2__MWE",
+   "rule_id_j": "RB0017_OR2__MWE",
+   "winner": "RB0017_OR2__MWE",
+   "loser": "AS0005__MR2__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0017_OR2__MWE",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_RB_StartCycle"
+   ],
+   "ancestor_rule_pair": [
+    "AS0005",
+    "RB0017_OR2"
+   ]
+  },
+  {
+   "rule_id_i": "AS0005__MR2__MWE",
+   "rule_id_j": "RB0021__MWE__EE2",
+   "winner": "RB0021__MWE__EE2",
+   "loser": "AS0005__MR2__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0021__MWE__EE2",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_RB_StartCycle"
+   ],
+   "ancestor_rule_pair": [
+    "AS0005",
+    "RB0021"
+   ]
+  },
+  {
+   "rule_id_i": "AS0013",
+   "rule_id_j": "AS0014__MR2__MWE",
+   "winner": "AS0014__MR2__MWE",
+   "loser": "AS0013",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "AS0014__MR2__MWE",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_CV_StopGate_AS"
+   ],
+   "ancestor_rule_pair": [
+    "AS0013",
+    "AS0014"
+   ]
+  },
+  {
+   "rule_id_i": "AS0014__MR2__MWE",
+   "rule_id_j": "CV0002__MR2__MWE",
+   "winner": "CV0002__MR2__MWE",
+   "loser": "AS0014__MR2__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "CV0002__MR2__MWE",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_CV_StopGate_AS"
+   ],
+   "ancestor_rule_pair": [
+    "AS0014",
+    "CV0002"
+   ]
+  },
+  {
+   "rule_id_i": "AS0014__MR2__MWE",
+   "rule_id_j": "CV0013__MR2",
+   "winner": "CV0013__MR2",
+   "loser": "AS0014__MR2__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "CV0013__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_CV_StopGate_AS"
+   ],
+   "ancestor_rule_pair": [
+    "AS0014",
+    "CV0013"
+   ]
+  },
+  {
+   "rule_id_i": "TW10005__MWE",
+   "rule_id_j": "RB0017_OR1__MWE",
+   "winner": "RB0017_OR1__MWE",
+   "loser": "TW10005__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0017_OR1__MWE",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_RB_StartCycle"
+   ],
+   "ancestor_rule_pair": [
+    "RB0017_OR1",
+    "TW10005"
+   ]
+  },
+  {
+   "rule_id_i": "TW10005__MWE",
+   "rule_id_j": "RB0017_OR2__MWE",
+   "winner": "RB0017_OR2__MWE",
+   "loser": "TW10005__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0017_OR2__MWE",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_RB_StartCycle"
+   ],
+   "ancestor_rule_pair": [
+    "RB0017_OR2",
+    "TW10005"
+   ]
+  },
+  {
+   "rule_id_i": "TW10005__MWE",
+   "rule_id_j": "RB0021__MWE__EE2",
+   "winner": "RB0021__MWE__EE2",
+   "loser": "TW10005__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0021__MWE__EE2",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_RB_StartCycle"
+   ],
+   "ancestor_rule_pair": [
+    "RB0021",
+    "TW10005"
+   ]
+  },
+  {
+   "rule_id_i": "TW20005__MWE",
+   "rule_id_j": "RB0017_OR1__MWE",
+   "winner": "RB0017_OR1__MWE",
+   "loser": "TW20005__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0017_OR1__MWE",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_RB_StartCycle"
+   ],
+   "ancestor_rule_pair": [
+    "RB0017_OR1",
+    "TW20005"
+   ]
+  },
+  {
+   "rule_id_i": "TW20005__MWE",
+   "rule_id_j": "RB0017_OR2__MWE",
+   "winner": "RB0017_OR2__MWE",
+   "loser": "TW20005__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0017_OR2__MWE",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_RB_StartCycle"
+   ],
+   "ancestor_rule_pair": [
+    "RB0017_OR2",
+    "TW20005"
+   ]
+  },
+  {
+   "rule_id_i": "TW20005__MWE",
+   "rule_id_j": "RB0021__MWE__EE2",
+   "winner": "RB0021__MWE__EE2",
+   "loser": "TW20005__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0021__MWE__EE2",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_RB_StartCycle"
+   ],
+   "ancestor_rule_pair": [
+    "RB0021",
+    "TW20005"
+   ]
+  },
+  {
+   "rule_id_i": "RB0010_OR1__MR2__MWE",
+   "rule_id_j": "RB0017_OR1__MWE",
+   "winner": "RB0017_OR1__MWE",
+   "loser": "RB0010_OR1__MR2__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0017_OR1__MWE",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_RB_StartCycle"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR1",
+    "RB0017_OR1"
+   ]
+  },
+  {
+   "rule_id_i": "RB0010_OR1__MR2__MWE",
+   "rule_id_j": "RB0017_OR2__MWE",
+   "winner": "RB0017_OR2__MWE",
+   "loser": "RB0010_OR1__MR2__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0017_OR2__MWE",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_RB_StartCycle"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR1",
+    "RB0017_OR2"
+   ]
+  },
+  {
+   "rule_id_i": "RB0010_OR1__MR2__MWE",
+   "rule_id_j": "RB0021__MWE__EE2",
+   "winner": "RB0021__MWE__EE2",
+   "loser": "RB0010_OR1__MR2__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0021__MWE__EE2",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_RB_StartCycle"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR1",
+    "RB0021"
+   ]
+  },
+  {
+   "rule_id_i": "RB0010_OR2__MR2__MWE",
+   "rule_id_j": "RB0017_OR1__MWE",
+   "winner": "RB0017_OR1__MWE",
+   "loser": "RB0010_OR2__MR2__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0017_OR1__MWE",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_RB_StartCycle"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR2",
+    "RB0017_OR1"
+   ]
+  },
+  {
+   "rule_id_i": "RB0010_OR2__MR2__MWE",
+   "rule_id_j": "RB0017_OR2__MWE",
+   "winner": "RB0017_OR2__MWE",
+   "loser": "RB0010_OR2__MR2__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0017_OR2__MWE",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_RB_StartCycle"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR2",
+    "RB0017_OR2"
+   ]
+  },
+  {
+   "rule_id_i": "RB0010_OR2__MR2__MWE",
+   "rule_id_j": "RB0021__MWE__EE2",
+   "winner": "RB0021__MWE__EE2",
+   "loser": "RB0010_OR2__MR2__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0021__MWE__EE2",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_RB_StartCycle"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR2",
+    "RB0021"
+   ]
+  },
+  {
+   "rule_id_i": "RB0010_OR3__MR2__MWE",
+   "rule_id_j": "RB0017_OR1__MWE",
+   "winner": "RB0017_OR1__MWE",
+   "loser": "RB0010_OR3__MR2__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0017_OR1__MWE",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_RB_StartCycle"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR3",
+    "RB0017_OR1"
+   ]
+  },
+  {
+   "rule_id_i": "RB0010_OR3__MR2__MWE",
+   "rule_id_j": "RB0017_OR2__MWE",
+   "winner": "RB0017_OR2__MWE",
+   "loser": "RB0010_OR3__MR2__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0017_OR2__MWE",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_RB_StartCycle"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR3",
+    "RB0017_OR2"
+   ]
+  },
+  {
+   "rule_id_i": "RB0010_OR3__MR2__MWE",
+   "rule_id_j": "RB0021__MWE__EE2",
+   "winner": "RB0021__MWE__EE2",
+   "loser": "RB0010_OR3__MR2__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0021__MWE__EE2",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_RB_StartCycle"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR3",
+    "RB0021"
+   ]
+  },
+  {
+   "rule_id_i": "RB0010_OR4__MR2__MWE",
+   "rule_id_j": "RB0017_OR1__MWE",
+   "winner": "RB0017_OR1__MWE",
+   "loser": "RB0010_OR4__MR2__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0017_OR1__MWE",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_RB_StartCycle"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR4",
+    "RB0017_OR1"
+   ]
+  },
+  {
+   "rule_id_i": "RB0010_OR4__MR2__MWE",
+   "rule_id_j": "RB0017_OR2__MWE",
+   "winner": "RB0017_OR2__MWE",
+   "loser": "RB0010_OR4__MR2__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0017_OR2__MWE",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_RB_StartCycle"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR4",
+    "RB0017_OR2"
+   ]
+  },
+  {
+   "rule_id_i": "RB0010_OR4__MR2__MWE",
+   "rule_id_j": "RB0021__MWE__EE2",
+   "winner": "RB0021__MWE__EE2",
+   "loser": "RB0010_OR4__MR2__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0021__MWE__EE2",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_RB_StartCycle"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR4",
+    "RB0021"
+   ]
+  },
+  {
+   "rule_id_i": "RB0010_OR5__MR2__MWE",
+   "rule_id_j": "RB0017_OR1__MWE",
+   "winner": "RB0017_OR1__MWE",
+   "loser": "RB0010_OR5__MR2__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0017_OR1__MWE",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_RB_StartCycle"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR5",
+    "RB0017_OR1"
+   ]
+  },
+  {
+   "rule_id_i": "RB0010_OR5__MR2__MWE",
+   "rule_id_j": "RB0017_OR2__MWE",
+   "winner": "RB0017_OR2__MWE",
+   "loser": "RB0010_OR5__MR2__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0017_OR2__MWE",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_RB_StartCycle"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR5",
+    "RB0017_OR2"
+   ]
+  },
+  {
+   "rule_id_i": "RB0010_OR5__MR2__MWE",
+   "rule_id_j": "RB0021__MWE__EE2",
+   "winner": "RB0021__MWE__EE2",
+   "loser": "RB0010_OR5__MR2__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0021__MWE__EE2",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_RB_StartCycle"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR5",
+    "RB0021"
+   ]
+  },
+  {
+   "rule_id_i": "RB0011__MR2__MWE",
+   "rule_id_j": "RB0017_OR1__MWE",
+   "winner": "RB0017_OR1__MWE",
+   "loser": "RB0011__MR2__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0017_OR1__MWE",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_RB_StartCycle"
+   ],
+   "ancestor_rule_pair": [
+    "RB0011",
+    "RB0017_OR1"
+   ]
+  },
+  {
+   "rule_id_i": "RB0011__MR2__MWE",
+   "rule_id_j": "RB0017_OR2__MWE",
+   "winner": "RB0017_OR2__MWE",
+   "loser": "RB0011__MR2__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0017_OR2__MWE",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_RB_StartCycle"
+   ],
+   "ancestor_rule_pair": [
+    "RB0011",
+    "RB0017_OR2"
+   ]
+  },
+  {
+   "rule_id_i": "RB0011__MR2__MWE",
+   "rule_id_j": "RB0021__MWE__EE2",
+   "winner": "RB0021__MWE__EE2",
+   "loser": "RB0011__MR2__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0021__MWE__EE2",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_RB_StartCycle"
+   ],
+   "ancestor_rule_pair": [
+    "RB0011",
+    "RB0021"
+   ]
+  },
+  {
+   "rule_id_i": "CV0001__MWE",
+   "rule_id_j": "CV0011_OR1__MWE",
+   "winner": "CV0011_OR1__MWE",
+   "loser": "CV0001__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "CV0011_OR1__MWE",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_CV_Seg1_Run"
+   ],
+   "ancestor_rule_pair": [
+    "CV0001",
+    "CV0011_OR1"
+   ]
+  },
+  {
+   "rule_id_i": "CV0001__MWE",
+   "rule_id_j": "CV0011_OR2__MWE",
+   "winner": "CV0011_OR2__MWE",
+   "loser": "CV0001__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "CV0011_OR2__MWE",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_CV_Seg1_Run"
+   ],
+   "ancestor_rule_pair": [
+    "CV0001",
+    "CV0011_OR2"
+   ]
+  },
+  {
+   "rule_id_i": "CV0001__MWE",
+   "rule_id_j": "CV0011_OR3__MWE",
+   "winner": "CV0011_OR3__MWE",
+   "loser": "CV0001__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "CV0011_OR3__MWE",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_CV_Seg1_Run"
+   ],
+   "ancestor_rule_pair": [
+    "CV0001",
+    "CV0011_OR3"
+   ]
+  },
+  {
+   "rule_id_i": "CV0003__MWE",
+   "rule_id_j": "CV0011_OR1__MWE",
+   "winner": "CV0011_OR1__MWE",
+   "loser": "CV0003__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "CV0011_OR1__MWE",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_CV_Seg2_Run"
+   ],
+   "ancestor_rule_pair": [
+    "CV0003",
+    "CV0011_OR1"
+   ]
+  },
+  {
+   "rule_id_i": "CV0003__MWE",
+   "rule_id_j": "CV0011_OR2__MWE",
+   "winner": "CV0011_OR2__MWE",
+   "loser": "CV0003__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "CV0011_OR2__MWE",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_CV_Seg2_Run"
+   ],
+   "ancestor_rule_pair": [
+    "CV0003",
+    "CV0011_OR2"
+   ]
+  },
+  {
+   "rule_id_i": "CV0003__MWE",
+   "rule_id_j": "CV0011_OR3__MWE",
+   "winner": "CV0011_OR3__MWE",
+   "loser": "CV0003__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "CV0011_OR3__MWE",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_CV_Seg2_Run"
+   ],
+   "ancestor_rule_pair": [
+    "CV0003",
+    "CV0011_OR3"
+   ]
+  },
+  {
+   "rule_id_i": "CV0005__MWE",
+   "rule_id_j": "CV0011_OR1__MWE",
+   "winner": "CV0011_OR1__MWE",
+   "loser": "CV0005__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "CV0011_OR1__MWE",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_CV_Seg3_Run"
+   ],
+   "ancestor_rule_pair": [
+    "CV0005",
+    "CV0011_OR1"
+   ]
+  },
+  {
+   "rule_id_i": "CV0005__MWE",
+   "rule_id_j": "CV0011_OR2__MWE",
+   "winner": "CV0011_OR2__MWE",
+   "loser": "CV0005__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "CV0011_OR2__MWE",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_CV_Seg3_Run"
+   ],
+   "ancestor_rule_pair": [
+    "CV0005",
+    "CV0011_OR2"
+   ]
+  },
+  {
+   "rule_id_i": "CV0005__MWE",
+   "rule_id_j": "CV0011_OR3__MWE",
+   "winner": "CV0011_OR3__MWE",
+   "loser": "CV0005__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "CV0011_OR3__MWE",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_CV_Seg3_Run"
+   ],
+   "ancestor_rule_pair": [
+    "CV0005",
+    "CV0011_OR3"
+   ]
+  },
+  {
+   "rule_id_i": "CV0011_OR1__MWE",
+   "rule_id_j": "CV0013__MR2",
+   "winner": "CV0013__MR2",
+   "loser": "CV0011_OR1__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "CV0013__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_CV_Seg1_Run"
+   ],
+   "ancestor_rule_pair": [
+    "CV0011_OR1",
+    "CV0013"
+   ]
+  },
+  {
+   "rule_id_i": "CV0011_OR1__MWE",
+   "rule_id_j": "CV0014__MR2",
+   "winner": "CV0014__MR2",
+   "loser": "CV0011_OR1__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "CV0014__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_CV_Seg3_Run"
+   ],
+   "ancestor_rule_pair": [
+    "CV0011_OR1",
+    "CV0014"
+   ]
+  },
+  {
+   "rule_id_i": "CV0011_OR2__MWE",
+   "rule_id_j": "CV0013__MR2",
+   "winner": "CV0013__MR2",
+   "loser": "CV0011_OR2__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "CV0013__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_CV_Seg1_Run"
+   ],
+   "ancestor_rule_pair": [
+    "CV0011_OR2",
+    "CV0013"
+   ]
+  },
+  {
+   "rule_id_i": "CV0011_OR2__MWE",
+   "rule_id_j": "CV0014__MR2",
+   "winner": "CV0014__MR2",
+   "loser": "CV0011_OR2__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "CV0014__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_CV_Seg3_Run"
+   ],
+   "ancestor_rule_pair": [
+    "CV0011_OR2",
+    "CV0014"
+   ]
+  },
+  {
+   "rule_id_i": "CV0011_OR3__MWE",
+   "rule_id_j": "CV0013__MR2",
+   "winner": "CV0013__MR2",
+   "loser": "CV0011_OR3__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "CV0013__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_CV_Seg1_Run"
+   ],
+   "ancestor_rule_pair": [
+    "CV0011_OR3",
+    "CV0013"
+   ]
+  },
+  {
+   "rule_id_i": "CV0011_OR3__MWE",
+   "rule_id_j": "CV0014__MR2",
+   "winner": "CV0014__MR2",
+   "loser": "CV0011_OR3__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "CV0014__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_CV_Seg3_Run"
+   ],
+   "ancestor_rule_pair": [
+    "CV0011_OR3",
+    "CV0014"
+   ]
+  },
+  {
+   "rule_id_i": "AST0002__MWE",
+   "rule_id_j": "AST0003__MWE",
+   "winner": "AST0003__MWE",
+   "loser": "AST0002__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "AST0003__MWE",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_AST_StoreCmd"
+   ],
+   "ancestor_rule_pair": [
+    "AST0002",
+    "AST0003"
+   ]
+  },
+  {
+   "rule_id_i": "AST0003__MWE",
+   "rule_id_j": "AST0009",
+   "winner": "AST0009",
+   "loser": "AST0003__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "AST0009",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_AST_StoreCmd"
+   ],
+   "ancestor_rule_pair": [
+    "AST0003",
+    "AST0009"
+   ]
+  },
+  {
+   "rule_id_i": "AST0005__MWE",
+   "rule_id_j": "AST0006__MWE",
+   "winner": "AST0006__MWE",
+   "loser": "AST0005__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "AST0006__MWE",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_AST_RetrieveCmd"
+   ],
+   "ancestor_rule_pair": [
+    "AST0005",
+    "AST0006"
+   ]
+  },
+  {
+   "rule_id_i": "AST0006__MWE",
+   "rule_id_j": "AST0009",
+   "winner": "AST0009",
+   "loser": "AST0006__MWE",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "AST0009",
+   "priority_correction": false,
+   "opp_variables": [
+    "O_AST_RetrieveCmd"
+   ],
+   "ancestor_rule_pair": [
+    "AST0006",
+    "AST0009"
+   ]
+  },
+  {
+   "rule_id_i": "G0001__MWI",
+   "rule_id_j": "G0002__MR2__MWI",
+   "winner": "G0002__MR2__MWI",
+   "loser": "G0001__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "G0002__MR2__MWI",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_G_PLC_Run"
+   ],
+   "ancestor_rule_pair": [
+    "G0001",
+    "G0002"
+   ]
+  },
+  {
+   "rule_id_i": "G0001__MWI",
+   "rule_id_j": "G0009__MWI",
+   "winner": "G0009__MWI",
+   "loser": "G0001__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "G0009__MWI",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_G_CycleActive"
+   ],
+   "ancestor_rule_pair": [
+    "G0001",
+    "G0009"
+   ]
+  },
+  {
+   "rule_id_i": "G0005__MWI",
+   "rule_id_j": "G0007__MR2",
+   "winner": "G0007__MR2",
+   "loser": "G0005__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "G0007__MR2",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_G_FaultLatched"
+   ],
+   "ancestor_rule_pair": [
+    "G0005",
+    "G0007"
+   ]
+  },
+  {
+   "rule_id_i": "RB0018__MWI",
+   "rule_id_j": "G0007__MR2",
+   "winner": "RB0018__MWI",
+   "loser": "G0007__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0018__MWI",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_G_FaultLatched"
+   ],
+   "ancestor_rule_pair": [
+    "G0007",
+    "RB0018"
+   ]
+  },
+  {
+   "rule_id_i": "RB0021__MWI",
+   "rule_id_j": "G0007__MR2",
+   "winner": "RB0021__MWI",
+   "loser": "G0007__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0021__MWI",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_G_FaultLatched"
+   ],
+   "ancestor_rule_pair": [
+    "G0007",
+    "RB0021"
+   ]
+  },
+  {
+   "rule_id_i": "RB0021__MWI",
+   "rule_id_j": "RB0010_OR1__MR2__MWI",
+   "winner": "RB0021__MWI",
+   "loser": "RB0010_OR1__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0021__MWI",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Busy"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR1",
+    "RB0021"
+   ]
+  },
+  {
+   "rule_id_i": "RB0021__MWI",
+   "rule_id_j": "RB0010_OR2__MR2__MWI",
+   "winner": "RB0021__MWI",
+   "loser": "RB0010_OR2__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0021__MWI",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Busy"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR2",
+    "RB0021"
+   ]
+  },
+  {
+   "rule_id_i": "RB0021__MWI",
+   "rule_id_j": "RB0010_OR3__MR2__MWI",
+   "winner": "RB0021__MWI",
+   "loser": "RB0010_OR3__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0021__MWI",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Busy"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR3",
+    "RB0021"
+   ]
+  },
+  {
+   "rule_id_i": "RB0021__MWI",
+   "rule_id_j": "RB0010_OR4__MR2__MWI",
+   "winner": "RB0021__MWI",
+   "loser": "RB0010_OR4__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0021__MWI",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Busy"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR4",
+    "RB0021"
+   ]
+  },
+  {
+   "rule_id_i": "RB0021__MWI",
+   "rule_id_j": "RB0010_OR5__MR2__MWI",
+   "winner": "RB0021__MWI",
+   "loser": "RB0010_OR5__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0021__MWI",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Busy"
+   ],
+   "ancestor_rule_pair": [
+    "RB0010_OR5",
+    "RB0021"
+   ]
+  },
+  {
+   "rule_id_i": "RB0021__MWI",
+   "rule_id_j": "RB0011__MR2__MWI",
+   "winner": "RB0021__MWI",
+   "loser": "RB0011__MR2__MWI",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0021__MWI",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Busy"
+   ],
+   "ancestor_rule_pair": [
+    "RB0011",
+    "RB0021"
+   ]
+  },
+  {
+   "rule_id_i": "RB0021__MWI",
+   "rule_id_j": "RB0012__MR2",
+   "winner": "RB0021__MWI",
+   "loser": "RB0012__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0021__MWI",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Busy"
+   ],
+   "ancestor_rule_pair": [
+    "RB0012",
+    "RB0021"
+   ]
+  },
+  {
+   "rule_id_i": "RB0021__MWI",
+   "rule_id_j": "RB0013__MR2",
+   "winner": "RB0021__MWI",
+   "loser": "RB0013__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0021__MWI",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Busy"
+   ],
+   "ancestor_rule_pair": [
+    "RB0013",
+    "RB0021"
+   ]
+  },
+  {
+   "rule_id_i": "RB0021__MWI",
+   "rule_id_j": "RB0014__MR2",
+   "winner": "RB0021__MWI",
+   "loser": "RB0014__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0021__MWI",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Busy"
+   ],
+   "ancestor_rule_pair": [
+    "RB0014",
+    "RB0021"
+   ]
+  },
+  {
+   "rule_id_i": "RB0021__MWI",
+   "rule_id_j": "RB0015__MR2",
+   "winner": "RB0021__MWI",
+   "loser": "RB0015__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0021__MWI",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Busy"
+   ],
+   "ancestor_rule_pair": [
+    "RB0015",
+    "RB0021"
+   ]
+  },
+  {
+   "rule_id_i": "RB0021__MWI",
+   "rule_id_j": "RB0016__MR2",
+   "winner": "RB0021__MWI",
+   "loser": "RB0016__MR2",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0021__MWI",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_Busy"
+   ],
+   "ancestor_rule_pair": [
+    "RB0016",
+    "RB0021"
+   ]
+  },
+  {
+   "rule_id_i": "RB0021__MWI",
+   "rule_id_j": "RB0020",
+   "winner": "RB0021__MWI",
+   "loser": "RB0020",
+   "winner_class": "other",
+   "loser_class": "other",
+   "winner_by_order": "RB0021__MWI",
+   "priority_correction": false,
+   "opp_variables": [
+    "M_RB_SafetyStopReq"
+   ],
+   "ancestor_rule_pair": [
+    "RB0020",
+    "RB0021"
+   ]
+  }
+ ],
+ "remaining_opp_pairs_after_redetection": [],
+ "same_value_pairs_after": 521,
+ "dead_writes": [],
+ "compaction": {
+  "rules": [
+   "(i) a resolution or decomposition auxiliary that no rule reads is removed with its writing rows",
+   "(ii) an auxiliary written by one unconditional row and read after it, with no write to a variable of that row's guard between the write and the read, is replaced in the reading guard by that guard; the row is removed when no reader is left",
+   "a row whose guard is constantly false is removed; a row whose guard repeats the previous row of the same target and value is merged into it"
+  ],
+  "note": "Compaction keeps the end-of-scan value of every variable of the original program (checked by simulation and by one-scan induction with NuSMV, see verification/).",
+  "rows": 734,
+  "rungs": 710,
+  "resolution_auxiliaries": 344,
+  "decomposition_auxiliaries": 0,
+  "redetection": {
+   "opp_pairs": 0,
+   "same_value_pairs": 521
+  }
+ }
+}

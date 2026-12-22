@@ -1,0 +1,38 @@
+{
+ "program": "s15a_g_timer_latch_mix_g_timer_latch_mix",
+ "version": "v1",
+ "module_order": [
+  "GTimerLatchMix"
+ ],
+ "rule_count": 2,
+ "rules": [
+  {
+   "id": "GTimerLatchMix0001P0",
+   "module": "GTimerLatchMix",
+   "title": "SET Alarm @rung1",
+   "guard": "(I_GTimerLatchMix_T0_Q)",
+   "reads": [
+    "I_GTimerLatchMix_T0_Q"
+   ],
+   "writes": [
+    "O_GTimerLatchMix_Alarm:=1"
+   ],
+   "action": "O_GTimerLatchMix_Alarm := 1",
+   "note": "source=SET Alarm; arm=energise"
+  },
+  {
+   "id": "GTimerLatchMix0002P0",
+   "module": "GTimerLatchMix",
+   "title": "RST Alarm @rung2",
+   "guard": "(I_GTimerLatchMix_Ack)",
+   "reads": [
+    "I_GTimerLatchMix_Ack"
+   ],
+   "writes": [
+    "O_GTimerLatchMix_Alarm:=0"
+   ],
+   "action": "O_GTimerLatchMix_Alarm := 0",
+   "note": "source=RST Alarm; arm=de-energise"
+  }
+ ]
+}

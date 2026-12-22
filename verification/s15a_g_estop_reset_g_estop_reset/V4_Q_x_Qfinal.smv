@@ -1,0 +1,76 @@
+MODULE main
+VAR
+  in_0 : boolean; -- I_GEstopReset_EStop
+  in_1 : boolean; -- I_GEstopReset_Reset
+  in_2 : boolean; -- I_GEstopReset_Start
+  q_v3 : boolean; -- O_GEstopReset_ResetEdge
+  q_v4 : boolean; -- O_GEstopReset_Reset_prev
+  q_v5 : boolean; -- O_GEstopReset_Run
+  q_v6 : boolean; -- O_GEstopReset_Safe
+  p_v3 : boolean; -- O_GEstopReset_ResetEdge
+  p_v4 : boolean; -- O_GEstopReset_Reset_prev
+  p_v5 : boolean; -- O_GEstopReset_Run
+  p_v6 : boolean; -- O_GEstopReset_Safe
+DEFINE
+  q_g0 := q_v4 & !in_1; -- GEstopReset0001P0
+  q_x0_3 := q_g0 | q_v3;
+  q_g1 := in_1; -- GEstopReset0001N0
+  q_x1_3 := !q_g1 & q_x0_3;
+  q_g2 := !in_1 & !q_v4; -- GEstopReset0001N1
+  q_x2_3 := !q_g2 & q_x1_3;
+  q_g3 := q_x2_3 & !in_0; -- GEstopReset0002P0
+  q_x3_6 := q_g3 | q_v6;
+  q_g4 := q_x3_6 & !in_0 & !q_x2_3; -- GEstopReset0002P1
+  q_x4_6 := q_g4 | q_x3_6;
+  q_g5 := in_0; -- GEstopReset0002N0
+  q_x5_6 := !q_g5 & q_x4_6;
+  q_g6 := !in_0 & !q_x2_3 & !q_x5_6; -- GEstopReset0002N1
+  q_x6_6 := !q_g6 & q_x5_6;
+  q_g7 := in_2 & q_x6_6 & !in_0; -- GEstopReset0003P0
+  q_x7_5 := q_g7 | q_v5;
+  q_g8 := in_0; -- GEstopReset0003N0
+  q_x8_5 := !q_g8 & q_x7_5;
+  q_g9 := !in_0 & !q_x6_6; -- GEstopReset0003N1
+  q_x9_5 := !q_g9 & q_x8_5;
+  q_g10 := q_x6_6 & !in_0 & !in_2; -- GEstopReset0003N2
+  q_x10_5 := !q_g10 & q_x9_5;
+  q_g11 := in_1; -- GEstopReset0004P0
+  q_x11_4 := q_g11 | q_v4;
+  q_g12 := !in_1; -- GEstopReset0004N0
+  q_x12_4 := !q_g12 & q_x11_4;
+  p_g0 := p_v4 & !in_1; -- GEstopReset0001P0__EE2
+  p_x0_3 := p_g0 | p_v3;
+  p_g1 := in_1; -- GEstopReset0001N0__EE2
+  p_x1_3 := !p_g1 & p_x0_3;
+  p_g2 := !in_1 & !p_v4; -- GEstopReset0001N1__EE2
+  p_x2_3 := !p_g2 & p_x1_3;
+  p_g3 := p_x2_3 & !in_0; -- GEstopReset0002P0__EE2
+  p_x3_6 := p_g3 | p_v6;
+  p_g4 := p_x3_6 & !in_0 & !p_x2_3; -- GEstopReset0002P1__EE2
+  p_x4_6 := p_g4 | p_x3_6;
+  p_g5 := in_0; -- GEstopReset0002N0__EE2
+  p_x5_6 := !p_g5 & p_x4_6;
+  p_g6 := !in_0 & !p_x2_3 & !p_x5_6; -- GEstopReset0002N1__EE2
+  p_x6_6 := !p_g6 & p_x5_6;
+  p_g7 := in_2 & p_x6_6 & !in_0; -- GEstopReset0003P0__EE2
+  p_x7_5 := p_g7 | p_v5;
+  p_g8 := in_0; -- GEstopReset0003N0__EE2
+  p_x8_5 := !p_g8 & p_x7_5;
+  p_g9 := !in_0 & !p_x6_6; -- GEstopReset0003N1__EE2
+  p_x9_5 := !p_g9 & p_x8_5;
+  p_g10 := p_x6_6 & !in_0 & !in_2; -- GEstopReset0003N2__EE2
+  p_x10_5 := !p_g10 & p_x9_5;
+  p_g11 := in_1; -- GEstopReset0004P0__EE2
+  p_x11_4 := p_g11 | p_v4;
+  p_g12 := !in_1; -- GEstopReset0004N0__EE2
+  p_x12_4 := !p_g12 & p_x11_4;
+ASSIGN
+  next(q_v3) := q_x2_3;
+  next(q_v4) := q_x12_4;
+  next(q_v5) := q_x10_5;
+  next(q_v6) := q_x6_6;
+  next(p_v3) := p_x2_3;
+  next(p_v4) := p_x12_4;
+  next(p_v5) := p_x10_5;
+  next(p_v6) := p_x6_6;
+INVARSPEC NAME IND := ((q_v3 <-> p_v3) & (q_v4 <-> p_v4) & (q_v5 <-> p_v5) & (q_v6 <-> p_v6)) -> ((q_x2_3 <-> p_x2_3) & (q_x12_4 <-> p_x12_4) & (q_x10_5 <-> p_x10_5) & (q_x6_6 <-> p_x6_6))

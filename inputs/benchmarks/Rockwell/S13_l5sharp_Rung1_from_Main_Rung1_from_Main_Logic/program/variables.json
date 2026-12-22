@@ -1,0 +1,726 @@
+{
+ "program": "S13_l5sharp_Rung1_from_Main_Rung1_from_Main_Logic",
+ "version": "v1",
+ "variables": [
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt00_Data",
+   "address": "Input_Data.Pt00.Data:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "read_only"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt00_Fault",
+   "address": "Input_Data.Pt00.Fault:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "read_only"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt01_Data",
+   "address": "Input_Data.Pt01.Data:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "read_only"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt01_Fault",
+   "address": "Input_Data.Pt01.Fault:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "read_only"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt02_Data",
+   "address": "Input_Data.Pt02.Data:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "read_only"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt02_Fault",
+   "address": "Input_Data.Pt02.Fault:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "read_only"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt03_Data",
+   "address": "Input_Data.Pt03.Data:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "read_only"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt03_Fault",
+   "address": "Input_Data.Pt03.Fault:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "read_only"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt04_Data",
+   "address": "Input_Data.Pt04.Data:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "read_only"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt04_Fault",
+   "address": "Input_Data.Pt04.Fault:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "read_only"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt05_Data",
+   "address": "Input_Data.Pt05.Data:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "read_only"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt05_Fault",
+   "address": "Input_Data.Pt05.Fault:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "read_only"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt06_Data",
+   "address": "Input_Data.Pt06.Data:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "read_only"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt06_Fault",
+   "address": "Input_Data.Pt06.Fault:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "read_only"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt07_Data",
+   "address": "Input_Data.Pt07.Data:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "read_only"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt07_Fault",
+   "address": "Input_Data.Pt07.Fault:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "read_only"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt08_Data",
+   "address": "Input_Data.Pt08.Data:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "read_only"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt08_Fault",
+   "address": "Input_Data.Pt08.Fault:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "read_only"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt09_Data",
+   "address": "Input_Data.Pt09.Data:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "read_only"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt09_Fault",
+   "address": "Input_Data.Pt09.Fault:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "read_only"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt10_Data",
+   "address": "Input_Data.Pt10.Data:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "read_only"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt10_Fault",
+   "address": "Input_Data.Pt10.Fault:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "read_only"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt11_Data",
+   "address": "Input_Data.Pt11.Data:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "read_only"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt11_Fault",
+   "address": "Input_Data.Pt11.Fault:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "read_only"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt12_Data",
+   "address": "Input_Data.Pt12.Data:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "read_only"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt12_Fault",
+   "address": "Input_Data.Pt12.Fault:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "read_only"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt13_Data",
+   "address": "Input_Data.Pt13.Data:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "read_only"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt13_Fault",
+   "address": "Input_Data.Pt13.Fault:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "read_only"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt14_Data",
+   "address": "Input_Data.Pt14.Data:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "read_only"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt14_Fault",
+   "address": "Input_Data.Pt14.Fault:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "read_only"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt15_Data",
+   "address": "Input_Data.Pt15.Data:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "read_only"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_Rung1FromMainL_Input_Data_Pt15_Fault",
+   "address": "Input_Data.Pt15.Fault:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "read_only"
+   },
+   "addressed": true
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch0_ChData",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "written"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch0_ChFault",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "written"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch10_ChData",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "written"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch10_ChFault",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "written"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch11_ChData",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "written"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch11_ChFault",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "written"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch12_ChData",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "written"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch12_ChFault",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "written"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch13_ChData",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "written"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch13_ChFault",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "written"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch14_ChData",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "written"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch14_ChFault",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "written"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch15_ChData",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "written"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch15_ChFault",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "written"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch1_ChData",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "written"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch1_ChFault",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "written"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch2_ChData",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "written"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch2_ChFault",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "written"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch3_ChData",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "written"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch3_ChFault",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "written"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch4_ChData",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "written"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch4_ChFault",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "written"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch5_ChData",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "written"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch5_ChFault",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "written"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch6_ChData",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "written"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch6_ChFault",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "written"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch7_ChData",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "written"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch7_ChFault",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "written"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch8_ChData",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "written"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch8_ChFault",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "written"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch9_ChData",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "written"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_Rung1FromMainL_Ch9_ChFault",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "written"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_Rung1FromMainL_IO_Faults",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "Rung1FromMainL",
+    "group": "written"
+   },
+   "addressed": false
+  }
+ ],
+ "partition_policy": {
+  "external_definition": "read but never written by this routine, or standing for a one-shot pulse, comparison result or timer/counter output",
+  "internal_definition": "written by this routine",
+  "encoding_basis": "address_presence"
+ }
+}

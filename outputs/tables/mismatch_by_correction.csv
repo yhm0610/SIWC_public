@@ -1,0 +1,10 @@
+split,key,mismatched_scans
+priority-correction pair (winner>loser),G0004__MR2__MWE>G0008,3441
+priority-correction pair (winner>loser),G0005__MWE__EE2>G0008,3441
+priority-correction pair (winner>loser),P0012_OR2>P0013,3259
+priority-correction pair (winner>loser),G0004__MR2__MWI>G0007__MR2,1310
+priority-correction pair (winner>loser),CV0011_OR1__MWE>CV0013__MR2,4
+priority-correction pair (winner>loser),CV0011_OR2__MWE>CV0013__MR2,4
+priority-correction pair (winner>loser),CV0011_OR3__MWE>CV0013__MR2,4
+not bound to a correction pair,total,0
+all,total,3441

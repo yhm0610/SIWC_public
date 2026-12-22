@@ -1,0 +1,60 @@
+{
+ "program": "response_direct_respsafe",
+ "annotations": false,
+ "configuration": {
+  "coupling": "sequential",
+  "scope": "full",
+  "method": "priority",
+  "placement": "virtual"
+ },
+ "compacted": true,
+ "semantics": "D1-D6: one pass in list order, rules hold their value when the guard is false",
+ "variables": [
+  {
+   "name": "I_Respsafe_Start",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "O_Respsafe_Out",
+   "class": "external",
+   "auxiliary": null
+  }
+ ],
+ "rules": [
+  {
+   "rule_id": "Respsafe0001P0__EE2",
+   "original_rule_id": "Respsafe0001P0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    0,
+    0,
+    0
+   ],
+   "reads": {
+    "I_Respsafe_Start": 1
+   },
+   "writes": {
+    "O_Respsafe_Out": 1
+   }
+  },
+  {
+   "rule_id": "Respsafe0001N0__EE2",
+   "original_rule_id": "Respsafe0001N0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    1,
+    0,
+    1
+   ],
+   "reads": {
+    "I_Respsafe_Start": 0
+   },
+   "writes": {
+    "O_Respsafe_Out": 0
+   }
+  }
+ ]
+}

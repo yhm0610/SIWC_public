@@ -1,0 +1,5 @@
+{
+ "program_label": "s15a_g_conveyor_interlock_g_conveyor_interlock_clean",
+ "variable_registry": "program/variables.json",
+ "rules_file": "program/rules.json"
+}

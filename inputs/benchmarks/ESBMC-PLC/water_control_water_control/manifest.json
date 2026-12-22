@@ -1,0 +1,5 @@
+{
+ "program_label": "water_control_water_control",
+ "variable_registry": "program/variables.json",
+ "rules_file": "program/rules.json"
+}

@@ -1,0 +1,36 @@
+benchmark,kind,unit,S-S,T-T,A-A,S-T,S-A,T-A
+ESBMC-PLC,siwc,row_pairs,1,2,3,0,0,0
+ESBMC-PLC,siwc,rung_pairs,1,1,1,0,0,0
+ESBMC-PLC,redundant,row_pairs,3,0,0,0,0,0
+ESBMC-PLC,redundant,rung_pairs,3,0,0,0,0,0
+ESBMC-PLC,siwc fired together,rung_pairs,1,1,1,0,0,0
+CONTROLLINO,siwc,row_pairs,0,0,0,0,0,0
+CONTROLLINO,siwc,rung_pairs,0,0,0,0,0,0
+CONTROLLINO,redundant,row_pairs,0,0,0,0,0,0
+CONTROLLINO,redundant,rung_pairs,0,0,0,0,0,0
+CONTROLLINO,siwc fired together,rung_pairs,0,0,0,0,0,0
+Rockwell,siwc,row_pairs,0,2,0,2,0,0
+Rockwell,siwc,rung_pairs,0,2,0,2,0,0
+Rockwell,redundant,row_pairs,28,2,0,0,0,0
+Rockwell,redundant,rung_pairs,28,2,0,0,0,0
+Rockwell,siwc fired together,rung_pairs,0,0,0,2,0,0
+ESBMC-PLC suite,siwc,row_pairs,0,0,1,0,0,0
+ESBMC-PLC suite,siwc,rung_pairs,0,0,1,0,0,0
+ESBMC-PLC suite,redundant,row_pairs,0,7,31,0,0,0
+ESBMC-PLC suite,redundant,rung_pairs,0,3,13,0,0,0
+ESBMC-PLC suite,siwc fired together,rung_pairs,0,0,1,0,0,0
+Independent OpenPLC,siwc,row_pairs,0,2,2,1,0,0
+Independent OpenPLC,siwc,rung_pairs,0,2,2,1,0,0
+Independent OpenPLC,redundant,row_pairs,1,8,3,2,0,0
+Independent OpenPLC,redundant,rung_pairs,1,4,2,1,0,0
+Independent OpenPLC,siwc fired together,rung_pairs,0,2,2,1,0,0
+public total,siwc,row_pairs,1,6,6,3,0,0
+public total,siwc,rung_pairs,1,5,4,3,0,0
+public total,redundant,row_pairs,32,17,34,2,0,0
+public total,redundant,rung_pairs,32,9,15,1,0,0
+public total,siwc fired together,rung_pairs,1,3,4,3,0,0
+first workcell,siwc,row_pairs,0,184,54,17,0,0
+first workcell,siwc,rung_pairs,0,184,54,17,0,0
+first workcell,redundant,row_pairs,3,176,89,14,0,0
+first workcell,redundant,rung_pairs,3,176,89,14,0,0
+first workcell,siwc fired together,rung_pairs,0,82,33,16,0,0

@@ -1,0 +1,271 @@
+{
+ "program": "s15a_g_hvac_fan_delay_g_hvac_fan_delay_bomb",
+ "annotations": false,
+ "configuration": {
+  "coupling": "sequential",
+  "scope": "full",
+  "method": "priority",
+  "placement": "virtual"
+ },
+ "compacted": true,
+ "semantics": "D1-D6: one pass in list order, rules hold their value when the guard is false",
+ "variables": [
+  {
+   "name": "I_GHvacFanDelayB_cool_call",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_GHvacFanDelayB_enable",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_GHvacFanDelayB_heat_call",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_GHvacFanDelayB_maint",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "O_GHvacFanDelayB_cool",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "O_GHvacFanDelayB_fan",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "O_GHvacFanDelayB_heat",
+   "class": "external",
+   "auxiliary": null
+  }
+ ],
+ "rules": [
+  {
+   "rule_id": "GHvacFanDelayB0001P0__EE2",
+   "original_rule_id": "GHvacFanDelayB0001P0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    0,
+    0,
+    0
+   ],
+   "reads": {
+    "I_GHvacFanDelayB_cool_call": 0,
+    "I_GHvacFanDelayB_enable": 1,
+    "I_GHvacFanDelayB_heat_call": 1
+   },
+   "writes": {
+    "O_GHvacFanDelayB_heat": 1
+   }
+  },
+  {
+   "rule_id": "GHvacFanDelayB0001P1__EE2",
+   "original_rule_id": "GHvacFanDelayB0001P1",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    1,
+    0,
+    1
+   ],
+   "reads": {
+    "I_GHvacFanDelayB_cool_call": 1,
+    "I_GHvacFanDelayB_enable": 1,
+    "I_GHvacFanDelayB_heat_call": 1,
+    "I_GHvacFanDelayB_maint": 1
+   },
+   "writes": {
+    "O_GHvacFanDelayB_heat": 1
+   }
+  },
+  {
+   "rule_id": "GHvacFanDelayB0001N0__EE2",
+   "original_rule_id": "GHvacFanDelayB0001N0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    2,
+    0,
+    2
+   ],
+   "reads": {
+    "I_GHvacFanDelayB_cool_call": 1,
+    "I_GHvacFanDelayB_maint": 0
+   },
+   "writes": {
+    "O_GHvacFanDelayB_heat": 0
+   }
+  },
+  {
+   "rule_id": "GHvacFanDelayB0001N1__EE2",
+   "original_rule_id": "GHvacFanDelayB0001N1",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    3,
+    0,
+    3
+   ],
+   "reads": {
+    "I_GHvacFanDelayB_cool_call": 0,
+    "I_GHvacFanDelayB_enable": 0
+   },
+   "writes": {
+    "O_GHvacFanDelayB_heat": 0
+   }
+  },
+  {
+   "rule_id": "GHvacFanDelayB0001N2__EE2",
+   "original_rule_id": "GHvacFanDelayB0001N2",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    4,
+    0,
+    4
+   ],
+   "reads": {
+    "I_GHvacFanDelayB_cool_call": 1,
+    "I_GHvacFanDelayB_enable": 0,
+    "I_GHvacFanDelayB_maint": 1
+   },
+   "writes": {
+    "O_GHvacFanDelayB_heat": 0
+   }
+  },
+  {
+   "rule_id": "GHvacFanDelayB0001N3__EE2",
+   "original_rule_id": "GHvacFanDelayB0001N3",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    5,
+    0,
+    5
+   ],
+   "reads": {
+    "I_GHvacFanDelayB_cool_call": 0,
+    "I_GHvacFanDelayB_enable": 1,
+    "I_GHvacFanDelayB_heat_call": 0
+   },
+   "writes": {
+    "O_GHvacFanDelayB_heat": 0
+   }
+  },
+  {
+   "rule_id": "GHvacFanDelayB0001N4__EE2",
+   "original_rule_id": "GHvacFanDelayB0001N4",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    6,
+    0,
+    6
+   ],
+   "reads": {
+    "I_GHvacFanDelayB_cool_call": 1,
+    "I_GHvacFanDelayB_enable": 1,
+    "I_GHvacFanDelayB_heat_call": 0,
+    "I_GHvacFanDelayB_maint": 1
+   },
+   "writes": {
+    "O_GHvacFanDelayB_heat": 0
+   }
+  },
+  {
+   "rule_id": "GHvacFanDelayB0002P0__EE2",
+   "original_rule_id": "GHvacFanDelayB0002P0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    7,
+    0,
+    7
+   ],
+   "reads": {
+    "I_GHvacFanDelayB_cool_call": 1,
+    "I_GHvacFanDelayB_enable": 1
+   },
+   "writes": {
+    "O_GHvacFanDelayB_cool": 1
+   }
+  },
+  {
+   "rule_id": "GHvacFanDelayB0002N0__EE2",
+   "original_rule_id": "GHvacFanDelayB0002N0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    8,
+    0,
+    8
+   ],
+   "reads": {
+    "I_GHvacFanDelayB_cool_call": 0
+   },
+   "writes": {
+    "O_GHvacFanDelayB_cool": 0
+   }
+  },
+  {
+   "rule_id": "GHvacFanDelayB0002N1__EE2",
+   "original_rule_id": "GHvacFanDelayB0002N1",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    9,
+    0,
+    9
+   ],
+   "reads": {
+    "I_GHvacFanDelayB_cool_call": 1,
+    "I_GHvacFanDelayB_enable": 0
+   },
+   "writes": {
+    "O_GHvacFanDelayB_cool": 0
+   }
+  },
+  {
+   "rule_id": "GHvacFanDelayB0003P0__EE2",
+   "original_rule_id": "GHvacFanDelayB0003P0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    10,
+    0,
+    10
+   ],
+   "reads": {
+    "I_GHvacFanDelayB_enable": 1
+   },
+   "writes": {
+    "O_GHvacFanDelayB_fan": 1
+   }
+  },
+  {
+   "rule_id": "GHvacFanDelayB0003N0__EE2",
+   "original_rule_id": "GHvacFanDelayB0003N0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    11,
+    0,
+    11
+   ],
+   "reads": {
+    "I_GHvacFanDelayB_enable": 0
+   },
+   "writes": {
+    "O_GHvacFanDelayB_fan": 0
+   }
+  }
+ ]
+}

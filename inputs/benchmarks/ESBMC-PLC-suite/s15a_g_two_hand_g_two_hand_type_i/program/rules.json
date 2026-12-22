@@ -1,0 +1,126 @@
+{
+ "program": "s15a_g_two_hand_g_two_hand_type_i",
+ "version": "v1",
+ "module_order": [
+  "GTwoHandTypeI"
+ ],
+ "rule_count": 8,
+ "rules": [
+  {
+   "id": "GTwoHandTypeI0001P0",
+   "module": "GTwoHandTypeI",
+   "title": "OUT BothOff @rung1",
+   "guard": "(!I_GTwoHandTypeI_LH & !I_GTwoHandTypeI_RH)",
+   "reads": [
+    "I_GTwoHandTypeI_LH=0",
+    "I_GTwoHandTypeI_RH=0"
+   ],
+   "writes": [
+    "O_GTwoHandTypeI_BothOff:=1"
+   ],
+   "action": "O_GTwoHandTypeI_BothOff := 1",
+   "note": "source=OUT BothOff; arm=energise"
+  },
+  {
+   "id": "GTwoHandTypeI0001N0",
+   "module": "GTwoHandTypeI",
+   "title": "OUT BothOff @rung1",
+   "guard": "(I_GTwoHandTypeI_LH)",
+   "reads": [
+    "I_GTwoHandTypeI_LH"
+   ],
+   "writes": [
+    "O_GTwoHandTypeI_BothOff:=0"
+   ],
+   "action": "O_GTwoHandTypeI_BothOff := 0",
+   "note": "source=OUT BothOff; arm=de-energise"
+  },
+  {
+   "id": "GTwoHandTypeI0001N1",
+   "module": "GTwoHandTypeI",
+   "title": "OUT BothOff @rung1",
+   "guard": "(!I_GTwoHandTypeI_LH & I_GTwoHandTypeI_RH)",
+   "reads": [
+    "I_GTwoHandTypeI_LH=0",
+    "I_GTwoHandTypeI_RH"
+   ],
+   "writes": [
+    "O_GTwoHandTypeI_BothOff:=0"
+   ],
+   "action": "O_GTwoHandTypeI_BothOff := 0",
+   "note": "source=OUT BothOff; arm=de-energise"
+  },
+  {
+   "id": "GTwoHandTypeI0002P0",
+   "module": "GTwoHandTypeI",
+   "title": "OUT Armed @rung2",
+   "guard": "(O_GTwoHandTypeI_BothOff)",
+   "reads": [
+    "O_GTwoHandTypeI_BothOff"
+   ],
+   "writes": [
+    "O_GTwoHandTypeI_Armed:=1"
+   ],
+   "action": "O_GTwoHandTypeI_Armed := 1",
+   "note": "source=OUT Armed; arm=energise"
+  },
+  {
+   "id": "GTwoHandTypeI0002N0",
+   "module": "GTwoHandTypeI",
+   "title": "OUT Armed @rung2",
+   "guard": "(!O_GTwoHandTypeI_BothOff)",
+   "reads": [
+    "O_GTwoHandTypeI_BothOff=0"
+   ],
+   "writes": [
+    "O_GTwoHandTypeI_Armed:=0"
+   ],
+   "action": "O_GTwoHandTypeI_Armed := 0",
+   "note": "source=OUT Armed; arm=de-energise"
+  },
+  {
+   "id": "GTwoHandTypeI0003P0",
+   "module": "GTwoHandTypeI",
+   "title": "OUT Stroke @rung3",
+   "guard": "(I_GTwoHandTypeI_LH & I_GTwoHandTypeI_RH)",
+   "reads": [
+    "I_GTwoHandTypeI_LH",
+    "I_GTwoHandTypeI_RH"
+   ],
+   "writes": [
+    "O_GTwoHandTypeI_Stroke:=1"
+   ],
+   "action": "O_GTwoHandTypeI_Stroke := 1",
+   "note": "source=OUT Stroke; arm=energise"
+  },
+  {
+   "id": "GTwoHandTypeI0003N0",
+   "module": "GTwoHandTypeI",
+   "title": "OUT Stroke @rung3",
+   "guard": "(!I_GTwoHandTypeI_LH)",
+   "reads": [
+    "I_GTwoHandTypeI_LH=0"
+   ],
+   "writes": [
+    "O_GTwoHandTypeI_Stroke:=0"
+   ],
+   "action": "O_GTwoHandTypeI_Stroke := 0",
+   "note": "source=OUT Stroke; arm=de-energise"
+  },
+  {
+   "id": "GTwoHandTypeI0003N1",
+   "module": "GTwoHandTypeI",
+   "title": "OUT Stroke @rung3",
+   "guard": "(I_GTwoHandTypeI_LH & !I_GTwoHandTypeI_RH)",
+   "reads": [
+    "I_GTwoHandTypeI_LH",
+    "I_GTwoHandTypeI_RH=0"
+   ],
+   "writes": [
+    "O_GTwoHandTypeI_Stroke:=0"
+   ],
+   "action": "O_GTwoHandTypeI_Stroke := 0",
+   "note": "source=OUT Stroke; arm=de-energise"
+  }
+ ]
+}

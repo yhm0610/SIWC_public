@@ -1,0 +1,14 @@
+MODULE main
+VAR
+  in_0 : boolean; -- I_NprogramMain_LocalBool
+  q_v1 : boolean; -- M_NprogramMain_LocalDint
+  p_v1 : boolean; -- M_NprogramMain_LocalDint
+DEFINE
+  q_g0 := in_0; -- NprogramMain0000P0
+  q_x0_1 := q_g0 | q_v1;
+  p_g0 := in_0; -- NprogramMain0000P0
+  p_x0_1 := !p_g0 & p_v1;
+ASSIGN
+  next(q_v1) := q_x0_1;
+  next(p_v1) := p_x0_1;
+INVARSPEC NAME IND := ((q_v1 <-> p_v1)) -> ((q_x0_1 <-> p_x0_1))

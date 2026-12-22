@@ -1,0 +1,5 @@
+{
+ "program_label": "line3_packcell_a",
+ "variable_registry": "program/variables.json",
+ "rules_file": "program/rules.json"
+}

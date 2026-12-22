@@ -1,0 +1,152 @@
+{
+ "program": "s15a_g_elevator_door_g_elevator_door_bomb",
+ "version": "v1",
+ "module_order": [
+  "GElevatorDoorB"
+ ],
+ "rule_count": 9,
+ "rules": [
+  {
+   "id": "GElevatorDoorB0001P0",
+   "module": "GElevatorDoorB",
+   "title": "OUT door_open @rung1",
+   "guard": "(I_GElevatorDoorB_at_floor & I_GElevatorDoorB_maint & I_GElevatorDoorB_move_req & I_GElevatorDoorB_open_req)",
+   "reads": [
+    "I_GElevatorDoorB_at_floor",
+    "I_GElevatorDoorB_maint",
+    "I_GElevatorDoorB_move_req",
+    "I_GElevatorDoorB_open_req"
+   ],
+   "writes": [
+    "O_GElevatorDoorB_door_open:=1"
+   ],
+   "action": "O_GElevatorDoorB_door_open := 1",
+   "note": "source=OUT door_open; arm=energise"
+  },
+  {
+   "id": "GElevatorDoorB0001P1",
+   "module": "GElevatorDoorB",
+   "title": "OUT door_open @rung1",
+   "guard": "(I_GElevatorDoorB_at_floor & !I_GElevatorDoorB_maint & !I_GElevatorDoorB_move_req & I_GElevatorDoorB_open_req)",
+   "reads": [
+    "I_GElevatorDoorB_at_floor",
+    "I_GElevatorDoorB_maint=0",
+    "I_GElevatorDoorB_move_req=0",
+    "I_GElevatorDoorB_open_req"
+   ],
+   "writes": [
+    "O_GElevatorDoorB_door_open:=1"
+   ],
+   "action": "O_GElevatorDoorB_door_open := 1",
+   "note": "source=OUT door_open; arm=energise"
+  },
+  {
+   "id": "GElevatorDoorB0001P2",
+   "module": "GElevatorDoorB",
+   "title": "OUT door_open @rung1",
+   "guard": "(I_GElevatorDoorB_at_floor & I_GElevatorDoorB_maint & !I_GElevatorDoorB_move_req & I_GElevatorDoorB_open_req)",
+   "reads": [
+    "I_GElevatorDoorB_at_floor",
+    "I_GElevatorDoorB_maint",
+    "I_GElevatorDoorB_move_req=0",
+    "I_GElevatorDoorB_open_req"
+   ],
+   "writes": [
+    "O_GElevatorDoorB_door_open:=1"
+   ],
+   "action": "O_GElevatorDoorB_door_open := 1",
+   "note": "source=OUT door_open; arm=energise"
+  },
+  {
+   "id": "GElevatorDoorB0001N0",
+   "module": "GElevatorDoorB",
+   "title": "OUT door_open @rung1",
+   "guard": "(!I_GElevatorDoorB_at_floor)",
+   "reads": [
+    "I_GElevatorDoorB_at_floor=0"
+   ],
+   "writes": [
+    "O_GElevatorDoorB_door_open:=0"
+   ],
+   "action": "O_GElevatorDoorB_door_open := 0",
+   "note": "source=OUT door_open; arm=de-energise"
+  },
+  {
+   "id": "GElevatorDoorB0001N1",
+   "module": "GElevatorDoorB",
+   "title": "OUT door_open @rung1",
+   "guard": "(I_GElevatorDoorB_at_floor & !I_GElevatorDoorB_maint & I_GElevatorDoorB_move_req)",
+   "reads": [
+    "I_GElevatorDoorB_at_floor",
+    "I_GElevatorDoorB_maint=0",
+    "I_GElevatorDoorB_move_req"
+   ],
+   "writes": [
+    "O_GElevatorDoorB_door_open:=0"
+   ],
+   "action": "O_GElevatorDoorB_door_open := 0",
+   "note": "source=OUT door_open; arm=de-energise"
+  },
+  {
+   "id": "GElevatorDoorB0001N2",
+   "module": "GElevatorDoorB",
+   "title": "OUT door_open @rung1",
+   "guard": "(I_GElevatorDoorB_at_floor & I_GElevatorDoorB_maint & !I_GElevatorDoorB_open_req)",
+   "reads": [
+    "I_GElevatorDoorB_at_floor",
+    "I_GElevatorDoorB_maint",
+    "I_GElevatorDoorB_open_req=0"
+   ],
+   "writes": [
+    "O_GElevatorDoorB_door_open:=0"
+   ],
+   "action": "O_GElevatorDoorB_door_open := 0",
+   "note": "source=OUT door_open; arm=de-energise"
+  },
+  {
+   "id": "GElevatorDoorB0001N3",
+   "module": "GElevatorDoorB",
+   "title": "OUT door_open @rung1",
+   "guard": "(I_GElevatorDoorB_at_floor & !I_GElevatorDoorB_maint & !I_GElevatorDoorB_move_req & !I_GElevatorDoorB_open_req)",
+   "reads": [
+    "I_GElevatorDoorB_at_floor",
+    "I_GElevatorDoorB_maint=0",
+    "I_GElevatorDoorB_move_req=0",
+    "I_GElevatorDoorB_open_req=0"
+   ],
+   "writes": [
+    "O_GElevatorDoorB_door_open:=0"
+   ],
+   "action": "O_GElevatorDoorB_door_open := 0",
+   "note": "source=OUT door_open; arm=de-energise"
+  },
+  {
+   "id": "GElevatorDoorB0002P0",
+   "module": "GElevatorDoorB",
+   "title": "OUT drive @rung2",
+   "guard": "(I_GElevatorDoorB_move_req)",
+   "reads": [
+    "I_GElevatorDoorB_move_req"
+   ],
+   "writes": [
+    "O_GElevatorDoorB_drive:=1"
+   ],
+   "action": "O_GElevatorDoorB_drive := 1",
+   "note": "source=OUT drive; arm=energise"
+  },
+  {
+   "id": "GElevatorDoorB0002N0",
+   "module": "GElevatorDoorB",
+   "title": "OUT drive @rung2",
+   "guard": "(!I_GElevatorDoorB_move_req)",
+   "reads": [
+    "I_GElevatorDoorB_move_req=0"
+   ],
+   "writes": [
+    "O_GElevatorDoorB_drive:=0"
+   ],
+   "action": "O_GElevatorDoorB_drive := 0",
+   "note": "source=OUT drive; arm=de-energise"
+  }
+ ]
+}

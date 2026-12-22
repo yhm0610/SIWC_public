@@ -1,0 +1,9 @@
+benchmark,programs,preprocessing,detection,resolution,compaction,redetection_compacted,total
+ESBMC-PLC,13,0.254,0.185,0.07,0.005,0.005,0.521
+CONTROLLINO,1,0.02,0.015,0.006,0.0,0.001,0.041
+Rockwell,42,1.12,0.954,0.405,0.032,0.236,2.753
+first workcell,1,0.337,0.519,0.69,0.11,23.497,25.169
+industrial annotated,1,0.347,0.522,0.701,0.114,24.538,26.273
+ESBMC-PLC suite,54,1.286,0.942,0.364,0.029,0.023,2.654
+Independent OpenPLC,5,0.339,0.343,0.18,0.02,0.059,0.95
+public total,115,3.019,2.439,1.025,0.085,0.324,6.921

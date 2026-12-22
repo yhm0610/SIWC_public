@@ -1,0 +1,195 @@
+{
+ "program": "s15a_g_transformer_protect_g_transformer_protect_bomb",
+ "annotations": false,
+ "configuration": {
+  "coupling": "sequential",
+  "scope": "full",
+  "method": "priority",
+  "placement": "virtual"
+ },
+ "compacted": true,
+ "semantics": "D1-D6: one pass in list order, rules hold their value when the guard is false",
+ "variables": [
+  {
+   "name": "I_GTransformerPr_energize_cmd",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_GTransformerPr_lockout",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_GTransformerPr_maint",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_GTransformerPr_oil_temp_high",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "O_GTransformerPr_transformer_on",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "O_GTransformerPr_trip",
+   "class": "external",
+   "auxiliary": null
+  }
+ ],
+ "rules": [
+  {
+   "rule_id": "GTransformerPr0001P0__EE2",
+   "original_rule_id": "GTransformerPr0001P0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    0,
+    0,
+    0
+   ],
+   "reads": {
+    "I_GTransformerPr_energize_cmd": 1,
+    "I_GTransformerPr_lockout": 0,
+    "I_GTransformerPr_maint": 1,
+    "I_GTransformerPr_oil_temp_high": 1
+   },
+   "writes": {
+    "O_GTransformerPr_transformer_on": 1
+   }
+  },
+  {
+   "rule_id": "GTransformerPr0001P1__EE2",
+   "original_rule_id": "GTransformerPr0001P1",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    1,
+    0,
+    1
+   ],
+   "reads": {
+    "I_GTransformerPr_energize_cmd": 1,
+    "I_GTransformerPr_lockout": 0,
+    "I_GTransformerPr_maint": 0,
+    "I_GTransformerPr_oil_temp_high": 0
+   },
+   "writes": {
+    "O_GTransformerPr_transformer_on": 1
+   }
+  },
+  {
+   "rule_id": "GTransformerPr0001P2__EE2",
+   "original_rule_id": "GTransformerPr0001P2",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    2,
+    0,
+    2
+   ],
+   "reads": {
+    "I_GTransformerPr_energize_cmd": 1,
+    "I_GTransformerPr_lockout": 0,
+    "I_GTransformerPr_maint": 1,
+    "I_GTransformerPr_oil_temp_high": 0
+   },
+   "writes": {
+    "O_GTransformerPr_transformer_on": 1
+   }
+  },
+  {
+   "rule_id": "GTransformerPr0001N0__EE2",
+   "original_rule_id": "GTransformerPr0001N0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    3,
+    0,
+    3
+   ],
+   "reads": {
+    "I_GTransformerPr_energize_cmd": 0
+   },
+   "writes": {
+    "O_GTransformerPr_transformer_on": 0
+   }
+  },
+  {
+   "rule_id": "GTransformerPr0001N1__EE2",
+   "original_rule_id": "GTransformerPr0001N1",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    4,
+    0,
+    4
+   ],
+   "reads": {
+    "I_GTransformerPr_energize_cmd": 1,
+    "I_GTransformerPr_lockout": 1
+   },
+   "writes": {
+    "O_GTransformerPr_transformer_on": 0
+   }
+  },
+  {
+   "rule_id": "GTransformerPr0001N2__EE2",
+   "original_rule_id": "GTransformerPr0001N2",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    5,
+    0,
+    5
+   ],
+   "reads": {
+    "I_GTransformerPr_energize_cmd": 1,
+    "I_GTransformerPr_lockout": 0,
+    "I_GTransformerPr_maint": 0,
+    "I_GTransformerPr_oil_temp_high": 1
+   },
+   "writes": {
+    "O_GTransformerPr_transformer_on": 0
+   }
+  },
+  {
+   "rule_id": "GTransformerPr0002P0__EE2",
+   "original_rule_id": "GTransformerPr0002P0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    6,
+    0,
+    6
+   ],
+   "reads": {
+    "I_GTransformerPr_oil_temp_high": 1
+   },
+   "writes": {
+    "O_GTransformerPr_trip": 1
+   }
+  },
+  {
+   "rule_id": "GTransformerPr0002N0__EE2",
+   "original_rule_id": "GTransformerPr0002N0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    7,
+    0,
+    7
+   ],
+   "reads": {
+    "I_GTransformerPr_oil_temp_high": 0
+   },
+   "writes": {
+    "O_GTransformerPr_trip": 0
+   }
+  }
+ ]
+}

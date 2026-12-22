@@ -1,0 +1,276 @@
+MODULE main
+VAR
+  in_0 : boolean; -- I_Program0_RUN_BUTTON_FALL
+  in_1 : boolean; -- I_Program0_RUN_BUTTON_RISE
+  in_2 : boolean; -- I_Program0_STOP_BUTTON
+  in_3 : boolean; -- I_Program0_TON0_Q
+  in_4 : boolean; -- I_Program0_cooling_BUTTON_FALL
+  in_5 : boolean; -- I_Program0_cooling_BUTTON_RISE
+  in_6 : boolean; -- I_Program0_heat_BUTTON_FALL
+  in_7 : boolean; -- I_Program0_heat_BUTTON_RISE
+  q_v8 : boolean; -- M_Program0_RUN_STATUS
+  q_v9 : boolean; -- M_Program0_cool_run
+  q_v10 : boolean; -- M_Program0_heat_run
+  q_v11 : boolean; -- M_Program0_stop_status
+  q_v12 : boolean; -- M_Program0_sys_run
+  q_v13 : boolean; -- O_Program0_cooling_out
+  q_v14 : boolean; -- O_Program0_heat_out
+  q_v15 : boolean; -- O_Program0_system_out
+  p_v8 : boolean; -- M_Program0_RUN_STATUS
+  p_v9 : boolean; -- M_Program0_cool_run
+  p_v10 : boolean; -- M_Program0_heat_run
+  p_v11 : boolean; -- M_Program0_stop_status
+  p_v12 : boolean; -- M_Program0_sys_run
+  p_v13 : boolean; -- O_Program0_cooling_out
+  p_v14 : boolean; -- O_Program0_heat_out
+  p_v15 : boolean; -- O_Program0_system_out
+  p_v16 : boolean; -- M_PRIO_F1_Program00003P0__MR2_1
+  p_v17 : boolean; -- M_PRIO_F0_Program00003P0__MR2_1
+  p_v18 : boolean; -- M_PRIO_F0_Program00003N1__MR2_1
+  p_v19 : boolean; -- M_PRIO_F0_Program00003N2__MR2_1
+  p_v20 : boolean; -- M_PRIO_P_Program00004P0__MR2_Program00003P0__MR2
+  p_v21 : boolean; -- M_PRIO_F1_Program00006P0__MR2_1
+  p_v22 : boolean; -- M_PRIO_F0_Program00006P0__MR2_1
+  p_v23 : boolean; -- M_PRIO_F0_Program00006N2__MR2_1
+  p_v24 : boolean; -- M_PRIO_F0_Program00006N3__MR2_1
+  p_v25 : boolean; -- M_PRIO_P_Program00007P0__MR2_Program00006P0__MR2
+  p_v26 : boolean; -- M_PRIO_F1_Program00009P0__MR2_1
+  p_v27 : boolean; -- M_PRIO_F0_Program00009P0__MR2_1
+  p_v28 : boolean; -- M_PRIO_F0_Program00009N2__MR2_1
+  p_v29 : boolean; -- M_PRIO_F0_Program00009N3__MR2_1
+  p_v30 : boolean; -- M_PRIO_P_Program00010P0__MR2_Program00009P0__MR2
+DEFINE
+  q_g0 := in_2; -- Program00001P0
+  q_x0_11 := q_g0 | q_v11;
+  q_g1 := !in_2; -- Program00001N0
+  q_x1_11 := !q_g1 & q_x0_11;
+  q_g2 := in_3; -- Program00002P0
+  q_x2_15 := q_g2 | q_v15;
+  q_g3 := !in_3; -- Program00002N0
+  q_x3_15 := !q_g3 & q_x2_15;
+  q_g4 := in_1 & q_v8 & !q_x1_11; -- Program00003P0
+  q_x4_12 := q_g4 | q_v12;
+  q_g5 := !in_1; -- Program00003N0
+  q_x5_12 := !q_g5 & q_x4_12;
+  q_g6 := in_1 & !q_v8; -- Program00003N1
+  q_x6_12 := !q_g6 & q_x5_12;
+  q_g7 := in_1 & q_v8 & q_x1_11; -- Program00003N2
+  q_x7_12 := !q_g7 & q_x6_12;
+  q_g8 := in_1 & !q_x1_11 & !q_x7_12; -- Program00004P0
+  q_x8_8 := q_g8 | q_v8;
+  q_g9 := q_x8_8 & !in_1 & !q_x1_11 & !q_x7_12; -- Program00004P1
+  q_x9_8 := q_g9 | q_x8_8;
+  q_g10 := !in_1 & !q_x9_8; -- Program00004N0
+  q_x10_8 := !q_g10 & q_x9_8;
+  q_g11 := in_1 & q_x1_11; -- Program00004N1
+  q_x11_8 := !q_g11 & q_x10_8;
+  q_g12 := q_x11_8 & q_x1_11 & !in_1; -- Program00004N2
+  q_x12_8 := !q_g12 & q_x11_8;
+  q_g13 := in_1 & q_x7_12 & !q_x1_11; -- Program00004N3
+  q_x13_8 := !q_g13 & q_x12_8;
+  q_g14 := q_x13_8 & q_x7_12 & !in_1 & !q_x1_11; -- Program00004N4
+  q_x14_8 := !q_g14 & q_x13_8;
+  q_g15 := in_0; -- Program00005P0
+  q_x15_12 := !q_g15 & q_x7_12;
+  q_g16 := in_5 & q_x14_8 & q_v13 & !q_x1_11; -- Program00006P0
+  q_x16_9 := q_g16 | q_v9;
+  q_g17 := !q_x14_8; -- Program00006N0
+  q_x17_9 := !q_g17 & q_x16_9;
+  q_g18 := q_x14_8 & !in_5; -- Program00006N1
+  q_x18_9 := !q_g18 & q_x17_9;
+  q_g19 := in_5 & q_x14_8 & !q_v13; -- Program00006N2
+  q_x19_9 := !q_g19 & q_x18_9;
+  q_g20 := in_5 & q_x14_8 & q_x1_11 & q_v13; -- Program00006N3
+  q_x20_9 := !q_g20 & q_x19_9;
+  q_g21 := in_5 & q_x14_8 & !q_x20_9 & !q_x1_11; -- Program00007P0
+  q_x21_13 := q_g21 | q_v13;
+  q_g22 := q_x14_8 & q_x21_13 & !in_5 & !q_x20_9 & !q_x1_11; -- Program00007P1
+  q_x22_13 := q_g22 | q_x21_13;
+  q_g23 := !q_x14_8; -- Program00007N0
+  q_x23_13 := !q_g23 & q_x22_13;
+  q_g24 := q_x14_8 & q_x20_9; -- Program00007N1
+  q_x24_13 := !q_g24 & q_x23_13;
+  q_g25 := q_x14_8 & !in_5 & !q_x20_9 & !q_x24_13; -- Program00007N2
+  q_x25_13 := !q_g25 & q_x24_13;
+  q_g26 := in_5 & q_x14_8 & q_x1_11 & !q_x20_9; -- Program00007N3
+  q_x26_13 := !q_g26 & q_x25_13;
+  q_g27 := q_x14_8 & q_x1_11 & q_x26_13 & !in_5 & !q_x20_9; -- Program00007N4
+  q_x27_13 := !q_g27 & q_x26_13;
+  q_g28 := in_4 & q_x14_8 & !q_x1_11; -- Program00008P0
+  q_x28_9 := !q_g28 & q_x20_9;
+  q_g29 := in_7 & q_x14_8 & q_v14 & !q_x1_11; -- Program00009P0
+  q_x29_10 := q_g29 | q_v10;
+  q_g30 := !q_x14_8; -- Program00009N0
+  q_x30_10 := !q_g30 & q_x29_10;
+  q_g31 := q_x14_8 & !in_7; -- Program00009N1
+  q_x31_10 := !q_g31 & q_x30_10;
+  q_g32 := in_7 & q_x14_8 & !q_v14; -- Program00009N2
+  q_x32_10 := !q_g32 & q_x31_10;
+  q_g33 := in_7 & q_x14_8 & q_x1_11 & q_v14; -- Program00009N3
+  q_x33_10 := !q_g33 & q_x32_10;
+  q_g34 := in_7 & q_x14_8 & !q_x33_10 & !q_x1_11; -- Program00010P0
+  q_x34_14 := q_g34 | q_v14;
+  q_g35 := q_x14_8 & q_x34_14 & !in_7 & !q_x33_10 & !q_x1_11; -- Program00010P1
+  q_x35_14 := q_g35 | q_x34_14;
+  q_g36 := !q_x14_8; -- Program00010N0
+  q_x36_14 := !q_g36 & q_x35_14;
+  q_g37 := q_x14_8 & !in_7 & !q_x36_14; -- Program00010N1
+  q_x37_14 := !q_g37 & q_x36_14;
+  q_g38 := in_7 & q_x14_8 & q_x33_10; -- Program00010N2
+  q_x38_14 := !q_g38 & q_x37_14;
+  q_g39 := q_x14_8 & q_x33_10 & q_x38_14 & !in_7; -- Program00010N3
+  q_x39_14 := !q_g39 & q_x38_14;
+  q_g40 := in_7 & q_x14_8 & q_x1_11 & !q_x33_10; -- Program00010N4
+  q_x40_14 := !q_g40 & q_x39_14;
+  q_g41 := q_x14_8 & q_x1_11 & q_x40_14 & !in_7 & !q_x33_10; -- Program00010N5
+  q_x41_14 := !q_g41 & q_x40_14;
+  q_g42 := in_6 & q_x14_8 & !q_x1_11; -- Program00011P0
+  q_x42_10 := !q_g42 & q_x33_10;
+  p_g0 := in_2; -- Program00001P0
+  p_x0_11 := !p_g0 & p_v11;
+  p_g1 := !in_2; -- Program00001N0
+  p_x1_11 := !p_g1 & p_x0_11;
+  p_g2 := in_3; -- Program00002P0__EE2
+  p_x2_15 := p_g2 | p_v15;
+  p_g3 := !in_3; -- Program00002N0__EE2
+  p_x3_15 := !p_g3 & p_x2_15;
+  p_g4 := in_1 & p_v8 & !p_x1_11; -- PRIO_F1__Program00003P0__MR2__1
+  p_g5 := in_1 & p_v8 & !p_x1_11; -- PRIO_F0__Program00003P0__MR2__1
+  p_g6 := !in_1; -- Program00003N0
+  p_x6_12 := !p_g6 & p_v12;
+  p_g7 := in_1 & !p_v8; -- PRIO_F0__Program00003N1__MR2__1
+  p_g8 := in_1 & p_g7 & !p_v8; -- Program00003N1__MR2
+  p_x8_12 := !p_g8 & p_x6_12;
+  p_g9 := in_1 & p_v8 & p_x1_11; -- PRIO_F0__Program00003N2__MR2__1
+  p_g10 := in_1 & p_v8 & p_x1_11 & p_g9; -- Program00003N2__MR2
+  p_x10_12 := !p_g10 & p_x8_12;
+  p_g11 := in_1 & p_g4 & p_g5 & !p_g7 & !p_g9; -- PRIO_P__Program00004P0__MR2__Program00003P0__MR2__Program00005P0__12
+  p_g12 := in_1 & !p_x1_11 & !p_x10_12 & !p_g11; -- Program00004P0__MR2
+  p_x12_8 := p_g12 | p_v8;
+  p_g13 := p_x12_8 & !in_1 & !p_x1_11 & !p_x10_12 & !p_g11; -- Program00004P1__MR2
+  p_x13_8 := p_g13 | p_x12_8;
+  p_g14 := !in_1 & !p_x13_8; -- Program00004N0__MR2
+  p_x14_8 := !p_g14 & p_x13_8;
+  p_g15 := in_1 & p_x1_11; -- Program00004N1__MR2
+  p_x15_8 := !p_g15 & p_x14_8;
+  p_g16 := p_x15_8 & p_x1_11 & !in_1; -- Program00004N2__MR2
+  p_x16_8 := !p_g16 & p_x15_8;
+  p_g17 := in_1 & p_x10_12 & !p_x1_11; -- Program00004N3__MR2~1
+  p_x17_8 := !p_g17 & p_x16_8;
+  p_g18 := in_1 & p_g11 & !p_x1_11; -- Program00004N3__MR2~2
+  p_x18_8 := !p_g18 & p_x17_8;
+  p_g19 := p_x18_8 & p_x10_12 & !in_1 & !p_x1_11; -- Program00004N4__MR2~1
+  p_x19_8 := !p_g19 & p_x18_8;
+  p_g20 := p_x19_8 & p_g11 & !in_1 & !p_x1_11; -- Program00004N4__MR2~2
+  p_x20_8 := !p_g20 & p_x19_8;
+  p_g21 := in_0; -- Program00005P0
+  p_x21_12 := !p_g21 & p_x10_12;
+  p_g22 := in_1 & p_g4 & p_g5 & !in_0 & !p_g7 & !p_g9; -- Program00003P0__MR2__PRV1_1
+  p_x22_12 := p_g22 | p_x21_12;
+  p_g23 := in_5 & p_x20_8 & p_v13 & !p_x1_11; -- PRIO_F1__Program00006P0__MR2__1
+  p_g24 := in_5 & p_x20_8 & p_v13 & !p_x1_11; -- PRIO_F0__Program00006P0__MR2__1
+  p_g25 := !p_x20_8; -- Program00006N0
+  p_x25_9 := !p_g25 & p_v9;
+  p_g26 := p_x20_8 & !in_5; -- Program00006N1__MR2
+  p_x26_9 := !p_g26 & p_x25_9;
+  p_g27 := in_5 & p_x20_8 & !p_v13; -- PRIO_F0__Program00006N2__MR2__1
+  p_g28 := in_5 & p_x20_8 & p_g27 & !p_v13; -- Program00006N2__MR2
+  p_x28_9 := !p_g28 & p_x26_9;
+  p_g29 := in_5 & p_x20_8 & p_x1_11 & p_v13; -- PRIO_F0__Program00006N3__MR2__1
+  p_g30 := in_5 & p_x20_8 & p_x1_11 & p_v13 & p_g29; -- Program00006N3__MR2
+  p_x30_9 := !p_g30 & p_x28_9;
+  p_g31 := in_5 & p_x20_8 & p_g23 & p_g24 & !p_g27 & !p_g29; -- PRIO_P__Program00007P0__MR2__Program00006P0__MR2__Program00008P0__MR2__9
+  p_g32 := in_5 & p_x20_8 & !p_x30_9 & !p_x1_11 & !p_g31; -- Program00007P0__MR2
+  p_x32_13 := p_g32 | p_v13;
+  p_g33 := p_x20_8 & p_x32_13 & !in_5 & !p_x30_9 & !p_x1_11 & !p_g31; -- Program00007P1__MR2
+  p_x33_13 := p_g33 | p_x32_13;
+  p_g34 := !p_x20_8; -- Program00007N0
+  p_x34_13 := !p_g34 & p_x33_13;
+  p_g35 := p_x20_8 & p_x30_9; -- Program00007N1~1
+  p_x35_13 := !p_g35 & p_x34_13;
+  p_g36 := p_x20_8 & p_g31; -- Program00007N1~2
+  p_x36_13 := !p_g36 & p_x35_13;
+  p_g37 := p_x20_8 & !in_5 & !p_x30_9 & !p_x36_13 & !p_g31; -- Program00007N2__MR2
+  p_x37_13 := !p_g37 & p_x36_13;
+  p_g38 := in_5 & p_x20_8 & p_x1_11 & !p_x30_9 & !p_g31; -- Program00007N3__MR2
+  p_x38_13 := !p_g38 & p_x37_13;
+  p_g39 := p_x20_8 & p_x1_11 & p_x38_13 & !in_5 & !p_x30_9 & !p_g31; -- Program00007N4__MR2
+  p_x39_13 := !p_g39 & p_x38_13;
+  p_g40 := in_4 & p_x20_8 & !p_x1_11; -- Program00008P0__MR2
+  p_x40_9 := !p_g40 & p_x30_9;
+  p_g41 := in_5 & p_x20_8 & p_g23 & p_g24 & !in_4 & !p_g27 & !p_g29; -- Program00006P0__MR2__PRV1_1~1
+  p_x41_9 := p_g41 | p_x40_9;
+  p_g42 := in_5 & p_x20_8 & p_x1_11 & p_g23 & p_g24 & !p_g27 & !p_g29; -- Program00006P0__MR2__PRV1_1~2
+  p_x42_9 := p_g42 | p_x41_9;
+  p_g43 := in_7 & p_x20_8 & p_v14 & !p_x1_11; -- PRIO_F1__Program00009P0__MR2__1
+  p_g44 := in_7 & p_x20_8 & p_v14 & !p_x1_11; -- PRIO_F0__Program00009P0__MR2__1
+  p_g45 := !p_x20_8; -- Program00009N0
+  p_x45_10 := !p_g45 & p_v10;
+  p_g46 := p_x20_8 & !in_7; -- Program00009N1__MR2
+  p_x46_10 := !p_g46 & p_x45_10;
+  p_g47 := in_7 & p_x20_8 & !p_v14; -- PRIO_F0__Program00009N2__MR2__1
+  p_g48 := in_7 & p_x20_8 & p_g47 & !p_v14; -- Program00009N2__MR2
+  p_x48_10 := !p_g48 & p_x46_10;
+  p_g49 := in_7 & p_x20_8 & p_x1_11 & p_v14; -- PRIO_F0__Program00009N3__MR2__1
+  p_g50 := in_7 & p_x20_8 & p_x1_11 & p_v14 & p_g49; -- Program00009N3__MR2
+  p_x50_10 := !p_g50 & p_x48_10;
+  p_g51 := in_7 & p_x20_8 & p_g43 & p_g44 & !p_g47 & !p_g49; -- PRIO_P__Program00010P0__MR2__Program00009P0__MR2__Program00011P0__MR2__10
+  p_g52 := in_7 & p_x20_8 & !p_x50_10 & !p_x1_11 & !p_g51; -- Program00010P0__MR2
+  p_x52_14 := p_g52 | p_v14;
+  p_g53 := p_x20_8 & p_x52_14 & !in_7 & !p_x50_10 & !p_x1_11 & !p_g51; -- Program00010P1__MR2
+  p_x53_14 := p_g53 | p_x52_14;
+  p_g54 := !p_x20_8; -- Program00010N0
+  p_x54_14 := !p_g54 & p_x53_14;
+  p_g55 := p_x20_8 & !in_7 & !p_x54_14; -- Program00010N1__MR2
+  p_x55_14 := !p_g55 & p_x54_14;
+  p_g56 := in_7 & p_x20_8 & p_x50_10; -- Program00010N2__MR2~1
+  p_x56_14 := !p_g56 & p_x55_14;
+  p_g57 := in_7 & p_x20_8 & p_g51; -- Program00010N2__MR2~2
+  p_x57_14 := !p_g57 & p_x56_14;
+  p_g58 := p_x20_8 & p_x50_10 & p_x57_14 & !in_7; -- Program00010N3__MR2~1
+  p_x58_14 := !p_g58 & p_x57_14;
+  p_g59 := p_x20_8 & p_x58_14 & p_g51 & !in_7; -- Program00010N3__MR2~2
+  p_x59_14 := !p_g59 & p_x58_14;
+  p_g60 := in_7 & p_x20_8 & p_x1_11 & !p_x50_10 & !p_g51; -- Program00010N4__MR2
+  p_x60_14 := !p_g60 & p_x59_14;
+  p_g61 := p_x20_8 & p_x1_11 & p_x60_14 & !in_7 & !p_x50_10 & !p_g51; -- Program00010N5__MR2
+  p_x61_14 := !p_g61 & p_x60_14;
+  p_g62 := in_6 & p_x20_8 & !p_x1_11; -- Program00011P0__MR2
+  p_x62_10 := !p_g62 & p_x50_10;
+  p_g63 := in_7 & p_x20_8 & p_g43 & p_g44 & !in_6 & !p_g47 & !p_g49; -- Program00009P0__MR2__PRV1_1~1
+  p_x63_10 := p_g63 | p_x62_10;
+  p_g64 := in_7 & p_x20_8 & p_x1_11 & p_g43 & p_g44 & !p_g47 & !p_g49; -- Program00009P0__MR2__PRV1_1~2
+  p_x64_10 := p_g64 | p_x63_10;
+ASSIGN
+  next(q_v8) := q_x14_8;
+  next(q_v9) := q_x28_9;
+  next(q_v10) := q_x42_10;
+  next(q_v11) := q_x1_11;
+  next(q_v12) := q_x15_12;
+  next(q_v13) := q_x27_13;
+  next(q_v14) := q_x41_14;
+  next(q_v15) := q_x3_15;
+  next(p_v8) := p_x20_8;
+  next(p_v9) := p_x42_9;
+  next(p_v10) := p_x64_10;
+  next(p_v11) := p_x1_11;
+  next(p_v12) := p_x22_12;
+  next(p_v13) := p_x39_13;
+  next(p_v14) := p_x61_14;
+  next(p_v15) := p_x3_15;
+  next(p_v16) := p_g4;
+  next(p_v17) := p_g5;
+  next(p_v18) := p_g7;
+  next(p_v19) := p_g9;
+  next(p_v20) := p_g11;
+  next(p_v21) := p_g23;
+  next(p_v22) := p_g24;
+  next(p_v23) := p_g27;
+  next(p_v24) := p_g29;
+  next(p_v25) := p_g31;
+  next(p_v26) := p_g43;
+  next(p_v27) := p_g44;
+  next(p_v28) := p_g47;
+  next(p_v29) := p_g49;
+  next(p_v30) := p_g51;
+INVARSPEC NAME IND := ((q_v8 <-> p_v8) & (q_v9 <-> p_v9) & (q_v10 <-> p_v10) & (q_v11 <-> p_v11) & (q_v12 <-> p_v12) & (q_v13 <-> p_v13) & (q_v14 <-> p_v14) & (q_v15 <-> p_v15)) -> ((q_x14_8 <-> p_x20_8) & (q_x28_9 <-> p_x42_9) & (q_x42_10 <-> p_x64_10) & (q_x1_11 <-> p_x1_11) & (q_x15_12 <-> p_x22_12) & (q_x27_13 <-> p_x39_13) & (q_x41_14 <-> p_x61_14) & (q_x3_15 <-> p_x3_15))

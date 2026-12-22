@@ -1,0 +1,134 @@
+{
+ "program": "s15a_g_substation_breaker_g_substation_breaker_bomb",
+ "version": "v1",
+ "module_order": [
+  "GSubstationBre"
+ ],
+ "rule_count": 8,
+ "rules": [
+  {
+   "id": "GSubstationBre0001P0",
+   "module": "GSubstationBre",
+   "title": "OUT breaker_closed @rung1",
+   "guard": "(I_GSubstationBre_close_cmd & !I_GSubstationBre_fault & !I_GSubstationBre_lockout)",
+   "reads": [
+    "I_GSubstationBre_close_cmd",
+    "I_GSubstationBre_fault=0",
+    "I_GSubstationBre_lockout=0"
+   ],
+   "writes": [
+    "O_GSubstationBre_breaker_closed:=1"
+   ],
+   "action": "O_GSubstationBre_breaker_closed := 1",
+   "note": "source=OUT breaker_closed; arm=energise"
+  },
+  {
+   "id": "GSubstationBre0001P1",
+   "module": "GSubstationBre",
+   "title": "OUT breaker_closed @rung1",
+   "guard": "(I_GSubstationBre_close_cmd & I_GSubstationBre_fault & !I_GSubstationBre_lockout & I_GSubstationBre_maint)",
+   "reads": [
+    "I_GSubstationBre_close_cmd",
+    "I_GSubstationBre_fault",
+    "I_GSubstationBre_lockout=0",
+    "I_GSubstationBre_maint"
+   ],
+   "writes": [
+    "O_GSubstationBre_breaker_closed:=1"
+   ],
+   "action": "O_GSubstationBre_breaker_closed := 1",
+   "note": "source=OUT breaker_closed; arm=energise"
+  },
+  {
+   "id": "GSubstationBre0001N0",
+   "module": "GSubstationBre",
+   "title": "OUT breaker_closed @rung1",
+   "guard": "(!I_GSubstationBre_close_cmd)",
+   "reads": [
+    "I_GSubstationBre_close_cmd=0"
+   ],
+   "writes": [
+    "O_GSubstationBre_breaker_closed:=0"
+   ],
+   "action": "O_GSubstationBre_breaker_closed := 0",
+   "note": "source=OUT breaker_closed; arm=de-energise"
+  },
+  {
+   "id": "GSubstationBre0001N1",
+   "module": "GSubstationBre",
+   "title": "OUT breaker_closed @rung1",
+   "guard": "(I_GSubstationBre_close_cmd & I_GSubstationBre_fault & !I_GSubstationBre_maint)",
+   "reads": [
+    "I_GSubstationBre_close_cmd",
+    "I_GSubstationBre_fault",
+    "I_GSubstationBre_maint=0"
+   ],
+   "writes": [
+    "O_GSubstationBre_breaker_closed:=0"
+   ],
+   "action": "O_GSubstationBre_breaker_closed := 0",
+   "note": "source=OUT breaker_closed; arm=de-energise"
+  },
+  {
+   "id": "GSubstationBre0001N2",
+   "module": "GSubstationBre",
+   "title": "OUT breaker_closed @rung1",
+   "guard": "(I_GSubstationBre_close_cmd & !I_GSubstationBre_fault & I_GSubstationBre_lockout)",
+   "reads": [
+    "I_GSubstationBre_close_cmd",
+    "I_GSubstationBre_fault=0",
+    "I_GSubstationBre_lockout"
+   ],
+   "writes": [
+    "O_GSubstationBre_breaker_closed:=0"
+   ],
+   "action": "O_GSubstationBre_breaker_closed := 0",
+   "note": "source=OUT breaker_closed; arm=de-energise"
+  },
+  {
+   "id": "GSubstationBre0001N3",
+   "module": "GSubstationBre",
+   "title": "OUT breaker_closed @rung1",
+   "guard": "(I_GSubstationBre_close_cmd & I_GSubstationBre_fault & I_GSubstationBre_lockout & I_GSubstationBre_maint)",
+   "reads": [
+    "I_GSubstationBre_close_cmd",
+    "I_GSubstationBre_fault",
+    "I_GSubstationBre_lockout",
+    "I_GSubstationBre_maint"
+   ],
+   "writes": [
+    "O_GSubstationBre_breaker_closed:=0"
+   ],
+   "action": "O_GSubstationBre_breaker_closed := 0",
+   "note": "source=OUT breaker_closed; arm=de-energise"
+  },
+  {
+   "id": "GSubstationBre0002P0",
+   "module": "GSubstationBre",
+   "title": "OUT alarm @rung2",
+   "guard": "(I_GSubstationBre_fault)",
+   "reads": [
+    "I_GSubstationBre_fault"
+   ],
+   "writes": [
+    "O_GSubstationBre_alarm:=1"
+   ],
+   "action": "O_GSubstationBre_alarm := 1",
+   "note": "source=OUT alarm; arm=energise"
+  },
+  {
+   "id": "GSubstationBre0002N0",
+   "module": "GSubstationBre",
+   "title": "OUT alarm @rung2",
+   "guard": "(!I_GSubstationBre_fault)",
+   "reads": [
+    "I_GSubstationBre_fault=0"
+   ],
+   "writes": [
+    "O_GSubstationBre_alarm:=0"
+   ],
+   "action": "O_GSubstationBre_alarm := 0",
+   "note": "source=OUT alarm; arm=de-energise"
+  }
+ ]
+}

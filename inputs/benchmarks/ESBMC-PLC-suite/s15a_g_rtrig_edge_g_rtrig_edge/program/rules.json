@@ -1,0 +1,110 @@
+{
+ "program": "s15a_g_rtrig_edge_g_rtrig_edge",
+ "version": "v1",
+ "module_order": [
+  "GRtrigEdge"
+ ],
+ "rule_count": 7,
+ "rules": [
+  {
+   "id": "GRtrigEdge0001P0",
+   "module": "GRtrigEdge",
+   "title": "OUT Rise @rung1",
+   "guard": "(I_GRtrigEdge_Sig & !O_GRtrigEdge_Sig_prev)",
+   "reads": [
+    "I_GRtrigEdge_Sig",
+    "O_GRtrigEdge_Sig_prev=0"
+   ],
+   "writes": [
+    "O_GRtrigEdge_Rise:=1"
+   ],
+   "action": "O_GRtrigEdge_Rise := 1",
+   "note": "source=OUT Rise; arm=energise"
+  },
+  {
+   "id": "GRtrigEdge0001N0",
+   "module": "GRtrigEdge",
+   "title": "OUT Rise @rung1",
+   "guard": "(!I_GRtrigEdge_Sig)",
+   "reads": [
+    "I_GRtrigEdge_Sig=0"
+   ],
+   "writes": [
+    "O_GRtrigEdge_Rise:=0"
+   ],
+   "action": "O_GRtrigEdge_Rise := 0",
+   "note": "source=OUT Rise; arm=de-energise"
+  },
+  {
+   "id": "GRtrigEdge0001N1",
+   "module": "GRtrigEdge",
+   "title": "OUT Rise @rung1",
+   "guard": "(I_GRtrigEdge_Sig & O_GRtrigEdge_Sig_prev)",
+   "reads": [
+    "I_GRtrigEdge_Sig",
+    "O_GRtrigEdge_Sig_prev"
+   ],
+   "writes": [
+    "O_GRtrigEdge_Rise:=0"
+   ],
+   "action": "O_GRtrigEdge_Rise := 0",
+   "note": "source=OUT Rise; arm=de-energise"
+  },
+  {
+   "id": "GRtrigEdge0002P0",
+   "module": "GRtrigEdge",
+   "title": "OUT OneShot @rung2",
+   "guard": "(O_GRtrigEdge_Rise)",
+   "reads": [
+    "O_GRtrigEdge_Rise"
+   ],
+   "writes": [
+    "O_GRtrigEdge_OneShot:=1"
+   ],
+   "action": "O_GRtrigEdge_OneShot := 1",
+   "note": "source=OUT OneShot; arm=energise"
+  },
+  {
+   "id": "GRtrigEdge0002N0",
+   "module": "GRtrigEdge",
+   "title": "OUT OneShot @rung2",
+   "guard": "(!O_GRtrigEdge_Rise)",
+   "reads": [
+    "O_GRtrigEdge_Rise=0"
+   ],
+   "writes": [
+    "O_GRtrigEdge_OneShot:=0"
+   ],
+   "action": "O_GRtrigEdge_OneShot := 0",
+   "note": "source=OUT OneShot; arm=de-energise"
+  },
+  {
+   "id": "GRtrigEdge0003P0",
+   "module": "GRtrigEdge",
+   "title": "OUT Sig_prev @rung3",
+   "guard": "(I_GRtrigEdge_Sig)",
+   "reads": [
+    "I_GRtrigEdge_Sig"
+   ],
+   "writes": [
+    "O_GRtrigEdge_Sig_prev:=1"
+   ],
+   "action": "O_GRtrigEdge_Sig_prev := 1",
+   "note": "source=OUT Sig_prev; arm=energise"
+  },
+  {
+   "id": "GRtrigEdge0003N0",
+   "module": "GRtrigEdge",
+   "title": "OUT Sig_prev @rung3",
+   "guard": "(!I_GRtrigEdge_Sig)",
+   "reads": [
+    "I_GRtrigEdge_Sig=0"
+   ],
+   "writes": [
+    "O_GRtrigEdge_Sig_prev:=0"
+   ],
+   "action": "O_GRtrigEdge_Sig_prev := 0",
+   "note": "source=OUT Sig_prev; arm=de-energise"
+  }
+ ]
+}

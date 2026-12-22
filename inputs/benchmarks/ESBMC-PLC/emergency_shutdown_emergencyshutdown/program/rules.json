@@ -1,0 +1,152 @@
+{
+ "program": "emergency_shutdown_emergencyshutdown",
+ "version": "v1",
+ "module_order": [
+  "Emergencyshutd"
+ ],
+ "rule_count": 10,
+ "rules": [
+  {
+   "id": "Emergencyshutd0001P0",
+   "module": "Emergencyshutd",
+   "title": "SET ESD_Latch @rung1",
+   "guard": "(I_Emergencyshutd_High_Pressure_Alarm)",
+   "reads": [
+    "I_Emergencyshutd_High_Pressure_Alarm"
+   ],
+   "writes": [
+    "M_Emergencyshutd_ESD_Latch:=1"
+   ],
+   "action": "M_Emergencyshutd_ESD_Latch := 1",
+   "note": "source=SET ESD_Latch; arm=energise"
+  },
+  {
+   "id": "Emergencyshutd0002P0",
+   "module": "Emergencyshutd",
+   "title": "SET ESD_Latch @rung2",
+   "guard": "(I_Emergencyshutd_High_Temp_Alarm)",
+   "reads": [
+    "I_Emergencyshutd_High_Temp_Alarm"
+   ],
+   "writes": [
+    "M_Emergencyshutd_ESD_Latch:=1"
+   ],
+   "action": "M_Emergencyshutd_ESD_Latch := 1",
+   "note": "source=SET ESD_Latch; arm=energise"
+  },
+  {
+   "id": "Emergencyshutd0003P0",
+   "module": "Emergencyshutd",
+   "title": "SET ESD_Latch @rung3",
+   "guard": "(I_Emergencyshutd_Manual_ESD)",
+   "reads": [
+    "I_Emergencyshutd_Manual_ESD"
+   ],
+   "writes": [
+    "M_Emergencyshutd_ESD_Latch:=1"
+   ],
+   "action": "M_Emergencyshutd_ESD_Latch := 1",
+   "note": "source=SET ESD_Latch; arm=energise"
+  },
+  {
+   "id": "Emergencyshutd0004P0",
+   "module": "Emergencyshutd",
+   "title": "RST ESD_Latch @rung4",
+   "guard": "(!I_Emergencyshutd_High_Pressure_Alarm & !I_Emergencyshutd_High_Temp_Alarm & I_Emergencyshutd_Reset_Command)",
+   "reads": [
+    "I_Emergencyshutd_High_Pressure_Alarm=0",
+    "I_Emergencyshutd_High_Temp_Alarm=0",
+    "I_Emergencyshutd_Reset_Command"
+   ],
+   "writes": [
+    "M_Emergencyshutd_ESD_Latch:=0"
+   ],
+   "action": "M_Emergencyshutd_ESD_Latch := 0",
+   "note": "source=RST ESD_Latch; arm=de-energise"
+  },
+  {
+   "id": "Emergencyshutd0005P0",
+   "module": "Emergencyshutd",
+   "title": "OUT ESD_Valve_Closed @rung5",
+   "guard": "(M_Emergencyshutd_ESD_Latch)",
+   "reads": [
+    "M_Emergencyshutd_ESD_Latch"
+   ],
+   "writes": [
+    "O_Emergencyshutd_ESD_Valve_Closed:=1"
+   ],
+   "action": "O_Emergencyshutd_ESD_Valve_Closed := 1",
+   "note": "source=OUT ESD_Valve_Closed; arm=energise"
+  },
+  {
+   "id": "Emergencyshutd0005N0",
+   "module": "Emergencyshutd",
+   "title": "OUT ESD_Valve_Closed @rung5",
+   "guard": "(!M_Emergencyshutd_ESD_Latch)",
+   "reads": [
+    "M_Emergencyshutd_ESD_Latch=0"
+   ],
+   "writes": [
+    "O_Emergencyshutd_ESD_Valve_Closed:=0"
+   ],
+   "action": "O_Emergencyshutd_ESD_Valve_Closed := 0",
+   "note": "source=OUT ESD_Valve_Closed; arm=de-energise"
+  },
+  {
+   "id": "Emergencyshutd0006P0",
+   "module": "Emergencyshutd",
+   "title": "OUT Process_Shutdown @rung6",
+   "guard": "(M_Emergencyshutd_ESD_Latch)",
+   "reads": [
+    "M_Emergencyshutd_ESD_Latch"
+   ],
+   "writes": [
+    "O_Emergencyshutd_Process_Shutdown:=1"
+   ],
+   "action": "O_Emergencyshutd_Process_Shutdown := 1",
+   "note": "source=OUT Process_Shutdown; arm=energise"
+  },
+  {
+   "id": "Emergencyshutd0006N0",
+   "module": "Emergencyshutd",
+   "title": "OUT Process_Shutdown @rung6",
+   "guard": "(!M_Emergencyshutd_ESD_Latch)",
+   "reads": [
+    "M_Emergencyshutd_ESD_Latch=0"
+   ],
+   "writes": [
+    "O_Emergencyshutd_Process_Shutdown:=0"
+   ],
+   "action": "O_Emergencyshutd_Process_Shutdown := 0",
+   "note": "source=OUT Process_Shutdown; arm=de-energise"
+  },
+  {
+   "id": "Emergencyshutd0007P0",
+   "module": "Emergencyshutd",
+   "title": "OUT Alarm_Active @rung7",
+   "guard": "(I_Emergencyshutd_High_Pressure_Alarm)",
+   "reads": [
+    "I_Emergencyshutd_High_Pressure_Alarm"
+   ],
+   "writes": [
+    "O_Emergencyshutd_Alarm_Active:=1"
+   ],
+   "action": "O_Emergencyshutd_Alarm_Active := 1",
+   "note": "source=OUT Alarm_Active; arm=energise"
+  },
+  {
+   "id": "Emergencyshutd0007N0",
+   "module": "Emergencyshutd",
+   "title": "OUT Alarm_Active @rung7",
+   "guard": "(!I_Emergencyshutd_High_Pressure_Alarm)",
+   "reads": [
+    "I_Emergencyshutd_High_Pressure_Alarm=0"
+   ],
+   "writes": [
+    "O_Emergencyshutd_Alarm_Active:=0"
+   ],
+   "action": "O_Emergencyshutd_Alarm_Active := 0",
+   "note": "source=OUT Alarm_Active; arm=de-energise"
+  }
+ ]
+}

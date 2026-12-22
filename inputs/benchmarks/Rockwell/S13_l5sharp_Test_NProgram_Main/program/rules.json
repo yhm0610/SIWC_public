@@ -1,0 +1,52 @@
+{
+ "program": "S13_l5sharp_Test_NProgram_Main",
+ "version": "v1",
+ "module_order": [
+  "NprogramMain"
+ ],
+ "rule_count": 3,
+ "rules": [
+  {
+   "id": "NprogramMain0000P0",
+   "module": "NprogramMain",
+   "title": "WORD_WRITE LocalDint @rung0",
+   "guard": "(I_NprogramMain_LocalBool)",
+   "reads": [
+    "I_NprogramMain_LocalBool"
+   ],
+   "writes": [
+    "M_NprogramMain_LocalDint:=1"
+   ],
+   "action": "M_NprogramMain_LocalDint := 1",
+   "note": "routine=Main; rung=0; source=WORD_WRITE LocalDint; arm=energise; mov_src=1234"
+  },
+  {
+   "id": "NprogramMain0001P0",
+   "module": "NprogramMain",
+   "title": "OUT TestAlarmTag.EnableIn @rung1",
+   "guard": "(I_NprogramMain_CMP_CMP_TestSimpleTag_DintMember_MOD_100_1)",
+   "reads": [
+    "I_NprogramMain_CMP_CMP_TestSimpleTag_DintMember_MOD_100_1"
+   ],
+   "writes": [
+    "M_NprogramMain_TestAlarmTag_EnableIn:=1"
+   ],
+   "action": "M_NprogramMain_TestAlarmTag_EnableIn := 1",
+   "note": "routine=Main; rung=1; source=OUT TestAlarmTag.EnableIn; arm=energise"
+  },
+  {
+   "id": "NprogramMain0001N0",
+   "module": "NprogramMain",
+   "title": "OUT TestAlarmTag.EnableIn @rung1",
+   "guard": "(!I_NprogramMain_CMP_CMP_TestSimpleTag_DintMember_MOD_100_1)",
+   "reads": [
+    "I_NprogramMain_CMP_CMP_TestSimpleTag_DintMember_MOD_100_1=0"
+   ],
+   "writes": [
+    "M_NprogramMain_TestAlarmTag_EnableIn:=0"
+   ],
+   "action": "M_NprogramMain_TestAlarmTag_EnableIn := 0",
+   "note": "routine=Main; rung=1; source=OUT TestAlarmTag.EnableIn; arm=de-energise"
+  }
+ ]
+}

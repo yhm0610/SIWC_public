@@ -1,0 +1,219 @@
+{
+ "program": "s15a_g_pump_alternation_g_pump_alternation_stuck_duty",
+ "version": "v1",
+ "module_order": [
+  "GPumpAlternati"
+ ],
+ "rule_count": 14,
+ "rules": [
+  {
+   "id": "GPumpAlternati0001P0",
+   "module": "GPumpAlternati",
+   "title": "OUT Call @rung1",
+   "guard": "(O_GPumpAlternati_Call & !I_GPumpAlternati_LevelLow)",
+   "reads": [
+    "O_GPumpAlternati_Call",
+    "I_GPumpAlternati_LevelLow=0"
+   ],
+   "writes": [
+    "O_GPumpAlternati_Call:=1"
+   ],
+   "action": "O_GPumpAlternati_Call := 1",
+   "note": "source=OUT Call; arm=energise"
+  },
+  {
+   "id": "GPumpAlternati0001P1",
+   "module": "GPumpAlternati",
+   "title": "OUT Call @rung1",
+   "guard": "(!O_GPumpAlternati_Call & I_GPumpAlternati_LevelHigh & !I_GPumpAlternati_LevelLow)",
+   "reads": [
+    "O_GPumpAlternati_Call=0",
+    "I_GPumpAlternati_LevelHigh",
+    "I_GPumpAlternati_LevelLow=0"
+   ],
+   "writes": [
+    "O_GPumpAlternati_Call:=1"
+   ],
+   "action": "O_GPumpAlternati_Call := 1",
+   "note": "source=OUT Call; arm=energise"
+  },
+  {
+   "id": "GPumpAlternati0001N0",
+   "module": "GPumpAlternati",
+   "title": "OUT Call @rung1",
+   "guard": "(!O_GPumpAlternati_Call & !I_GPumpAlternati_LevelHigh)",
+   "reads": [
+    "O_GPumpAlternati_Call=0",
+    "I_GPumpAlternati_LevelHigh=0"
+   ],
+   "writes": [
+    "O_GPumpAlternati_Call:=0"
+   ],
+   "action": "O_GPumpAlternati_Call := 0",
+   "note": "source=OUT Call; arm=de-energise"
+  },
+  {
+   "id": "GPumpAlternati0001N1",
+   "module": "GPumpAlternati",
+   "title": "OUT Call @rung1",
+   "guard": "(O_GPumpAlternati_Call & I_GPumpAlternati_LevelLow)",
+   "reads": [
+    "O_GPumpAlternati_Call",
+    "I_GPumpAlternati_LevelLow"
+   ],
+   "writes": [
+    "O_GPumpAlternati_Call:=0"
+   ],
+   "action": "O_GPumpAlternati_Call := 0",
+   "note": "source=OUT Call; arm=de-energise"
+  },
+  {
+   "id": "GPumpAlternati0001N2",
+   "module": "GPumpAlternati",
+   "title": "OUT Call @rung1",
+   "guard": "(!O_GPumpAlternati_Call & I_GPumpAlternati_LevelHigh & I_GPumpAlternati_LevelLow)",
+   "reads": [
+    "O_GPumpAlternati_Call=0",
+    "I_GPumpAlternati_LevelHigh",
+    "I_GPumpAlternati_LevelLow"
+   ],
+   "writes": [
+    "O_GPumpAlternati_Call:=0"
+   ],
+   "action": "O_GPumpAlternati_Call := 0",
+   "note": "source=OUT Call; arm=de-energise"
+  },
+  {
+   "id": "GPumpAlternati0002P0",
+   "module": "GPumpAlternati",
+   "title": "OUT Duty @rung2",
+   "guard": "(O_GPumpAlternati_Duty & I_GPumpAlternati_LevelLow)",
+   "reads": [
+    "O_GPumpAlternati_Duty",
+    "I_GPumpAlternati_LevelLow"
+   ],
+   "writes": [
+    "O_GPumpAlternati_Duty:=1"
+   ],
+   "action": "O_GPumpAlternati_Duty := 1",
+   "note": "source=OUT Duty; arm=energise"
+  },
+  {
+   "id": "GPumpAlternati0002N0",
+   "module": "GPumpAlternati",
+   "title": "OUT Duty @rung2",
+   "guard": "(!O_GPumpAlternati_Duty)",
+   "reads": [
+    "O_GPumpAlternati_Duty=0"
+   ],
+   "writes": [
+    "O_GPumpAlternati_Duty:=0"
+   ],
+   "action": "O_GPumpAlternati_Duty := 0",
+   "note": "source=OUT Duty; arm=de-energise"
+  },
+  {
+   "id": "GPumpAlternati0002N1",
+   "module": "GPumpAlternati",
+   "title": "OUT Duty @rung2",
+   "guard": "(O_GPumpAlternati_Duty & !I_GPumpAlternati_LevelLow)",
+   "reads": [
+    "O_GPumpAlternati_Duty",
+    "I_GPumpAlternati_LevelLow=0"
+   ],
+   "writes": [
+    "O_GPumpAlternati_Duty:=0"
+   ],
+   "action": "O_GPumpAlternati_Duty := 0",
+   "note": "source=OUT Duty; arm=de-energise"
+  },
+  {
+   "id": "GPumpAlternati0003P0",
+   "module": "GPumpAlternati",
+   "title": "OUT PumpA @rung3",
+   "guard": "(O_GPumpAlternati_Call & !O_GPumpAlternati_Duty)",
+   "reads": [
+    "O_GPumpAlternati_Call",
+    "O_GPumpAlternati_Duty=0"
+   ],
+   "writes": [
+    "O_GPumpAlternati_PumpA:=1"
+   ],
+   "action": "O_GPumpAlternati_PumpA := 1",
+   "note": "source=OUT PumpA; arm=energise"
+  },
+  {
+   "id": "GPumpAlternati0003N0",
+   "module": "GPumpAlternati",
+   "title": "OUT PumpA @rung3",
+   "guard": "(!O_GPumpAlternati_Call)",
+   "reads": [
+    "O_GPumpAlternati_Call=0"
+   ],
+   "writes": [
+    "O_GPumpAlternati_PumpA:=0"
+   ],
+   "action": "O_GPumpAlternati_PumpA := 0",
+   "note": "source=OUT PumpA; arm=de-energise"
+  },
+  {
+   "id": "GPumpAlternati0003N1",
+   "module": "GPumpAlternati",
+   "title": "OUT PumpA @rung3",
+   "guard": "(O_GPumpAlternati_Call & O_GPumpAlternati_Duty)",
+   "reads": [
+    "O_GPumpAlternati_Call",
+    "O_GPumpAlternati_Duty"
+   ],
+   "writes": [
+    "O_GPumpAlternati_PumpA:=0"
+   ],
+   "action": "O_GPumpAlternati_PumpA := 0",
+   "note": "source=OUT PumpA; arm=de-energise"
+  },
+  {
+   "id": "GPumpAlternati0004P0",
+   "module": "GPumpAlternati",
+   "title": "OUT PumpB @rung4",
+   "guard": "(O_GPumpAlternati_Call & O_GPumpAlternati_Duty)",
+   "reads": [
+    "O_GPumpAlternati_Call",
+    "O_GPumpAlternati_Duty"
+   ],
+   "writes": [
+    "O_GPumpAlternati_PumpB:=1"
+   ],
+   "action": "O_GPumpAlternati_PumpB := 1",
+   "note": "source=OUT PumpB; arm=energise"
+  },
+  {
+   "id": "GPumpAlternati0004N0",
+   "module": "GPumpAlternati",
+   "title": "OUT PumpB @rung4",
+   "guard": "(!O_GPumpAlternati_Call)",
+   "reads": [
+    "O_GPumpAlternati_Call=0"
+   ],
+   "writes": [
+    "O_GPumpAlternati_PumpB:=0"
+   ],
+   "action": "O_GPumpAlternati_PumpB := 0",
+   "note": "source=OUT PumpB; arm=de-energise"
+  },
+  {
+   "id": "GPumpAlternati0004N1",
+   "module": "GPumpAlternati",
+   "title": "OUT PumpB @rung4",
+   "guard": "(O_GPumpAlternati_Call & !O_GPumpAlternati_Duty)",
+   "reads": [
+    "O_GPumpAlternati_Call",
+    "O_GPumpAlternati_Duty=0"
+   ],
+   "writes": [
+    "O_GPumpAlternati_PumpB:=0"
+   ],
+   "action": "O_GPumpAlternati_PumpB := 0",
+   "note": "source=OUT PumpB; arm=de-energise"
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "program": "water_control_water_control",
+ "version": "v1",
+ "module_order": [
+  "WaterControl"
+ ],
+ "rule_count": 6,
+ "rules": [
+  {
+   "id": "WaterControl0001P0",
+   "module": "WaterControl",
+   "title": "SET Water_Pump @rung1",
+   "guard": "(I_WaterControl_Automatic_Manual_Switch & I_WaterControl_Pool_Low_Level_Sensor & !I_WaterControl_Tank_High_Level_Sensor & !I_WaterControl_Tank_Low_Level_Sensor)",
+   "reads": [
+    "I_WaterControl_Automatic_Manual_Switch",
+    "I_WaterControl_Pool_Low_Level_Sensor",
+    "I_WaterControl_Tank_High_Level_Sensor=0",
+    "I_WaterControl_Tank_Low_Level_Sensor=0"
+   ],
+   "writes": [
+    "O_WaterControl_Water_Pump:=1"
+   ],
+   "action": "O_WaterControl_Water_Pump := 1",
+   "note": "source=SET Water_Pump; arm=energise"
+  },
+  {
+   "id": "WaterControl0001P1",
+   "module": "WaterControl",
+   "title": "SET Water_Pump @rung1",
+   "guard": "(!I_WaterControl_Automatic_Manual_Switch & I_WaterControl_Pool_Low_Level_Sensor & I_WaterControl_Start_Button & !I_WaterControl_Tank_High_Level_Sensor)",
+   "reads": [
+    "I_WaterControl_Automatic_Manual_Switch=0",
+    "I_WaterControl_Pool_Low_Level_Sensor",
+    "I_WaterControl_Start_Button",
+    "I_WaterControl_Tank_High_Level_Sensor=0"
+   ],
+   "writes": [
+    "O_WaterControl_Water_Pump:=1"
+   ],
+   "action": "O_WaterControl_Water_Pump := 1",
+   "note": "source=SET Water_Pump; arm=energise"
+  },
+  {
+   "id": "WaterControl0001P2",
+   "module": "WaterControl",
+   "title": "SET Water_Pump @rung1",
+   "guard": "(I_WaterControl_Automatic_Manual_Switch & I_WaterControl_Pool_Low_Level_Sensor & I_WaterControl_Start_Button & !I_WaterControl_Tank_High_Level_Sensor & I_WaterControl_Tank_Low_Level_Sensor)",
+   "reads": [
+    "I_WaterControl_Automatic_Manual_Switch",
+    "I_WaterControl_Pool_Low_Level_Sensor",
+    "I_WaterControl_Start_Button",
+    "I_WaterControl_Tank_High_Level_Sensor=0",
+    "I_WaterControl_Tank_Low_Level_Sensor"
+   ],
+   "writes": [
+    "O_WaterControl_Water_Pump:=1"
+   ],
+   "action": "O_WaterControl_Water_Pump := 1",
+   "note": "source=SET Water_Pump; arm=energise"
+  },
+  {
+   "id": "WaterControl0002P0",
+   "module": "WaterControl",
+   "title": "RST Water_Pump @rung2",
+   "guard": "(!I_WaterControl_Pool_Low_Level_Sensor)",
+   "reads": [
+    "I_WaterControl_Pool_Low_Level_Sensor=0"
+   ],
+   "writes": [
+    "O_WaterControl_Water_Pump:=0"
+   ],
+   "action": "O_WaterControl_Water_Pump := 0",
+   "note": "source=RST Water_Pump; arm=de-energise"
+  },
+  {
+   "id": "WaterControl0002P1",
+   "module": "WaterControl",
+   "title": "RST Water_Pump @rung2",
+   "guard": "(I_WaterControl_Pool_Low_Level_Sensor & I_WaterControl_Stop_Button)",
+   "reads": [
+    "I_WaterControl_Pool_Low_Level_Sensor",
+    "I_WaterControl_Stop_Button"
+   ],
+   "writes": [
+    "O_WaterControl_Water_Pump:=0"
+   ],
+   "action": "O_WaterControl_Water_Pump := 0",
+   "note": "source=RST Water_Pump; arm=de-energise"
+  },
+  {
+   "id": "WaterControl0002P2",
+   "module": "WaterControl",
+   "title": "RST Water_Pump @rung2",
+   "guard": "(I_WaterControl_Pool_Low_Level_Sensor & !I_WaterControl_Stop_Button & I_WaterControl_Tank_High_Level_Sensor)",
+   "reads": [
+    "I_WaterControl_Pool_Low_Level_Sensor",
+    "I_WaterControl_Stop_Button=0",
+    "I_WaterControl_Tank_High_Level_Sensor"
+   ],
+   "writes": [
+    "O_WaterControl_Water_Pump:=0"
+   ],
+   "action": "O_WaterControl_Water_Pump := 0",
+   "note": "source=RST Water_Pump; arm=de-energise"
+  }
+ ]
+}

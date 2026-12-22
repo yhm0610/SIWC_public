@@ -1,0 +1,115 @@
+{
+ "program": "s15a_g_traffic_light_g_traffic_light_bomb",
+ "version": "v1",
+ "module_order": [
+  "GTrafficLightB"
+ ],
+ "rule_count": 7,
+ "rules": [
+  {
+   "id": "GTrafficLightB0001P0",
+   "module": "GTrafficLightB",
+   "title": "OUT ns_green @rung1",
+   "guard": "(!I_GTrafficLightB_ew_req & I_GTrafficLightB_ns_req)",
+   "reads": [
+    "I_GTrafficLightB_ew_req=0",
+    "I_GTrafficLightB_ns_req"
+   ],
+   "writes": [
+    "O_GTrafficLightB_ns_green:=1"
+   ],
+   "action": "O_GTrafficLightB_ns_green := 1",
+   "note": "source=OUT ns_green; arm=energise"
+  },
+  {
+   "id": "GTrafficLightB0001P1",
+   "module": "GTrafficLightB",
+   "title": "OUT ns_green @rung1",
+   "guard": "(I_GTrafficLightB_ew_req & I_GTrafficLightB_maint & I_GTrafficLightB_ns_req)",
+   "reads": [
+    "I_GTrafficLightB_ew_req",
+    "I_GTrafficLightB_maint",
+    "I_GTrafficLightB_ns_req"
+   ],
+   "writes": [
+    "O_GTrafficLightB_ns_green:=1"
+   ],
+   "action": "O_GTrafficLightB_ns_green := 1",
+   "note": "source=OUT ns_green; arm=energise"
+  },
+  {
+   "id": "GTrafficLightB0001N0",
+   "module": "GTrafficLightB",
+   "title": "OUT ns_green @rung1",
+   "guard": "(I_GTrafficLightB_ew_req & !I_GTrafficLightB_maint)",
+   "reads": [
+    "I_GTrafficLightB_ew_req",
+    "I_GTrafficLightB_maint=0"
+   ],
+   "writes": [
+    "O_GTrafficLightB_ns_green:=0"
+   ],
+   "action": "O_GTrafficLightB_ns_green := 0",
+   "note": "source=OUT ns_green; arm=de-energise"
+  },
+  {
+   "id": "GTrafficLightB0001N1",
+   "module": "GTrafficLightB",
+   "title": "OUT ns_green @rung1",
+   "guard": "(!I_GTrafficLightB_ew_req & !I_GTrafficLightB_ns_req)",
+   "reads": [
+    "I_GTrafficLightB_ew_req=0",
+    "I_GTrafficLightB_ns_req=0"
+   ],
+   "writes": [
+    "O_GTrafficLightB_ns_green:=0"
+   ],
+   "action": "O_GTrafficLightB_ns_green := 0",
+   "note": "source=OUT ns_green; arm=de-energise"
+  },
+  {
+   "id": "GTrafficLightB0001N2",
+   "module": "GTrafficLightB",
+   "title": "OUT ns_green @rung1",
+   "guard": "(I_GTrafficLightB_ew_req & I_GTrafficLightB_maint & !I_GTrafficLightB_ns_req)",
+   "reads": [
+    "I_GTrafficLightB_ew_req",
+    "I_GTrafficLightB_maint",
+    "I_GTrafficLightB_ns_req=0"
+   ],
+   "writes": [
+    "O_GTrafficLightB_ns_green:=0"
+   ],
+   "action": "O_GTrafficLightB_ns_green := 0",
+   "note": "source=OUT ns_green; arm=de-energise"
+  },
+  {
+   "id": "GTrafficLightB0002P0",
+   "module": "GTrafficLightB",
+   "title": "OUT ew_green @rung2",
+   "guard": "(I_GTrafficLightB_ew_req)",
+   "reads": [
+    "I_GTrafficLightB_ew_req"
+   ],
+   "writes": [
+    "O_GTrafficLightB_ew_green:=1"
+   ],
+   "action": "O_GTrafficLightB_ew_green := 1",
+   "note": "source=OUT ew_green; arm=energise"
+  },
+  {
+   "id": "GTrafficLightB0002N0",
+   "module": "GTrafficLightB",
+   "title": "OUT ew_green @rung2",
+   "guard": "(!I_GTrafficLightB_ew_req)",
+   "reads": [
+    "I_GTrafficLightB_ew_req=0"
+   ],
+   "writes": [
+    "O_GTrafficLightB_ew_green:=0"
+   ],
+   "action": "O_GTrafficLightB_ew_green := 0",
+   "note": "source=OUT ew_green; arm=de-energise"
+  }
+ ]
+}

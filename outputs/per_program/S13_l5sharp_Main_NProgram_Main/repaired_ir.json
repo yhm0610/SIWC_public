@@ -1,0 +1,43 @@
+{
+ "program": "S13_l5sharp_Main_NProgram_Main",
+ "annotations": false,
+ "configuration": {
+  "coupling": "sequential",
+  "scope": "full",
+  "method": "priority",
+  "placement": "virtual"
+ },
+ "compacted": true,
+ "semantics": "D1-D6: one pass in list order, rules hold their value when the guard is false",
+ "variables": [
+  {
+   "name": "I_NprogramMain_LocalBool",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "M_NprogramMain_LocalDint",
+   "class": "internal",
+   "auxiliary": null
+  }
+ ],
+ "rules": [
+  {
+   "rule_id": "NprogramMain0000P0",
+   "original_rule_id": "NprogramMain0000P0",
+   "role": "S",
+   "scan_kind": null,
+   "order_key": [
+    0,
+    0,
+    0
+   ],
+   "reads": {
+    "I_NprogramMain_LocalBool": 1
+   },
+   "writes": {
+    "M_NprogramMain_LocalDint": 1
+   }
+  }
+ ]
+}

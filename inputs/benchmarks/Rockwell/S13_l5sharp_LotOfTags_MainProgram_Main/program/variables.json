@@ -1,0 +1,152 @@
+{
+ "program": "S13_l5sharp_LotOfTags_MainProgram_Main",
+ "version": "v1",
+ "variables": [
+  {
+   "name": "I_MainprogramMai_CMP_CMP_ATN__Test_1_0",
+   "address": "CMP_CMP_ATN__Test_1_0:ABSTRACT",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "MainprogramMai",
+    "group": "comparison"
+   },
+   "addressed": true,
+   "note": "result of CMP(ATN(_Test) > 1.0) as an uninterpreted predicate"
+  },
+  {
+   "name": "I_MainprogramMai_CMP_GRT_SimpleInt_100",
+   "address": "CMP_GRT_SimpleInt_100:ABSTRACT",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "MainprogramMai",
+    "group": "comparison"
+   },
+   "addressed": true,
+   "note": "result of GRT(SimpleInt, 100) as an uninterpreted predicate"
+  },
+  {
+   "name": "I_MainprogramMai_CMP_GRT_SimpleInt_400",
+   "address": "CMP_GRT_SimpleInt_400:ABSTRACT",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "MainprogramMai",
+    "group": "comparison"
+   },
+   "addressed": true,
+   "note": "result of GRT(SimpleInt, 400) as an uninterpreted predicate"
+  },
+  {
+   "name": "I_MainprogramMai_FlexIO_3_I_Pt01_Data",
+   "address": "FlexIO:3:I.Pt01.Data:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "MainprogramMai",
+    "group": "read_only"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_MainprogramMai_MultiDimensionalArray_1_3_3",
+   "address": "MultiDimensionalArray[1,3].3:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "MainprogramMai",
+    "group": "read_only"
+   },
+   "addressed": true,
+   "note": "declared DINT, modelled as a boolean flag"
+  },
+  {
+   "name": "M_MainprogramMai_AsciiTag",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "MainprogramMai",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared SINT, modelled as a boolean flag"
+  },
+  {
+   "name": "M_MainprogramMai_BufferTag",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "MainprogramMai",
+    "group": "written"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_MainprogramMai_SimpleArray_4_0",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "MainprogramMai",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared DINT, modelled as a boolean flag"
+  },
+  {
+   "name": "M_MainprogramMai_SimpleBool",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "MainprogramMai",
+    "group": "written"
+   },
+   "addressed": false
+  },
+  {
+   "name": "M_MainprogramMai_SimpleBool_PRE",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "MainprogramMai",
+    "group": "snapshot"
+   },
+   "addressed": false,
+   "note": "copy of SimpleBool on entry to rung 3 (several coils)"
+  },
+  {
+   "name": "M_MainprogramMai_SimpleSint",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "MainprogramMai",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared SINT, modelled as a boolean flag"
+  },
+  {
+   "name": "M_MainprogramMai_TestComplexTag_SimpleMember_BoolMember",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "MainprogramMai",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared ComplexType, modelled as a boolean flag"
+  }
+ ],
+ "partition_policy": {
+  "external_definition": "read but never written by this routine, or standing for a one-shot pulse, comparison result or timer/counter output",
+  "internal_definition": "written by this routine",
+  "encoding_basis": "address_presence"
+ }
+}

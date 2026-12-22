@@ -1,0 +1,44 @@
+[
+ {
+  "group": "A",
+  "rule_i": "WaterControl0001P0__EE2",
+  "rule_j": "WaterControl0002P1__EE2",
+  "original_rule_i": "WaterControl0001P0",
+  "original_rule_j": "WaterControl0002P1",
+  "value_kind": "opp",
+  "variables": {
+   "O_WaterControl_Water_Pump": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "WaterControl0001P1__EE2",
+  "rule_j": "WaterControl0002P1__EE2",
+  "original_rule_i": "WaterControl0001P1",
+  "original_rule_j": "WaterControl0002P1",
+  "value_kind": "opp",
+  "variables": {
+   "O_WaterControl_Water_Pump": [
+    1,
+    0
+   ]
+  }
+ },
+ {
+  "group": "A",
+  "rule_i": "WaterControl0001P2__EE2",
+  "rule_j": "WaterControl0002P1__EE2",
+  "original_rule_i": "WaterControl0001P2",
+  "original_rule_j": "WaterControl0002P1",
+  "value_kind": "opp",
+  "variables": {
+   "O_WaterControl_Water_Pump": [
+    1,
+    0
+   ]
+  }
+ }
+]

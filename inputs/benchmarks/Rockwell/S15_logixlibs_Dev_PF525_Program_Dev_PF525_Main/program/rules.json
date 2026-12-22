@@ -1,0 +1,38 @@
+{
+ "program": "S15_logixlibs_Dev_PF525_Program_Dev_PF525_Main",
+ "version": "v1",
+ "module_order": [
+  "DevPf525Main"
+ ],
+ "rule_count": 2,
+ "rules": [
+  {
+   "id": "DevPf525Main0000P0",
+   "module": "DevPf525Main",
+   "title": "OUT Dvc.PCmd_Stop @rung2",
+   "guard": "(I_DevPf525Main_AlwaysFalse)",
+   "reads": [
+    "I_DevPf525Main_AlwaysFalse"
+   ],
+   "writes": [
+    "M_DevPf525Main_Dvc_PCmd_Stop:=1"
+   ],
+   "action": "M_DevPf525Main_Dvc_PCmd_Stop := 1",
+   "note": "routine=Main; rung=2; source=OUT Dvc.PCmd_Stop; arm=energise"
+  },
+  {
+   "id": "DevPf525Main0000N0",
+   "module": "DevPf525Main",
+   "title": "OUT Dvc.PCmd_Stop @rung2",
+   "guard": "(!I_DevPf525Main_AlwaysFalse)",
+   "reads": [
+    "I_DevPf525Main_AlwaysFalse=0"
+   ],
+   "writes": [
+    "M_DevPf525Main_Dvc_PCmd_Stop:=0"
+   ],
+   "action": "M_DevPf525Main_Dvc_PCmd_Stop := 0",
+   "note": "routine=Main; rung=2; source=OUT Dvc.PCmd_Stop; arm=de-energise"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "program": "S15_logixlibs_Dev_PF525_Program_Dev_PF525_Main",
+ "version": "v1",
+ "variables": [
+  {
+   "name": "I_DevPf525Main_AlwaysFalse",
+   "address": "AlwaysFalse:ENV",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "DevPf525Main",
+    "group": "read_only"
+   },
+   "addressed": true
+  },
+  {
+   "name": "M_DevPf525Main_Dvc_PCmd_Stop",
+   "address": null,
+   "datatype": "bool",
+   "io": null,
+   "taxonomy": {
+    "module": "DevPf525Main",
+    "group": "written"
+   },
+   "addressed": false,
+   "note": "declared Dvc_PF525, modelled as a boolean flag"
+  }
+ ],
+ "partition_policy": {
+  "external_definition": "read but never written by this routine, or standing for a one-shot pulse, comparison result or timer/counter output",
+  "internal_definition": "written by this routine",
+  "encoding_basis": "address_presence"
+ }
+}

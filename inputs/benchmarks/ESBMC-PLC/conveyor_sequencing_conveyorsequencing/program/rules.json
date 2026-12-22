@@ -1,0 +1,154 @@
+{
+ "program": "conveyor_sequencing_conveyorsequencing",
+ "version": "v1",
+ "module_order": [
+  "Conveyorsequen"
+ ],
+ "rule_count": 10,
+ "rules": [
+  {
+   "id": "Conveyorsequen0001P0",
+   "module": "Conveyorsequen",
+   "title": "OUT TON1_IN @rung1",
+   "guard": "(!I_Conveyorsequen_Emergency_Stop & I_Conveyorsequen_Start_Button)",
+   "reads": [
+    "I_Conveyorsequen_Emergency_Stop=0",
+    "I_Conveyorsequen_Start_Button"
+   ],
+   "writes": [
+    "M_Conveyorsequen_TON1_IN:=1"
+   ],
+   "action": "M_Conveyorsequen_TON1_IN := 1",
+   "note": "source=OUT TON1_IN; arm=energise"
+  },
+  {
+   "id": "Conveyorsequen0001N0",
+   "module": "Conveyorsequen",
+   "title": "OUT TON1_IN @rung1",
+   "guard": "(I_Conveyorsequen_Emergency_Stop)",
+   "reads": [
+    "I_Conveyorsequen_Emergency_Stop"
+   ],
+   "writes": [
+    "M_Conveyorsequen_TON1_IN:=0"
+   ],
+   "action": "M_Conveyorsequen_TON1_IN := 0",
+   "note": "source=OUT TON1_IN; arm=de-energise"
+  },
+  {
+   "id": "Conveyorsequen0001N1",
+   "module": "Conveyorsequen",
+   "title": "OUT TON1_IN @rung1",
+   "guard": "(!I_Conveyorsequen_Emergency_Stop & !I_Conveyorsequen_Start_Button)",
+   "reads": [
+    "I_Conveyorsequen_Emergency_Stop=0",
+    "I_Conveyorsequen_Start_Button=0"
+   ],
+   "writes": [
+    "M_Conveyorsequen_TON1_IN:=0"
+   ],
+   "action": "M_Conveyorsequen_TON1_IN := 0",
+   "note": "source=OUT TON1_IN; arm=de-energise"
+  },
+  {
+   "id": "Conveyorsequen0003P0",
+   "module": "Conveyorsequen",
+   "title": "OUT Conveyor_Running @rung3",
+   "guard": "(!I_Conveyorsequen_Stop_Button & I_Conveyorsequen_TON1_Q)",
+   "reads": [
+    "I_Conveyorsequen_Stop_Button=0",
+    "I_Conveyorsequen_TON1_Q"
+   ],
+   "writes": [
+    "O_Conveyorsequen_Conveyor_Running:=1"
+   ],
+   "action": "O_Conveyorsequen_Conveyor_Running := 1",
+   "note": "source=OUT Conveyor_Running; arm=energise"
+  },
+  {
+   "id": "Conveyorsequen0003N0",
+   "module": "Conveyorsequen",
+   "title": "OUT Conveyor_Running @rung3",
+   "guard": "(I_Conveyorsequen_Stop_Button)",
+   "reads": [
+    "I_Conveyorsequen_Stop_Button"
+   ],
+   "writes": [
+    "O_Conveyorsequen_Conveyor_Running:=0"
+   ],
+   "action": "O_Conveyorsequen_Conveyor_Running := 0",
+   "note": "source=OUT Conveyor_Running; arm=de-energise"
+  },
+  {
+   "id": "Conveyorsequen0003N1",
+   "module": "Conveyorsequen",
+   "title": "OUT Conveyor_Running @rung3",
+   "guard": "(!I_Conveyorsequen_Stop_Button & !I_Conveyorsequen_TON1_Q)",
+   "reads": [
+    "I_Conveyorsequen_Stop_Button=0",
+    "I_Conveyorsequen_TON1_Q=0"
+   ],
+   "writes": [
+    "O_Conveyorsequen_Conveyor_Running:=0"
+   ],
+   "action": "O_Conveyorsequen_Conveyor_Running := 0",
+   "note": "source=OUT Conveyor_Running; arm=de-energise"
+  },
+  {
+   "id": "Conveyorsequen0004P0",
+   "module": "Conveyorsequen",
+   "title": "OUT Belt_1 @rung4",
+   "guard": "(O_Conveyorsequen_Conveyor_Running)",
+   "reads": [
+    "O_Conveyorsequen_Conveyor_Running"
+   ],
+   "writes": [
+    "O_Conveyorsequen_Belt_1:=1"
+   ],
+   "action": "O_Conveyorsequen_Belt_1 := 1",
+   "note": "source=OUT Belt_1; arm=energise"
+  },
+  {
+   "id": "Conveyorsequen0004N0",
+   "module": "Conveyorsequen",
+   "title": "OUT Belt_1 @rung4",
+   "guard": "(!O_Conveyorsequen_Conveyor_Running)",
+   "reads": [
+    "O_Conveyorsequen_Conveyor_Running=0"
+   ],
+   "writes": [
+    "O_Conveyorsequen_Belt_1:=0"
+   ],
+   "action": "O_Conveyorsequen_Belt_1 := 0",
+   "note": "source=OUT Belt_1; arm=de-energise"
+  },
+  {
+   "id": "Conveyorsequen0005P0",
+   "module": "Conveyorsequen",
+   "title": "OUT Belt_2 @rung5",
+   "guard": "(O_Conveyorsequen_Conveyor_Running)",
+   "reads": [
+    "O_Conveyorsequen_Conveyor_Running"
+   ],
+   "writes": [
+    "O_Conveyorsequen_Belt_2:=1"
+   ],
+   "action": "O_Conveyorsequen_Belt_2 := 1",
+   "note": "source=OUT Belt_2; arm=energise"
+  },
+  {
+   "id": "Conveyorsequen0005N0",
+   "module": "Conveyorsequen",
+   "title": "OUT Belt_2 @rung5",
+   "guard": "(!O_Conveyorsequen_Conveyor_Running)",
+   "reads": [
+    "O_Conveyorsequen_Conveyor_Running=0"
+   ],
+   "writes": [
+    "O_Conveyorsequen_Belt_2:=0"
+   ],
+   "action": "O_Conveyorsequen_Belt_2 := 0",
+   "note": "source=OUT Belt_2; arm=de-energise"
+  }
+ ]
+}

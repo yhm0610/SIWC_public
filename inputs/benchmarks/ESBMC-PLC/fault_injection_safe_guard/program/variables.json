@@ -1,0 +1,33 @@
+{
+ "program": "fault_injection_safe_guard",
+ "version": "v1",
+ "variables": [
+  {
+   "name": "I_Guard_Inhibit",
+   "address": "Inhibit:inputVars",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "Guard",
+    "group": "inputVars"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_Guard_Hazard",
+   "address": "Hazard:outputVars",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "Guard",
+    "group": "outputVars"
+   },
+   "addressed": true
+  }
+ ],
+ "partition_policy": {
+  "external_definition": "declared in an interface section the environment drives/observes, or carrying an address, or standing for a function-block output or edge pulse",
+  "internal_definition": "program-local state written by this program",
+  "encoding_basis": "address_presence"
+ }
+}

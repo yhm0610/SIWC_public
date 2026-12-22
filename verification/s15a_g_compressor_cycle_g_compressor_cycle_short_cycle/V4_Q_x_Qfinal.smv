@@ -1,0 +1,31 @@
+MODULE main
+VAR
+  in_0 : boolean; -- I_GCompressorCyc_PressHigh
+  in_1 : boolean; -- I_GCompressorCyc_PressLow
+  q_v2 : boolean; -- O_GCompressorCyc_Load
+  p_v2 : boolean; -- O_GCompressorCyc_Load
+DEFINE
+  q_g0 := q_v2 & !in_0; -- GCompressorCyc0001P0
+  q_x0_2 := q_g0 | q_v2;
+  q_g1 := in_1 & !in_0 & !q_x0_2; -- GCompressorCyc0001P1
+  q_x1_2 := q_g1 | q_x0_2;
+  q_g2 := !in_1 & !q_x1_2; -- GCompressorCyc0001N0
+  q_x2_2 := !q_g2 & q_x1_2;
+  q_g3 := in_0 & q_x2_2; -- GCompressorCyc0001N1
+  q_x3_2 := !q_g3 & q_x2_2;
+  q_g4 := in_0 & in_1 & !q_x3_2; -- GCompressorCyc0001N2
+  q_x4_2 := !q_g4 & q_x3_2;
+  p_g0 := p_v2 & !in_0; -- GCompressorCyc0001P0__EE2
+  p_x0_2 := p_g0 | p_v2;
+  p_g1 := in_1 & !in_0 & !p_x0_2; -- GCompressorCyc0001P1__EE2
+  p_x1_2 := p_g1 | p_x0_2;
+  p_g2 := !in_1 & !p_x1_2; -- GCompressorCyc0001N0__EE2
+  p_x2_2 := !p_g2 & p_x1_2;
+  p_g3 := in_0 & p_x2_2; -- GCompressorCyc0001N1__EE2
+  p_x3_2 := !p_g3 & p_x2_2;
+  p_g4 := in_0 & in_1 & !p_x3_2; -- GCompressorCyc0001N2__EE2
+  p_x4_2 := !p_g4 & p_x3_2;
+ASSIGN
+  next(q_v2) := q_x4_2;
+  next(p_v2) := p_x4_2;
+INVARSPEC NAME IND := ((q_v2 <-> p_v2)) -> ((q_x4_2 <-> p_x4_2))

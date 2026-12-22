@@ -1,0 +1,66 @@
+{
+ "program": "invariant_response_safe_signals",
+ "version": "v1",
+ "module_order": [
+  "Signals"
+ ],
+ "rule_count": 4,
+ "rules": [
+  {
+   "id": "Signals0001P0",
+   "module": "Signals",
+   "title": "OUT Shutdown @rung1",
+   "guard": "(I_Signals_Alarm)",
+   "reads": [
+    "I_Signals_Alarm"
+   ],
+   "writes": [
+    "O_Signals_Shutdown:=1"
+   ],
+   "action": "O_Signals_Shutdown := 1",
+   "note": "source=OUT Shutdown; arm=energise"
+  },
+  {
+   "id": "Signals0001N0",
+   "module": "Signals",
+   "title": "OUT Shutdown @rung1",
+   "guard": "(!I_Signals_Alarm)",
+   "reads": [
+    "I_Signals_Alarm=0"
+   ],
+   "writes": [
+    "O_Signals_Shutdown:=0"
+   ],
+   "action": "O_Signals_Shutdown := 0",
+   "note": "source=OUT Shutdown; arm=de-energise"
+  },
+  {
+   "id": "Signals0002P0",
+   "module": "Signals",
+   "title": "OUT Light @rung2",
+   "guard": "(I_Signals_Btn)",
+   "reads": [
+    "I_Signals_Btn"
+   ],
+   "writes": [
+    "O_Signals_Light:=1"
+   ],
+   "action": "O_Signals_Light := 1",
+   "note": "source=OUT Light; arm=energise"
+  },
+  {
+   "id": "Signals0002N0",
+   "module": "Signals",
+   "title": "OUT Light @rung2",
+   "guard": "(!I_Signals_Btn)",
+   "reads": [
+    "I_Signals_Btn=0"
+   ],
+   "writes": [
+    "O_Signals_Light:=0"
+   ],
+   "action": "O_Signals_Light := 0",
+   "note": "source=OUT Light; arm=de-energise"
+  }
+ ]
+}

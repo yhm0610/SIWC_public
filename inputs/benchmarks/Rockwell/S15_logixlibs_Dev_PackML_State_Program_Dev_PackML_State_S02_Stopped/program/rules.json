@@ -1,0 +1,920 @@
+{
+ "program": "S15_logixlibs_Dev_PackML_State_Program_Dev_PackML_State_S02_Stopped",
+ "version": "v1",
+ "module_order": [
+  "DevPackmlState"
+ ],
+ "rule_count": 65,
+ "rules": [
+  {
+   "id": "DevPackmlState0000P0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.0 @rung1",
+   "guard": "(I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_0:=1"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_0 := 1",
+   "note": "routine=S02_Stopped; rung=1; source=OUT StatePerms[2].Inp.0; arm=energise"
+  },
+  {
+   "id": "DevPackmlState0000N0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.0 @rung1",
+   "guard": "(!I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse=0"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_0:=0"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_0 := 0",
+   "note": "routine=S02_Stopped; rung=1; source=OUT StatePerms[2].Inp.0; arm=de-energise"
+  },
+  {
+   "id": "DevPackmlState0001P0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.1 @rung2",
+   "guard": "(I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_1:=1"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_1 := 1",
+   "note": "routine=S02_Stopped; rung=2; source=OUT StatePerms[2].Inp.1; arm=energise"
+  },
+  {
+   "id": "DevPackmlState0001N0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.1 @rung2",
+   "guard": "(!I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse=0"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_1:=0"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_1 := 0",
+   "note": "routine=S02_Stopped; rung=2; source=OUT StatePerms[2].Inp.1; arm=de-energise"
+  },
+  {
+   "id": "DevPackmlState0002P0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.2 @rung3",
+   "guard": "(I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_2:=1"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_2 := 1",
+   "note": "routine=S02_Stopped; rung=3; source=OUT StatePerms[2].Inp.2; arm=energise"
+  },
+  {
+   "id": "DevPackmlState0002N0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.2 @rung3",
+   "guard": "(!I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse=0"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_2:=0"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_2 := 0",
+   "note": "routine=S02_Stopped; rung=3; source=OUT StatePerms[2].Inp.2; arm=de-energise"
+  },
+  {
+   "id": "DevPackmlState0003P0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.3 @rung4",
+   "guard": "(I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_3:=1"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_3 := 1",
+   "note": "routine=S02_Stopped; rung=4; source=OUT StatePerms[2].Inp.3; arm=energise"
+  },
+  {
+   "id": "DevPackmlState0003N0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.3 @rung4",
+   "guard": "(!I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse=0"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_3:=0"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_3 := 0",
+   "note": "routine=S02_Stopped; rung=4; source=OUT StatePerms[2].Inp.3; arm=de-energise"
+  },
+  {
+   "id": "DevPackmlState0004P0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.4 @rung5",
+   "guard": "(I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_4:=1"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_4 := 1",
+   "note": "routine=S02_Stopped; rung=5; source=OUT StatePerms[2].Inp.4; arm=energise"
+  },
+  {
+   "id": "DevPackmlState0004N0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.4 @rung5",
+   "guard": "(!I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse=0"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_4:=0"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_4 := 0",
+   "note": "routine=S02_Stopped; rung=5; source=OUT StatePerms[2].Inp.4; arm=de-energise"
+  },
+  {
+   "id": "DevPackmlState0005P0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.5 @rung6",
+   "guard": "(I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_5:=1"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_5 := 1",
+   "note": "routine=S02_Stopped; rung=6; source=OUT StatePerms[2].Inp.5; arm=energise"
+  },
+  {
+   "id": "DevPackmlState0005N0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.5 @rung6",
+   "guard": "(!I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse=0"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_5:=0"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_5 := 0",
+   "note": "routine=S02_Stopped; rung=6; source=OUT StatePerms[2].Inp.5; arm=de-energise"
+  },
+  {
+   "id": "DevPackmlState0006P0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.6 @rung7",
+   "guard": "(I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_6:=1"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_6 := 1",
+   "note": "routine=S02_Stopped; rung=7; source=OUT StatePerms[2].Inp.6; arm=energise"
+  },
+  {
+   "id": "DevPackmlState0006N0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.6 @rung7",
+   "guard": "(!I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse=0"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_6:=0"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_6 := 0",
+   "note": "routine=S02_Stopped; rung=7; source=OUT StatePerms[2].Inp.6; arm=de-energise"
+  },
+  {
+   "id": "DevPackmlState0007P0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.7 @rung8",
+   "guard": "(I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_7:=1"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_7 := 1",
+   "note": "routine=S02_Stopped; rung=8; source=OUT StatePerms[2].Inp.7; arm=energise"
+  },
+  {
+   "id": "DevPackmlState0007N0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.7 @rung8",
+   "guard": "(!I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse=0"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_7:=0"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_7 := 0",
+   "note": "routine=S02_Stopped; rung=8; source=OUT StatePerms[2].Inp.7; arm=de-energise"
+  },
+  {
+   "id": "DevPackmlState0008P0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.8 @rung9",
+   "guard": "(I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_8:=1"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_8 := 1",
+   "note": "routine=S02_Stopped; rung=9; source=OUT StatePerms[2].Inp.8; arm=energise"
+  },
+  {
+   "id": "DevPackmlState0008N0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.8 @rung9",
+   "guard": "(!I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse=0"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_8:=0"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_8 := 0",
+   "note": "routine=S02_Stopped; rung=9; source=OUT StatePerms[2].Inp.8; arm=de-energise"
+  },
+  {
+   "id": "DevPackmlState0009P0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.9 @rung10",
+   "guard": "(I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_9:=1"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_9 := 1",
+   "note": "routine=S02_Stopped; rung=10; source=OUT StatePerms[2].Inp.9; arm=energise"
+  },
+  {
+   "id": "DevPackmlState0009N0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.9 @rung10",
+   "guard": "(!I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse=0"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_9:=0"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_9 := 0",
+   "note": "routine=S02_Stopped; rung=10; source=OUT StatePerms[2].Inp.9; arm=de-energise"
+  },
+  {
+   "id": "DevPackmlState0010P0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.10 @rung11",
+   "guard": "(I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_10:=1"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_10 := 1",
+   "note": "routine=S02_Stopped; rung=11; source=OUT StatePerms[2].Inp.10; arm=energise"
+  },
+  {
+   "id": "DevPackmlState0010N0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.10 @rung11",
+   "guard": "(!I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse=0"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_10:=0"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_10 := 0",
+   "note": "routine=S02_Stopped; rung=11; source=OUT StatePerms[2].Inp.10; arm=de-energise"
+  },
+  {
+   "id": "DevPackmlState0011P0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.11 @rung12",
+   "guard": "(I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_11:=1"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_11 := 1",
+   "note": "routine=S02_Stopped; rung=12; source=OUT StatePerms[2].Inp.11; arm=energise"
+  },
+  {
+   "id": "DevPackmlState0011N0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.11 @rung12",
+   "guard": "(!I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse=0"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_11:=0"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_11 := 0",
+   "note": "routine=S02_Stopped; rung=12; source=OUT StatePerms[2].Inp.11; arm=de-energise"
+  },
+  {
+   "id": "DevPackmlState0012P0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.12 @rung13",
+   "guard": "(I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_12:=1"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_12 := 1",
+   "note": "routine=S02_Stopped; rung=13; source=OUT StatePerms[2].Inp.12; arm=energise"
+  },
+  {
+   "id": "DevPackmlState0012N0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.12 @rung13",
+   "guard": "(!I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse=0"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_12:=0"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_12 := 0",
+   "note": "routine=S02_Stopped; rung=13; source=OUT StatePerms[2].Inp.12; arm=de-energise"
+  },
+  {
+   "id": "DevPackmlState0013P0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.13 @rung14",
+   "guard": "(I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_13:=1"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_13 := 1",
+   "note": "routine=S02_Stopped; rung=14; source=OUT StatePerms[2].Inp.13; arm=energise"
+  },
+  {
+   "id": "DevPackmlState0013N0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.13 @rung14",
+   "guard": "(!I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse=0"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_13:=0"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_13 := 0",
+   "note": "routine=S02_Stopped; rung=14; source=OUT StatePerms[2].Inp.13; arm=de-energise"
+  },
+  {
+   "id": "DevPackmlState0014P0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.14 @rung15",
+   "guard": "(I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_14:=1"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_14 := 1",
+   "note": "routine=S02_Stopped; rung=15; source=OUT StatePerms[2].Inp.14; arm=energise"
+  },
+  {
+   "id": "DevPackmlState0014N0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.14 @rung15",
+   "guard": "(!I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse=0"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_14:=0"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_14 := 0",
+   "note": "routine=S02_Stopped; rung=15; source=OUT StatePerms[2].Inp.14; arm=de-energise"
+  },
+  {
+   "id": "DevPackmlState0015P0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.15 @rung16",
+   "guard": "(I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_15:=1"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_15 := 1",
+   "note": "routine=S02_Stopped; rung=16; source=OUT StatePerms[2].Inp.15; arm=energise"
+  },
+  {
+   "id": "DevPackmlState0015N0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.15 @rung16",
+   "guard": "(!I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse=0"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_15:=0"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_15 := 0",
+   "note": "routine=S02_Stopped; rung=16; source=OUT StatePerms[2].Inp.15; arm=de-energise"
+  },
+  {
+   "id": "DevPackmlState0016P0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.16 @rung17",
+   "guard": "(I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_16:=1"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_16 := 1",
+   "note": "routine=S02_Stopped; rung=17; source=OUT StatePerms[2].Inp.16; arm=energise"
+  },
+  {
+   "id": "DevPackmlState0016N0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.16 @rung17",
+   "guard": "(!I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse=0"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_16:=0"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_16 := 0",
+   "note": "routine=S02_Stopped; rung=17; source=OUT StatePerms[2].Inp.16; arm=de-energise"
+  },
+  {
+   "id": "DevPackmlState0017P0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.17 @rung18",
+   "guard": "(I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_17:=1"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_17 := 1",
+   "note": "routine=S02_Stopped; rung=18; source=OUT StatePerms[2].Inp.17; arm=energise"
+  },
+  {
+   "id": "DevPackmlState0017N0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.17 @rung18",
+   "guard": "(!I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse=0"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_17:=0"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_17 := 0",
+   "note": "routine=S02_Stopped; rung=18; source=OUT StatePerms[2].Inp.17; arm=de-energise"
+  },
+  {
+   "id": "DevPackmlState0018P0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.18 @rung19",
+   "guard": "(I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_18:=1"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_18 := 1",
+   "note": "routine=S02_Stopped; rung=19; source=OUT StatePerms[2].Inp.18; arm=energise"
+  },
+  {
+   "id": "DevPackmlState0018N0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.18 @rung19",
+   "guard": "(!I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse=0"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_18:=0"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_18 := 0",
+   "note": "routine=S02_Stopped; rung=19; source=OUT StatePerms[2].Inp.18; arm=de-energise"
+  },
+  {
+   "id": "DevPackmlState0019P0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.19 @rung20",
+   "guard": "(I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_19:=1"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_19 := 1",
+   "note": "routine=S02_Stopped; rung=20; source=OUT StatePerms[2].Inp.19; arm=energise"
+  },
+  {
+   "id": "DevPackmlState0019N0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.19 @rung20",
+   "guard": "(!I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse=0"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_19:=0"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_19 := 0",
+   "note": "routine=S02_Stopped; rung=20; source=OUT StatePerms[2].Inp.19; arm=de-energise"
+  },
+  {
+   "id": "DevPackmlState0020P0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.20 @rung21",
+   "guard": "(I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_20:=1"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_20 := 1",
+   "note": "routine=S02_Stopped; rung=21; source=OUT StatePerms[2].Inp.20; arm=energise"
+  },
+  {
+   "id": "DevPackmlState0020N0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.20 @rung21",
+   "guard": "(!I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse=0"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_20:=0"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_20 := 0",
+   "note": "routine=S02_Stopped; rung=21; source=OUT StatePerms[2].Inp.20; arm=de-energise"
+  },
+  {
+   "id": "DevPackmlState0021P0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.21 @rung22",
+   "guard": "(I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_21:=1"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_21 := 1",
+   "note": "routine=S02_Stopped; rung=22; source=OUT StatePerms[2].Inp.21; arm=energise"
+  },
+  {
+   "id": "DevPackmlState0021N0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.21 @rung22",
+   "guard": "(!I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse=0"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_21:=0"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_21 := 0",
+   "note": "routine=S02_Stopped; rung=22; source=OUT StatePerms[2].Inp.21; arm=de-energise"
+  },
+  {
+   "id": "DevPackmlState0022P0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.22 @rung23",
+   "guard": "(I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_22:=1"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_22 := 1",
+   "note": "routine=S02_Stopped; rung=23; source=OUT StatePerms[2].Inp.22; arm=energise"
+  },
+  {
+   "id": "DevPackmlState0022N0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.22 @rung23",
+   "guard": "(!I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse=0"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_22:=0"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_22 := 0",
+   "note": "routine=S02_Stopped; rung=23; source=OUT StatePerms[2].Inp.22; arm=de-energise"
+  },
+  {
+   "id": "DevPackmlState0023P0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.23 @rung24",
+   "guard": "(I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_23:=1"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_23 := 1",
+   "note": "routine=S02_Stopped; rung=24; source=OUT StatePerms[2].Inp.23; arm=energise"
+  },
+  {
+   "id": "DevPackmlState0023N0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.23 @rung24",
+   "guard": "(!I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse=0"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_23:=0"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_23 := 0",
+   "note": "routine=S02_Stopped; rung=24; source=OUT StatePerms[2].Inp.23; arm=de-energise"
+  },
+  {
+   "id": "DevPackmlState0024P0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.24 @rung25",
+   "guard": "(I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_24:=1"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_24 := 1",
+   "note": "routine=S02_Stopped; rung=25; source=OUT StatePerms[2].Inp.24; arm=energise"
+  },
+  {
+   "id": "DevPackmlState0024N0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.24 @rung25",
+   "guard": "(!I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse=0"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_24:=0"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_24 := 0",
+   "note": "routine=S02_Stopped; rung=25; source=OUT StatePerms[2].Inp.24; arm=de-energise"
+  },
+  {
+   "id": "DevPackmlState0025P0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.25 @rung26",
+   "guard": "(I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_25:=1"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_25 := 1",
+   "note": "routine=S02_Stopped; rung=26; source=OUT StatePerms[2].Inp.25; arm=energise"
+  },
+  {
+   "id": "DevPackmlState0025N0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.25 @rung26",
+   "guard": "(!I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse=0"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_25:=0"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_25 := 0",
+   "note": "routine=S02_Stopped; rung=26; source=OUT StatePerms[2].Inp.25; arm=de-energise"
+  },
+  {
+   "id": "DevPackmlState0026P0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.26 @rung27",
+   "guard": "(I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_26:=1"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_26 := 1",
+   "note": "routine=S02_Stopped; rung=27; source=OUT StatePerms[2].Inp.26; arm=energise"
+  },
+  {
+   "id": "DevPackmlState0026N0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.26 @rung27",
+   "guard": "(!I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse=0"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_26:=0"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_26 := 0",
+   "note": "routine=S02_Stopped; rung=27; source=OUT StatePerms[2].Inp.26; arm=de-energise"
+  },
+  {
+   "id": "DevPackmlState0027P0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.27 @rung28",
+   "guard": "(I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_27:=1"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_27 := 1",
+   "note": "routine=S02_Stopped; rung=28; source=OUT StatePerms[2].Inp.27; arm=energise"
+  },
+  {
+   "id": "DevPackmlState0027N0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.27 @rung28",
+   "guard": "(!I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse=0"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_27:=0"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_27 := 0",
+   "note": "routine=S02_Stopped; rung=28; source=OUT StatePerms[2].Inp.27; arm=de-energise"
+  },
+  {
+   "id": "DevPackmlState0028P0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.28 @rung29",
+   "guard": "(I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_28:=1"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_28 := 1",
+   "note": "routine=S02_Stopped; rung=29; source=OUT StatePerms[2].Inp.28; arm=energise"
+  },
+  {
+   "id": "DevPackmlState0028N0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.28 @rung29",
+   "guard": "(!I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse=0"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_28:=0"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_28 := 0",
+   "note": "routine=S02_Stopped; rung=29; source=OUT StatePerms[2].Inp.28; arm=de-energise"
+  },
+  {
+   "id": "DevPackmlState0029P0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.29 @rung30",
+   "guard": "(I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_29:=1"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_29 := 1",
+   "note": "routine=S02_Stopped; rung=30; source=OUT StatePerms[2].Inp.29; arm=energise"
+  },
+  {
+   "id": "DevPackmlState0029N0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.29 @rung30",
+   "guard": "(!I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse=0"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_29:=0"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_29 := 0",
+   "note": "routine=S02_Stopped; rung=30; source=OUT StatePerms[2].Inp.29; arm=de-energise"
+  },
+  {
+   "id": "DevPackmlState0030P0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.30 @rung31",
+   "guard": "(I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_30:=1"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_30 := 1",
+   "note": "routine=S02_Stopped; rung=31; source=OUT StatePerms[2].Inp.30; arm=energise"
+  },
+  {
+   "id": "DevPackmlState0030N0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.30 @rung31",
+   "guard": "(!I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse=0"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_30:=0"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_30 := 0",
+   "note": "routine=S02_Stopped; rung=31; source=OUT StatePerms[2].Inp.30; arm=de-energise"
+  },
+  {
+   "id": "DevPackmlState0031P0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.31 @rung32",
+   "guard": "(I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_31:=1"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_31 := 1",
+   "note": "routine=S02_Stopped; rung=32; source=OUT StatePerms[2].Inp.31; arm=energise"
+  },
+  {
+   "id": "DevPackmlState0031N0",
+   "module": "DevPackmlState",
+   "title": "OUT StatePerms[2].Inp.31 @rung32",
+   "guard": "(!I_DevPackmlState_AlwaysFalse)",
+   "reads": [
+    "I_DevPackmlState_AlwaysFalse=0"
+   ],
+   "writes": [
+    "M_DevPackmlState_StatePerms_2_Inp_31:=0"
+   ],
+   "action": "M_DevPackmlState_StatePerms_2_Inp_31 := 0",
+   "note": "routine=S02_Stopped; rung=32; source=OUT StatePerms[2].Inp.31; arm=de-energise"
+  },
+  {
+   "id": "DevPackmlState0032P0",
+   "module": "DevPackmlState",
+   "title": "WORD_WRITE State.PCmd @rung34",
+   "guard": "(I_DevPackmlState_StatePerms_2_Sts_OK)",
+   "reads": [
+    "I_DevPackmlState_StatePerms_2_Sts_OK"
+   ],
+   "writes": [
+    "M_DevPackmlState_State_PCmd:=1"
+   ],
+   "action": "M_DevPackmlState_State_PCmd := 1",
+   "note": "routine=S02_Stopped; rung=34; source=WORD_WRITE State.PCmd; arm=energise; mov_src=State.eCmd_Reset"
+  }
+ ]
+}

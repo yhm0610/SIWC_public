@@ -1,0 +1,57 @@
+MODULE main
+VAR
+  in_0 : boolean; -- I_GVesselEmptyPe_discharge_cmd
+  in_1 : boolean; -- I_GVesselEmptyPe_feed_cmd
+  in_2 : boolean; -- I_GVesselEmptyPe_maint
+  in_3 : boolean; -- I_GVesselEmptyPe_vessel_empty
+  q_v4 : boolean; -- O_GVesselEmptyPe_discharge_valve
+  q_v5 : boolean; -- O_GVesselEmptyPe_feed_valve
+  p_v4 : boolean; -- O_GVesselEmptyPe_discharge_valve
+  p_v5 : boolean; -- O_GVesselEmptyPe_feed_valve
+DEFINE
+  q_g0 := in_1 & in_3 & !in_0; -- GVesselEmptyPe0001P0
+  q_x0_5 := q_g0 | q_v5;
+  q_g1 := in_0 & in_1 & in_2; -- GVesselEmptyPe0001P1
+  q_x1_5 := q_g1 | q_x0_5;
+  q_g2 := in_1 & in_2 & !in_0 & !in_3; -- GVesselEmptyPe0001P2
+  q_x2_5 := q_g2 | q_x1_5;
+  q_g3 := in_0 & !in_2; -- GVesselEmptyPe0001N0
+  q_x3_5 := !q_g3 & q_x2_5;
+  q_g4 := !in_0 & !in_1; -- GVesselEmptyPe0001N1
+  q_x4_5 := !q_g4 & q_x3_5;
+  q_g5 := in_0 & in_2 & !in_1; -- GVesselEmptyPe0001N2
+  q_x5_5 := !q_g5 & q_x4_5;
+  q_g6 := in_1 & !in_0 & !in_2 & !in_3; -- GVesselEmptyPe0001N3
+  q_x6_5 := !q_g6 & q_x5_5;
+  q_g7 := in_0 & !in_3; -- GVesselEmptyPe0002P0
+  q_x7_4 := q_g7 | q_v4;
+  q_g8 := !in_0; -- GVesselEmptyPe0002N0
+  q_x8_4 := !q_g8 & q_x7_4;
+  q_g9 := in_0 & in_3; -- GVesselEmptyPe0002N1
+  q_x9_4 := !q_g9 & q_x8_4;
+  p_g0 := in_1 & in_3 & !in_0; -- GVesselEmptyPe0001P0__EE2
+  p_x0_5 := !p_g0 & p_v5;
+  p_g1 := in_0 & in_1 & in_2; -- GVesselEmptyPe0001P1__EE2
+  p_x1_5 := p_g1 | p_x0_5;
+  p_g2 := in_1 & in_2 & !in_0 & !in_3; -- GVesselEmptyPe0001P2__EE2
+  p_x2_5 := p_g2 | p_x1_5;
+  p_g3 := in_0 & !in_2; -- GVesselEmptyPe0001N0__EE2
+  p_x3_5 := !p_g3 & p_x2_5;
+  p_g4 := !in_0 & !in_1; -- GVesselEmptyPe0001N1__EE2
+  p_x4_5 := !p_g4 & p_x3_5;
+  p_g5 := in_0 & in_2 & !in_1; -- GVesselEmptyPe0001N2__EE2
+  p_x5_5 := !p_g5 & p_x4_5;
+  p_g6 := in_1 & !in_0 & !in_2 & !in_3; -- GVesselEmptyPe0001N3__EE2
+  p_x6_5 := !p_g6 & p_x5_5;
+  p_g7 := in_0 & !in_3; -- GVesselEmptyPe0002P0__EE2
+  p_x7_4 := p_g7 | p_v4;
+  p_g8 := !in_0; -- GVesselEmptyPe0002N0__EE2
+  p_x8_4 := !p_g8 & p_x7_4;
+  p_g9 := in_0 & in_3; -- GVesselEmptyPe0002N1__EE2
+  p_x9_4 := !p_g9 & p_x8_4;
+ASSIGN
+  next(q_v4) := q_x9_4;
+  next(q_v5) := q_x6_5;
+  next(p_v4) := p_x9_4;
+  next(p_v5) := p_x6_5;
+INVARSPEC NAME IND := ((q_v4 <-> p_v4) & (q_v5 <-> p_v5)) -> ((q_x9_4 <-> p_x9_4) & (q_x6_5 <-> p_x6_5))

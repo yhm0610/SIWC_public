@@ -1,0 +1,24 @@
+{
+ "program": "S13_l5sharp_LotOfTags_NProgram_Main",
+ "version": "v1",
+ "module_order": [
+  "NprogramMain"
+ ],
+ "rule_count": 1,
+ "rules": [
+  {
+   "id": "NprogramMain0000P0",
+   "module": "NprogramMain",
+   "title": "WORD_WRITE LocalDint @rung0",
+   "guard": "(I_NprogramMain_LocalBool)",
+   "reads": [
+    "I_NprogramMain_LocalBool"
+   ],
+   "writes": [
+    "M_NprogramMain_LocalDint:=1"
+   ],
+   "action": "M_NprogramMain_LocalDint := 1",
+   "note": "routine=Main; rung=0; source=WORD_WRITE LocalDint; arm=energise; mov_src=1234"
+  }
+ ]
+}

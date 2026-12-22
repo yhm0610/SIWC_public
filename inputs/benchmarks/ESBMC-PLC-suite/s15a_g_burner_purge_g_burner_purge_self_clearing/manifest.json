@@ -1,0 +1,5 @@
+{
+ "program_label": "s15a_g_burner_purge_g_burner_purge_self_clearing",
+ "variable_registry": "program/variables.json",
+ "rules_file": "program/rules.json"
+}

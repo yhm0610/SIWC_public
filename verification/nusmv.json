@@ -1,0 +1,9 @@
+{
+ "nusmv_version": "This is NuSMV 2.7.1 (compiled on Mon Sep 29 16:07:59 2025)",
+ "how": [
+  "each property alone: NuSMV -dynamic -coi -n <i> <file> (BDD, 600 s)",
+  "each property alone: NuSMV -dynamic -coi -n <i> <file> (BDD, 600 s), on timeout BMC script go_bmc; check_invar_bmc -a een-sorensson -k 30 -n <i>",
+  "each property: NuSMV -dynamic -coi -n <i> <file> (BDD, 600 s)",
+  "one-scan induction: every state variable free at scan start (no init), property IND; NuSMV script go_bmc; check_invar_bmc -a een-sorensson -k 0 -n 0 (bound 0 covers every start state)"
+ ]
+}

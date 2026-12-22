@@ -1,0 +1,58 @@
+[
+ {
+  "group": "T",
+  "rule_i": "Main0001N0",
+  "rule_j": "Main0001N3",
+  "original_rule_i": "Main0001N0",
+  "original_rule_j": "Main0001N3",
+  "value_kind": "same",
+  "variables": {
+   "M_Main_M1_FWD": [
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "Main0001N1",
+  "rule_j": "Main0001N2",
+  "original_rule_i": "Main0001N1",
+  "original_rule_j": "Main0001N2",
+  "value_kind": "same",
+  "variables": {
+   "M_Main_M1_FWD": [
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "Main0001N3",
+  "rule_j": "Main0001N4",
+  "original_rule_i": "Main0001N3",
+  "original_rule_j": "Main0001N4",
+  "value_kind": "same",
+  "variables": {
+   "M_Main_M1_FWD": [
+    0,
+    0
+   ]
+  }
+ },
+ {
+  "group": "T",
+  "rule_i": "Main0002N2",
+  "rule_j": "Main0002N3",
+  "original_rule_i": "Main0002N2",
+  "original_rule_j": "Main0002N3",
+  "value_kind": "same",
+  "variables": {
+   "M_Main_M2_REV": [
+    0,
+    0
+   ]
+  }
+ }
+]

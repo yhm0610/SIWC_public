@@ -1,0 +1,22 @@
+benchmark,check,flagged_variables,flagged_rung_pairs,flagged_variables_siwc,flagged_rung_pairs_siwc
+ESBMC-PLC,B-out,1,1,1,1
+ESBMC-PLC,B-all,3,8,3,3
+ESBMC-PLC,B-opp,3,5,3,3
+CONTROLLINO,B-out,0,0,0,0
+CONTROLLINO,B-all,0,0,0,0
+CONTROLLINO,B-opp,0,0,0,0
+Rockwell,B-out,0,0,0,0
+Rockwell,B-all,7,34,4,4
+Rockwell,B-opp,6,6,4,4
+ESBMC-PLC suite,B-out,1,1,1,1
+ESBMC-PLC suite,B-all,2,2,1,1
+ESBMC-PLC suite,B-opp,2,2,1,1
+Independent OpenPLC,B-out,2,2,2,2
+Independent OpenPLC,B-all,5,5,5,5
+Independent OpenPLC,B-opp,5,5,5,5
+public total,B-out,4,4,4,4
+public total,B-all,17,49,13,13
+public total,B-opp,16,18,13,13
+first workcell,B-out,30,144,10,61
+first workcell,B-all,152,490,119,246
+first workcell,B-opp,119,248,119,246

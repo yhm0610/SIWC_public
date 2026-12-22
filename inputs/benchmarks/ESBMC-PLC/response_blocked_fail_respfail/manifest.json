@@ -1,0 +1,5 @@
+{
+ "program_label": "response_blocked_fail_respfail",
+ "variable_registry": "program/variables.json",
+ "rules_file": "program/rules.json"
+}

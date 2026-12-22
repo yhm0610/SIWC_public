@@ -1,0 +1,55 @@
+{
+ "program": "s15a_g_estop_reset_g_estop_reset_auto",
+ "version": "v1",
+ "variables": [
+  {
+   "name": "I_GEstopResetAut_EStop",
+   "address": "EStop:inputVars",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "GEstopResetAut",
+    "group": "inputVars"
+   },
+   "addressed": true
+  },
+  {
+   "name": "I_GEstopResetAut_Start",
+   "address": "Start:inputVars",
+   "datatype": "bool",
+   "io": "input",
+   "taxonomy": {
+    "module": "GEstopResetAut",
+    "group": "inputVars"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_GEstopResetAut_Run",
+   "address": "Run:outputVars",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "GEstopResetAut",
+    "group": "outputVars"
+   },
+   "addressed": true
+  },
+  {
+   "name": "O_GEstopResetAut_Safe",
+   "address": "Safe:outputVars",
+   "datatype": "bool",
+   "io": "output",
+   "taxonomy": {
+    "module": "GEstopResetAut",
+    "group": "outputVars"
+   },
+   "addressed": true
+  }
+ ],
+ "partition_policy": {
+  "external_definition": "declared in an interface section the environment drives/observes, or carrying an address, or standing for a function-block output or edge pulse",
+  "internal_definition": "program-local state written by this program",
+  "encoding_basis": "address_presence"
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "program": "s15a_g_compressor_cycle_g_compressor_cycle",
+ "annotations": false,
+ "configuration": {
+  "coupling": "sequential",
+  "scope": "full",
+  "method": "priority",
+  "placement": "virtual"
+ },
+ "compacted": true,
+ "semantics": "D1-D6: one pass in list order, rules hold their value when the guard is false",
+ "variables": [
+  {
+   "name": "I_GCompressorCyc_MinOffDone",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_GCompressorCyc_PressHigh",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "I_GCompressorCyc_PressLow",
+   "class": "external",
+   "auxiliary": null
+  },
+  {
+   "name": "O_GCompressorCyc_Load",
+   "class": "external",
+   "auxiliary": null
+  }
+ ],
+ "rules": [
+  {
+   "rule_id": "GCompressorCyc0001P0__EE2",
+   "original_rule_id": "GCompressorCyc0001P0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    0,
+    0,
+    0
+   ],
+   "reads": {
+    "I_GCompressorCyc_PressHigh": 0,
+    "O_GCompressorCyc_Load": 1
+   },
+   "writes": {
+    "O_GCompressorCyc_Load": 1
+   }
+  },
+  {
+   "rule_id": "GCompressorCyc0001P1__EE2",
+   "original_rule_id": "GCompressorCyc0001P1",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    1,
+    0,
+    1
+   ],
+   "reads": {
+    "I_GCompressorCyc_MinOffDone": 1,
+    "I_GCompressorCyc_PressHigh": 0,
+    "I_GCompressorCyc_PressLow": 1,
+    "O_GCompressorCyc_Load": 0
+   },
+   "writes": {
+    "O_GCompressorCyc_Load": 1
+   }
+  },
+  {
+   "rule_id": "GCompressorCyc0001N0__EE2",
+   "original_rule_id": "GCompressorCyc0001N0",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    2,
+    0,
+    2
+   ],
+   "reads": {
+    "I_GCompressorCyc_MinOffDone": 0,
+    "O_GCompressorCyc_Load": 0
+   },
+   "writes": {
+    "O_GCompressorCyc_Load": 0
+   }
+  },
+  {
+   "rule_id": "GCompressorCyc0001N1__EE2",
+   "original_rule_id": "GCompressorCyc0001N1",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    3,
+    0,
+    3
+   ],
+   "reads": {
+    "I_GCompressorCyc_MinOffDone": 1,
+    "I_GCompressorCyc_PressLow": 0,
+    "O_GCompressorCyc_Load": 0
+   },
+   "writes": {
+    "O_GCompressorCyc_Load": 0
+   }
+  },
+  {
+   "rule_id": "GCompressorCyc0001N2__EE2",
+   "original_rule_id": "GCompressorCyc0001N2",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    4,
+    0,
+    4
+   ],
+   "reads": {
+    "I_GCompressorCyc_PressHigh": 1,
+    "O_GCompressorCyc_Load": 1
+   },
+   "writes": {
+    "O_GCompressorCyc_Load": 0
+   }
+  },
+  {
+   "rule_id": "GCompressorCyc0001N3__EE2",
+   "original_rule_id": "GCompressorCyc0001N3",
+   "role": "A",
+   "scan_kind": null,
+   "order_key": [
+    5,
+    0,
+    5
+   ],
+   "reads": {
+    "I_GCompressorCyc_MinOffDone": 1,
+    "I_GCompressorCyc_PressHigh": 1,
+    "I_GCompressorCyc_PressLow": 1,
+    "O_GCompressorCyc_Load": 0
+   },
+   "writes": {
+    "O_GCompressorCyc_Load": 0
+   }
+  }
+ ]
+}

@@ -1,0 +1,509 @@
+{
+ "program": "s15b_ind_cocktail_dispenser_main",
+ "version": "v1",
+ "module_order": [
+  "Main"
+ ],
+ "rule_count": 32,
+ "rules": [
+  {
+   "id": "Main0001P0",
+   "module": "Main",
+   "title": "OUT DispenseIce @rung1",
+   "guard": "(I_Main_IceRequest)",
+   "reads": [
+    "I_Main_IceRequest"
+   ],
+   "writes": [
+    "O_Main_DispenseIce:=1"
+   ],
+   "action": "O_Main_DispenseIce := 1",
+   "note": "source=OUT DispenseIce; arm=energise"
+  },
+  {
+   "id": "Main0001N0",
+   "module": "Main",
+   "title": "OUT DispenseIce @rung1",
+   "guard": "(!I_Main_IceRequest)",
+   "reads": [
+    "I_Main_IceRequest=0"
+   ],
+   "writes": [
+    "O_Main_DispenseIce:=0"
+   ],
+   "action": "O_Main_DispenseIce := 0",
+   "note": "source=OUT DispenseIce; arm=de-energise"
+  },
+  {
+   "id": "Main0002P0",
+   "module": "Main",
+   "title": "OUT DispenseWater @rung2",
+   "guard": "(I_Main_WaterRequest)",
+   "reads": [
+    "I_Main_WaterRequest"
+   ],
+   "writes": [
+    "O_Main_DispenseWater:=1"
+   ],
+   "action": "O_Main_DispenseWater := 1",
+   "note": "source=OUT DispenseWater; arm=energise"
+  },
+  {
+   "id": "Main0002N0",
+   "module": "Main",
+   "title": "OUT DispenseWater @rung2",
+   "guard": "(!I_Main_WaterRequest)",
+   "reads": [
+    "I_Main_WaterRequest=0"
+   ],
+   "writes": [
+    "O_Main_DispenseWater:=0"
+   ],
+   "action": "O_Main_DispenseWater := 0",
+   "note": "source=OUT DispenseWater; arm=de-energise"
+  },
+  {
+   "id": "Main0003P0",
+   "module": "Main",
+   "title": "OUT DispenseMix1 @rung3",
+   "guard": "(I_Main_MixType1 & !I_Main_MixType2 & !I_Main_MixType3)",
+   "reads": [
+    "I_Main_MixType1",
+    "I_Main_MixType2=0",
+    "I_Main_MixType3=0"
+   ],
+   "writes": [
+    "O_Main_DispenseMix1:=1"
+   ],
+   "action": "O_Main_DispenseMix1 := 1",
+   "note": "source=OUT DispenseMix1; arm=energise"
+  },
+  {
+   "id": "Main0003N0",
+   "module": "Main",
+   "title": "OUT DispenseMix1 @rung3",
+   "guard": "(!I_Main_MixType1)",
+   "reads": [
+    "I_Main_MixType1=0"
+   ],
+   "writes": [
+    "O_Main_DispenseMix1:=0"
+   ],
+   "action": "O_Main_DispenseMix1 := 0",
+   "note": "source=OUT DispenseMix1; arm=de-energise"
+  },
+  {
+   "id": "Main0003N1",
+   "module": "Main",
+   "title": "OUT DispenseMix1 @rung3",
+   "guard": "(I_Main_MixType1 & I_Main_MixType2)",
+   "reads": [
+    "I_Main_MixType1",
+    "I_Main_MixType2"
+   ],
+   "writes": [
+    "O_Main_DispenseMix1:=0"
+   ],
+   "action": "O_Main_DispenseMix1 := 0",
+   "note": "source=OUT DispenseMix1; arm=de-energise"
+  },
+  {
+   "id": "Main0003N2",
+   "module": "Main",
+   "title": "OUT DispenseMix1 @rung3",
+   "guard": "(I_Main_MixType1 & !I_Main_MixType2 & I_Main_MixType3)",
+   "reads": [
+    "I_Main_MixType1",
+    "I_Main_MixType2=0",
+    "I_Main_MixType3"
+   ],
+   "writes": [
+    "O_Main_DispenseMix1:=0"
+   ],
+   "action": "O_Main_DispenseMix1 := 0",
+   "note": "source=OUT DispenseMix1; arm=de-energise"
+  },
+  {
+   "id": "Main0004P0",
+   "module": "Main",
+   "title": "OUT DispenseMix2 @rung4",
+   "guard": "(!I_Main_MixType1 & I_Main_MixType2 & !I_Main_MixType3)",
+   "reads": [
+    "I_Main_MixType1=0",
+    "I_Main_MixType2",
+    "I_Main_MixType3=0"
+   ],
+   "writes": [
+    "O_Main_DispenseMix2:=1"
+   ],
+   "action": "O_Main_DispenseMix2 := 1",
+   "note": "source=OUT DispenseMix2; arm=energise"
+  },
+  {
+   "id": "Main0004N0",
+   "module": "Main",
+   "title": "OUT DispenseMix2 @rung4",
+   "guard": "(I_Main_MixType1)",
+   "reads": [
+    "I_Main_MixType1"
+   ],
+   "writes": [
+    "O_Main_DispenseMix2:=0"
+   ],
+   "action": "O_Main_DispenseMix2 := 0",
+   "note": "source=OUT DispenseMix2; arm=de-energise"
+  },
+  {
+   "id": "Main0004N1",
+   "module": "Main",
+   "title": "OUT DispenseMix2 @rung4",
+   "guard": "(!I_Main_MixType1 & !I_Main_MixType2)",
+   "reads": [
+    "I_Main_MixType1=0",
+    "I_Main_MixType2=0"
+   ],
+   "writes": [
+    "O_Main_DispenseMix2:=0"
+   ],
+   "action": "O_Main_DispenseMix2 := 0",
+   "note": "source=OUT DispenseMix2; arm=de-energise"
+  },
+  {
+   "id": "Main0004N2",
+   "module": "Main",
+   "title": "OUT DispenseMix2 @rung4",
+   "guard": "(!I_Main_MixType1 & I_Main_MixType2 & I_Main_MixType3)",
+   "reads": [
+    "I_Main_MixType1=0",
+    "I_Main_MixType2",
+    "I_Main_MixType3"
+   ],
+   "writes": [
+    "O_Main_DispenseMix2:=0"
+   ],
+   "action": "O_Main_DispenseMix2 := 0",
+   "note": "source=OUT DispenseMix2; arm=de-energise"
+  },
+  {
+   "id": "Main0005P0",
+   "module": "Main",
+   "title": "OUT DispenseMix3 @rung5",
+   "guard": "(!I_Main_MixType1 & !I_Main_MixType2 & I_Main_MixType3)",
+   "reads": [
+    "I_Main_MixType1=0",
+    "I_Main_MixType2=0",
+    "I_Main_MixType3"
+   ],
+   "writes": [
+    "O_Main_DispenseMix3:=1"
+   ],
+   "action": "O_Main_DispenseMix3 := 1",
+   "note": "source=OUT DispenseMix3; arm=energise"
+  },
+  {
+   "id": "Main0005N0",
+   "module": "Main",
+   "title": "OUT DispenseMix3 @rung5",
+   "guard": "(I_Main_MixType1)",
+   "reads": [
+    "I_Main_MixType1"
+   ],
+   "writes": [
+    "O_Main_DispenseMix3:=0"
+   ],
+   "action": "O_Main_DispenseMix3 := 0",
+   "note": "source=OUT DispenseMix3; arm=de-energise"
+  },
+  {
+   "id": "Main0005N1",
+   "module": "Main",
+   "title": "OUT DispenseMix3 @rung5",
+   "guard": "(!I_Main_MixType1 & I_Main_MixType2)",
+   "reads": [
+    "I_Main_MixType1=0",
+    "I_Main_MixType2"
+   ],
+   "writes": [
+    "O_Main_DispenseMix3:=0"
+   ],
+   "action": "O_Main_DispenseMix3 := 0",
+   "note": "source=OUT DispenseMix3; arm=de-energise"
+  },
+  {
+   "id": "Main0005N2",
+   "module": "Main",
+   "title": "OUT DispenseMix3 @rung5",
+   "guard": "(!I_Main_MixType1 & !I_Main_MixType2 & !I_Main_MixType3)",
+   "reads": [
+    "I_Main_MixType1=0",
+    "I_Main_MixType2=0",
+    "I_Main_MixType3=0"
+   ],
+   "writes": [
+    "O_Main_DispenseMix3:=0"
+   ],
+   "action": "O_Main_DispenseMix3 := 0",
+   "note": "source=OUT DispenseMix3; arm=de-energise"
+  },
+  {
+   "id": "Main0006P0",
+   "module": "Main",
+   "title": "OUT DispenseLiqueur1 @rung6",
+   "guard": "(I_Main_Liqueur1 & !I_Main_Liqueur2)",
+   "reads": [
+    "I_Main_Liqueur1",
+    "I_Main_Liqueur2=0"
+   ],
+   "writes": [
+    "O_Main_DispenseLiqueur1:=1"
+   ],
+   "action": "O_Main_DispenseLiqueur1 := 1",
+   "note": "source=OUT DispenseLiqueur1; arm=energise"
+  },
+  {
+   "id": "Main0006N0",
+   "module": "Main",
+   "title": "OUT DispenseLiqueur1 @rung6",
+   "guard": "(!I_Main_Liqueur1)",
+   "reads": [
+    "I_Main_Liqueur1=0"
+   ],
+   "writes": [
+    "O_Main_DispenseLiqueur1:=0"
+   ],
+   "action": "O_Main_DispenseLiqueur1 := 0",
+   "note": "source=OUT DispenseLiqueur1; arm=de-energise"
+  },
+  {
+   "id": "Main0006N1",
+   "module": "Main",
+   "title": "OUT DispenseLiqueur1 @rung6",
+   "guard": "(I_Main_Liqueur1 & I_Main_Liqueur2)",
+   "reads": [
+    "I_Main_Liqueur1",
+    "I_Main_Liqueur2"
+   ],
+   "writes": [
+    "O_Main_DispenseLiqueur1:=0"
+   ],
+   "action": "O_Main_DispenseLiqueur1 := 0",
+   "note": "source=OUT DispenseLiqueur1; arm=de-energise"
+  },
+  {
+   "id": "Main0007P0",
+   "module": "Main",
+   "title": "OUT DispenseLiqueur2 @rung7",
+   "guard": "(!I_Main_Liqueur1 & I_Main_Liqueur2)",
+   "reads": [
+    "I_Main_Liqueur1=0",
+    "I_Main_Liqueur2"
+   ],
+   "writes": [
+    "O_Main_DispenseLiqueur2:=1"
+   ],
+   "action": "O_Main_DispenseLiqueur2 := 1",
+   "note": "source=OUT DispenseLiqueur2; arm=energise"
+  },
+  {
+   "id": "Main0007N0",
+   "module": "Main",
+   "title": "OUT DispenseLiqueur2 @rung7",
+   "guard": "(I_Main_Liqueur1)",
+   "reads": [
+    "I_Main_Liqueur1"
+   ],
+   "writes": [
+    "O_Main_DispenseLiqueur2:=0"
+   ],
+   "action": "O_Main_DispenseLiqueur2 := 0",
+   "note": "source=OUT DispenseLiqueur2; arm=de-energise"
+  },
+  {
+   "id": "Main0007N1",
+   "module": "Main",
+   "title": "OUT DispenseLiqueur2 @rung7",
+   "guard": "(!I_Main_Liqueur1 & !I_Main_Liqueur2)",
+   "reads": [
+    "I_Main_Liqueur1=0",
+    "I_Main_Liqueur2=0"
+   ],
+   "writes": [
+    "O_Main_DispenseLiqueur2:=0"
+   ],
+   "action": "O_Main_DispenseLiqueur2 := 0",
+   "note": "source=OUT DispenseLiqueur2; arm=de-energise"
+  },
+  {
+   "id": "Main0008P0",
+   "module": "Main",
+   "title": "OUT CocktailReady @rung8",
+   "guard": "(O_Main_DispenseIce & O_Main_DispenseLiqueur1 & O_Main_DispenseMix1)",
+   "reads": [
+    "O_Main_DispenseIce",
+    "O_Main_DispenseLiqueur1",
+    "O_Main_DispenseMix1"
+   ],
+   "writes": [
+    "O_Main_CocktailReady:=1"
+   ],
+   "action": "O_Main_CocktailReady := 1",
+   "note": "source=OUT CocktailReady; arm=energise"
+  },
+  {
+   "id": "Main0008P1",
+   "module": "Main",
+   "title": "OUT CocktailReady @rung8",
+   "guard": "(O_Main_DispenseIce & O_Main_DispenseLiqueur1 & !O_Main_DispenseMix1 & O_Main_DispenseMix2)",
+   "reads": [
+    "O_Main_DispenseIce",
+    "O_Main_DispenseLiqueur1",
+    "O_Main_DispenseMix1=0",
+    "O_Main_DispenseMix2"
+   ],
+   "writes": [
+    "O_Main_CocktailReady:=1"
+   ],
+   "action": "O_Main_CocktailReady := 1",
+   "note": "source=OUT CocktailReady; arm=energise"
+  },
+  {
+   "id": "Main0008P2",
+   "module": "Main",
+   "title": "OUT CocktailReady @rung8",
+   "guard": "(O_Main_DispenseIce & O_Main_DispenseLiqueur1 & !O_Main_DispenseMix1 & !O_Main_DispenseMix2 & O_Main_DispenseMix3)",
+   "reads": [
+    "O_Main_DispenseIce",
+    "O_Main_DispenseLiqueur1",
+    "O_Main_DispenseMix1=0",
+    "O_Main_DispenseMix2=0",
+    "O_Main_DispenseMix3"
+   ],
+   "writes": [
+    "O_Main_CocktailReady:=1"
+   ],
+   "action": "O_Main_CocktailReady := 1",
+   "note": "source=OUT CocktailReady; arm=energise"
+  },
+  {
+   "id": "Main0008P3",
+   "module": "Main",
+   "title": "OUT CocktailReady @rung8",
+   "guard": "(O_Main_DispenseIce & !O_Main_DispenseLiqueur1 & O_Main_DispenseLiqueur2 & O_Main_DispenseMix1)",
+   "reads": [
+    "O_Main_DispenseIce",
+    "O_Main_DispenseLiqueur1=0",
+    "O_Main_DispenseLiqueur2",
+    "O_Main_DispenseMix1"
+   ],
+   "writes": [
+    "O_Main_CocktailReady:=1"
+   ],
+   "action": "O_Main_CocktailReady := 1",
+   "note": "source=OUT CocktailReady; arm=energise"
+  },
+  {
+   "id": "Main0008P4",
+   "module": "Main",
+   "title": "OUT CocktailReady @rung8",
+   "guard": "(O_Main_DispenseIce & !O_Main_DispenseLiqueur1 & O_Main_DispenseLiqueur2 & !O_Main_DispenseMix1 & O_Main_DispenseMix2)",
+   "reads": [
+    "O_Main_DispenseIce",
+    "O_Main_DispenseLiqueur1=0",
+    "O_Main_DispenseLiqueur2",
+    "O_Main_DispenseMix1=0",
+    "O_Main_DispenseMix2"
+   ],
+   "writes": [
+    "O_Main_CocktailReady:=1"
+   ],
+   "action": "O_Main_CocktailReady := 1",
+   "note": "source=OUT CocktailReady; arm=energise"
+  },
+  {
+   "id": "Main0008P5",
+   "module": "Main",
+   "title": "OUT CocktailReady @rung8",
+   "guard": "(O_Main_DispenseIce & !O_Main_DispenseLiqueur1 & O_Main_DispenseLiqueur2 & !O_Main_DispenseMix1 & !O_Main_DispenseMix2 & O_Main_DispenseMix3)",
+   "reads": [
+    "O_Main_DispenseIce",
+    "O_Main_DispenseLiqueur1=0",
+    "O_Main_DispenseLiqueur2",
+    "O_Main_DispenseMix1=0",
+    "O_Main_DispenseMix2=0",
+    "O_Main_DispenseMix3"
+   ],
+   "writes": [
+    "O_Main_CocktailReady:=1"
+   ],
+   "action": "O_Main_CocktailReady := 1",
+   "note": "source=OUT CocktailReady; arm=energise"
+  },
+  {
+   "id": "Main0008N0",
+   "module": "Main",
+   "title": "OUT CocktailReady @rung8",
+   "guard": "(!O_Main_DispenseIce)",
+   "reads": [
+    "O_Main_DispenseIce=0"
+   ],
+   "writes": [
+    "O_Main_CocktailReady:=0"
+   ],
+   "action": "O_Main_CocktailReady := 0",
+   "note": "source=OUT CocktailReady; arm=de-energise"
+  },
+  {
+   "id": "Main0008N1",
+   "module": "Main",
+   "title": "OUT CocktailReady @rung8",
+   "guard": "(O_Main_DispenseIce & !O_Main_DispenseLiqueur1 & !O_Main_DispenseLiqueur2)",
+   "reads": [
+    "O_Main_DispenseIce",
+    "O_Main_DispenseLiqueur1=0",
+    "O_Main_DispenseLiqueur2=0"
+   ],
+   "writes": [
+    "O_Main_CocktailReady:=0"
+   ],
+   "action": "O_Main_CocktailReady := 0",
+   "note": "source=OUT CocktailReady; arm=de-energise"
+  },
+  {
+   "id": "Main0008N2",
+   "module": "Main",
+   "title": "OUT CocktailReady @rung8",
+   "guard": "(O_Main_DispenseIce & O_Main_DispenseLiqueur1 & !O_Main_DispenseMix1 & !O_Main_DispenseMix2 & !O_Main_DispenseMix3)",
+   "reads": [
+    "O_Main_DispenseIce",
+    "O_Main_DispenseLiqueur1",
+    "O_Main_DispenseMix1=0",
+    "O_Main_DispenseMix2=0",
+    "O_Main_DispenseMix3=0"
+   ],
+   "writes": [
+    "O_Main_CocktailReady:=0"
+   ],
+   "action": "O_Main_CocktailReady := 0",
+   "note": "source=OUT CocktailReady; arm=de-energise"
+  },
+  {
+   "id": "Main0008N3",
+   "module": "Main",
+   "title": "OUT CocktailReady @rung8",
+   "guard": "(O_Main_DispenseIce & !O_Main_DispenseLiqueur1 & O_Main_DispenseLiqueur2 & !O_Main_DispenseMix1 & !O_Main_DispenseMix2 & !O_Main_DispenseMix3)",
+   "reads": [
+    "O_Main_DispenseIce",
+    "O_Main_DispenseLiqueur1=0",
+    "O_Main_DispenseLiqueur2",
+    "O_Main_DispenseMix1=0",
+    "O_Main_DispenseMix2=0",
+    "O_Main_DispenseMix3=0"
+   ],
+   "writes": [
+    "O_Main_CocktailReady:=0"
+   ],
+   "action": "O_Main_CocktailReady := 0",
+   "note": "source=OUT CocktailReady; arm=de-energise"
+  }
+ ]
+}
